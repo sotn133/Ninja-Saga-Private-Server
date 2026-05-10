@@ -1,3 +1,11 @@
+## Repository Archived
+
+This repository has been archived and will no longer receive updates.
+
+An expanded private version of the server and client is available upon request. This version includes a fully customizable setup, expanded admin tools, additional client data, and extended content such as items, skills, and events.
+
+For serious inquiries, please contact me on Discord (on my profile)
+
 # Ninja Saga Private Server
 A complete Ninja Saga private server framework including database, custom client, QOL management tools, Live PvP, live chat, clan/crew systems, and an expanded admin panel for managing game data without modifying code.
 
