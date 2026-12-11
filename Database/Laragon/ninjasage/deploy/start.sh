@@ -7,10 +7,14 @@ if [ "${TEST_DEPLOY_APPROVED:-}" != "yes" ]; then
 fi
 : "${APP_KEY:?Set a unique Laravel APP_KEY}"
 : "${APP_URL:?Set the HTTPS service URL}"
-: "${DB_HOST:?Set MySQL host}"
-: "${DB_DATABASE:?Set MySQL database}"
-: "${DB_USERNAME:?Set MySQL username}"
-: "${DB_PASSWORD:?Set MySQL password}"
+if [ -n "${DATABASE_URL:-}" ]; then
+  case "$DATABASE_URL" in mysql://*) export DB_URL="$DATABASE_URL";; *) echo "Expected MySQL DATABASE_URL" >&2; exit 1;; esac
+else
+  : "${DB_HOST:?Set MySQL host}"
+  : "${DB_DATABASE:?Set MySQL database}"
+  : "${DB_USERNAME:?Set MySQL username}"
+  : "${DB_PASSWORD:?Set MySQL password}"
+fi
 export APP_ENV=production APP_DEBUG=false DB_CONNECTION=mysql LOG_CHANNEL=stderr
 port="${PORT:-3000}"
 case "$port" in *[!0-9]*|'') exit 1;; esac
