@@ -1,0 +1,10 @@
+**/node_modules
+vendor
+.env
+.env.*
+!.env.example
+.git
+chat-server
+pvp-server
+storage/logs/*
+public/build
