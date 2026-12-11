@@ -1,0 +1,3 @@
+# EthioDeploy test preparation
+Branch test-server only. Root: Database/Laragon/ninjasage. Builder: Dockerfile. Port: PORT (default 3000).
+This is an untested build scaffold, not a production-ready deployment. Requires external MySQL with persistent storage, HTTPS URL, unique APP_KEY and DB credentials. APP_DEBUG is forced off. Do not set TEST_DEPLOY_APPROVED until access restrictions, dependency audit, and default admin credentials are addressed. Original DatabaseSeeder must not run automatically: it resets data and creates a known admin password. Initialize game data only on an empty dedicated database after reviewing seeders. Client endpoint adaptation and Linux case/path checks remain pending. No chat/PvP in this image. Do not expose MySQL publicly.
