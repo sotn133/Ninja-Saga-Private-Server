@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 4498,
-    "changed_fields": 8531,
-    "next_index": 4498,
+    "reviewed_records": 4796,
+    "changed_fields": 9125,
+    "next_index": 4796,
     "entries": [
       {
         "index": 0,
@@ -61126,6 +61126,4170 @@
             "pt": "Penteado limitado de Páscoa de 2022"
           }
         }
+      },
+      {
+        "index": 4498,
+        "id": "hair_286_0",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4499,
+        "id": "hair_286_1",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4500,
+        "id": "hair_269_0",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4501,
+        "id": "hair_269_1",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4502,
+        "id": "hair_270_0",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4503,
+        "id": "hair_270_1",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4504,
+        "id": "hair_272_0",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4505,
+        "id": "hair_272_1",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4506,
+        "id": "hair_278_0",
+        "fields": {
+          "name": {
+            "source": "Lucky Turkey Hairstyle",
+            "pt": "Penteado de Peru da Sorte"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4507,
+        "id": "hair_278_1",
+        "fields": {
+          "name": {
+            "source": "Lucky Turkey Hairstyle",
+            "pt": "Penteado de Peru da Sorte"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4508,
+        "id": "hair_280_0",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4509,
+        "id": "hair_280_1",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4510,
+        "id": "hair_168_0",
+        "fields": {
+          "name": {
+            "source": "Senior Kari Hairstyle",
+            "pt": "Penteado Kari Sênior"
+          },
+          "description": {
+            "source": "Friendship Hair Edition",
+            "pt": "Edição de cabelo da amizade"
+          }
+        }
+      },
+      {
+        "index": 4511,
+        "id": "hair_168_1",
+        "fields": {
+          "name": {
+            "source": "Senior Kari Hairstyle",
+            "pt": "Penteado Kari Sênior"
+          },
+          "description": {
+            "source": "Friendship Hair Edition",
+            "pt": "Edição de cabelo da amizade"
+          }
+        }
+      },
+      {
+        "index": 4512,
+        "id": "hair_171_0",
+        "fields": {
+          "name": {
+            "source": "Legendary Kyubi Hair",
+            "pt": "Cabelo Lendário de Kyubi"
+          },
+          "description": {
+            "source": "Spending Reward Limited Edition",
+            "pt": "Edição limitada de recompensa por gastos"
+          }
+        }
+      },
+      {
+        "index": 4513,
+        "id": "hair_171_1",
+        "fields": {
+          "name": {
+            "source": "Legendary Kyubi Hair",
+            "pt": "Cabelo Lendário de Kyubi"
+          },
+          "description": {
+            "source": "Spending Reward Limited Edition",
+            "pt": "Edição limitada de recompensa por gastos"
+          }
+        }
+      },
+      {
+        "index": 4514,
+        "id": "hair_284_0",
+        "fields": {
+          "name": {
+            "source": "Masquerade Mask",
+            "pt": "Máscara de Baile"
+          },
+          "description": {
+            "source": "Friendship Hair Edition",
+            "pt": "Edição de cabelo da amizade"
+          }
+        }
+      },
+      {
+        "index": 4515,
+        "id": "hair_284_1",
+        "fields": {
+          "name": {
+            "source": "Masquerade Mask",
+            "pt": "Máscara de Baile"
+          },
+          "description": {
+            "source": "Friendship Hair Edition",
+            "pt": "Edição de cabelo da amizade"
+          }
+        }
+      },
+      {
+        "index": 4516,
+        "id": "hair_357_0",
+        "fields": {
+          "name": {
+            "source": "Yamabushi Tengu Hairstyle",
+            "pt": "Penteado Yamabushi Tengu"
+          },
+          "description": {
+            "source": "Limited Thanksgiving 2022",
+            "pt": "Edição limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4517,
+        "id": "hair_357_1",
+        "fields": {
+          "name": {
+            "source": "Yamabushi Tengu Hairstyle",
+            "pt": "Penteado Yamabushi Tengu"
+          },
+          "description": {
+            "source": "Limited Thanksgiving 2022",
+            "pt": "Edição limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4518,
+        "id": "hair_380_0",
+        "fields": {
+          "name": {
+            "source": "Officer Hairstyle",
+            "pt": "Penteado de Oficial"
+          }
+        }
+      },
+      {
+        "index": 4519,
+        "id": "hair_380_1",
+        "fields": {
+          "name": {
+            "source": "Officer Hairstyle",
+            "pt": "Penteado de Oficial"
+          }
+        }
+      },
+      {
+        "index": 4520,
+        "id": "hair_155_0",
+        "fields": {
+          "name": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4521,
+        "id": "hair_155_1",
+        "fields": {
+          "name": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4522,
+        "id": "hair_156_0",
+        "fields": {
+          "name": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4523,
+        "id": "hair_156_1",
+        "fields": {
+          "name": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4524,
+        "id": "hair_157_0",
+        "fields": {
+          "name": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4525,
+        "id": "hair_157_1",
+        "fields": {
+          "name": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4526,
+        "id": "hair_209_0",
+        "fields": {
+          "name": {
+            "source": "Native Indian War Bonnet",
+            "pt": "Cocar de Guerra Indígena"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4527,
+        "id": "hair_209_1",
+        "fields": {
+          "name": {
+            "source": "Native Indian War Bonnet",
+            "pt": "Cocar de Guerra Indígena"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4528,
+        "id": "hair_210_0",
+        "fields": {
+          "name": {
+            "source": "Pilgrim Hat",
+            "pt": "Chapéu de Peregrino"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4529,
+        "id": "hair_210_1",
+        "fields": {
+          "name": {
+            "source": "Bonnet",
+            "pt": "Touca"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4530,
+        "id": "hair_241_0",
+        "fields": {
+          "name": {
+            "source": "American Football Helmet (Red)",
+            "pt": "Capacete de Futebol Americano (Vermelho)"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4531,
+        "id": "hair_241_1",
+        "fields": {
+          "name": {
+            "source": "American Football Helmet (Red)",
+            "pt": "Capacete de Futebol Americano (Vermelho)"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4532,
+        "id": "hair_242_0",
+        "fields": {
+          "name": {
+            "source": "American Football Helmet (Blue)",
+            "pt": "Capacete de Futebol Americano (Azul)"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4533,
+        "id": "hair_242_1",
+        "fields": {
+          "name": {
+            "source": "American Football Helmet (Blue)",
+            "pt": "Capacete de Futebol Americano (Azul)"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4534,
+        "id": "hair_277_0",
+        "fields": {
+          "name": {
+            "source": "Inquisitor Hairstyle",
+            "pt": "Penteado de Inquisidor"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4535,
+        "id": "hair_277_1",
+        "fields": {
+          "name": {
+            "source": "Inquisitor Hairstyle",
+            "pt": "Penteado de Inquisidor"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4536,
+        "id": "hair_279_0",
+        "fields": {
+          "name": {
+            "source": "Sharpshooter Hairstyle",
+            "pt": "Penteado de Atirador de Elite"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4537,
+        "id": "hair_279_1",
+        "fields": {
+          "name": {
+            "source": "Sharpshooter Hairstyle",
+            "pt": "Penteado de Atirador de Elite"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 4538,
+        "id": "hair_158_0",
+        "fields": {
+          "name": {
+            "source": "Classic Xmas Hairstyle",
+            "pt": "Penteado Clássico de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2022"
+          }
+        }
+      },
+      {
+        "index": 4539,
+        "id": "hair_158_1",
+        "fields": {
+          "name": {
+            "source": "Classic Xmas Hairstyle",
+            "pt": "Penteado Clássico de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2022"
+          }
+        }
+      },
+      {
+        "index": 4540,
+        "id": "hair_244_0",
+        "fields": {
+          "name": {
+            "source": "Noble Christmas Hair",
+            "pt": "Cabelo Nobre de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2022"
+          }
+        }
+      },
+      {
+        "index": 4541,
+        "id": "hair_244_1",
+        "fields": {
+          "name": {
+            "source": "Noble Christmas Hair",
+            "pt": "Cabelo Nobre de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2022"
+          }
+        }
+      },
+      {
+        "index": 4542,
+        "id": "hair_245_0",
+        "fields": {
+          "name": {
+            "source": "Arctic Scout Style",
+            "pt": "Estilo de Batedor Ártico"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2022"
+          }
+        }
+      },
+      {
+        "index": 4543,
+        "id": "hair_245_1",
+        "fields": {
+          "name": {
+            "source": "Arctic Scout Style",
+            "pt": "Estilo de Batedor Ártico"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2022"
+          }
+        }
+      },
+      {
+        "index": 4544,
+        "id": "hair_187_0",
+        "fields": {
+          "name": {
+            "source": "Tail Hunter Hair",
+            "pt": "Cabelo de Caçador de Caudas"
+          },
+          "description": {
+            "source": "Tail Hunter Hair",
+            "pt": "Cabelo de Caçador de Caudas"
+          }
+        }
+      },
+      {
+        "index": 4545,
+        "id": "hair_187_1",
+        "fields": {
+          "name": {
+            "source": "Tail Hunter Hair",
+            "pt": "Cabelo de Caçador de Caudas"
+          },
+          "description": {
+            "source": "Tail Hunter Hair",
+            "pt": "Cabelo de Caçador de Caudas"
+          }
+        }
+      },
+      {
+        "index": 4546,
+        "id": "hair_320_0",
+        "fields": {
+          "name": {
+            "source": "Mech Ninja Hairstyle",
+            "pt": "Penteado de Ninja Mecânico"
+          },
+          "description": {
+            "source": "Mech Ninja Hairstyle",
+            "pt": "Penteado de Ninja Mecânico"
+          }
+        }
+      },
+      {
+        "index": 4547,
+        "id": "hair_320_1",
+        "fields": {
+          "name": {
+            "source": "Mech Ninja Hairstyle",
+            "pt": "Penteado de Ninja Mecânico"
+          },
+          "description": {
+            "source": "Mech Ninja Hairstyle",
+            "pt": "Penteado de Ninja Mecânico"
+          }
+        }
+      },
+      {
+        "index": 4548,
+        "id": "hair_317_0",
+        "fields": {
+          "name": {
+            "source": "Traditional Ninja Hairstyle",
+            "pt": "Penteado de Ninja Tradicional"
+          },
+          "description": {
+            "source": "Traditional Ninja Hairstyle",
+            "pt": "Penteado de Ninja Tradicional"
+          }
+        }
+      },
+      {
+        "index": 4549,
+        "id": "hair_317_1",
+        "fields": {
+          "name": {
+            "source": "Traditional Ninja Hairstyle",
+            "pt": "Penteado de Ninja Tradicional"
+          },
+          "description": {
+            "source": "Traditional Ninja Hairstyle",
+            "pt": "Penteado de Ninja Tradicional"
+          }
+        }
+      },
+      {
+        "index": 4550,
+        "id": "hair_318_0",
+        "fields": {
+          "name": {
+            "source": "Fighting Ninja Hairstyle",
+            "pt": "Penteado de Ninja Combatente"
+          },
+          "description": {
+            "source": "Fighting Ninja Hairstyle",
+            "pt": "Penteado de Ninja Combatente"
+          }
+        }
+      },
+      {
+        "index": 4551,
+        "id": "hair_318_1",
+        "fields": {
+          "name": {
+            "source": "Fighting Ninja Hairstyle",
+            "pt": "Penteado de Ninja Combatente"
+          },
+          "description": {
+            "source": "Fighting Ninja Hairstyle",
+            "pt": "Penteado de Ninja Combatente"
+          }
+        }
+      },
+      {
+        "index": 4552,
+        "id": "hair_312_0",
+        "fields": {
+          "name": {
+            "source": "Special Curse Ninja Hairstyle",
+            "pt": "Penteado de Ninja da Maldição Especial"
+          },
+          "description": {
+            "source": "Special Curse Ninja Hairstyle",
+            "pt": "Penteado de Ninja da Maldição Especial"
+          }
+        }
+      },
+      {
+        "index": 4553,
+        "id": "hair_312_1",
+        "fields": {
+          "name": {
+            "source": "Special Curse Ninja Hairstyle",
+            "pt": "Penteado de Ninja da Maldição Especial"
+          },
+          "description": {
+            "source": "Special Curse Ninja Hairstyle",
+            "pt": "Penteado de Ninja da Maldição Especial"
+          }
+        }
+      },
+      {
+        "index": 4554,
+        "id": "hair_309_0",
+        "fields": {
+          "name": {
+            "source": "Chakra Ancestor Hairstyle",
+            "pt": "Penteado do Ancestral do Chakra"
+          },
+          "description": {
+            "source": "Chakra Ancestor Hairstyle",
+            "pt": "Penteado do Ancestral do Chakra"
+          }
+        }
+      },
+      {
+        "index": 4555,
+        "id": "hair_309_1",
+        "fields": {
+          "name": {
+            "source": "Chakra Ancestor Hairstyle",
+            "pt": "Penteado do Ancestral do Chakra"
+          },
+          "description": {
+            "source": "Chakra Ancestor Hairstyle",
+            "pt": "Penteado do Ancestral do Chakra"
+          }
+        }
+      },
+      {
+        "index": 4556,
+        "id": "hair_264_0",
+        "fields": {
+          "name": {
+            "source": "Amano Iwato Mask",
+            "pt": "Máscara Amano Iwato"
+          },
+          "description": {
+            "source": "Amano Iwato Mask",
+            "pt": "Máscara Amano Iwato"
+          }
+        }
+      },
+      {
+        "index": 4557,
+        "id": "hair_264_1",
+        "fields": {
+          "name": {
+            "source": "Amano Iwato Mask",
+            "pt": "Máscara Amano Iwato"
+          },
+          "description": {
+            "source": "Amano Iwato Mask",
+            "pt": "Máscara Amano Iwato"
+          }
+        }
+      },
+      {
+        "index": 4558,
+        "id": "hair_397_0",
+        "fields": {
+          "name": {
+            "source": "Fire Ninja Elite Hair",
+            "pt": "Cabelo de Ninja de Elite do Fogo"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Hair",
+            "pt": "Cabelo limitado do 2º aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 4559,
+        "id": "hair_397_1",
+        "fields": {
+          "name": {
+            "source": "Fire Ninja Elite Hair",
+            "pt": "Cabelo de Ninja de Elite do Fogo"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Hair",
+            "pt": "Cabelo limitado do 2º aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 4560,
+        "id": "hair_398_0",
+        "fields": {
+          "name": {
+            "source": "Water Ninja Elite Hair",
+            "pt": "Cabelo de Ninja de Elite da Água"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Hair",
+            "pt": "Cabelo limitado do 2º aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 4561,
+        "id": "hair_398_1",
+        "fields": {
+          "name": {
+            "source": "Water Ninja Elite Hair",
+            "pt": "Cabelo de Ninja de Elite da Água"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Hair",
+            "pt": "Cabelo limitado do 2º aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 4562,
+        "id": "hair_399_0",
+        "fields": {
+          "name": {
+            "source": "Wind Ninja Elite Hair",
+            "pt": "Cabelo de Ninja de Elite do Vento"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Hair",
+            "pt": "Cabelo limitado do 2º aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 4563,
+        "id": "hair_399_1",
+        "fields": {
+          "name": {
+            "source": "Wind Ninja Elite Hair",
+            "pt": "Cabelo de Ninja de Elite do Vento"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Hair",
+            "pt": "Cabelo limitado do 2º aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 4564,
+        "id": "hair_400_0",
+        "fields": {
+          "name": {
+            "source": "Lightning Ninja Elite Hair",
+            "pt": "Cabelo de Ninja de Elite do Relâmpago"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Hair",
+            "pt": "Cabelo limitado do 2º aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 4565,
+        "id": "hair_400_1",
+        "fields": {
+          "name": {
+            "source": "Lightning Ninja Elite Hair",
+            "pt": "Cabelo de Ninja de Elite do Relâmpago"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Hair",
+            "pt": "Cabelo limitado do 2º aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 4566,
+        "id": "hair_401_0",
+        "fields": {
+          "name": {
+            "source": "Earth Ninja Elite Hair",
+            "pt": "Cabelo de Ninja de Elite da Terra"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Hair",
+            "pt": "Cabelo limitado do 2º aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 4567,
+        "id": "hair_401_1",
+        "fields": {
+          "name": {
+            "source": "Earth Ninja Elite Hair",
+            "pt": "Cabelo de Ninja de Elite da Terra"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Hair",
+            "pt": "Cabelo limitado do 2º aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 4568,
+        "id": "hair_402_0",
+        "fields": {
+          "name": {
+            "source": "Night Tengu Hairstyle",
+            "pt": "Penteado de Tengu Noturno"
+          },
+          "description": {
+            "source": "Limited Night Tengu Custome Package Hair",
+            "pt": "Cabelo limitado do pacote de fantasia Tengu Noturno"
+          }
+        }
+      },
+      {
+        "index": 4569,
+        "id": "hair_402_1",
+        "fields": {
+          "name": {
+            "source": "Night Tengu Hairstyle",
+            "pt": "Penteado de Tengu Noturno"
+          },
+          "description": {
+            "source": "Limited Night Tengu Custome Package Hair",
+            "pt": "Cabelo limitado do pacote de fantasia Tengu Noturno"
+          }
+        }
+      },
+      {
+        "index": 4570,
+        "id": "hair_403_0",
+        "fields": {
+          "name": {
+            "source": "High Tech Hairstyle",
+            "pt": "Penteado de Alta Tecnologia"
+          },
+          "description": {
+            "source": "Limited High Tech Custome Package Hair",
+            "pt": "Cabelo limitado do pacote de fantasia de Alta Tecnologia"
+          }
+        }
+      },
+      {
+        "index": 4571,
+        "id": "hair_403_1",
+        "fields": {
+          "name": {
+            "source": "High Tech Hairstyle",
+            "pt": "Penteado de Alta Tecnologia"
+          },
+          "description": {
+            "source": "Limited High Tech Custome Package Hair",
+            "pt": "Cabelo limitado do pacote de fantasia de Alta Tecnologia"
+          }
+        }
+      },
+      {
+        "index": 4572,
+        "id": "hair_404_0",
+        "fields": {
+          "name": {
+            "source": "Conjurer Hairstyle",
+            "pt": "Penteado de Conjurador"
+          },
+          "description": {
+            "source": "Limited Conjurer Custome Package Hair",
+            "pt": "Cabelo limitado do pacote de fantasia de Conjurador"
+          }
+        }
+      },
+      {
+        "index": 4573,
+        "id": "hair_404_1",
+        "fields": {
+          "name": {
+            "source": "Conjurer Hairstyle",
+            "pt": "Penteado de Conjurador"
+          },
+          "description": {
+            "source": "Limited Conjurer Custome Package Hair",
+            "pt": "Cabelo limitado do pacote de fantasia de Conjurador"
+          }
+        }
+      },
+      {
+        "index": 4574,
+        "id": "hair_405_0",
+        "fields": {
+          "name": {
+            "source": "Saint Knight Hairstyle",
+            "pt": "Penteado de Cavaleiro Sagrado"
+          },
+          "description": {
+            "source": "Limited Saint Knight Custome Package Hair",
+            "pt": "Cabelo limitado do pacote de fantasia de Cavaleiro Sagrado"
+          }
+        }
+      },
+      {
+        "index": 4575,
+        "id": "hair_405_1",
+        "fields": {
+          "name": {
+            "source": "Saint Knight Hairstyle",
+            "pt": "Penteado de Cavaleiro Sagrado"
+          },
+          "description": {
+            "source": "Limited Saint Knight Custome Package Hair",
+            "pt": "Cabelo limitado do pacote de fantasia de Cavaleiro Sagrado"
+          }
+        }
+      },
+      {
+        "index": 4576,
+        "id": "hair_406_0",
+        "fields": {
+          "name": {
+            "source": "Magic Emissary Hairstyle",
+            "pt": "Penteado de Emissário Mágico"
+          },
+          "description": {
+            "source": "Limited Magic Emissary Custome Package Hair",
+            "pt": "Cabelo limitado do pacote de fantasia de Emissário Mágico"
+          }
+        }
+      },
+      {
+        "index": 4577,
+        "id": "hair_406_1",
+        "fields": {
+          "name": {
+            "source": "Magic Emissary Hairstyle",
+            "pt": "Penteado de Emissário Mágico"
+          },
+          "description": {
+            "source": "Limited Magic Emissary Custome Package Hair",
+            "pt": "Cabelo limitado do pacote de fantasia de Emissário Mágico"
+          }
+        }
+      },
+      {
+        "index": 4578,
+        "id": "hair_407_0",
+        "fields": {
+          "name": {
+            "source": "Cyborg Hairstyle",
+            "pt": "Penteado de Ciborgue"
+          },
+          "description": {
+            "source": "Limited Cyborg Custome Package Hair",
+            "pt": "Cabelo limitado do pacote de fantasia de Ciborgue"
+          }
+        }
+      },
+      {
+        "index": 4579,
+        "id": "hair_407_1",
+        "fields": {
+          "name": {
+            "source": "Cyborg Hairstyle",
+            "pt": "Penteado de Ciborgue"
+          },
+          "description": {
+            "source": "Limited Cyborg Custome Package Hair",
+            "pt": "Cabelo limitado do pacote de fantasia de Ciborgue"
+          }
+        }
+      },
+      {
+        "index": 4580,
+        "id": "hair_330_0",
+        "fields": {
+          "name": {
+            "source": "Fadli Hairstyle",
+            "pt": "Penteado Fadli"
+          },
+          "description": {
+            "source": "Hair exclusively just for Fadli Serenity.",
+            "pt": "Cabelo exclusivo de Fadli Serenity."
+          }
+        }
+      },
+      {
+        "index": 4581,
+        "id": "hair_330_1",
+        "fields": {
+          "name": {
+            "source": "Fadli Hairstyle",
+            "pt": "Penteado Fadli"
+          },
+          "description": {
+            "source": "Hair exclusively just for Fadli Serenity.",
+            "pt": "Cabelo exclusivo de Fadli Serenity."
+          }
+        }
+      },
+      {
+        "index": 4582,
+        "id": "hair_356_0",
+        "fields": {
+          "name": {
+            "source": "Deka Hairstyle",
+            "pt": "Penteado Deka"
+          },
+          "description": {
+            "source": "Hair exclusively just for Dekasaurus.",
+            "pt": "Cabelo exclusivo de Dekasaurus."
+          }
+        }
+      },
+      {
+        "index": 4583,
+        "id": "hair_356_1",
+        "fields": {
+          "name": {
+            "source": "Deka Hairstyle",
+            "pt": "Penteado Deka"
+          },
+          "description": {
+            "source": "Hair exclusively just for Dekasaurus.",
+            "pt": "Cabelo exclusivo de Dekasaurus."
+          }
+        }
+      },
+      {
+        "index": 4584,
+        "id": "hair_344_0",
+        "fields": {
+          "name": {
+            "source": "Ninjutsu Master Hairstyle",
+            "pt": "Penteado de Mestre de Ninjutsu"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 4585,
+        "id": "hair_344_1",
+        "fields": {
+          "name": {
+            "source": "Ninjutsu Master Hairstyle",
+            "pt": "Penteado de Mestre de Ninjutsu"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 4586,
+        "id": "hair_294_0",
+        "fields": {
+          "name": {
+            "source": "Zen Monk Hairstyle",
+            "pt": "Penteado de Monge Zen"
+          },
+          "description": {
+            "source": "Zen Monk Hairstyle.",
+            "pt": "Penteado de Monge Zen."
+          }
+        }
+      },
+      {
+        "index": 4587,
+        "id": "hair_294_1",
+        "fields": {
+          "name": {
+            "source": "Zen Monk Hairstyle",
+            "pt": "Penteado de Monge Zen"
+          },
+          "description": {
+            "source": "Zen Monk Hairstyle.",
+            "pt": "Penteado de Monge Zen."
+          }
+        }
+      },
+      {
+        "index": 4588,
+        "id": "hair_295_0",
+        "fields": {
+          "name": {
+            "source": "Martial Monk Hairstyle",
+            "pt": "Penteado de Monge Marcial"
+          },
+          "description": {
+            "source": "Martial Monk Hairstyle.",
+            "pt": "Penteado de Monge Marcial."
+          }
+        }
+      },
+      {
+        "index": 4589,
+        "id": "hair_295_1",
+        "fields": {
+          "name": {
+            "source": "Martial Monk Hairstyle",
+            "pt": "Penteado de Monge Marcial"
+          },
+          "description": {
+            "source": "Martial Monk Hairstyle.",
+            "pt": "Penteado de Monge Marcial."
+          }
+        }
+      },
+      {
+        "index": 4590,
+        "id": "hair_316_0",
+        "fields": {
+          "name": {
+            "source": "Evil Spirit Ninja Hairstyle",
+            "pt": "Penteado de Ninja do Espírito Maligno"
+          },
+          "description": {
+            "source": "Evil Spirit Ninja Hairstyle.",
+            "pt": "Penteado de Ninja do Espírito Maligno."
+          }
+        }
+      },
+      {
+        "index": 4591,
+        "id": "hair_316_1",
+        "fields": {
+          "name": {
+            "source": "Evil Spirit Ninja Hairstyle",
+            "pt": "Penteado de Ninja do Espírito Maligno"
+          },
+          "description": {
+            "source": "Evil Spirit Ninja Hairstyle.",
+            "pt": "Penteado de Ninja do Espírito Maligno."
+          }
+        }
+      },
+      {
+        "index": 4592,
+        "id": "hair_310_0",
+        "fields": {
+          "name": {
+            "source": "Kendo Ronin Hairstyle",
+            "pt": "Penteado de Ronin de Kendo"
+          },
+          "description": {
+            "source": "Kendo Ronin Hairstyle.",
+            "pt": "Penteado de Ronin de Kendo."
+          }
+        }
+      },
+      {
+        "index": 4593,
+        "id": "hair_310_1",
+        "fields": {
+          "name": {
+            "source": "Kendo Ronin Hairstyle",
+            "pt": "Penteado de Ronin de Kendo"
+          },
+          "description": {
+            "source": "Kendo Ronin Hairstyle.",
+            "pt": "Penteado de Ronin de Kendo."
+          }
+        }
+      },
+      {
+        "index": 4594,
+        "id": "hair_283_0",
+        "fields": {
+          "name": {
+            "source": "Ninja Ranger Mask",
+            "pt": "Máscara de Patrulheiro Ninja"
+          },
+          "description": {
+            "source": "Ninja Ranger Mask.",
+            "pt": "Máscara de Patrulheiro Ninja."
+          }
+        }
+      },
+      {
+        "index": 4595,
+        "id": "hair_283_1",
+        "fields": {
+          "name": {
+            "source": "Ninja Ranger Mask",
+            "pt": "Máscara de Patrulheiro Ninja"
+          },
+          "description": {
+            "source": "Ninja Ranger Mask.",
+            "pt": "Máscara de Patrulheiro Ninja."
+          }
+        }
+      },
+      {
+        "index": 4596,
+        "id": "hair_267_0",
+        "fields": {
+          "name": {
+            "source": "Demon General Mask",
+            "pt": "Máscara de General Demoníaco"
+          },
+          "description": {
+            "source": "Demon General Mask.",
+            "pt": "Máscara de General Demoníaco."
+          }
+        }
+      },
+      {
+        "index": 4597,
+        "id": "hair_267_1",
+        "fields": {
+          "name": {
+            "source": "Demon General Mask",
+            "pt": "Máscara de General Demoníaco"
+          },
+          "description": {
+            "source": "Demon General Mask.",
+            "pt": "Máscara de General Demoníaco."
+          }
+        }
+      },
+      {
+        "index": 4598,
+        "id": "hair_243_0",
+        "fields": {
+          "name": {
+            "source": "Shadow Fox Ninja Mask",
+            "pt": "Máscara de Ninja Raposa das Sombras"
+          },
+          "description": {
+            "source": "Shadow Fox Ninja Mask.",
+            "pt": "Máscara de Ninja Raposa das Sombras."
+          }
+        }
+      },
+      {
+        "index": 4599,
+        "id": "hair_243_1",
+        "fields": {
+          "name": {
+            "source": "Shadow Fox Ninja Mask",
+            "pt": "Máscara de Ninja Raposa das Sombras"
+          },
+          "description": {
+            "source": "Shadow Fox Ninja Mask.",
+            "pt": "Máscara de Ninja Raposa das Sombras."
+          }
+        }
+      },
+      {
+        "index": 4600,
+        "id": "hair_223_0",
+        "fields": {
+          "name": {
+            "source": "Pisces Style",
+            "pt": "Estilo de Peixes"
+          },
+          "description": {
+            "source": "Pisces Style.",
+            "pt": "Estilo de Peixes."
+          }
+        }
+      },
+      {
+        "index": 4601,
+        "id": "hair_223_1",
+        "fields": {
+          "name": {
+            "source": "Pisces Style",
+            "pt": "Estilo de Peixes"
+          },
+          "description": {
+            "source": "Pisces Style.",
+            "pt": "Estilo de Peixes."
+          }
+        }
+      },
+      {
+        "index": 4602,
+        "id": "hair_225_0",
+        "fields": {
+          "name": {
+            "source": "Aries Style",
+            "pt": "Estilo de Áries"
+          },
+          "description": {
+            "source": "Aries Style.",
+            "pt": "Estilo de Áries."
+          }
+        }
+      },
+      {
+        "index": 4603,
+        "id": "hair_225_1",
+        "fields": {
+          "name": {
+            "source": "Aries Style",
+            "pt": "Estilo de Áries"
+          },
+          "description": {
+            "source": "Aries Style.",
+            "pt": "Estilo de Áries."
+          }
+        }
+      },
+      {
+        "index": 4604,
+        "id": "hair_226_0",
+        "fields": {
+          "name": {
+            "source": "Taurus Style",
+            "pt": "Estilo de Touro"
+          },
+          "description": {
+            "source": "Taurus Style.",
+            "pt": "Estilo de Touro."
+          }
+        }
+      },
+      {
+        "index": 4605,
+        "id": "hair_226_1",
+        "fields": {
+          "name": {
+            "source": "Taurus Style",
+            "pt": "Estilo de Touro"
+          },
+          "description": {
+            "source": "Taurus Style.",
+            "pt": "Estilo de Touro."
+          }
+        }
+      },
+      {
+        "index": 4606,
+        "id": "hair_229_0",
+        "fields": {
+          "name": {
+            "source": "Gemini Style",
+            "pt": "Estilo de Gêmeos"
+          },
+          "description": {
+            "source": "Gemini Style.",
+            "pt": "Estilo de Gêmeos."
+          }
+        }
+      },
+      {
+        "index": 4607,
+        "id": "hair_229_1",
+        "fields": {
+          "name": {
+            "source": "Gemini Style",
+            "pt": "Estilo de Gêmeos"
+          },
+          "description": {
+            "source": "Gemini Style.",
+            "pt": "Estilo de Gêmeos."
+          }
+        }
+      },
+      {
+        "index": 4608,
+        "id": "hair_230_0",
+        "fields": {
+          "name": {
+            "source": "Cancer Style",
+            "pt": "Estilo de Câncer"
+          },
+          "description": {
+            "source": "Cancer Style.",
+            "pt": "Estilo de Câncer."
+          }
+        }
+      },
+      {
+        "index": 4609,
+        "id": "hair_230_1",
+        "fields": {
+          "name": {
+            "source": "Cancer Style",
+            "pt": "Estilo de Câncer"
+          },
+          "description": {
+            "source": "Cancer Style.",
+            "pt": "Estilo de Câncer."
+          }
+        }
+      },
+      {
+        "index": 4610,
+        "id": "hair_231_0",
+        "fields": {
+          "name": {
+            "source": "Leo Style",
+            "pt": "Estilo de Leão"
+          },
+          "description": {
+            "source": "Leo Style.",
+            "pt": "Estilo de Leão."
+          }
+        }
+      },
+      {
+        "index": 4611,
+        "id": "hair_231_1",
+        "fields": {
+          "name": {
+            "source": "Leo Style",
+            "pt": "Estilo de Leão"
+          },
+          "description": {
+            "source": "Leo Style.",
+            "pt": "Estilo de Leão."
+          }
+        }
+      },
+      {
+        "index": 4612,
+        "id": "hair_233_0",
+        "fields": {
+          "name": {
+            "source": "Virgo Style",
+            "pt": "Estilo de Virgem"
+          },
+          "description": {
+            "source": "Virgo Style.",
+            "pt": "Estilo de Virgem."
+          }
+        }
+      },
+      {
+        "index": 4613,
+        "id": "hair_233_1",
+        "fields": {
+          "name": {
+            "source": "Virgo Style",
+            "pt": "Estilo de Virgem"
+          },
+          "description": {
+            "source": "Virgo Style.",
+            "pt": "Estilo de Virgem."
+          }
+        }
+      },
+      {
+        "index": 4614,
+        "id": "hair_248_0",
+        "fields": {
+          "name": {
+            "source": "Libra Style",
+            "pt": "Estilo de Libra"
+          },
+          "description": {
+            "source": "Libra Style.",
+            "pt": "Estilo de Libra."
+          }
+        }
+      },
+      {
+        "index": 4615,
+        "id": "hair_248_1",
+        "fields": {
+          "name": {
+            "source": "Libra Style",
+            "pt": "Estilo de Libra"
+          },
+          "description": {
+            "source": "Libra Style.",
+            "pt": "Estilo de Libra."
+          }
+        }
+      },
+      {
+        "index": 4616,
+        "id": "hair_250_0",
+        "fields": {
+          "name": {
+            "source": "Scorpio Style",
+            "pt": "Estilo de Escorpião"
+          },
+          "description": {
+            "source": "Scorpio Style.",
+            "pt": "Estilo de Escorpião."
+          }
+        }
+      },
+      {
+        "index": 4617,
+        "id": "hair_250_1",
+        "fields": {
+          "name": {
+            "source": "Scorpio Style",
+            "pt": "Estilo de Escorpião"
+          },
+          "description": {
+            "source": "Scorpio Style.",
+            "pt": "Estilo de Escorpião."
+          }
+        }
+      },
+      {
+        "index": 4618,
+        "id": "hair_251_0",
+        "fields": {
+          "name": {
+            "source": "Sagittarius Style",
+            "pt": "Estilo de Sagitário"
+          },
+          "description": {
+            "source": "Sagittarius Style.",
+            "pt": "Estilo de Sagitário."
+          }
+        }
+      },
+      {
+        "index": 4619,
+        "id": "hair_251_1",
+        "fields": {
+          "name": {
+            "source": "Sagittarius Style",
+            "pt": "Estilo de Sagitário"
+          },
+          "description": {
+            "source": "Sagittarius Style.",
+            "pt": "Estilo de Sagitário."
+          }
+        }
+      },
+      {
+        "index": 4620,
+        "id": "hair_252_0",
+        "fields": {
+          "name": {
+            "source": "Capricorn Style",
+            "pt": "Estilo de Capricórnio"
+          },
+          "description": {
+            "source": "Capricorn Style.",
+            "pt": "Estilo de Capricórnio."
+          }
+        }
+      },
+      {
+        "index": 4621,
+        "id": "hair_252_1",
+        "fields": {
+          "name": {
+            "source": "Capricorn Style",
+            "pt": "Estilo de Capricórnio"
+          },
+          "description": {
+            "source": "Capricorn Style.",
+            "pt": "Estilo de Capricórnio."
+          }
+        }
+      },
+      {
+        "index": 4622,
+        "id": "hair_271_0",
+        "fields": {
+          "name": {
+            "source": "Hannya Mask",
+            "pt": "Máscara Hannya"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 4623,
+        "id": "hair_271_1",
+        "fields": {
+          "name": {
+            "source": "Hannya Mask",
+            "pt": "Máscara Hannya"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 4624,
+        "id": "hair_2001_0",
+        "fields": {
+          "name": {
+            "source": "Shark Hoodie",
+            "pt": "Capuz de Tubarão"
+          },
+          "description": {
+            "source": "Limited Shark Package",
+            "pt": "Pacote limitado de Tubarão"
+          }
+        }
+      },
+      {
+        "index": 4625,
+        "id": "hair_2001_1",
+        "fields": {
+          "name": {
+            "source": "Shark Hoodie",
+            "pt": "Capuz de Tubarão"
+          },
+          "description": {
+            "source": "Limited Shark Package",
+            "pt": "Pacote limitado de Tubarão"
+          }
+        }
+      },
+      {
+        "index": 4626,
+        "id": "hair_2003_0",
+        "fields": {
+          "name": {
+            "source": "Limited Ramadhan 2022 Hairstyle",
+            "pt": "Penteado Limitado do Ramadã de 2022"
+          },
+          "description": {
+            "source": "Limited Ramadhan 2022 Event",
+            "pt": "Evento limitado do Ramadã de 2022"
+          }
+        }
+      },
+      {
+        "index": 4627,
+        "id": "hair_2003_1",
+        "fields": {
+          "name": {
+            "source": "Limited Ramadhan 2022 Hairstyle",
+            "pt": "Penteado Limitado do Ramadã de 2022"
+          },
+          "description": {
+            "source": "Limited Ramadhan 2022 Event",
+            "pt": "Evento limitado do Ramadã de 2022"
+          }
+        }
+      },
+      {
+        "index": 4628,
+        "id": "hair_2005_0",
+        "fields": {
+          "name": {
+            "source": "Limited Ramadhan 2022 Hairstyle",
+            "pt": "Penteado Limitado do Ramadã de 2022"
+          },
+          "description": {
+            "source": "Limited Ramadhan 2022 Event",
+            "pt": "Evento limitado do Ramadã de 2022"
+          }
+        }
+      },
+      {
+        "index": 4629,
+        "id": "hair_2005_1",
+        "fields": {
+          "name": {
+            "source": "Limited Ramadhan 2022 Hairstyle",
+            "pt": "Penteado Limitado do Ramadã de 2022"
+          },
+          "description": {
+            "source": "Limited Ramadhan 2022 Event",
+            "pt": "Evento limitado do Ramadã de 2022"
+          }
+        }
+      },
+      {
+        "index": 4630,
+        "id": "hair_2006_0",
+        "fields": {
+          "name": {
+            "source": "Legendary Pirate Hair",
+            "pt": "Cabelo de Pirata Lendário"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Packages",
+            "pt": "Pacotes limitados de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4631,
+        "id": "hair_2006_1",
+        "fields": {
+          "name": {
+            "source": "Legendary Pirate Hair",
+            "pt": "Cabelo de Pirata Lendário"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Packages",
+            "pt": "Pacotes limitados de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4632,
+        "id": "hair_2007_0",
+        "fields": {
+          "name": {
+            "source": "Pigun Hair",
+            "pt": "Cabelo de Pigun"
+          },
+          "description": {
+            "source": "Limited 2022 Pigun Pirate Packages",
+            "pt": "Pacotes limitados de piratas Pigun de 2022"
+          }
+        }
+      },
+      {
+        "index": 4633,
+        "id": "hair_2007_1",
+        "fields": {
+          "name": {
+            "source": "Pigun Hair",
+            "pt": "Cabelo de Pigun"
+          },
+          "description": {
+            "source": "Limited 2022 Pigun Pirate Packages",
+            "pt": "Pacotes limitados de piratas Pigun de 2022"
+          }
+        }
+      },
+      {
+        "index": 4634,
+        "id": "hair_2008_0",
+        "fields": {
+          "name": {
+            "source": "Salaryman Hair",
+            "pt": "Cabelo de Funcionário de Escritório"
+          },
+          "description": {
+            "source": "Limited 2022 Vintage Suit Special Package",
+            "pt": "Pacote especial limitado de traje vintage de 2022"
+          }
+        }
+      },
+      {
+        "index": 4635,
+        "id": "hair_2008_1",
+        "fields": {
+          "name": {
+            "source": "Salarygirl Hair",
+            "pt": "Cabelo de Funcionária de Escritório"
+          },
+          "description": {
+            "source": "Limited 2022 Vintage Suit Special Package",
+            "pt": "Pacote especial limitado de traje vintage de 2022"
+          }
+        }
+      },
+      {
+        "index": 4636,
+        "id": "hair_2009_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Vice Captain Grey Hair",
+            "pt": "Cabelo Cinza de Vice-Capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4637,
+        "id": "hair_2009_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Vice Captain Grey Hair",
+            "pt": "Cabelo Cinza de Vice-Capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4638,
+        "id": "hair_2010_0",
+        "fields": {
+          "name": {
+            "source": "Pirate 1st Squadron Leader Hair",
+            "pt": "Cabelo de Líder do 1º Esquadrão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4639,
+        "id": "hair_2010_1",
+        "fields": {
+          "name": {
+            "source": "Pirate 1st Squadron Leader Hair",
+            "pt": "Cabelo de Líder do 1º Esquadrão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4640,
+        "id": "hair_2011_0",
+        "fields": {
+          "name": {
+            "source": "Pirate 1st Squadron Vice Leader Hair",
+            "pt": "Cabelo de Vice-Líder do 1º Esquadrão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4641,
+        "id": "hair_2011_1",
+        "fields": {
+          "name": {
+            "source": "Pirate 1st Squadron Vice Leader Hair",
+            "pt": "Cabelo de Vice-Líder do 1º Esquadrão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4642,
+        "id": "hair_2012_0",
+        "fields": {
+          "name": {
+            "source": "Pirate 2nd Squadron Leader Hair",
+            "pt": "Cabelo de Líder do 2º Esquadrão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4643,
+        "id": "hair_2012_1",
+        "fields": {
+          "name": {
+            "source": "Pirate 2nd Squadron Leader Hair",
+            "pt": "Cabelo de Líder do 2º Esquadrão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4644,
+        "id": "hair_2013_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Vice Captain Teal Hair",
+            "pt": "Cabelo Verde-Azulado de Vice-Capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4645,
+        "id": "hair_2013_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Vice Captain Teal Hair",
+            "pt": "Cabelo Verde-Azulado de Vice-Capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4646,
+        "id": "hair_2014_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Vice Captain Brown Hair",
+            "pt": "Cabelo Castanho de Vice-Capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4647,
+        "id": "hair_2014_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Vice Captain Brown Hair",
+            "pt": "Cabelo Castanho de Vice-Capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4648,
+        "id": "hair_2015_0",
+        "fields": {
+          "name": {
+            "source": "Pirate 2nd Squadron Vice Leader Hair",
+            "pt": "Cabelo de Vice-Líder do 2º Esquadrão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4649,
+        "id": "hair_2015_1",
+        "fields": {
+          "name": {
+            "source": "Pirate 2nd Squadron Vice Leader Hair",
+            "pt": "Cabelo de Vice-Líder do 2º Esquadrão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4650,
+        "id": "hair_2016_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Squadron Member White Turban Hair",
+            "pt": "Cabelo com Turbante Branco de Membro do Esquadrão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4651,
+        "id": "hair_2016_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Squadron Member White Turban Hair",
+            "pt": "Cabelo com Turbante Branco de Membro do Esquadrão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4652,
+        "id": "hair_2017_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Squadron Member Grey Hair",
+            "pt": "Cabelo Cinza de Membro do Esquadrão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4653,
+        "id": "hair_2017_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Squadron Member Grey Hair",
+            "pt": "Cabelo Cinza de Membro do Esquadrão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4654,
+        "id": "hair_2018_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Squadron Member Pink Hair",
+            "pt": "Cabelo Rosa de Membro do Esquadrão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4655,
+        "id": "hair_2018_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Squadron Member Pink Hair",
+            "pt": "Cabelo Rosa de Membro do Esquadrão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4656,
+        "id": "hair_2019_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Captain Hair",
+            "pt": "Cabelo de Capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4657,
+        "id": "hair_2019_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Captain Hair",
+            "pt": "Cabelo de Capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4658,
+        "id": "hair_2020_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Hat Leader Hair",
+            "pt": "Cabelo de Líder Pirata com Chapéu"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4659,
+        "id": "hair_2020_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Hat Leader Hair",
+            "pt": "Cabelo de Líder Pirata com Chapéu"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4660,
+        "id": "hair_2021_0",
+        "fields": {
+          "name": {
+            "source": "Pirate One Eye Leader Hair",
+            "pt": "Cabelo de Líder Pirata de Um Olho"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4661,
+        "id": "hair_2021_1",
+        "fields": {
+          "name": {
+            "source": "Pirate One Eye Leader Hair",
+            "pt": "Cabelo de Líder Pirata de Um Olho"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4662,
+        "id": "hair_2022_0",
+        "fields": {
+          "name": {
+            "source": "Senior Pirate Wingsman Hair",
+            "pt": "Cabelo de Companheiro Pirata Sênior"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4663,
+        "id": "hair_2022_1",
+        "fields": {
+          "name": {
+            "source": "Senior Pirate Wingswoman Hair",
+            "pt": "Cabelo de Companheira Pirata Sênior"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4664,
+        "id": "hair_2023_0",
+        "fields": {
+          "name": {
+            "source": "Training Hair",
+            "pt": "Cabelo de Treinamento"
+          },
+          "description": {
+            "source": "Limited 2022 Fighter Package",
+            "pt": "Pacote limitado de lutador de 2022"
+          }
+        }
+      },
+      {
+        "index": 4665,
+        "id": "hair_2023_1",
+        "fields": {
+          "name": {
+            "source": "Training Hair",
+            "pt": "Cabelo de Treinamento"
+          },
+          "description": {
+            "source": "Limited 2022 Fighter Package",
+            "pt": "Pacote limitado de lutador de 2022"
+          }
+        }
+      },
+      {
+        "index": 4666,
+        "id": "hair_2024_0",
+        "fields": {
+          "name": {
+            "source": "Number Hair",
+            "pt": "Cabelo Numerado"
+          },
+          "description": {
+            "source": "Limited 2022 Fighter Package",
+            "pt": "Pacote limitado de lutador de 2022"
+          }
+        }
+      },
+      {
+        "index": 4667,
+        "id": "hair_2024_1",
+        "fields": {
+          "name": {
+            "source": "Number Hair",
+            "pt": "Cabelo Numerado"
+          },
+          "description": {
+            "source": "Limited 2022 Fighter Package",
+            "pt": "Pacote limitado de lutador de 2022"
+          }
+        }
+      },
+      {
+        "index": 4668,
+        "id": "hair_2025_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Merchant Hair",
+            "pt": "Cabelo de Mercador Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4669,
+        "id": "hair_2025_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Merchant Hair",
+            "pt": "Cabelo de Mercador Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4670,
+        "id": "hair_2026_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Prince Hair",
+            "pt": "Cabelo de Príncipe Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4671,
+        "id": "hair_2026_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Princess Hair",
+            "pt": "Cabelo de Princesa Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4672,
+        "id": "hair_2027_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Underling Hair",
+            "pt": "Cabelo de Subordinado Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4673,
+        "id": "hair_2027_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Underling Hair",
+            "pt": "Cabelo de Subordinado Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 4674,
+        "id": "hair_2028_0",
+        "fields": {
+          "name": {
+            "source": "Lifeguard Style Hair",
+            "pt": "Cabelo em Estilo de Salva-Vidas"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event",
+            "pt": "Evento limitado de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4675,
+        "id": "hair_2028_1",
+        "fields": {
+          "name": {
+            "source": "Lifeguard Groom Hair",
+            "pt": "Cabelo de Noivo Salva-Vidas"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event",
+            "pt": "Evento limitado de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4676,
+        "id": "hair_2029_0",
+        "fields": {
+          "name": {
+            "source": "Summer Beach Hair",
+            "pt": "Cabelo de Praia de Verão"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event",
+            "pt": "Evento limitado de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4677,
+        "id": "hair_2029_1",
+        "fields": {
+          "name": {
+            "source": "Summer Beach Hair",
+            "pt": "Cabelo de Praia de Verão"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event",
+            "pt": "Evento limitado de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4678,
+        "id": "hair_2030_0",
+        "fields": {
+          "name": {
+            "source": "Summer Idol Hair",
+            "pt": "Cabelo de Ídolo de Verão"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event",
+            "pt": "Evento limitado de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4679,
+        "id": "hair_2030_1",
+        "fields": {
+          "name": {
+            "source": "Summer Idol Hair",
+            "pt": "Cabelo de Ídolo de Verão"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event",
+            "pt": "Evento limitado de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4680,
+        "id": "hair_2031_0",
+        "fields": {
+          "name": {
+            "source": "Youth Summer Headband",
+            "pt": "Bandana Juvenil de Verão"
+          },
+          "description": {
+            "source": "Limited 2022 Youth Summer Package",
+            "pt": "Pacote limitado de verão juvenil de 2022"
+          }
+        }
+      },
+      {
+        "index": 4681,
+        "id": "hair_2031_1",
+        "fields": {
+          "name": {
+            "source": "Youth Summer Hairstyle",
+            "pt": "Penteado Juvenil de Verão"
+          },
+          "description": {
+            "source": "Limited 2022 Youth Summer Package",
+            "pt": "Pacote limitado de verão juvenil de 2022"
+          }
+        }
+      },
+      {
+        "index": 4682,
+        "id": "hair_2032_0",
+        "fields": {
+          "name": {
+            "source": "Combatants Hair",
+            "pt": "Cabelo de Combatentes"
+          },
+          "description": {
+            "source": "Limited 2022 Fighter Event Package",
+            "pt": "Pacote limitado do evento de lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 4683,
+        "id": "hair_2032_1",
+        "fields": {
+          "name": {
+            "source": "Combatants Hair",
+            "pt": "Cabelo de Combatentes"
+          },
+          "description": {
+            "source": "Limited 2022 Fighter Event Package",
+            "pt": "Pacote limitado do evento de lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 4684,
+        "id": "hair_2033_0",
+        "fields": {
+          "name": {
+            "source": "Garuda Hair",
+            "pt": "Cabelo de Garuda"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Spending Event",
+            "pt": "Evento limitado de gastos da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4685,
+        "id": "hair_2033_1",
+        "fields": {
+          "name": {
+            "source": "Garuda Hair",
+            "pt": "Cabelo de Garuda"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Spending Event",
+            "pt": "Evento limitado de gastos da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4686,
+        "id": "hair_2034_0",
+        "fields": {
+          "name": {
+            "source": "Independence Hair",
+            "pt": "Cabelo da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Package",
+            "pt": "Pacote limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4687,
+        "id": "hair_2034_1",
+        "fields": {
+          "name": {
+            "source": "Independence Hair",
+            "pt": "Cabelo da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Package",
+            "pt": "Pacote limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4688,
+        "id": "hair_2035_0",
+        "fields": {
+          "name": {
+            "source": "Black Independence Hat",
+            "pt": "Chapéu Preto da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4689,
+        "id": "hair_2035_1",
+        "fields": {
+          "name": {
+            "source": "Black Independence Hat",
+            "pt": "Chapéu Preto da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4690,
+        "id": "hair_2036_0",
+        "fields": {
+          "name": {
+            "source": "Conical hat",
+            "pt": "Chapéu Cônico"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4691,
+        "id": "hair_2036_1",
+        "fields": {
+          "name": {
+            "source": "Conical Hat",
+            "pt": "Chapéu Cônico"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4692,
+        "id": "hair_2037_0",
+        "fields": {
+          "name": {
+            "source": "Feather Bandana ",
+            "pt": "Bandana de Penas "
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4693,
+        "id": "hair_2037_1",
+        "fields": {
+          "name": {
+            "source": "Feather Bandana",
+            "pt": "Bandana de Penas"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4694,
+        "id": "hair_2038_0",
+        "fields": {
+          "name": {
+            "source": "Garuda Crown",
+            "pt": "Coroa de Garuda"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4695,
+        "id": "hair_2038_1",
+        "fields": {
+          "name": {
+            "source": "Garuda Crown",
+            "pt": "Coroa de Garuda"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4696,
+        "id": "hair_2039_0",
+        "fields": {
+          "name": {
+            "source": "Glorius 17th Hairstyle",
+            "pt": "Penteado Glorioso do Dia 17"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4697,
+        "id": "hair_2039_1",
+        "fields": {
+          "name": {
+            "source": "Glorius 17th Hairstyle",
+            "pt": "Penteado Glorioso do Dia 17"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4698,
+        "id": "hair_2040_0",
+        "fields": {
+          "name": {
+            "source": "Hachi Headband RI",
+            "pt": "Bandana Hachi RI"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4699,
+        "id": "hair_2040_1",
+        "fields": {
+          "name": {
+            "source": "Hachi Headband RI",
+            "pt": "Bandana Hachi RI"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4700,
+        "id": "hair_2041_0",
+        "fields": {
+          "name": {
+            "source": "Independence 17th Mask",
+            "pt": "Máscara da Independência do Dia 17"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4701,
+        "id": "hair_2041_1",
+        "fields": {
+          "name": {
+            "source": "Independence 17th Mask",
+            "pt": "Máscara da Independência do Dia 17"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4702,
+        "id": "hair_2042_0",
+        "fields": {
+          "name": {
+            "source": "Independence Bandana",
+            "pt": "Bandana da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4703,
+        "id": "hair_2042_1",
+        "fields": {
+          "name": {
+            "source": "Independence Bandana",
+            "pt": "Bandana da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4704,
+        "id": "hair_2043_0",
+        "fields": {
+          "name": {
+            "source": "Independence Headbands",
+            "pt": "Bandanas da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4705,
+        "id": "hair_2043_1",
+        "fields": {
+          "name": {
+            "source": "Independence Headbands",
+            "pt": "Bandanas da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4706,
+        "id": "hair_2044_0",
+        "fields": {
+          "name": {
+            "source": "Independence Masked Man",
+            "pt": "Homem Mascarado da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4707,
+        "id": "hair_2044_1",
+        "fields": {
+          "name": {
+            "source": "Independence Masked Man",
+            "pt": "Homem Mascarado da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4708,
+        "id": "hair_2045_0",
+        "fields": {
+          "name": {
+            "source": "Independence Special Headband",
+            "pt": "Bandana Especial da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4709,
+        "id": "hair_2045_1",
+        "fields": {
+          "name": {
+            "source": "Independence Special Headband",
+            "pt": "Bandana Especial da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4710,
+        "id": "hair_2046_0",
+        "fields": {
+          "name": {
+            "source": "Red Cross Hat",
+            "pt": "Chapéu da Cruz Vermelha"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4711,
+        "id": "hair_2046_1",
+        "fields": {
+          "name": {
+            "source": "Red Cross Hat",
+            "pt": "Chapéu da Cruz Vermelha"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4712,
+        "id": "hair_2047_0",
+        "fields": {
+          "name": {
+            "source": "Independence RedPin",
+            "pt": "Presilha Vermelha da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4713,
+        "id": "hair_2047_1",
+        "fields": {
+          "name": {
+            "source": "Independence RedPin",
+            "pt": "Presilha Vermelha da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4714,
+        "id": "hair_2048_0",
+        "fields": {
+          "name": {
+            "source": "Spirit of Youth Half Beanie",
+            "pt": "Meio Gorro do Espírito da Juventude"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4715,
+        "id": "hair_2048_1",
+        "fields": {
+          "name": {
+            "source": "Spirit of Youth Half Beanie",
+            "pt": "Meio Gorro do Espírito da Juventude"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4716,
+        "id": "hair_2049_0",
+        "fields": {
+          "name": {
+            "source": "Independence Supporter",
+            "pt": "Apoiador da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4717,
+        "id": "hair_2049_1",
+        "fields": {
+          "name": {
+            "source": "Independence Supporter",
+            "pt": "Apoiador da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4718,
+        "id": "hair_2050_0",
+        "fields": {
+          "name": {
+            "source": "Twingaruda Hairstyle",
+            "pt": "Penteado Twingaruda"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4719,
+        "id": "hair_2050_1",
+        "fields": {
+          "name": {
+            "source": "Twingaruda Hairstyle",
+            "pt": "Penteado Twingaruda"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Day",
+            "pt": "Edição limitada do Dia da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 4720,
+        "id": "hair_2051_0",
+        "fields": {
+          "name": {
+            "source": "Black Spike",
+            "pt": "Espeto Negro"
+          },
+          "description": {
+            "source": "Limited 2022 Afterlife Package",
+            "pt": "Pacote limitado do Além de 2022"
+          }
+        }
+      },
+      {
+        "index": 4721,
+        "id": "hair_2051_1",
+        "fields": {
+          "name": {
+            "source": "Casual Hair",
+            "pt": "Cabelo Casual"
+          },
+          "description": {
+            "source": "Limited 2022 Afterlife Package",
+            "pt": "Pacote limitado do Além de 2022"
+          }
+        }
+      },
+      {
+        "index": 4722,
+        "id": "hair_2052_0",
+        "fields": {
+          "name": {
+            "source": "Sixth Commander Hair",
+            "pt": "Cabelo do Sexto Comandante"
+          },
+          "description": {
+            "source": "Limited 2022 Afterlife Package",
+            "pt": "Pacote limitado do Além de 2022"
+          }
+        }
+      },
+      {
+        "index": 4723,
+        "id": "hair_2052_1",
+        "fields": {
+          "name": {
+            "source": "Eleventh Commander Hair",
+            "pt": "Cabelo do Décimo Primeiro Comandante"
+          },
+          "description": {
+            "source": "Limited 2022 Afterlife Package",
+            "pt": "Pacote limitado do Além de 2022"
+          }
+        }
+      },
+      {
+        "index": 4724,
+        "id": "hair_2053_0",
+        "fields": {
+          "name": {
+            "source": "Prison Hair",
+            "pt": "Cabelo de Prisão"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Package",
+            "pt": "Pacote limitado de Mil Anos de 2022"
+          }
+        }
+      },
+      {
+        "index": 4725,
+        "id": "hair_2053_1",
+        "fields": {
+          "name": {
+            "source": "Thief Hair",
+            "pt": "Cabelo de Ladrão"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Package",
+            "pt": "Pacote limitado de Mil Anos de 2022"
+          }
+        }
+      },
+      {
+        "index": 4726,
+        "id": "hair_2054_0",
+        "fields": {
+          "name": {
+            "source": "Archer King Hair",
+            "pt": "Cabelo do Rei Arqueiro"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Package",
+            "pt": "Pacote limitado de Mil Anos de 2022"
+          }
+        }
+      },
+      {
+        "index": 4727,
+        "id": "hair_2054_1",
+        "fields": {
+          "name": {
+            "source": "Fourth Commander Hair",
+            "pt": "Cabelo do Quarto Comandante"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Package",
+            "pt": "Pacote limitado de Mil Anos de 2022"
+          }
+        }
+      },
+      {
+        "index": 4728,
+        "id": "hair_2058_0",
+        "fields": {
+          "name": {
+            "source": "White Reaper Hair",
+            "pt": "Cabelo de Ceifador Branco"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Event Package",
+            "pt": "Pacote limitado do evento de Mil Anos de 2022"
+          }
+        }
+      },
+      {
+        "index": 4729,
+        "id": "hair_2058_1",
+        "fields": {
+          "name": {
+            "source": "White Reaper Hair",
+            "pt": "Cabelo de Ceifador Branco"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Event Package",
+            "pt": "Pacote limitado do evento de Mil Anos de 2022"
+          }
+        }
+      },
+      {
+        "index": 4730,
+        "id": "hair_2059_0",
+        "fields": {
+          "name": {
+            "source": "Grand Silver Wolf Hair",
+            "pt": "Cabelo do Grande Lobo Prateado"
+          },
+          "description": {
+            "source": "Limited 2022 New Year Spending Event",
+            "pt": "Evento limitado de gastos de Ano-Novo de 2022"
+          }
+        }
+      },
+      {
+        "index": 4731,
+        "id": "hair_2059_1",
+        "fields": {
+          "name": {
+            "source": "Grand Silver Wolf Hair",
+            "pt": "Cabelo do Grande Lobo Prateado"
+          },
+          "description": {
+            "source": "Limited 2022 New Year Spending Event",
+            "pt": "Evento limitado de gastos de Ano-Novo de 2022"
+          }
+        }
+      },
+      {
+        "index": 4732,
+        "id": "hair_2060_0",
+        "fields": {
+          "name": {
+            "source": "New Year 2023 Hair",
+            "pt": "Cabelo de Ano-Novo de 2023"
+          },
+          "description": {
+            "source": "Limited 2022 New Year Event",
+            "pt": "Evento limitado de Ano-Novo de 2022"
+          }
+        }
+      },
+      {
+        "index": 4733,
+        "id": "hair_2060_1",
+        "fields": {
+          "name": {
+            "source": "New Year 2023 Hair",
+            "pt": "Cabelo de Ano-Novo de 2023"
+          },
+          "description": {
+            "source": "Limited 2022 New Year Event",
+            "pt": "Evento limitado de Ano-Novo de 2022"
+          }
+        }
+      },
+      {
+        "index": 4734,
+        "id": "hair_2061_0",
+        "fields": {
+          "name": {
+            "source": "New Year 2023 Special Hair",
+            "pt": "Cabelo Especial de Ano-Novo de 2023"
+          },
+          "description": {
+            "source": "Limited 2022 New Year Event",
+            "pt": "Evento limitado de Ano-Novo de 2022"
+          }
+        }
+      },
+      {
+        "index": 4735,
+        "id": "hair_2061_1",
+        "fields": {
+          "name": {
+            "source": "New Year 2023 Special Hair",
+            "pt": "Cabelo Especial de Ano-Novo de 2023"
+          },
+          "description": {
+            "source": "Limited 2022 New Year Event",
+            "pt": "Evento limitado de Ano-Novo de 2022"
+          }
+        }
+      },
+      {
+        "index": 4736,
+        "id": "hair_2062_0",
+        "fields": {
+          "name": {
+            "source": "The Lost Fighter Hair",
+            "pt": "Cabelo do Lutador Perdido"
+          },
+          "description": {
+            "source": "Limited God of Fighter Package",
+            "pt": "Pacote limitado do Deus dos Lutadores"
+          }
+        }
+      },
+      {
+        "index": 4737,
+        "id": "hair_2062_1",
+        "fields": {
+          "name": {
+            "source": "The Lost Fighter Hair",
+            "pt": "Cabelo do Lutador Perdido"
+          },
+          "description": {
+            "source": "Limited God of Fighter Package",
+            "pt": "Pacote limitado do Deus dos Lutadores"
+          }
+        }
+      },
+      {
+        "index": 4738,
+        "id": "hair_2063_0",
+        "fields": {
+          "name": {
+            "source": "Wedding Hairsyle",
+            "pt": "Penteado de Casamento"
+          },
+          "description": {
+            "source": "Limited Valentines Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 4739,
+        "id": "hair_2063_1",
+        "fields": {
+          "name": {
+            "source": "Wedding Hairsyle",
+            "pt": "Penteado de Casamento"
+          },
+          "description": {
+            "source": "Limited Valentines Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 4740,
+        "id": "hair_2064_0",
+        "fields": {
+          "name": {
+            "source": "Pink Helmet",
+            "pt": "Capacete Rosa"
+          },
+          "description": {
+            "source": "Limited Valentines Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 4741,
+        "id": "hair_2064_1",
+        "fields": {
+          "name": {
+            "source": "Pink Helmet",
+            "pt": "Capacete Rosa"
+          },
+          "description": {
+            "source": "Limited Valentines Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 4742,
+        "id": "hair_2065_0",
+        "fields": {
+          "name": {
+            "source": "Spouse Hairstyle",
+            "pt": "Penteado de Cônjuge"
+          },
+          "description": {
+            "source": "Limited Valentines Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 4743,
+        "id": "hair_2065_1",
+        "fields": {
+          "name": {
+            "source": "Groom Hairstyle",
+            "pt": "Penteado de Noivo"
+          },
+          "description": {
+            "source": "Limited Valentines Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 4744,
+        "id": "hair_2066_0",
+        "fields": {
+          "name": {
+            "source": "Festival Hair Tie",
+            "pt": "Elástico de Cabelo de Festival"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Hairstyle",
+            "pt": "Penteado limitado do evento de aniversário"
+          }
+        }
+      },
+      {
+        "index": 4745,
+        "id": "hair_2066_1",
+        "fields": {
+          "name": {
+            "source": "Festival Sweetbands",
+            "pt": "Faixas Doces de Festival"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Hairstyle",
+            "pt": "Penteado limitado do evento de aniversário"
+          }
+        }
+      },
+      {
+        "index": 4746,
+        "id": "hair_2067_0",
+        "fields": {
+          "name": {
+            "source": "Festival Headbands",
+            "pt": "Bandanas de Festival"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Hairstyle",
+            "pt": "Penteado limitado do evento de aniversário"
+          }
+        }
+      },
+      {
+        "index": 4747,
+        "id": "hair_2067_1",
+        "fields": {
+          "name": {
+            "source": "Festival Hairpins",
+            "pt": "Presilhas de Festival"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Hairstyle",
+            "pt": "Penteado limitado do evento de aniversário"
+          }
+        }
+      },
+      {
+        "index": 4748,
+        "id": "hair_2068_0",
+        "fields": {
+          "name": {
+            "source": "Festival Sweetbands",
+            "pt": "Faixas Doces de Festival"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Hairstyle",
+            "pt": "Penteado limitado do evento de aniversário"
+          }
+        }
+      },
+      {
+        "index": 4749,
+        "id": "hair_2068_1",
+        "fields": {
+          "name": {
+            "source": "Festival Headbands",
+            "pt": "Bandanas de Festival"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Hairstyle",
+            "pt": "Penteado limitado do evento de aniversário"
+          }
+        }
+      },
+      {
+        "index": 4750,
+        "id": "hair_2069_0",
+        "fields": {
+          "name": {
+            "source": "Golden Angel Hairstyle",
+            "pt": "Penteado de Anjo Dourado"
+          },
+          "description": {
+            "source": "Limited Spending Anniversary Event Hairstyle",
+            "pt": "Penteado limitado do evento de gastos de aniversário"
+          }
+        }
+      },
+      {
+        "index": 4751,
+        "id": "hair_2069_1",
+        "fields": {
+          "name": {
+            "source": "Golden Angel Hairstyle",
+            "pt": "Penteado de Anjo Dourado"
+          },
+          "description": {
+            "source": "Limited Spending Anniversary Event Hairstyle",
+            "pt": "Penteado limitado do evento de gastos de aniversário"
+          }
+        }
+      },
+      {
+        "index": 4752,
+        "id": "hair_2070_0",
+        "fields": {
+          "name": {
+            "source": "Dark-Art Sorcerer Hairstyle",
+            "pt": "Penteado de Feiticeiro das Artes das Trevas"
+          },
+          "description": {
+            "source": "Limited 2023 Dark-Art Sorcerer Package Hairstyle",
+            "pt": "Penteado limitado do pacote de Feiticeiro das Artes das Trevas de 2023"
+          }
+        }
+      },
+      {
+        "index": 4753,
+        "id": "hair_2070_1",
+        "fields": {
+          "name": {
+            "source": "Dark-Art Sorcerer Hairstyle",
+            "pt": "Penteado de Feiticeiro das Artes das Trevas"
+          },
+          "description": {
+            "source": "Limited 2023 Dark-Art Sorcerer Package Hairstyle",
+            "pt": "Penteado limitado do pacote de Feiticeiro das Artes das Trevas de 2023"
+          }
+        }
+      },
+      {
+        "index": 4754,
+        "id": "hair_2071_0",
+        "fields": {
+          "name": {
+            "source": "Prayer Hairstyle",
+            "pt": "Penteado de Oração"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Event Hairstyle",
+            "pt": "Penteado limitado do evento do Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 4755,
+        "id": "hair_2071_1",
+        "fields": {
+          "name": {
+            "source": "Prayer Hairstyle",
+            "pt": "Penteado de Oração"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Event Hairstyle",
+            "pt": "Penteado limitado do evento do Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 4756,
+        "id": "hair_2072_0",
+        "fields": {
+          "name": {
+            "source": "Dark Angel Helmet",
+            "pt": "Elmo de Anjo Sombrio"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Event Hairstyle",
+            "pt": "Penteado limitado do evento do Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 4757,
+        "id": "hair_2072_1",
+        "fields": {
+          "name": {
+            "source": "Dark Angel Helmet",
+            "pt": "Elmo de Anjo Sombrio"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Event Hairstyle",
+            "pt": "Penteado limitado do evento do Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 4758,
+        "id": "hair_2073_0",
+        "fields": {
+          "name": {
+            "source": "White Angel Helmet",
+            "pt": "Elmo de Anjo Branco"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Event Hairstyle",
+            "pt": "Penteado limitado do evento do Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 4759,
+        "id": "hair_2073_1",
+        "fields": {
+          "name": {
+            "source": "White Angel Hairstyle",
+            "pt": "Penteado de Anjo Branco"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Event Hairstyle",
+            "pt": "Penteado limitado do evento do Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 4760,
+        "id": "hair_2074_0",
+        "fields": {
+          "name": {
+            "source": "Gamis Hairstyle",
+            "pt": "Penteado Gamis"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Package Hairstyle",
+            "pt": "Penteado limitado do pacote do Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 4761,
+        "id": "hair_2074_1",
+        "fields": {
+          "name": {
+            "source": "Abaya Hairstyle",
+            "pt": "Penteado Abaya"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Package Hairstyle",
+            "pt": "Penteado limitado do pacote do Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 4762,
+        "id": "hair_2075_0",
+        "fields": {
+          "name": {
+            "source": "Fluffy Rabbit Hairstyle",
+            "pt": "Penteado de Coelho Fofo"
+          },
+          "description": {
+            "source": "Limited 2023 Easter Event Hairstyle",
+            "pt": "Penteado limitado do evento de Páscoa de 2023"
+          }
+        }
+      },
+      {
+        "index": 4763,
+        "id": "hair_2075_1",
+        "fields": {
+          "name": {
+            "source": "Fluffy Rabbit Hairstyle",
+            "pt": "Penteado de Coelho Fofo"
+          },
+          "description": {
+            "source": "Limited 2023 Easter Event Hairstyle",
+            "pt": "Penteado limitado do evento de Páscoa de 2023"
+          }
+        }
+      },
+      {
+        "index": 4764,
+        "id": "hair_2076_0",
+        "fields": {
+          "name": {
+            "source": "Furious Rabbit Hairstyle",
+            "pt": "Penteado de Coelho Furioso"
+          },
+          "description": {
+            "source": "Limited 2023 Easter Event Hairstyle",
+            "pt": "Penteado limitado do evento de Páscoa de 2023"
+          }
+        }
+      },
+      {
+        "index": 4765,
+        "id": "hair_2076_1",
+        "fields": {
+          "name": {
+            "source": "Furious Rabbit Hairstyle",
+            "pt": "Penteado de Coelho Furioso"
+          },
+          "description": {
+            "source": "Limited 2023 Easter Event Hairstyle",
+            "pt": "Penteado limitado do evento de Páscoa de 2023"
+          }
+        }
+      },
+      {
+        "index": 4766,
+        "id": "hair_2077_0",
+        "fields": {
+          "name": {
+            "source": "Black Ear Hat",
+            "pt": "Chapéu de Orelhas Pretas"
+          },
+          "description": {
+            "source": "Limited 2023 Easter Event Hairstyle",
+            "pt": "Penteado limitado do evento de Páscoa de 2023"
+          }
+        }
+      },
+      {
+        "index": 4767,
+        "id": "hair_2077_1",
+        "fields": {
+          "name": {
+            "source": "Black Ear Hat",
+            "pt": "Chapéu de Orelhas Pretas"
+          },
+          "description": {
+            "source": "Limited 2023 Easter Event Hairstyle",
+            "pt": "Penteado limitado do evento de Páscoa de 2023"
+          }
+        }
+      },
+      {
+        "index": 4768,
+        "id": "hair_2078_0",
+        "fields": {
+          "name": {
+            "source": "Classic Tournament Hair",
+            "pt": "Cabelo Clássico de Torneio"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Event Hairstyle",
+            "pt": "Penteado limitado do evento do Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 4769,
+        "id": "hair_2078_1",
+        "fields": {
+          "name": {
+            "source": "Classic Tournament Hair",
+            "pt": "Cabelo Clássico de Torneio"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Event Hairstyle",
+            "pt": "Penteado limitado do evento do Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 4770,
+        "id": "hair_2079_0",
+        "fields": {
+          "name": {
+            "source": "Classic Fighter Hair",
+            "pt": "Cabelo de Lutador Clássico"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Event Hairstyle",
+            "pt": "Penteado limitado do evento do Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 4771,
+        "id": "hair_2079_1",
+        "fields": {
+          "name": {
+            "source": "Classic Fighter Hair",
+            "pt": "Cabelo de Lutador Clássico"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Event Hairstyle",
+            "pt": "Penteado limitado do evento do Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 4772,
+        "id": "hair_2080_0",
+        "fields": {
+          "name": {
+            "source": "Sakura White Kimono Hair",
+            "pt": "Cabelo de Kimono Branco Sakura"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Event Hairstyle",
+            "pt": "Penteado limitado do evento do Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 4773,
+        "id": "hair_2080_1",
+        "fields": {
+          "name": {
+            "source": "Sakura White Kimono Hair",
+            "pt": "Cabelo de Kimono Branco Sakura"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Event Hairstyle",
+            "pt": "Penteado limitado do evento do Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 4774,
+        "id": "hair_2081_0",
+        "fields": {
+          "name": {
+            "source": "Sakura Fighter Hair",
+            "pt": "Cabelo de Lutador Sakura"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Cloth Package Hairstyle",
+            "pt": "Penteado limitado do pacote de vestimenta do Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 4775,
+        "id": "hair_2081_1",
+        "fields": {
+          "name": {
+            "source": "Sakura Fighter Hair",
+            "pt": "Cabelo de Lutador Sakura"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Cloth Package Hairstyle",
+            "pt": "Penteado limitado do pacote de vestimenta do Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 4776,
+        "id": "hair_2082_0",
+        "fields": {
+          "name": {
+            "source": "Sakura Battle Rabbit Hair",
+            "pt": "Cabelo de Coelho de Batalha Sakura"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Cloth Package Hairstyle",
+            "pt": "Penteado limitado do pacote de vestimenta do Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 4777,
+        "id": "hair_2082_1",
+        "fields": {
+          "name": {
+            "source": "Sakura Battle Rabbit Hair",
+            "pt": "Cabelo de Coelho de Batalha Sakura"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Cloth Package Hairstyle",
+            "pt": "Penteado limitado do pacote de vestimenta do Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 4778,
+        "id": "hair_2083_0",
+        "fields": {
+          "name": {
+            "source": "Night Rose Hair",
+            "pt": "Cabelo de Rosa Noturna"
+          },
+          "description": {
+            "source": "Limited Salus Package Hairstyle",
+            "pt": "Penteado limitado do pacote Salus"
+          }
+        }
+      },
+      {
+        "index": 4779,
+        "id": "hair_2083_1",
+        "fields": {
+          "name": {
+            "source": "Night Rose Hair",
+            "pt": "Cabelo de Rosa Noturna"
+          },
+          "description": {
+            "source": "Limited Salus Package Hairstyle",
+            "pt": "Penteado limitado do pacote Salus"
+          }
+        }
+      },
+      {
+        "index": 4780,
+        "id": "hair_2084_0",
+        "fields": {
+          "name": {
+            "source": "Blue Short Summer Hairstyle",
+            "pt": "Penteado Curto Azul de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4781,
+        "id": "hair_2084_1",
+        "fields": {
+          "name": {
+            "source": "Yellow Festival Summer Hairstyle",
+            "pt": "Penteado Amarelo de Festival de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4782,
+        "id": "hair_2085_0",
+        "fields": {
+          "name": {
+            "source": "Red Short Summer Hairstyle",
+            "pt": "Penteado Curto Vermelho de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4783,
+        "id": "hair_2085_1",
+        "fields": {
+          "name": {
+            "source": "Pink Festival Summer Hairstyle",
+            "pt": "Penteado Rosa de Festival de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4784,
+        "id": "hair_2086_0",
+        "fields": {
+          "name": {
+            "source": "Red Short Spiky Summer Hairstyle",
+            "pt": "Penteado Curto Vermelho Espetado de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4785,
+        "id": "hair_2086_1",
+        "fields": {
+          "name": {
+            "source": "Yellow Ahoge Summer Hairstyle",
+            "pt": "Penteado Amarelo Ahoge de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4786,
+        "id": "hair_2087_0",
+        "fields": {
+          "name": {
+            "source": "Black Short Summer Hairstyle",
+            "pt": "Penteado Curto Preto de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4787,
+        "id": "hair_2087_1",
+        "fields": {
+          "name": {
+            "source": "Darker Yellow Summer Hairstyle",
+            "pt": "Penteado Amarelo Mais Escuro de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4788,
+        "id": "hair_2088_0",
+        "fields": {
+          "name": {
+            "source": "Grey Short Summer Hairstyle",
+            "pt": "Penteado Curto Cinza de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4789,
+        "id": "hair_2088_1",
+        "fields": {
+          "name": {
+            "source": "Brighter Yellow Summer Hairstyle",
+            "pt": "Penteado Amarelo Mais Brilhante de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4790,
+        "id": "hair_2089_0",
+        "fields": {
+          "name": {
+            "source": "Red Spiky Summer Hairstyle",
+            "pt": "Penteado Vermelho Espetado de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4791,
+        "id": "hair_2089_1",
+        "fields": {
+          "name": {
+            "source": "Ponytail Summer Hairstyle",
+            "pt": "Penteado de Rabo de Cavalo de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4792,
+        "id": "hair_2090_0",
+        "fields": {
+          "name": {
+            "source": "Orange Short Summer Hairstyle",
+            "pt": "Penteado Curto Laranja de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4793,
+        "id": "hair_2090_1",
+        "fields": {
+          "name": {
+            "source": "Purple Festival Summer Hairstyle",
+            "pt": "Penteado Roxo de Festival de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4794,
+        "id": "hair_2091_0",
+        "fields": {
+          "name": {
+            "source": "Yellow Spiky Summer Haisrtyle",
+            "pt": "Penteado Amarelo Espetado de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 4795,
+        "id": "hair_2091_1",
+        "fields": {
+          "name": {
+            "source": "Yellow Summer Hairstyle",
+            "pt": "Penteado Amarelo de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
       }
     ],
     "pending": [
@@ -61165,7 +65329,8 @@
       "Batch 36: set_2086_0 through set_2237_1 in library order. Repeated Independence Cloth and Special Easter Set names preserved; years, ordinals, clothing variants and proper terms Koko, Gamis, Abaya, Magatama, Sakura, Pigsy, Leatherface, Isotakeru, Taiyou, Eid, Gobi, Rokubi, Nanabi, Hachibi, Kyubi, Sagejek, Hanyaoni and Nen retained. Black Code, Participant Race, Valentine Custom Party, Summer Light and other ambiguous clothing or event names provisional pending visual review.",
       "Batch 37: set_2238_0 through set_2387_1 in library order. Repeated source names retained, including missing Wonderland Valentine 2 label. Preserved all variant numbers, season 0, 2025 and gender distinctions. Proper names Chainer, Treant, Garuda, Mark 1 Zord, Kappa, Yokai, Darkhaze, Volga Frost, Chesire, Shichifukujin, Seiryuu, Genbu, Byakko, Suzaku, Shangri-La, Kaiju, Rodan, Leak, Sembrani, Lembuswana, Mekkorvath and Franken retained. Shadowstride, Pumpkin Grass, Heaven Rift and event labels provisional pending visual review.",
       "Batch 38: set_2388_0 through set_6171_1 in library order. Preserved all clan proper names and capitalization, season numbers and explicit ranks; repeated Runner Up labels retained without assigning third place; S40 duplicate runner-up names retained. New Year 2026 clothing description says Hairstyle; translated as written. Mechbuser, Cerbe, Kitsune, Ars and Yuki retained; ambiguous feast names and event labels provisional pending visual review.",
-      "Batch 39: set_6172_0 through hair_259_1 in library order. Completed set category and began hair category. Preserved all clan names, season numbers, repeated runner-up labels, Christmas years, empty descriptions and original hairstyle labels for masks and headgear. Shadow War=Guerra das Sombras, Hanami, Gakuran, Sailor Fuku, ANBU and Tenson retained. Shock Snowman, Marine Top Hat, Opening Kimono, Frosty and other ambiguous cosmetic names provisional pending visual review."
+      "Batch 39: set_6172_0 through hair_259_1 in library order. Completed set category and began hair category. Preserved all clan names, season numbers, repeated runner-up labels, Christmas years, empty descriptions and original hairstyle labels for masks and headgear. Shadow War=Guerra das Sombras, Hanami, Gakuran, Sailor Fuku, ANBU and Tenson retained. Shock Snowman, Marine Top Hat, Opening Kimono, Frosty and other ambiguous cosmetic names provisional pending visual review.",
+      "Batch 40: hair_286_0 through hair_2091_1 in library order. Preserved colors, ordinal ranks, gender variants, event years including New Year 2023 names with 2022 descriptions, empty descriptions, Fadli Serenity and Dekasaurus exclusivity, Kari, Kyubi, Amano Iwato, Hannya, Pigun, Garuda, Hachi RI, Twingaruda, Salus, Gamis, Abaya, Ahoge and Sakura. Pirate wingsman/wingswoman, Lifeguard Groom, Black Spike, Number Hair, Spirit of Youth Half Beanie, Festival Sweetbands, and other ambiguous cosmetic labels provisional pending asset review."
     ]
   },
   "notes": [
