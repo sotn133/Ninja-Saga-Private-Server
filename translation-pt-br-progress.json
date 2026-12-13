@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 2896,
-    "changed_fields": 5605,
-    "next_index": 2896,
+    "reviewed_records": 3096,
+    "changed_fields": 6003,
+    "next_index": 3096,
     "entries": [
       {
         "index": 0,
@@ -39810,6 +39810,2798 @@
             "pt": "Equipamento Marrom com Cachecol e Armadura"
           }
         }
+      },
+      {
+        "index": 2896,
+        "id": "set_839_0",
+        "fields": {
+          "name": {
+            "source": "Aquarius Tunic",
+            "pt": "Túnica de Aquário"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2897,
+        "id": "set_839_1",
+        "fields": {
+          "name": {
+            "source": "Aquarius Tunic",
+            "pt": "Túnica de Aquário"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2898,
+        "id": "set_840_0",
+        "fields": {
+          "name": {
+            "source": "Pisces Tunic",
+            "pt": "Túnica de Peixes"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2899,
+        "id": "set_840_1",
+        "fields": {
+          "name": {
+            "source": "Pisces Tunic",
+            "pt": "Túnica de Peixes"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2900,
+        "id": "set_841_0",
+        "fields": {
+          "name": {
+            "source": "Aries Tunic",
+            "pt": "Túnica de Áries"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2901,
+        "id": "set_841_1",
+        "fields": {
+          "name": {
+            "source": "Aries Tunic",
+            "pt": "Túnica de Áries"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2902,
+        "id": "set_842_0",
+        "fields": {
+          "name": {
+            "source": "Taurus Tunic",
+            "pt": "Túnica de Touro"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2903,
+        "id": "set_842_1",
+        "fields": {
+          "name": {
+            "source": "Taurus Tunic",
+            "pt": "Túnica de Touro"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2904,
+        "id": "set_843_0",
+        "fields": {
+          "name": {
+            "source": "Gemini Tunic",
+            "pt": "Túnica de Gêmeos"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2905,
+        "id": "set_843_1",
+        "fields": {
+          "name": {
+            "source": "Gemini Tunic",
+            "pt": "Túnica de Gêmeos"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2906,
+        "id": "set_844_0",
+        "fields": {
+          "name": {
+            "source": "Cancer Tunic",
+            "pt": "Túnica de Câncer"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2907,
+        "id": "set_844_1",
+        "fields": {
+          "name": {
+            "source": "Cancer Tunic",
+            "pt": "Túnica de Câncer"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2908,
+        "id": "set_845_0",
+        "fields": {
+          "name": {
+            "source": "Leo Tunic",
+            "pt": "Túnica de Leão"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2909,
+        "id": "set_845_1",
+        "fields": {
+          "name": {
+            "source": "Leo Tunic",
+            "pt": "Túnica de Leão"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2910,
+        "id": "set_846_0",
+        "fields": {
+          "name": {
+            "source": "Virgo Tunic",
+            "pt": "Túnica de Virgem"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2911,
+        "id": "set_846_1",
+        "fields": {
+          "name": {
+            "source": "Virgo Tunic",
+            "pt": "Túnica de Virgem"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2912,
+        "id": "set_847_0",
+        "fields": {
+          "name": {
+            "source": "Libra Tunic",
+            "pt": "Túnica de Libra"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2913,
+        "id": "set_847_1",
+        "fields": {
+          "name": {
+            "source": "Libra Tunic",
+            "pt": "Túnica de Libra"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2914,
+        "id": "set_848_0",
+        "fields": {
+          "name": {
+            "source": "Scorpio Tunic",
+            "pt": "Túnica de Escorpião"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2915,
+        "id": "set_848_1",
+        "fields": {
+          "name": {
+            "source": "Scorpio Tunic",
+            "pt": "Túnica de Escorpião"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2916,
+        "id": "set_849_0",
+        "fields": {
+          "name": {
+            "source": "Sagittarius Tunic",
+            "pt": "Túnica de Sagitário"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2917,
+        "id": "set_849_1",
+        "fields": {
+          "name": {
+            "source": "Sagittarius Tunic",
+            "pt": "Túnica de Sagitário"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2918,
+        "id": "set_850_0",
+        "fields": {
+          "name": {
+            "source": "Capricorn Tunic",
+            "pt": "Túnica de Capricórnio"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2919,
+        "id": "set_850_1",
+        "fields": {
+          "name": {
+            "source": "Capricorn Tunic",
+            "pt": "Túnica de Capricórnio"
+          },
+          "description": {
+            "source": "Twelve Constellations Collection",
+            "pt": "Coleção das Doze Constelações"
+          }
+        }
+      },
+      {
+        "index": 2920,
+        "id": "set_1028_0",
+        "fields": {
+          "name": {
+            "source": "Advanced Samurai Armor Clothing",
+            "pt": "Traje de Armadura Samurai Avançada"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 2921,
+        "id": "set_1028_1",
+        "fields": {
+          "name": {
+            "source": "Advanced Samurai Armor Clothing",
+            "pt": "Traje de Armadura Samurai Avançada"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 2922,
+        "id": "set_1032_0",
+        "fields": {
+          "name": {
+            "source": "Samurai Armor Clothing",
+            "pt": "Traje de Armadura Samurai"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 2923,
+        "id": "set_1032_1",
+        "fields": {
+          "name": {
+            "source": "Samurai Armor Clothing",
+            "pt": "Traje de Armadura Samurai"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 2924,
+        "id": "set_716_0",
+        "fields": {
+          "name": {
+            "source": "Power Gear of Kyonoki",
+            "pt": "Equipamento de Poder de Kyonoki"
+          },
+          "description": {
+            "source": "Limited Phantom Kyunoki Event Set.",
+            "pt": "Conjunto limitado do evento Fantasma Kyunoki."
+          }
+        }
+      },
+      {
+        "index": 2925,
+        "id": "set_716_1",
+        "fields": {
+          "name": {
+            "source": "Power Gear of Kyonoki",
+            "pt": "Equipamento de Poder de Kyonoki"
+          },
+          "description": {
+            "source": "Limited Phantom Kyunoki Event Set.",
+            "pt": "Conjunto limitado do evento Fantasma Kyunoki."
+          }
+        }
+      },
+      {
+        "index": 2926,
+        "id": "set_2001_0",
+        "fields": {
+          "name": {
+            "source": "Shark Costume",
+            "pt": "Fantasia de Tubarão"
+          },
+          "description": {
+            "source": "Limited Shark Package",
+            "pt": "Pacote limitado de Tubarão"
+          }
+        }
+      },
+      {
+        "index": 2927,
+        "id": "set_2001_1",
+        "fields": {
+          "name": {
+            "source": "Shark Costume",
+            "pt": "Fantasia de Tubarão"
+          },
+          "description": {
+            "source": "Limited Shark Package",
+            "pt": "Pacote limitado de Tubarão"
+          }
+        }
+      },
+      {
+        "index": 2928,
+        "id": "set_2003_0",
+        "fields": {
+          "name": {
+            "source": "Baju Koko Spesial Ramadan",
+            "pt": "Camisa Koko Especial de Ramadã"
+          },
+          "description": {
+            "source": "Limited 2022 Ramadhan Event",
+            "pt": "Evento limitado de Ramadã de 2022"
+          }
+        }
+      },
+      {
+        "index": 2929,
+        "id": "set_2003_1",
+        "fields": {
+          "name": {
+            "source": "Baju Gamis Spesial Ramadan",
+            "pt": "Vestido Gamis Especial de Ramadã"
+          },
+          "description": {
+            "source": "Limited 2022 Ramadhan Event",
+            "pt": "Evento limitado de Ramadã de 2022"
+          }
+        }
+      },
+      {
+        "index": 2930,
+        "id": "set_2005_0",
+        "fields": {
+          "name": {
+            "source": "Baju Casual Special Ramadan",
+            "pt": "Traje Casual Especial de Ramadã"
+          },
+          "description": {
+            "source": "Limited 2022 Ramadhan Event",
+            "pt": "Evento limitado de Ramadã de 2022"
+          }
+        }
+      },
+      {
+        "index": 2931,
+        "id": "set_2005_1",
+        "fields": {
+          "name": {
+            "source": "Baju Casual Special Ramadan",
+            "pt": "Traje Casual Especial de Ramadã"
+          },
+          "description": {
+            "source": "Limited 2022 Ramadhan Event",
+            "pt": "Evento limitado de Ramadã de 2022"
+          }
+        }
+      },
+      {
+        "index": 2932,
+        "id": "set_2006_0",
+        "fields": {
+          "name": {
+            "source": "Legendary Pirate Set",
+            "pt": "Conjunto de Pirata Lendário"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Packages",
+            "pt": "Pacotes limitados de Pirata de 2022"
+          }
+        }
+      },
+      {
+        "index": 2933,
+        "id": "set_2006_1",
+        "fields": {
+          "name": {
+            "source": "Legendary Pirate Set",
+            "pt": "Conjunto de Pirata Lendário"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Packages",
+            "pt": "Pacotes limitados de Pirata de 2022"
+          }
+        }
+      },
+      {
+        "index": 2934,
+        "id": "set_2007_0",
+        "fields": {
+          "name": {
+            "source": "Pirate 2nd Squadron Vice Leader Set",
+            "pt": "Conjunto do Vice-líder da 2ª Esquadra Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2935,
+        "id": "set_2007_1",
+        "fields": {
+          "name": {
+            "source": "Pirate 2nd Squadron Vice Leader Set",
+            "pt": "Conjunto do Vice-líder da 2ª Esquadra Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2936,
+        "id": "set_2008_0",
+        "fields": {
+          "name": {
+            "source": "Pirate 1st Squadron Vice Leader Set",
+            "pt": "Conjunto do Vice-líder da 1ª Esquadra Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2937,
+        "id": "set_2008_1",
+        "fields": {
+          "name": {
+            "source": "Pirate 1st Squadron Vice Leader Set",
+            "pt": "Conjunto do Vice-líder da 1ª Esquadra Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2938,
+        "id": "set_2009_0",
+        "fields": {
+          "name": {
+            "source": "Pirate 1st Squadron Leader Set",
+            "pt": "Conjunto do Líder da 1ª Esquadra Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2939,
+        "id": "set_2009_1",
+        "fields": {
+          "name": {
+            "source": "Pirate 1st Squadron Leader Set",
+            "pt": "Conjunto do Líder da 1ª Esquadra Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2940,
+        "id": "set_2010_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Vice Captain White Set",
+            "pt": "Conjunto Branco do Vice-capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2941,
+        "id": "set_2010_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Vice Captain White Set",
+            "pt": "Conjunto Branco do Vice-capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2942,
+        "id": "set_2011_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Vice Captain Red Set",
+            "pt": "Conjunto Vermelho do Vice-capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2943,
+        "id": "set_2011_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Vice Captain Red Set",
+            "pt": "Conjunto Vermelho do Vice-capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2944,
+        "id": "set_2012_0",
+        "fields": {
+          "name": {
+            "source": "Pigun Set",
+            "pt": "Conjunto Pigun"
+          },
+          "description": {
+            "source": "Limited 2022 Pigun Pirate Package",
+            "pt": "Pacote limitado de Pirata Pigun de 2022"
+          }
+        }
+      },
+      {
+        "index": 2945,
+        "id": "set_2012_1",
+        "fields": {
+          "name": {
+            "source": "Pigun Set",
+            "pt": "Conjunto Pigun"
+          },
+          "description": {
+            "source": "Limited 2022 Pigun Pirate Package",
+            "pt": "Pacote limitado de Pirata Pigun de 2022"
+          }
+        }
+      },
+      {
+        "index": 2946,
+        "id": "set_2013_0",
+        "fields": {
+          "name": {
+            "source": "Salaryman Suit",
+            "pt": "Terno de Executivo"
+          },
+          "description": {
+            "source": "Limited 2022 Vintage Suit Special Package",
+            "pt": "Pacote especial limitado de Trajes Vintage de 2022"
+          }
+        }
+      },
+      {
+        "index": 2947,
+        "id": "set_2013_1",
+        "fields": {
+          "name": {
+            "source": "Salarygirl Suit",
+            "pt": "Traje de Executiva"
+          },
+          "description": {
+            "source": "Limited 2022 Vintage Suit Special Package",
+            "pt": "Pacote especial limitado de Trajes Vintage de 2022"
+          }
+        }
+      },
+      {
+        "index": 2948,
+        "id": "set_2014_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Vice Captain Green Set",
+            "pt": "Conjunto Verde do Vice-capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2949,
+        "id": "set_2014_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Vice Captain Green Set",
+            "pt": "Conjunto Verde do Vice-capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2950,
+        "id": "set_2015_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Captain Set",
+            "pt": "Conjunto do Capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2951,
+        "id": "set_2015_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Captain Set",
+            "pt": "Conjunto do Capitão Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2952,
+        "id": "set_2016_0",
+        "fields": {
+          "name": {
+            "source": "Pirate 2nd Squadron Leader Set",
+            "pt": "Conjunto do Líder da 2ª Esquadra Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2953,
+        "id": "set_2016_1",
+        "fields": {
+          "name": {
+            "source": "Pirate 2nd Squadron Leader Set",
+            "pt": "Conjunto do Líder da 2ª Esquadra Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2954,
+        "id": "set_2017_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Squadron Member Set",
+            "pt": "Conjunto de Membro da Esquadra Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2955,
+        "id": "set_2017_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Squadron Member Set",
+            "pt": "Conjunto de Membro da Esquadra Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2956,
+        "id": "set_2018_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Squadron Member Set",
+            "pt": "Conjunto de Membro da Esquadra Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2957,
+        "id": "set_2018_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Squadron Member Set",
+            "pt": "Conjunto de Membro da Esquadra Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2958,
+        "id": "set_2019_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Envoy Pirate Tactician",
+            "pt": "Emissário Pirata Estrategista"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2959,
+        "id": "set_2019_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Envoy Pirate Tactician",
+            "pt": "Emissário Pirata Estrategista"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2960,
+        "id": "set_2020_0",
+        "fields": {
+          "name": {
+            "source": "Polo Pirate Engineer Set",
+            "pt": "Conjunto do Engenheiro Pirata Polo"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2961,
+        "id": "set_2020_1",
+        "fields": {
+          "name": {
+            "source": "Polo Pirate Engineer Set",
+            "pt": "Conjunto do Engenheiro Pirata Polo"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2962,
+        "id": "set_2021_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Worker Set",
+            "pt": "Conjunto de Trabalhador Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2963,
+        "id": "set_2021_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Worker Set",
+            "pt": "Conjunto de Trabalhador Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2964,
+        "id": "set_2022_0",
+        "fields": {
+          "name": {
+            "source": "Training Suit",
+            "pt": "Traje de Treinamento"
+          },
+          "description": {
+            "source": "Limited 2022 Fighter Package",
+            "pt": "Pacote limitado de Lutador de 2022"
+          }
+        }
+      },
+      {
+        "index": 2965,
+        "id": "set_2022_1",
+        "fields": {
+          "name": {
+            "source": "Training Suit",
+            "pt": "Traje de Treinamento"
+          },
+          "description": {
+            "source": "Limited 2022 Fighter Package",
+            "pt": "Pacote limitado de Lutador de 2022"
+          }
+        }
+      },
+      {
+        "index": 2966,
+        "id": "set_2023_0",
+        "fields": {
+          "name": {
+            "source": "Number Suit",
+            "pt": "Traje Numerado"
+          },
+          "description": {
+            "source": "Limited 2022 Fighter Package",
+            "pt": "Pacote limitado de Lutador de 2022"
+          }
+        }
+      },
+      {
+        "index": 2967,
+        "id": "set_2023_1",
+        "fields": {
+          "name": {
+            "source": "Number Suit",
+            "pt": "Traje Numerado"
+          },
+          "description": {
+            "source": "Limited 2022 Fighter Package",
+            "pt": "Pacote limitado de Lutador de 2022"
+          }
+        }
+      },
+      {
+        "index": 2968,
+        "id": "set_2024_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Merchant Set",
+            "pt": "Conjunto de Mercador Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2969,
+        "id": "set_2024_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Merchant Set",
+            "pt": "Conjunto de Mercador Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2970,
+        "id": "set_2025_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Prince Set",
+            "pt": "Conjunto do Príncipe Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2971,
+        "id": "set_2025_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Princess Set",
+            "pt": "Conjunto da Princesa Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2972,
+        "id": "set_2026_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Underling Set",
+            "pt": "Conjunto de Subordinado Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2973,
+        "id": "set_2026_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Underling Set",
+            "pt": "Conjunto de Subordinado Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event",
+            "pt": "Evento limitado de Piratas de 2022"
+          }
+        }
+      },
+      {
+        "index": 2974,
+        "id": "set_2027_0",
+        "fields": {
+          "name": {
+            "source": "Lifeguard Set",
+            "pt": "Conjunto de Salva-vidas"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event",
+            "pt": "Evento limitado de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2975,
+        "id": "set_2027_1",
+        "fields": {
+          "name": {
+            "source": "Lifeguard Set",
+            "pt": "Conjunto de Salva-vidas"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event",
+            "pt": "Evento limitado de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2976,
+        "id": "set_2028_0",
+        "fields": {
+          "name": {
+            "source": "Summer Beach Attire",
+            "pt": "Traje de Praia de Verão"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event",
+            "pt": "Evento limitado de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2977,
+        "id": "set_2028_1",
+        "fields": {
+          "name": {
+            "source": "Summer Beach Attire",
+            "pt": "Traje de Praia de Verão"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event",
+            "pt": "Evento limitado de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2978,
+        "id": "set_2029_0",
+        "fields": {
+          "name": {
+            "source": "Summer Topless Set",
+            "pt": "Conjunto de Verão sem Camisa"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event",
+            "pt": "Evento limitado de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2979,
+        "id": "set_2029_1",
+        "fields": {
+          "name": {
+            "source": "Summer Bikini Set",
+            "pt": "Conjunto de Biquíni de Verão"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event",
+            "pt": "Evento limitado de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2980,
+        "id": "set_2030_0",
+        "fields": {
+          "name": {
+            "source": "Youth Summer Clothes Set",
+            "pt": "Conjunto de Roupas Juvenis de Verão"
+          },
+          "description": {
+            "source": "Limited 2022 Youth Summer Package",
+            "pt": "Pacote limitado de Verão Juvenil de 2022"
+          }
+        }
+      },
+      {
+        "index": 2981,
+        "id": "set_2030_1",
+        "fields": {
+          "name": {
+            "source": "Youth Summer Bikini Set",
+            "pt": "Conjunto de Biquíni Juvenil de Verão"
+          },
+          "description": {
+            "source": "Limited 2022 Youth Summer Package",
+            "pt": "Pacote limitado de Verão Juvenil de 2022"
+          }
+        }
+      },
+      {
+        "index": 2982,
+        "id": "set_2031_0",
+        "fields": {
+          "name": {
+            "source": "Combatants Set",
+            "pt": "Conjunto de Combatentes"
+          },
+          "description": {
+            "source": "Limited 2022 Fighter Event Package",
+            "pt": "Pacote limitado do evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2983,
+        "id": "set_2031_1",
+        "fields": {
+          "name": {
+            "source": "Combatants Set",
+            "pt": "Conjunto de Combatentes"
+          },
+          "description": {
+            "source": "Limited 2022 Fighter Event Package",
+            "pt": "Pacote limitado do evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2984,
+        "id": "set_2032_0",
+        "fields": {
+          "name": {
+            "source": "Garuda Set",
+            "pt": "Conjunto Garuda"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Spending Event",
+            "pt": "Evento limitado de Gastos da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2985,
+        "id": "set_2032_1",
+        "fields": {
+          "name": {
+            "source": "Garuda Set",
+            "pt": "Conjunto Garuda"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Spending Event",
+            "pt": "Evento limitado de Gastos da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2986,
+        "id": "set_2033_0",
+        "fields": {
+          "name": {
+            "source": "Independence Set",
+            "pt": "Conjunto da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Package",
+            "pt": "Pacote limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2987,
+        "id": "set_2033_1",
+        "fields": {
+          "name": {
+            "source": "Independence Set",
+            "pt": "Conjunto da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Package",
+            "pt": "Pacote limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2988,
+        "id": "set_2034_0",
+        "fields": {
+          "name": {
+            "source": "Batik Uniform",
+            "pt": "Uniforme Batik"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2989,
+        "id": "set_2034_1",
+        "fields": {
+          "name": {
+            "source": "Batik Uniform",
+            "pt": "Uniforme Batik"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2990,
+        "id": "set_2035_0",
+        "fields": {
+          "name": {
+            "source": "General Uniform",
+            "pt": "Uniforme de General"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2991,
+        "id": "set_2035_1",
+        "fields": {
+          "name": {
+            "source": "General Uniform",
+            "pt": "Uniforme de General"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2992,
+        "id": "set_2036_0",
+        "fields": {
+          "name": {
+            "source": "Dayak Leader Uniform",
+            "pt": "Uniforme do Líder Dayak"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2993,
+        "id": "set_2036_1",
+        "fields": {
+          "name": {
+            "source": "Dayak Leader Uniform",
+            "pt": "Uniforme do Líder Dayak"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2994,
+        "id": "set_2037_0",
+        "fields": {
+          "name": {
+            "source": "Dayak Uniform",
+            "pt": "Uniforme Dayak"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2995,
+        "id": "set_2037_1",
+        "fields": {
+          "name": {
+            "source": "Dayak Uniform",
+            "pt": "Uniforme Dayak"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2996,
+        "id": "set_2038_0",
+        "fields": {
+          "name": {
+            "source": "Independence Blue Trendy Style Set",
+            "pt": "Conjunto Azul Moderno da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2997,
+        "id": "set_2038_1",
+        "fields": {
+          "name": {
+            "source": "Independence White Trendy Style Set",
+            "pt": "Conjunto Branco Moderno da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2998,
+        "id": "set_2039_0",
+        "fields": {
+          "name": {
+            "source": "Independence Trendy Style Set",
+            "pt": "Conjunto Moderno da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 2999,
+        "id": "set_2039_1",
+        "fields": {
+          "name": {
+            "source": "Independence Trendy Style Set",
+            "pt": "Conjunto Moderno da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3000,
+        "id": "set_2040_0",
+        "fields": {
+          "name": {
+            "source": "Independence Adventurer Set",
+            "pt": "Conjunto de Aventureiro da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3001,
+        "id": "set_2040_1",
+        "fields": {
+          "name": {
+            "source": "Independence Adventurer Set",
+            "pt": "Conjunto de Aventureiro da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3002,
+        "id": "set_2041_0",
+        "fields": {
+          "name": {
+            "source": "Independence Jacket Set",
+            "pt": "Conjunto de Jaqueta da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3003,
+        "id": "set_2041_1",
+        "fields": {
+          "name": {
+            "source": "Independence Jacket Set",
+            "pt": "Conjunto de Jaqueta da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3004,
+        "id": "set_2042_0",
+        "fields": {
+          "name": {
+            "source": "Independence Shirt Set",
+            "pt": "Conjunto de Camisa da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3005,
+        "id": "set_2042_1",
+        "fields": {
+          "name": {
+            "source": "Independence Shirt Set",
+            "pt": "Conjunto de Camisa da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3006,
+        "id": "set_2043_0",
+        "fields": {
+          "name": {
+            "source": "Paskibra Set",
+            "pt": "Conjunto Paskibra"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3007,
+        "id": "set_2043_1",
+        "fields": {
+          "name": {
+            "source": "Paskibraka Set",
+            "pt": "Conjunto Paskibraka"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3008,
+        "id": "set_2044_0",
+        "fields": {
+          "name": {
+            "source": "Independence Jersey Set",
+            "pt": "Conjunto de Camiseta Esportiva da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3009,
+        "id": "set_2044_1",
+        "fields": {
+          "name": {
+            "source": "Independence Jersey Set",
+            "pt": "Conjunto de Camiseta Esportiva da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3010,
+        "id": "set_2045_0",
+        "fields": {
+          "name": {
+            "source": "Independence Hero Set",
+            "pt": "Conjunto do Herói da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3011,
+        "id": "set_2045_1",
+        "fields": {
+          "name": {
+            "source": "Independence Hero Set",
+            "pt": "Conjunto do Herói da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3012,
+        "id": "set_2046_0",
+        "fields": {
+          "name": {
+            "source": "Red Batik Uniform",
+            "pt": "Uniforme Batik Vermelho"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3013,
+        "id": "set_2046_1",
+        "fields": {
+          "name": {
+            "source": "Red Batik Uniform",
+            "pt": "Uniforme Batik Vermelho"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3014,
+        "id": "set_2047_0",
+        "fields": {
+          "name": {
+            "source": "Elementary School Set",
+            "pt": "Conjunto Escolar do Ensino Fundamental"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3015,
+        "id": "set_2047_1",
+        "fields": {
+          "name": {
+            "source": "Elementary School Set",
+            "pt": "Conjunto Escolar do Ensino Fundamental"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3016,
+        "id": "set_2048_0",
+        "fields": {
+          "name": {
+            "source": "Tactical Set",
+            "pt": "Conjunto Tático"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3017,
+        "id": "set_2048_1",
+        "fields": {
+          "name": {
+            "source": "Tactical Set",
+            "pt": "Conjunto Tático"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3018,
+        "id": "set_2049_0",
+        "fields": {
+          "name": {
+            "source": "Twister Set",
+            "pt": "Conjunto Twister"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3019,
+        "id": "set_2049_1",
+        "fields": {
+          "name": {
+            "source": "Twister Set",
+            "pt": "Conjunto Twister"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3020,
+        "id": "set_2050_0",
+        "fields": {
+          "name": {
+            "source": "Garuda Sleeveless Set",
+            "pt": "Conjunto Garuda sem Mangas"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3021,
+        "id": "set_2050_1",
+        "fields": {
+          "name": {
+            "source": "Garuda Sleeveless Set",
+            "pt": "Conjunto Garuda sem Mangas"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3022,
+        "id": "set_2051_0",
+        "fields": {
+          "name": {
+            "source": "Red Petal Set",
+            "pt": "Conjunto de Pétalas Vermelhas"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3023,
+        "id": "set_2051_1",
+        "fields": {
+          "name": {
+            "source": "Red Petal Set",
+            "pt": "Conjunto de Pétalas Vermelhas"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3024,
+        "id": "set_2052_0",
+        "fields": {
+          "name": {
+            "source": "Valor Set",
+            "pt": "Conjunto da Bravura"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3025,
+        "id": "set_2052_1",
+        "fields": {
+          "name": {
+            "source": "Valor Set",
+            "pt": "Conjunto da Bravura"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event",
+            "pt": "Evento limitado da Independência de 2022"
+          }
+        }
+      },
+      {
+        "index": 3026,
+        "id": "set_2053_0",
+        "fields": {
+          "name": {
+            "source": "Black Robe",
+            "pt": "Manto Negro"
+          },
+          "description": {
+            "source": "Limited 2022 Afterlife Package",
+            "pt": "Pacote limitado do Além de 2022"
+          }
+        }
+      },
+      {
+        "index": 3027,
+        "id": "set_2053_1",
+        "fields": {
+          "name": {
+            "source": "Casual Style",
+            "pt": "Estilo Casual"
+          },
+          "description": {
+            "source": "Limited 2022 Afterlife Package",
+            "pt": "Pacote limitado do Além de 2022"
+          }
+        }
+      },
+      {
+        "index": 3028,
+        "id": "set_2054_0",
+        "fields": {
+          "name": {
+            "source": "Sixth Commander Robe",
+            "pt": "Manto do Sexto Comandante"
+          },
+          "description": {
+            "source": "Limited 2022 Afterlife Package",
+            "pt": "Pacote limitado do Além de 2022"
+          }
+        }
+      },
+      {
+        "index": 3029,
+        "id": "set_2054_1",
+        "fields": {
+          "name": {
+            "source": "Eleventh Commander Robe",
+            "pt": "Manto do Décimo Primeiro Comandante"
+          },
+          "description": {
+            "source": "Limited 2022 Afterlife Package",
+            "pt": "Pacote limitado do Além de 2022"
+          }
+        }
+      },
+      {
+        "index": 3030,
+        "id": "set_2055_0",
+        "fields": {
+          "name": {
+            "source": "Prison Robe",
+            "pt": "Manto de Prisioneiro"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Package",
+            "pt": "Pacote limitado de Mil Anos de 2022"
+          }
+        }
+      },
+      {
+        "index": 3031,
+        "id": "set_2055_1",
+        "fields": {
+          "name": {
+            "source": "Thief Suit",
+            "pt": "Traje de Ladrão"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Package",
+            "pt": "Pacote limitado de Mil Anos de 2022"
+          }
+        }
+      },
+      {
+        "index": 3032,
+        "id": "set_2056_0",
+        "fields": {
+          "name": {
+            "source": "Archer King Robe",
+            "pt": "Manto do Rei Arqueiro"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Package",
+            "pt": "Pacote limitado de Mil Anos de 2022"
+          }
+        }
+      },
+      {
+        "index": 3033,
+        "id": "set_2056_1",
+        "fields": {
+          "name": {
+            "source": "Fourth Commander Robe",
+            "pt": "Manto do Quarto Comandante"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Package",
+            "pt": "Pacote limitado de Mil Anos de 2022"
+          }
+        }
+      },
+      {
+        "index": 3034,
+        "id": "set_2092_0",
+        "fields": {
+          "name": {
+            "source": "White Reaper Sets",
+            "pt": "Conjuntos do Ceifador Branco"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Packages",
+            "pt": "Pacotes limitados de Mil Anos de 2022"
+          }
+        }
+      },
+      {
+        "index": 3035,
+        "id": "set_2092_1",
+        "fields": {
+          "name": {
+            "source": "White Reaper Sets",
+            "pt": "Conjuntos do Ceifador Branco"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Packages",
+            "pt": "Pacotes limitados de Mil Anos de 2022"
+          }
+        }
+      },
+      {
+        "index": 3036,
+        "id": "set_1321_0",
+        "fields": {
+          "name": {
+            "source": "TBD Sets",
+            "pt": "Conjuntos TBD"
+          }
+        }
+      },
+      {
+        "index": 3037,
+        "id": "set_1321_1",
+        "fields": {
+          "name": {
+            "source": "TBD Sets",
+            "pt": "Conjuntos TBD"
+          }
+        }
+      },
+      {
+        "index": 3038,
+        "id": "set_880_0",
+        "fields": {
+          "name": {
+            "source": "Crimson World Cup Outfit",
+            "pt": "Traje Carmesim da Copa do Mundo"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3039,
+        "id": "set_880_1",
+        "fields": {
+          "name": {
+            "source": "Crimson World Cup Outfit",
+            "pt": "Traje Carmesim da Copa do Mundo"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3040,
+        "id": "set_2091_0",
+        "fields": {
+          "name": {
+            "source": "Referee Outfit",
+            "pt": "Traje de Árbitro"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3041,
+        "id": "set_2091_1",
+        "fields": {
+          "name": {
+            "source": "Referee Outfit",
+            "pt": "Traje de Árbitro"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3042,
+        "id": "set_2059_0",
+        "fields": {
+          "name": {
+            "source": "Argentina Jersey",
+            "pt": "Camisa da Argentina"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3043,
+        "id": "set_2059_1",
+        "fields": {
+          "name": {
+            "source": "Argentina Jersey",
+            "pt": "Camisa da Argentina"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3044,
+        "id": "set_2060_0",
+        "fields": {
+          "name": {
+            "source": "Australia Jersey",
+            "pt": "Camisa da Austrália"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3045,
+        "id": "set_2060_1",
+        "fields": {
+          "name": {
+            "source": "Australia Jersey",
+            "pt": "Camisa da Austrália"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3046,
+        "id": "set_2061_0",
+        "fields": {
+          "name": {
+            "source": "Belgium Jersey",
+            "pt": "Camisa da Bélgica"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3047,
+        "id": "set_2061_1",
+        "fields": {
+          "name": {
+            "source": "Belgium Jersey",
+            "pt": "Camisa da Bélgica"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3048,
+        "id": "set_2062_0",
+        "fields": {
+          "name": {
+            "source": "Brazil Jersey",
+            "pt": "Camisa do Brasil"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3049,
+        "id": "set_2062_1",
+        "fields": {
+          "name": {
+            "source": "Brazil Jersey",
+            "pt": "Camisa do Brasil"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3050,
+        "id": "set_2063_0",
+        "fields": {
+          "name": {
+            "source": "Cameroon Jersey",
+            "pt": "Camisa de Camarões"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3051,
+        "id": "set_2063_1",
+        "fields": {
+          "name": {
+            "source": "Cameroon Jersey",
+            "pt": "Camisa de Camarões"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3052,
+        "id": "set_2064_0",
+        "fields": {
+          "name": {
+            "source": "Canada Jersey",
+            "pt": "Camisa do Canadá"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3053,
+        "id": "set_2064_1",
+        "fields": {
+          "name": {
+            "source": "Canada Jersey",
+            "pt": "Camisa do Canadá"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3054,
+        "id": "set_2065_0",
+        "fields": {
+          "name": {
+            "source": "Costa Rica Jersey",
+            "pt": "Camisa da Costa Rica"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3055,
+        "id": "set_2065_1",
+        "fields": {
+          "name": {
+            "source": "Costa Rica Jersey",
+            "pt": "Camisa da Costa Rica"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3056,
+        "id": "set_2066_0",
+        "fields": {
+          "name": {
+            "source": "Croatia Jersey",
+            "pt": "Camisa da Croácia"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3057,
+        "id": "set_2066_1",
+        "fields": {
+          "name": {
+            "source": "Croatia Jersey",
+            "pt": "Camisa da Croácia"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3058,
+        "id": "set_2067_0",
+        "fields": {
+          "name": {
+            "source": "Denmark Jersey",
+            "pt": "Camisa da Dinamarca"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3059,
+        "id": "set_2067_1",
+        "fields": {
+          "name": {
+            "source": "Denmark Jersey",
+            "pt": "Camisa da Dinamarca"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3060,
+        "id": "set_2068_0",
+        "fields": {
+          "name": {
+            "source": "Ecuador Jersey",
+            "pt": "Camisa do Equador"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3061,
+        "id": "set_2068_1",
+        "fields": {
+          "name": {
+            "source": "Ecuador Jersey",
+            "pt": "Camisa do Equador"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3062,
+        "id": "set_2069_0",
+        "fields": {
+          "name": {
+            "source": "England Jersey",
+            "pt": "Camisa da Inglaterra"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3063,
+        "id": "set_2069_1",
+        "fields": {
+          "name": {
+            "source": "England Jersey",
+            "pt": "Camisa da Inglaterra"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3064,
+        "id": "set_2070_0",
+        "fields": {
+          "name": {
+            "source": "France Jersey",
+            "pt": "Camisa da França"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3065,
+        "id": "set_2070_1",
+        "fields": {
+          "name": {
+            "source": "France Jersey",
+            "pt": "Camisa da França"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3066,
+        "id": "set_2071_0",
+        "fields": {
+          "name": {
+            "source": "Germany Jersey",
+            "pt": "Camisa da Alemanha"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3067,
+        "id": "set_2071_1",
+        "fields": {
+          "name": {
+            "source": "Germany Jersey",
+            "pt": "Camisa da Alemanha"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3068,
+        "id": "set_2072_0",
+        "fields": {
+          "name": {
+            "source": "Ghana Jersey",
+            "pt": "Camisa de Gana"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3069,
+        "id": "set_2072_1",
+        "fields": {
+          "name": {
+            "source": "Ghana Jersey",
+            "pt": "Camisa de Gana"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3070,
+        "id": "set_2073_0",
+        "fields": {
+          "name": {
+            "source": "Iran Jersey",
+            "pt": "Camisa do Irã"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3071,
+        "id": "set_2073_1",
+        "fields": {
+          "name": {
+            "source": "Iran Jersey",
+            "pt": "Camisa do Irã"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3072,
+        "id": "set_2074_0",
+        "fields": {
+          "name": {
+            "source": "Japan Jersey",
+            "pt": "Camisa do Japão"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3073,
+        "id": "set_2074_1",
+        "fields": {
+          "name": {
+            "source": "Japan Jersey",
+            "pt": "Camisa do Japão"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3074,
+        "id": "set_2075_0",
+        "fields": {
+          "name": {
+            "source": "Korea Jersey",
+            "pt": "Camisa da Coreia"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3075,
+        "id": "set_2075_1",
+        "fields": {
+          "name": {
+            "source": "Korea Jersey",
+            "pt": "Camisa da Coreia"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3076,
+        "id": "set_2076_0",
+        "fields": {
+          "name": {
+            "source": "Mexico Jersey",
+            "pt": "Camisa do México"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3077,
+        "id": "set_2076_1",
+        "fields": {
+          "name": {
+            "source": "Mexico Jersey",
+            "pt": "Camisa do México"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3078,
+        "id": "set_2077_0",
+        "fields": {
+          "name": {
+            "source": "Morocco Jersey",
+            "pt": "Camisa de Marrocos"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3079,
+        "id": "set_2077_1",
+        "fields": {
+          "name": {
+            "source": "Morocco Jersey",
+            "pt": "Camisa de Marrocos"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3080,
+        "id": "set_2078_0",
+        "fields": {
+          "name": {
+            "source": "Netherlands Jersey",
+            "pt": "Camisa dos Países Baixos"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3081,
+        "id": "set_2078_1",
+        "fields": {
+          "name": {
+            "source": "Netherlands Jersey",
+            "pt": "Camisa dos Países Baixos"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3082,
+        "id": "set_2079_0",
+        "fields": {
+          "name": {
+            "source": "Poland Jersey",
+            "pt": "Camisa da Polônia"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3083,
+        "id": "set_2079_1",
+        "fields": {
+          "name": {
+            "source": "Poland Jersey",
+            "pt": "Camisa da Polônia"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3084,
+        "id": "set_2080_0",
+        "fields": {
+          "name": {
+            "source": "Portugal Jersey",
+            "pt": "Camisa de Portugal"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3085,
+        "id": "set_2080_1",
+        "fields": {
+          "name": {
+            "source": "Portugal Jersey",
+            "pt": "Camisa de Portugal"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3086,
+        "id": "set_2081_0",
+        "fields": {
+          "name": {
+            "source": "Qatar Jersey",
+            "pt": "Camisa do Catar"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3087,
+        "id": "set_2081_1",
+        "fields": {
+          "name": {
+            "source": "Qatar Jersey",
+            "pt": "Camisa do Catar"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3088,
+        "id": "set_2082_0",
+        "fields": {
+          "name": {
+            "source": "Saudi Arabia Jersey",
+            "pt": "Camisa da Arábia Saudita"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3089,
+        "id": "set_2082_1",
+        "fields": {
+          "name": {
+            "source": "Saudi Arabia Jersey",
+            "pt": "Camisa da Arábia Saudita"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3090,
+        "id": "set_2083_0",
+        "fields": {
+          "name": {
+            "source": "Senegal Jersey",
+            "pt": "Camisa do Senegal"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3091,
+        "id": "set_2083_1",
+        "fields": {
+          "name": {
+            "source": "Senegal Jersey",
+            "pt": "Camisa do Senegal"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3092,
+        "id": "set_2084_0",
+        "fields": {
+          "name": {
+            "source": "Serbia Jersey",
+            "pt": "Camisa da Sérvia"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3093,
+        "id": "set_2084_1",
+        "fields": {
+          "name": {
+            "source": "Serbia Jersey",
+            "pt": "Camisa da Sérvia"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3094,
+        "id": "set_2085_0",
+        "fields": {
+          "name": {
+            "source": "Spain Jersey",
+            "pt": "Camisa da Espanha"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3095,
+        "id": "set_2085_1",
+        "fields": {
+          "name": {
+            "source": "Spain Jersey",
+            "pt": "Camisa da Espanha"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
       }
     ],
     "pending": [
@@ -39844,7 +42636,8 @@
       "Batch 31: completed remaining item category (item_35–58), followed by materials through material_941. SageMie, Foll, Gan, Kari Gumi, Sengyi and proper names retained; material_58 Valentine's name/Christmas description mismatch preserved; material_601/610 source paw terminology preserved; material_774 Five Dragon wording provisional; event and gacha UI labels, stamina=vigor, material market=Mercado de Materiais and Dragon Hunt=Caçada ao Dragão provisional pending client review. Item_53 literal % retained; original HP/CP/SP/MP and quantities preserved.",
       "Batch 32: material_2001–2191, excluding absent IDs 2049/2050. Source mismatches material_2006/2007 Peci and Ramadhan description, material_2056 Ketupat, material_2106 Beast Core Coin and material_2154 Snake Scale preserved; unquantified energy in material_2055/2069/2075/2087 retained; material_2107–2109 2k/5k/10k retained. Proper terms Ketupat, Sarung, Peci, Angpao, Kupat, Tepok, Yeoui, Chainer, Salus, Kari Mori, Yosuzume, Garuda, Treant, Trishula, Kappa, Ebisu, Taiko, Kirin retained. Material_2092 Multiple of Love, 2123 Piece Armor Chainer, 2151 Pitch Energy Core, 2169 Paddy and 2189 Leviathan Poin Coin provisional pending visual review; event UI labels provisional. Obvious source spelling errors localized without changing mechanics.",
       "Batch 33: completed material and essential categories, then set_01_0 through set_149_1 (inclusive). Preserved material event years, Draw vs exchange, essential TP quantities and Jounin restriction, skill levels 1-80 and one school, bundle contents, 1 of 3 consumables, premium restriction, original Christmas year mismatches and repeated set names. Material_2192 Moth Feather, 2229 Frost Bound Spirit Seal, 2223 Cranberry Core, set_19_1 Muraski Print, set_05_1 Sanin spelling and ambiguous clothing names provisional pending asset review. Gan, Fukubukuro, Kaiju, Kyunoki, proper names retained. Event names and bundle labels provisional until in-game verification.",
-      "Batch 34: set_150_0 through set_479_1 in library order. 298 clothing records; empty descriptions of set_272 and set_83 variants retained; duplicate names and original event year or lack of year preserved; Chunin exam, spending reward, friendship, Fadli Serenity and Dekasaurus exclusivity preserved. Roman numerals I/II, Lv1 and Ninja Sage 2nd Anniversary retained. Aka-Tsuki, Karuta, Tensai, Bousou, Rapa Nui, Kari, Kyubi, Yamabushi, Zenk and Shinoryu retained. Opening Packages, Summer Popsicle, Wavy Kung Fu Jinbei, Supple Tunic of Nobility, Phantom Arbiter and other ambiguous asset names provisional until visual verification."
+      "Batch 34: set_150_0 through set_479_1 in library order. 298 clothing records; empty descriptions of set_272 and set_83 variants retained; duplicate names and original event year or lack of year preserved; Chunin exam, spending reward, friendship, Fadli Serenity and Dekasaurus exclusivity preserved. Roman numerals I/II, Lv1 and Ninja Sage 2nd Anniversary retained. Aka-Tsuki, Karuta, Tensai, Bousou, Rapa Nui, Kari, Kyubi, Yamabushi, Zenk and Shinoryu retained. Opening Packages, Summer Popsicle, Wavy Kung Fu Jinbei, Supple Tunic of Nobility, Phantom Arbiter and other ambiguous asset names provisional until visual verification.",
+      "Batch 35: set_839_0 through set_2085_1 in library order. Preserved constellation collection, event years, squadron ordinals, variant colors, Koko/Gamis, Kyonoki/Kyunoki mismatch, Pigun, Garuda, Dayak, Paskibra/Paskibraka, TBD and blank descriptions. Ambiguous Twister and pirate envoy names provisional pending visual review."
     ]
   },
   "notes": [
