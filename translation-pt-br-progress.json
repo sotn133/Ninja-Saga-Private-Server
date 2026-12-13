@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 1365,
-    "changed_fields": 2584,
-    "next_index": 1365,
+    "reviewed_records": 1465,
+    "changed_fields": 2776,
+    "next_index": 1465,
     "entries": [
       {
         "index": 0,
@@ -18541,6 +18541,1374 @@
             "pt": "Edição limitada do evento da Independência de 2022. Aumenta a chance de purificação em 4%. Tem 12% de chance de recuperar 4% do seu CP após causar dano."
           }
         }
+      },
+      {
+        "index": 1365,
+        "id": "back_2053",
+        "fields": {
+          "name": {
+            "source": "Hidden Independence Umbrella",
+            "pt": "Guarda-chuva Oculto da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase purify chance by 6%.",
+            "pt": "Edição limitada do evento da Independência de 2022. Aumenta a chance de purificação em 6%."
+          }
+        }
+      },
+      {
+        "index": 1366,
+        "id": "back_2054",
+        "fields": {
+          "name": {
+            "source": "Flying Sakura",
+            "pt": "Sakura Voadora"
+          },
+          "description": {
+            "source": "Limited 2022 Afterlife Package. Has 50% chance to inflicts 30% Bleeding when attacked for 2 turns",
+            "pt": "Edição limitada do Pacote do Além de 2022. Tem 50% de chance de infligir Sangramento de 30% por 2 turnos ao ser atacado."
+          }
+        }
+      },
+      {
+        "index": 1367,
+        "id": "back_2055",
+        "fields": {
+          "name": {
+            "source": "Nebula Ball",
+            "pt": "Esfera da Nebulosa"
+          },
+          "description": {
+            "source": "Crystal Staff that have Power over the Universe. Increase max CP by 10%. Designed By Muhammad Tamam.",
+            "pt": "Um cajado de cristal que possui poder sobre o universo. Aumenta o CP máximo em 10%. Criado por Muhammad Tamam."
+          }
+        }
+      },
+      {
+        "index": 1368,
+        "id": "back_2056",
+        "fields": {
+          "description": {
+            "source": "Mystical Items that stored the power from the moon. Recover own CP by 5% every turn and Increase max CP by 120. Designed By Dwiky Zakaria.",
+            "pt": "Itens místicos que armazenam o poder da lua. Recupera 5% do próprio CP a cada turno e aumenta o CP máximo em 120. Criado por Dwiky Zakaria."
+          }
+        }
+      },
+      {
+        "index": 1369,
+        "id": "back_2057",
+        "fields": {
+          "name": {
+            "source": "Legendary Bone King",
+            "pt": "Rei dos Ossos Lendário"
+          },
+          "description": {
+            "source": "A Sturdy Bone From one of King Beast in the universe. Reduce Damage taken by 150. Designed By Kadek Jefry Aw.",
+            "pt": "Um osso resistente de uma das feras reais do universo. Reduz o dano recebido em 150. Criado por Kadek Jefry Aw."
+          }
+        }
+      },
+      {
+        "index": 1370,
+        "id": "back_2058",
+        "fields": {
+          "description": {
+            "source": "A pair of Wings that's been discovered Along with Cyberpunk Varmax. Increase Agility by 3 and Recover user's HP by 3% Every turns. Designed By Bima Hendratama.",
+            "pt": "Um par de asas descoberto junto com Cyberpunk Varmax. Aumenta a agilidade em 3 e recupera 3% do HP do usuário a cada turno. Criado por Bima Hendratama."
+          }
+        }
+      },
+      {
+        "index": 1371,
+        "id": "back_2059",
+        "fields": {
+          "name": {
+            "source": "Bloodlust : Tero Dragon Tail and Soul",
+            "pt": "Sede de Sangue: Cauda e Alma do Dragão Tero"
+          },
+          "description": {
+            "source": "A Tail and Soul of Tero, The Disarter Dragon. Increase Dodge chance by 3% and Max HP by 210. Designed By Tobiaz Caesar.",
+            "pt": "A cauda e a alma de Tero, o dragão Disarter. Aumenta a chance de esquiva em 3% e o HP máximo em 210. Criado por Tobiaz Caesar."
+          }
+        }
+      },
+      {
+        "index": 1372,
+        "id": "back_2060",
+        "fields": {
+          "name": {
+            "source": "Burning Tribal Sun",
+            "pt": "Sol Tribal Flamejante"
+          },
+          "description": {
+            "source": "One of Item that Tribal Clan worshipped. Increase Combustion chance by 5%. Designed By Ndrain.",
+            "pt": "Um dos itens venerados pelo clã tribal. Aumenta a chance de combustão em 5%. Criado por Ndrain."
+          }
+        }
+      },
+      {
+        "index": 1373,
+        "id": "back_2061",
+        "fields": {
+          "name": {
+            "source": "Lumping Horse",
+            "pt": "Cavalo Lumping"
+          },
+          "description": {
+            "source": "A traditional Eastern dance with Lumping Horse on the back. 10% chance to Inflict Chaos to attacker 1 turn. Designed By Dragonoid.",
+            "pt": "Uma dança tradicional oriental com um cavalo Lumping nas costas. Tem 10% de chance de infligir Caos ao atacante por 1 turno. Criado por Dragonoid."
+          }
+        }
+      },
+      {
+        "index": 1374,
+        "id": "back_2062",
+        "fields": {
+          "name": {
+            "source": "Wing Red Royal Blade",
+            "pt": "Asas da Lâmina Real Vermelha"
+          },
+          "description": {
+            "source": "A Pair of Wings that Red Royal Blood Clan Using. Recover HP and CP by 2% every turn and Increase Attack Damage by 5%. Designed By Khaliq.",
+            "pt": "Um par de asas usado pelo clã Sangue Real Vermelho. Recupera 2% do HP e do CP a cada turno e aumenta o dano de ataque em 5%. Criado por Khaliq."
+          }
+        }
+      },
+      {
+        "index": 1375,
+        "id": "back_2063",
+        "fields": {
+          "name": {
+            "source": "Scarlet Series Code : Assault",
+            "pt": "Série Escarlate Código: Assalto"
+          },
+          "description": {
+            "source": "A Pair of Weapon That successfuly Forged with Scarlet Gealm by Future Weaponsmith. Increase Dodge chance By 5% and Increase Agility By 2. Designed By Raihan Syahwan.",
+            "pt": "Um par de armas forjado com sucesso com Scarlet Gealm por um armeiro do futuro. Aumenta a chance de esquiva em 5% e a agilidade em 2. Criado por Raihan Syahwan."
+          }
+        }
+      },
+      {
+        "index": 1376,
+        "id": "back_2064",
+        "fields": {
+          "name": {
+            "source": "Demon Seal",
+            "pt": "Selo Demoníaco"
+          },
+          "description": {
+            "source": "A Seal that Demon Lord had when First Hokage still alive. Reduce Damage Taken by 50 and Increase Purify chance by 5%. Designed By Ahlan Crootz.",
+            "pt": "Um selo que o lorde demônio possuía quando o Primeiro Hokage ainda estava vivo. Reduz o dano recebido em 50 e aumenta a chance de purificação em 5%. Criado por Ahlan Crootz."
+          }
+        }
+      },
+      {
+        "index": 1377,
+        "id": "back_2065",
+        "fields": {
+          "name": {
+            "source": "Summer Skateboard",
+            "pt": "Skate de Verão"
+          },
+          "description": {
+            "source": "Feels the Summer Youth! Increase Agility by 1 and Dodge Chance by 5%. Designed By Muh. Sukma Rofiul Ikhsan.",
+            "pt": "Sinta a juventude do verão! Aumenta a agilidade em 1 e a chance de esquiva em 5%. Criado por Muh. Sukma Rofiul Ikhsan."
+          }
+        }
+      },
+      {
+        "index": 1378,
+        "id": "back_2066",
+        "fields": {
+          "name": {
+            "source": "Chaotic Dual Katana",
+            "pt": "Katanas Duplas Caóticas"
+          },
+          "description": {
+            "source": "A Katana From Ancient Clan. It Sealed with Demonic energy and make User Hallucinate if don't have sheer will. 15% chance to inflict Chaos for 1 turn. Designed By Muh. Sukma Rofiul Ikhsan.",
+            "pt": "Uma katana de um clã ancestral. Está selada com energia demoníaca e faz o usuário ter alucinações caso não tenha força de vontade. Tem 15% de chance de infligir Caos por 1 turno. Criada por Muh. Sukma Rofiul Ikhsan."
+          }
+        }
+      },
+      {
+        "index": 1379,
+        "id": "back_2067",
+        "fields": {
+          "name": {
+            "source": "White Butterfly",
+            "pt": "Borboleta Branca"
+          },
+          "description": {
+            "source": "A wing that makes you very powerful. Increase Dodge Chance by 10% and Agility by 5.",
+            "pt": "Uma asa que torna você muito poderoso. Aumenta a chance de esquiva em 10% e a agilidade em 5."
+          }
+        }
+      },
+      {
+        "index": 1380,
+        "id": "back_2068",
+        "fields": {
+          "name": {
+            "source": "Blood Barrel",
+            "pt": "Barril de Sangue"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Event. Increases critical rate by 5% and dodge rate by 3%.",
+            "pt": "Edição limitada do evento de Mil Anos de 2022. Aumenta a chance de crítico em 5% e a chance de esquiva em 3%."
+          }
+        }
+      },
+      {
+        "index": 1381,
+        "id": "back_2069",
+        "fields": {
+          "name": {
+            "source": "White Flakes",
+            "pt": "Flocos Brancos"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Event. Increase purify chance 3% and reduce damage taken by 10%.",
+            "pt": "Edição limitada do evento de Mil Anos de 2022. Aumenta a chance de purificação em 3% e reduz o dano recebido em 10%."
+          }
+        }
+      },
+      {
+        "index": 1382,
+        "id": "back_2070",
+        "fields": {
+          "description": {
+            "source": "Limited 2022 Thousand Years Event. Restores 2% of user's max HP. Has 5% chance to absorb 3% HP of enemy who attack you.",
+            "pt": "Edição limitada do evento de Mil Anos de 2022. Recupera 2% do HP máximo do usuário. Tem 5% de chance de absorver 3% do HP do inimigo que atacar você."
+          }
+        }
+      },
+      {
+        "index": 1383,
+        "id": "back_2071",
+        "fields": {
+          "name": {
+            "source": "Drum Flakes",
+            "pt": "Tambor de Flocos"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Event. Increase critical rate by 5%. 10% chances of using Jutsu without CP.",
+            "pt": "Edição limitada do evento de Mil Anos de 2022. Aumenta a chance de crítico em 5%. Tem 10% de chance de usar jutsu sem gastar CP."
+          }
+        }
+      },
+      {
+        "index": 1384,
+        "id": "back_2072",
+        "fields": {
+          "name": {
+            "source": "Unfortunate Wing",
+            "pt": "Asa do Infortúnio"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Event. Recover 3% HP at the start of every turn. And recover 5% HP with every Charge.",
+            "pt": "Edição limitada do evento de Mil Anos de 2022. Recupera 3% do HP no início de cada turno e recupera 5% do HP a cada carregamento."
+          }
+        }
+      },
+      {
+        "index": 1385,
+        "id": "back_2073",
+        "fields": {
+          "name": {
+            "source": "Mirror Shield",
+            "pt": "Escudo Espelhado"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Event. Increases max HP by 2%. Recover 3% of maximum HP and reduces damage taken by 50.",
+            "pt": "Edição limitada do evento de Mil Anos de 2022. Aumenta o HP máximo em 2%. Recupera 3% do HP máximo e reduz o dano recebido em 50."
+          }
+        }
+      },
+      {
+        "index": 1386,
+        "id": "back_2074",
+        "fields": {
+          "name": {
+            "source": "White Spirit Wing",
+            "pt": "Asa do Espírito Branco"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Packages. Increase dodge chance 8% agility by 6.",
+            "pt": "Edição limitada dos Pacotes de Mil Anos de 2022. Aumenta a chance de esquiva em 8% e a agilidade em 6."
+          }
+        }
+      },
+      {
+        "index": 1387,
+        "id": "back_2075",
+        "fields": {
+          "description": {
+            "source": "Reduce damage taken by 200 and increase combustion 10%. Designed by Bima Hendratama",
+            "pt": "Reduz o dano recebido em 200 e aumenta a combustão em 10%. Criado por Bima Hendratama."
+          }
+        }
+      },
+      {
+        "index": 1388,
+        "id": "back_2076",
+        "fields": {
+          "name": {
+            "source": "Ancient Six Blade Rune",
+            "pt": "Runa Ancestral de Seis Lâminas"
+          },
+          "description": {
+            "source": "Increase max HP user 4% and increase Damage By 10%. Designed by Dymas Jay",
+            "pt": "Aumenta o HP máximo do usuário em 4% e o dano em 10%. Criada por Dymas Jay."
+          }
+        }
+      },
+      {
+        "index": 1389,
+        "id": "back_2077",
+        "fields": {
+          "name": {
+            "source": "Seraphim Youkai Wings",
+            "pt": "Asas Youkai do Serafim"
+          },
+          "description": {
+            "source": "Has 10% chance to convert damage taken to HP positively. Designed by Hartyan YB",
+            "pt": "Tem 10% de chance de converter o dano recebido em recuperação de HP. Criadas por Hartyan YB."
+          }
+        }
+      },
+      {
+        "index": 1390,
+        "id": "back_2078",
+        "fields": {
+          "name": {
+            "source": "Three Headed Blood Hydra",
+            "pt": "Hidra de Sangue de Três Cabeças"
+          },
+          "description": {
+            "source": "Increase dodge rate by 8%. Designed by Elham Khalik",
+            "pt": "Aumenta a chance de esquiva em 8%. Criada por Elham Khalik."
+          }
+        }
+      },
+      {
+        "index": 1391,
+        "id": "back_2079",
+        "fields": {
+          "name": {
+            "source": "Rose Scarf",
+            "pt": "Cachecol de Rosas"
+          },
+          "description": {
+            "source": "50% chance to burn enemy who attack user - Reduce 3% HP for 2 turns.",
+            "pt": "Tem 50% de chance de infligir Queimadura ao inimigo que atacar o usuário, reduzindo o HP em 3% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1392,
+        "id": "back_2080",
+        "fields": {
+          "name": {
+            "source": "New Year 2023 Fan",
+            "pt": "Leque de Ano-Novo 2023"
+          },
+          "description": {
+            "source": "Increase dodge chance by 1% and agility by 1",
+            "pt": "Aumenta a chance de esquiva em 1% e a agilidade em 1."
+          }
+        }
+      },
+      {
+        "index": 1393,
+        "id": "back_2081",
+        "fields": {
+          "name": {
+            "source": "Deadly Rabbit",
+            "pt": "Coelho Mortal"
+          },
+          "description": {
+            "source": "Chance to inflict 'Weaken' to enemy who attack the user by 21% for 2 turns. (21% chance)",
+            "pt": "Chance de infligir Enfraquecimento de 21% ao inimigo que atacar o usuário por 2 turnos (21% de chance)."
+          }
+        }
+      },
+      {
+        "index": 1394,
+        "id": "back_2082",
+        "fields": {
+          "description": {
+            "source": "Reduce damage taken by 100 and recover HP 5% every turn.",
+            "pt": "Reduz o dano recebido em 100 e recupera 5% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1395,
+        "id": "back_2083",
+        "fields": {
+          "name": {
+            "source": "Ruby Wings",
+            "pt": "Asas de Rubi"
+          },
+          "description": {
+            "source": "Increase all attack damage 70.",
+            "pt": "Aumenta o dano de todos os ataques em 70."
+          }
+        }
+      },
+      {
+        "index": 1396,
+        "id": "back_2084",
+        "fields": {
+          "name": {
+            "source": "Angelic Wings",
+            "pt": "Asas Angelicais"
+          },
+          "description": {
+            "source": "20% Chance to inflict 'Blind' by 21% who attacks the user for 2 turns.",
+            "pt": "Tem 20% de chance de infligir Cegueira de 21% a quem atacar o usuário, por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1397,
+        "id": "back_2085",
+        "fields": {
+          "name": {
+            "source": "Lovebird Wings",
+            "pt": "Asas de Agapornis"
+          },
+          "description": {
+            "source": "Increase agility by 3 and purify chance by 5%.",
+            "pt": "Aumenta a agilidade em 3 e a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1398,
+        "id": "back_2086",
+        "fields": {
+          "name": {
+            "source": "Olympus Light Halos",
+            "pt": "Auréolas de Luz do Olimpo"
+          },
+          "description": {
+            "source": "Reduce damage taken by 60. Recover 2% HP when using charge.",
+            "pt": "Reduz o dano recebido em 60. Recupera 2% do HP ao carregar."
+          }
+        }
+      },
+      {
+        "index": 1399,
+        "id": "back_2087",
+        "fields": {
+          "name": {
+            "source": "Carnival Taiko",
+            "pt": "Taiko de Carnaval"
+          },
+          "description": {
+            "source": "Recover HP CP by 120 every turn.",
+            "pt": "Recupera 120 HP e CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1400,
+        "id": "back_2088",
+        "fields": {
+          "name": {
+            "source": "Cherry Blossom Flag",
+            "pt": "Bandeira de Flores de Cerejeira"
+          },
+          "description": {
+            "source": "5% chance absorb damage to HP Positive",
+            "pt": "Tem 5% de chance de converter dano em recuperação de HP."
+          }
+        }
+      },
+      {
+        "index": 1401,
+        "id": "back_2089",
+        "fields": {
+          "name": {
+            "source": "Blue Umbrella",
+            "pt": "Guarda-chuva Azul"
+          },
+          "description": {
+            "source": "Reduce damage taken by 75",
+            "pt": "Reduz o dano recebido em 75."
+          }
+        }
+      },
+      {
+        "index": 1402,
+        "id": "back_2090",
+        "fields": {
+          "name": {
+            "source": "Sakura Lantern",
+            "pt": "Lanterna Sakura"
+          },
+          "description": {
+            "source": "10% chance trigger enemy restrict 1 turn",
+            "pt": "Tem 10% de chance de infligir Restrição ao inimigo por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 1403,
+        "id": "back_2091",
+        "fields": {
+          "name": {
+            "source": "Pink Flower Umbrella",
+            "pt": "Guarda-chuva de Flores Rosas"
+          },
+          "description": {
+            "source": "Increase all attack damage by 80",
+            "pt": "Aumenta o dano de todos os ataques em 80."
+          }
+        }
+      },
+      {
+        "index": 1404,
+        "id": "back_2092",
+        "fields": {
+          "name": {
+            "source": "Skull Fox Scroll",
+            "pt": "Pergaminho da Caveira de Raposa"
+          },
+          "description": {
+            "source": "Increase max HP by 500 and purify chance by 3%",
+            "pt": "Aumenta o HP máximo em 500 e a chance de purificação em 3%."
+          }
+        }
+      },
+      {
+        "index": 1405,
+        "id": "back_2093",
+        "fields": {
+          "description": {
+            "source": "Recover HP & CP by 150 every turn",
+            "pt": "Recupera 150 HP e CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1406,
+        "id": "back_2094",
+        "fields": {
+          "name": {
+            "source": "Blue Flag Festival",
+            "pt": "Bandeira Azul do Festival"
+          },
+          "description": {
+            "source": "Ignore target dodge by 5%",
+            "pt": "Ignora a chance de esquiva do alvo em 5%."
+          }
+        }
+      },
+      {
+        "index": 1407,
+        "id": "back_2095",
+        "fields": {
+          "name": {
+            "source": "Festival Brush",
+            "pt": "Pincel do Festival"
+          },
+          "description": {
+            "source": "Increase max HP by 3%",
+            "pt": "Aumenta o HP máximo em 3%."
+          }
+        }
+      },
+      {
+        "index": 1408,
+        "id": "back_2096",
+        "fields": {
+          "name": {
+            "source": "Double Gold Spear",
+            "pt": "Lanças Duplas de Ouro"
+          },
+          "description": {
+            "source": "Increase critical chance by 10%",
+            "pt": "Aumenta a chance de crítico em 10%."
+          }
+        }
+      },
+      {
+        "index": 1409,
+        "id": "back_2097",
+        "fields": {
+          "name": {
+            "source": "Red Flag Festival",
+            "pt": "Bandeira Vermelha do Festival"
+          },
+          "description": {
+            "source": "Increase purify chance 5%",
+            "pt": "Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1410,
+        "id": "back_2098",
+        "fields": {
+          "name": {
+            "source": "Golden Wings",
+            "pt": "Asas Douradas"
+          },
+          "description": {
+            "source": "Increase agility by 20 and accuracy by 5%",
+            "pt": "Aumenta a agilidade em 20 e a precisão em 5%."
+          }
+        }
+      },
+      {
+        "index": 1411,
+        "id": "back_2099",
+        "fields": {
+          "name": {
+            "source": "Flying Lantern",
+            "pt": "Lanterna Voadora"
+          },
+          "description": {
+            "source": "Recover HP by 4% every turn and increase all attack damage by 5%",
+            "pt": "Recupera 4% do HP a cada turno e aumenta o dano de todos os ataques em 5%."
+          }
+        }
+      },
+      {
+        "index": 1412,
+        "id": "back_2100",
+        "fields": {
+          "description": {
+            "source": "Recover 15% HP when using Charge",
+            "pt": "Recupera 15% do HP ao carregar."
+          }
+        }
+      },
+      {
+        "index": 1413,
+        "id": "back_2101",
+        "fields": {
+          "name": {
+            "source": "Kupat Stick",
+            "pt": "Bastão Kupat"
+          },
+          "description": {
+            "source": "Increase dodge chance by 5% and increase all attack damage by 100",
+            "pt": "Aumenta a chance de esquiva em 5% e o dano de todos os ataques em 100."
+          }
+        }
+      },
+      {
+        "index": 1414,
+        "id": "back_2102",
+        "fields": {
+          "name": {
+            "source": "Drum of Sacred Month",
+            "pt": "Tambor do Mês Sagrado"
+          },
+          "description": {
+            "source": "Reduce damage taken by 200 and regen HP by 3% every turn",
+            "pt": "Reduz o dano recebido em 200 e regenera 3% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1415,
+        "id": "back_2103",
+        "fields": {
+          "name": {
+            "source": "White Wing",
+            "pt": "Asa Branca"
+          },
+          "description": {
+            "source": "Recover 2% HP every turn. Increase purify chance by 5%",
+            "pt": "Recupera 2% do HP a cada turno. Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1416,
+        "id": "back_2104",
+        "fields": {
+          "name": {
+            "source": "Black Wing",
+            "pt": "Asa Negra"
+          },
+          "description": {
+            "source": "Reduce damage taken by 75",
+            "pt": "Reduz o dano recebido em 75."
+          }
+        }
+      },
+      {
+        "index": 1417,
+        "id": "back_2105",
+        "fields": {
+          "description": {
+            "source": "25% chance to inflict 'Frozen' for 2 turn when attacked",
+            "pt": "Tem 25% de chance de infligir Congelamento por 2 turnos ao ser atacado."
+          }
+        }
+      },
+      {
+        "index": 1418,
+        "id": "back_2106",
+        "fields": {
+          "name": {
+            "source": "Curse Aura",
+            "pt": "Aura da Maldição"
+          },
+          "description": {
+            "source": "Increase max HP & CP by 750 and increase purify chance by 10%",
+            "pt": "Aumenta o HP e o CP máximos em 750 e a chance de purificação em 10%."
+          }
+        }
+      },
+      {
+        "index": 1419,
+        "id": "back_2107",
+        "fields": {
+          "name": {
+            "source": "AI Robot",
+            "pt": "Robô de IA"
+          },
+          "description": {
+            "source": "Increase max HP by 200",
+            "pt": "Aumenta o HP máximo em 200."
+          }
+        }
+      },
+      {
+        "index": 1420,
+        "id": "back_2108",
+        "fields": {
+          "name": {
+            "source": "Angry Gunner",
+            "pt": "Atirador Furioso"
+          },
+          "description": {
+            "source": "Increase purify chance by 5%",
+            "pt": "Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1421,
+        "id": "back_2109",
+        "fields": {
+          "name": {
+            "source": "Shy Egg",
+            "pt": "Ovo Tímido"
+          },
+          "description": {
+            "source": "Recover HP & CP by 2% every turn",
+            "pt": "Recupera 2% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1422,
+        "id": "back_2110",
+        "fields": {
+          "name": {
+            "source": "White Gramps Rabbit",
+            "pt": "Vovô Coelho Branco"
+          },
+          "description": {
+            "source": "Increase damage by 5%. Recover HP by 5% every turn.",
+            "pt": "Aumenta o dano em 5%. Recupera 5% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1423,
+        "id": "back_2111",
+        "fields": {
+          "name": {
+            "source": "Pink Gramps Rabbit",
+            "pt": "Vovô Coelho Rosa"
+          },
+          "description": {
+            "source": "Reduce damage taken by 200. Recover CP by 5% every turn",
+            "pt": "Reduz o dano recebido em 200. Recupera 5% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1424,
+        "id": "back_2112",
+        "fields": {
+          "name": {
+            "source": "Yellow Carrot",
+            "pt": "Cenoura Amarela"
+          },
+          "description": {
+            "source": "Reduce damage taken by 100",
+            "pt": "Reduz o dano recebido em 100."
+          }
+        }
+      },
+      {
+        "index": 1425,
+        "id": "back_2113",
+        "fields": {
+          "name": {
+            "source": "Three White Tail",
+            "pt": "Três Caudas Brancas"
+          },
+          "description": {
+            "source": "15% chance to absorb 3% attacker hp",
+            "pt": "Tem 15% de chance de absorver 3% do HP do atacante."
+          }
+        }
+      },
+      {
+        "index": 1426,
+        "id": "back_2114",
+        "fields": {
+          "name": {
+            "source": "Fluff Tail",
+            "pt": "Cauda Fofinha"
+          },
+          "description": {
+            "source": "Increase max HP by 300",
+            "pt": "Aumenta o HP máximo em 300."
+          }
+        }
+      },
+      {
+        "index": 1427,
+        "id": "back_2115",
+        "fields": {
+          "name": {
+            "source": "One Brown Tail",
+            "pt": "Uma Cauda Marrom"
+          },
+          "description": {
+            "source": "Increase combustion chance by 15%",
+            "pt": "Aumenta a chance de combustão em 15%."
+          }
+        }
+      },
+      {
+        "index": 1428,
+        "id": "back_2116",
+        "fields": {
+          "name": {
+            "source": "Easter Majestic Staff",
+            "pt": "Cajado Majestoso de Páscoa"
+          },
+          "description": {
+            "source": "Increase purify chance by 9%",
+            "pt": "Aumenta a chance de purificação em 9%."
+          }
+        }
+      },
+      {
+        "index": 1429,
+        "id": "back_2117",
+        "fields": {
+          "name": {
+            "source": "Azwar Death Wing",
+            "pt": "Asa da Morte de Azwar"
+          },
+          "description": {
+            "source": "Increase max CP by 7% and increase 50% CP Scroll efficiency when used",
+            "pt": "Aumenta o CP máximo em 7% e a eficiência dos pergaminhos de CP em 50% ao usá-los."
+          }
+        }
+      },
+      {
+        "index": 1430,
+        "id": "back_2118",
+        "fields": {
+          "name": {
+            "source": "Wulmar Eggs",
+            "pt": "Ovos de Wulmar"
+          },
+          "description": {
+            "source": "Increase max HP by 15% and increase dodge chance by 5%",
+            "pt": "Aumenta o HP máximo em 15% e a chance de esquiva em 5%."
+          }
+        }
+      },
+      {
+        "index": 1431,
+        "id": "back_2119",
+        "fields": {
+          "name": {
+            "source": "Treasure Chest King",
+            "pt": "Rei dos Baús de Tesouro"
+          },
+          "description": {
+            "source": "Increase Gold Reward by 1000",
+            "pt": "Aumenta a recompensa em ouro em 1000."
+          }
+        }
+      },
+      {
+        "index": 1432,
+        "id": "back_2120",
+        "fields": {
+          "name": {
+            "source": "Time Shield",
+            "pt": "Escudo do Tempo"
+          },
+          "description": {
+            "source": "40% chance to inflict Weaken to enemy by 250 HP who attack user for 3 turn",
+            "pt": "Tem 40% de chance de infligir Enfraquecimento de 250 HP ao inimigo que atacar o usuário, por 3 turnos."
+          }
+        }
+      },
+      {
+        "index": 1433,
+        "id": "back_2121",
+        "fields": {
+          "name": {
+            "source": "Sakura Drum",
+            "pt": "Tambor Sakura"
+          },
+          "description": {
+            "source": "Recover 3% HP every turn.",
+            "pt": "Recupera 3% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1434,
+        "id": "back_2122",
+        "fields": {
+          "name": {
+            "source": "Dual Sakura Katana",
+            "pt": "Katanas Duplas Sakura"
+          },
+          "description": {
+            "source": "Recover 4% CP every turn.",
+            "pt": "Recupera 4% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1435,
+        "id": "back_2123",
+        "fields": {
+          "name": {
+            "source": "4-Point Paper Shuriken",
+            "pt": "Shuriken de Papel de 4 Pontas"
+          },
+          "description": {
+            "source": "25% chance to inflict Bleeding to attacker by 20% for 2 turns.",
+            "pt": "Tem 25% de chance de infligir Sangramento de 20% ao atacante por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1436,
+        "id": "back_2124",
+        "fields": {
+          "name": {
+            "source": "Incomplete Sakura Petal",
+            "pt": "Pétala Sakura Incompleta"
+          },
+          "description": {
+            "source": "25% chance to inflict Slow to attacker by 15% for 2 turns.",
+            "pt": "Tem 25% de chance de infligir Lentidão de 15% ao atacante por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1437,
+        "id": "back_2125",
+        "fields": {
+          "name": {
+            "source": "Blue Fan Sakura",
+            "pt": "Leque Azul Sakura"
+          },
+          "description": {
+            "source": "Reduce damage taken by 150.",
+            "pt": "Reduz o dano recebido em 150."
+          }
+        }
+      },
+      {
+        "index": 1438,
+        "id": "back_2126",
+        "fields": {
+          "name": {
+            "source": "Dual Sakura Banner",
+            "pt": "Estandartes Duplos Sakura"
+          },
+          "description": {
+            "source": "Increase all attack damage 9%",
+            "pt": "Aumenta o dano de todos os ataques em 9%."
+          }
+        }
+      },
+      {
+        "index": 1439,
+        "id": "back_2127",
+        "fields": {
+          "name": {
+            "source": "Sakura Uchiwa",
+            "pt": "Uchiwa Sakura"
+          },
+          "description": {
+            "source": "Increase purify chance by 10%",
+            "pt": "Aumenta a chance de purificação em 10%."
+          }
+        }
+      },
+      {
+        "index": 1440,
+        "id": "back_2128",
+        "fields": {
+          "name": {
+            "source": "Sakura Aura",
+            "pt": "Aura Sakura"
+          },
+          "description": {
+            "source": "Increase purify chance by 8% and increase agility by 5",
+            "pt": "Aumenta a chance de purificação em 8% e a agilidade em 5."
+          }
+        }
+      },
+      {
+        "index": 1441,
+        "id": "back_2129",
+        "fields": {
+          "name": {
+            "source": "Heavenly Wings",
+            "pt": "Asas Celestiais"
+          },
+          "description": {
+            "source": "Regen 4% HP & CP every turn.",
+            "pt": "Regenera 4% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1442,
+        "id": "back_2130",
+        "fields": {
+          "name": {
+            "source": "Mirror of Dark Night",
+            "pt": "Espelho da Noite Sombria"
+          },
+          "description": {
+            "source": "Reduce damage taken by 15% and increase max HP by 10%.",
+            "pt": "Reduz o dano recebido em 15% e aumenta o HP máximo em 10%."
+          }
+        }
+      },
+      {
+        "index": 1443,
+        "id": "back_2131",
+        "fields": {
+          "name": {
+            "source": "Brown Iron Big Shield",
+            "pt": "Escudo Grande de Ferro Marrom"
+          },
+          "description": {
+            "source": "Reduce damage taken by 10%.",
+            "pt": "Reduz o dano recebido em 10%."
+          }
+        }
+      },
+      {
+        "index": 1444,
+        "id": "back_2132",
+        "fields": {
+          "name": {
+            "source": "BOMB (EXPLOSION)",
+            "pt": "BOMBA (EXPLOSÃO)"
+          },
+          "description": {
+            "source": "30% chance to burn attacker by 3% of max HP for 3 turns.",
+            "pt": "Tem 30% de chance de infligir Queimadura de 3% do HP máximo ao atacante por 3 turnos."
+          }
+        }
+      },
+      {
+        "index": 1445,
+        "id": "back_2133",
+        "fields": {
+          "name": {
+            "source": "White Surfboard",
+            "pt": "Prancha de Surfe Branca"
+          },
+          "description": {
+            "source": "Reduce damage taken by 150",
+            "pt": "Reduz o dano recebido em 150."
+          }
+        }
+      },
+      {
+        "index": 1446,
+        "id": "back_2134",
+        "fields": {
+          "name": {
+            "source": "Octopus Flag",
+            "pt": "Bandeira de Polvo"
+          },
+          "description": {
+            "source": "Increase critical chance by 10%.",
+            "pt": "Aumenta a chance de crítico em 10%."
+          }
+        }
+      },
+      {
+        "index": 1447,
+        "id": "back_2135",
+        "fields": {
+          "name": {
+            "source": "Red and Blue Surfboard",
+            "pt": "Prancha de Surfe Vermelha e Azul"
+          },
+          "description": {
+            "source": "Ignore enemy dodge rate by 7%.",
+            "pt": "Ignora a chance de esquiva do inimigo em 7%."
+          }
+        }
+      },
+      {
+        "index": 1448,
+        "id": "back_2136",
+        "fields": {
+          "name": {
+            "source": "Green Arrow Surfboard",
+            "pt": "Prancha de Surfe de Seta Verde"
+          },
+          "description": {
+            "source": "Increase dodge chance by 5%.",
+            "pt": "Aumenta a chance de esquiva em 5%."
+          }
+        }
+      },
+      {
+        "index": 1449,
+        "id": "back_2137",
+        "fields": {
+          "name": {
+            "source": "Octopus Pirate Flag",
+            "pt": "Bandeira Pirata de Polvo"
+          },
+          "description": {
+            "source": "Increase 8% purify chance.",
+            "pt": "Aumenta a chance de purificação em 8%."
+          }
+        }
+      },
+      {
+        "index": 1450,
+        "id": "back_2138",
+        "fields": {
+          "name": {
+            "source": "Green Anchor",
+            "pt": "Âncora Verde"
+          },
+          "description": {
+            "source": "Reduce damage taken by 125.",
+            "pt": "Reduz o dano recebido em 125."
+          }
+        }
+      },
+      {
+        "index": 1451,
+        "id": "back_2139",
+        "fields": {
+          "name": {
+            "source": "Blue Stripe Surfboard",
+            "pt": "Prancha de Surfe de Listras Azuis"
+          },
+          "description": {
+            "source": "Recover HP & CP by 4% every turn.",
+            "pt": "Recupera 4% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1452,
+        "id": "back_2140",
+        "fields": {
+          "name": {
+            "source": "Lifeguard Board",
+            "pt": "Prancha de Salva-vidas"
+          },
+          "description": {
+            "source": "Recover CP by 150 every turn.",
+            "pt": "Recupera 150 CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1453,
+        "id": "back_2141",
+        "fields": {
+          "name": {
+            "source": "Black Octopus Festival Flag",
+            "pt": "Bandeira Preta do Festival de Polvo"
+          },
+          "description": {
+            "source": "Recover HP by 150 every turn.",
+            "pt": "Recupera 150 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1454,
+        "id": "back_2142",
+        "fields": {
+          "name": {
+            "source": "Dual Oni Sword",
+            "pt": "Espadas Duplas Oni"
+          },
+          "description": {
+            "source": "Increase all attack damage by 150",
+            "pt": "Aumenta o dano de todos os ataques em 150."
+          }
+        }
+      },
+      {
+        "index": 1455,
+        "id": "back_2143",
+        "fields": {
+          "name": {
+            "source": "Sketch Book",
+            "pt": "Caderno de Esboços"
+          },
+          "description": {
+            "source": "30% chance to inflict 'Burn' by 2% when enemy attack for 3 turns.",
+            "pt": "Tem 30% de chance de infligir Queimadura de 2% por 3 turnos quando o inimigo atacar."
+          }
+        }
+      },
+      {
+        "index": 1456,
+        "id": "back_2144",
+        "fields": {
+          "name": {
+            "source": "Oni Mystic Jade",
+            "pt": "Jade Místico Oni"
+          },
+          "description": {
+            "source": "Increase reactive force chance by 7%.",
+            "pt": "Aumenta a chance de força reativa em 7%."
+          }
+        }
+      },
+      {
+        "index": 1457,
+        "id": "back_2145",
+        "fields": {
+          "name": {
+            "source": "Cursed Double Sword",
+            "pt": "Espada Dupla Amaldiçoada"
+          },
+          "description": {
+            "source": "Increase critical chance by 10% and purify chance by 7%.",
+            "pt": "Aumenta a chance de crítico em 10% e a chance de purificação em 7%."
+          }
+        }
+      },
+      {
+        "index": 1458,
+        "id": "back_2146",
+        "fields": {
+          "name": {
+            "source": "Spirit Terrance",
+            "pt": "Terrance Espiritual"
+          },
+          "description": {
+            "source": "Reduce damage taken by 200",
+            "pt": "Reduz o dano recebido em 200."
+          }
+        }
+      },
+      {
+        "index": 1459,
+        "id": "back_2147",
+        "fields": {
+          "name": {
+            "source": "Fire Spirit Spear",
+            "pt": "Lança do Espírito de Fogo"
+          },
+          "description": {
+            "source": "Increase all attack damage 10% and reduce self dodge chance by 5%.",
+            "pt": "Aumenta o dano de todos os ataques em 10% e reduz a própria chance de esquiva em 5%."
+          }
+        }
+      },
+      {
+        "index": 1460,
+        "id": "back_2148",
+        "fields": {
+          "name": {
+            "source": "Orc Corruption Shield",
+            "pt": "Escudo da Corrupção Orc"
+          },
+          "description": {
+            "source": "10% chance to block damage when HP below 20%",
+            "pt": "Tem 10% de chance de bloquear dano quando o HP estiver abaixo de 20%."
+          }
+        }
+      },
+      {
+        "index": 1461,
+        "id": "back_2149",
+        "fields": {
+          "name": {
+            "source": "Draco Wing",
+            "pt": "Asa Draco"
+          },
+          "description": {
+            "source": "Increase max HP by 10% and regen HP by 6% every turn.",
+            "pt": "Aumenta o HP máximo em 10% e regenera 6% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1462,
+        "id": "back_2150",
+        "fields": {
+          "name": {
+            "source": "Chakravartin Artifact.",
+            "pt": "Artefato Chakravartin."
+          },
+          "description": {
+            "source": "Has 35% chance to absorb 3% HP of enemy who attack you.",
+            "pt": "Tem 35% de chance de absorver 3% do HP do inimigo que atacar você."
+          }
+        }
+      },
+      {
+        "index": 1463,
+        "id": "back_2151",
+        "fields": {
+          "name": {
+            "source": "Courage Fan.",
+            "pt": "Leque da Coragem."
+          },
+          "description": {
+            "source": "Reduce damage taken by 220.",
+            "pt": "Reduz o dano recebido em 220."
+          }
+        }
+      },
+      {
+        "index": 1464,
+        "id": "back_2152",
+        "fields": {
+          "name": {
+            "source": "Independence Wing",
+            "pt": "Asa da Independência"
+          },
+          "description": {
+            "source": "Increase all attack damage by 100.",
+            "pt": "Aumenta o dano de todos os ataques em 100."
+          }
+        }
       }
     ],
     "pending": [
@@ -18567,7 +19935,8 @@
       "Batch 23: Rewind=Retrocesso, combustion=combustão and concentration=Concentração provisional UI terms; wpn_8036 two independent block chances retained; wpn_8053/wpn_8054 duplicate source names retained; wpn_8057 partial dodge wording and wpn_8060 accuracy conditions retained; wpn_8047/8050 fixed or percentage bleeding values preserved.",
       "Batch 24: duplicate original names wpn_8076/8077 retained; Umbra, Sharin, Jyubi and Yuanyang Yue proper terms retained; Chaos=Caos, charge=carregamento provisional; back_58 source does not specify damage direction, preserved; back_49 fixed HP and back_54 unspecified conversion amount preserved.",
       "Batch 25: back_81 empty description preserved; Aka-Tsuki, Sakura Wah, Hanagara Dama/Hagoita, Peom, Kari, Sharin, Kyubi and Gobi spellings retained; back_78/536/298 recovery frequency unspecified; back_94/95 wording '50 of user's max' retained without inventing percent; back_378 unspecified damage direction preserved; back_900 trigger unspecified; back_797 Opening Packages and back_428 Axe Hammer Suit provisional names; charge wording provisional.",
-      "Batch 26: back_84 empty description preserved; back_430 SP retained exactly; back_427 recovery trigger unspecified; back_2030 rare chance unquantified; back_2035 enemy damage wording retained, back_2037 shared 3% scope retained, back_2039 recovery frequency unspecified; back_2048 combustion not explicitly chance in source; Fadli Serenity, Dekasaurus, Tetangal, Pigun, RI, Bedug and Japanese names preserved; back_154/315/675/2045 names provisional pending asset review."
+      "Batch 26: back_84 empty description preserved; back_430 SP retained exactly; back_427 recovery trigger unspecified; back_2030 rare chance unquantified; back_2035 enemy damage wording retained, back_2037 shared 3% scope retained, back_2039 recovery frequency unspecified; back_2048 combustion not explicitly chance in source; Fadli Serenity, Dekasaurus, Tetangal, Pigun, RI, Bedug and Japanese names preserved; back_154/315/675/2045 names provisional pending asset review.",
+      "Batch 27: Disarter, Scarlet Gealm, Sternflame, Lumping, Kabocha Monsuta, Horibyeong, Warjan, Kupat, Moonaqua, Meisou, Draco and Terrance retained or provisionally localized; back_2070/2073 recovery frequency unspecified; back_2075 combustion not explicitly chance; back_2081 distinct 21% chance and effect retained; back_2088 damage direction unspecified; back_2120 fixed 250 HP weakening preserved; back_2132 HP owner unspecified; back_2143 burn basis unspecified; back_2148 HP owner unspecified; back_2150 attacker HP retained. Names back_2057/2061/2062/2085/2146 provisional where visual context unavailable."
     ]
   },
   "notes": [
