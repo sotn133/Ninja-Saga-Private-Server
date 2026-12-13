@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 815,
-    "changed_fields": 1499,
-    "next_index": 815,
+    "reviewed_records": 865,
+    "changed_fields": 1597,
+    "next_index": 865,
     "entries": [
       {
         "index": 0,
@@ -10901,6 +10901,698 @@
             "pt": "Aumenta a precisão em 15%."
           }
         }
+      },
+      {
+        "index": 815,
+        "id": "wpn_2315",
+        "fields": {
+          "name": {
+            "source": "Golden War Axe",
+            "pt": "Machado de Guerra Dourado"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Increase all attack damage by 120.",
+            "pt": "Aumenta a precisão em 25%. Aumenta o dano de todos os ataques em 120."
+          }
+        }
+      },
+      {
+        "index": 816,
+        "id": "wpn_2316",
+        "fields": {
+          "name": {
+            "source": "Fan of Benzaiten",
+            "pt": "Leque de Benzaiten"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Increase agility by 1. Increase maximum CP by 420.",
+            "pt": "Aumenta a precisão em 20%. Aumenta a agilidade em 1. Aumenta o CP máximo em 420."
+          }
+        }
+      },
+      {
+        "index": 817,
+        "id": "wpn_2317",
+        "fields": {
+          "name": {
+            "source": "Hotei Fan",
+            "pt": "Leque de Hotei"
+          },
+          "description": {
+            "source": "Increase accuracy by 28%. Inflict 'Bleeding' 25% for 1 turn every weapon attack.",
+            "pt": "Aumenta a precisão em 28%. Inflige Sangramento de 25% por 1 turno a cada ataque com a arma."
+          }
+        }
+      },
+      {
+        "index": 818,
+        "id": "wpn_2318",
+        "fields": {
+          "name": {
+            "source": "Jurojin Spear",
+            "pt": "Lança de Jurojin"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Inflict 'Numb' 30% for 1 turns every weapon attack.",
+            "pt": "Aumenta a precisão em 25%. Inflige Dormência de 30% por 1 turno a cada ataque com a arma."
+          }
+        }
+      },
+      {
+        "index": 819,
+        "id": "wpn_2319",
+        "fields": {
+          "name": {
+            "source": "Jinryujin Staff",
+            "pt": "Cajado de Jinryujin"
+          },
+          "description": {
+            "source": "Increase accuracy by 33%. Reduce damage taken by 195",
+            "pt": "Aumenta a precisão em 33%. Reduz o dano recebido em 195."
+          }
+        }
+      },
+      {
+        "index": 820,
+        "id": "wpn_2320",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 29%. Reduce target 3% HP on every weapon attack. Inflict burning when attack with weapon - Reduce 6% HP for 1 turns.",
+            "pt": "Aumenta a precisão em 29%. Reduz o HP do alvo em 3% a cada ataque com a arma. Inflige Queimadura ao atacar com a arma: reduz o HP em 6% por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 821,
+        "id": "wpn_2321",
+        "fields": {
+          "name": {
+            "source": "White Spiral Spear",
+            "pt": "Lança Espiral Branca"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Inflict 'Restriction' to enemy for 2 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Inflige Restrição ao inimigo por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 822,
+        "id": "wpn_2322",
+        "fields": {
+          "name": {
+            "source": "Sacred Dragon Sword",
+            "pt": "Espada do Dragão Sagrado"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Increase all attack damage by 450.",
+            "pt": "Aumenta a precisão em 30%. Aumenta o dano de todos os ataques em 450."
+          }
+        }
+      },
+      {
+        "index": 823,
+        "id": "wpn_2323",
+        "fields": {
+          "name": {
+            "source": "Golden Saber",
+            "pt": "Sabre Dourado"
+          },
+          "description": {
+            "source": "Increase critical chance by 35%.",
+            "pt": "Aumenta a chance de crítico em 35%."
+          }
+        }
+      },
+      {
+        "index": 824,
+        "id": "wpn_2324",
+        "fields": {
+          "name": {
+            "source": "Lost Dagger",
+            "pt": "Adaga Perdida"
+          },
+          "description": {
+            "source": "Increase accuracy by 15%. Increase maximum HP by 600.",
+            "pt": "Aumenta a precisão em 15%. Aumenta o HP máximo em 600."
+          }
+        }
+      },
+      {
+        "index": 825,
+        "id": "wpn_2325",
+        "fields": {
+          "name": {
+            "source": "Green Gold Sword",
+            "pt": "Espada de Ouro Verde"
+          },
+          "description": {
+            "source": "Increase accuracy by 43%. Increase all attack damage by 225. Increase agility by 1.",
+            "pt": "Aumenta a precisão em 43%. Aumenta o dano de todos os ataques em 225. Aumenta a agilidade em 1."
+          }
+        }
+      },
+      {
+        "index": 826,
+        "id": "wpn_2326",
+        "fields": {
+          "name": {
+            "source": "Green Moon Shortsword",
+            "pt": "Espada Curta da Lua Verde"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Reduce target max HP 3% for 2 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 35%. Reduz o HP máximo do alvo em 3% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 827,
+        "id": "wpn_2327",
+        "fields": {
+          "name": {
+            "source": "Nature Scythe",
+            "pt": "Foice da Natureza"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Has 12% chance to remove all positive status. Increase maximum HP by 1150.",
+            "pt": "Aumenta a precisão em 35%. Tem 12% de chance de remover todos os efeitos de estado positivos. Aumenta o HP máximo em 1150."
+          }
+        }
+      },
+      {
+        "index": 828,
+        "id": "wpn_2328",
+        "fields": {
+          "name": {
+            "source": "Yin Sword",
+            "pt": "Espada Yin"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Reduce target 5% HP on every weapon attack. Direcly drain their current 1% HP on every successful weapon attack.",
+            "pt": "Aumenta a precisão em 35%. Reduz o HP do alvo em 5% a cada ataque com a arma. Drena diretamente 1% do HP atual do alvo a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 829,
+        "id": "wpn_2329",
+        "fields": {
+          "name": {
+            "source": "Seiryuu Sword",
+            "pt": "Espada Seiryuu"
+          },
+          "description": {
+            "source": "Increase accuracy 35%. Increase dodge chance by 8%.",
+            "pt": "Aumenta a precisão em 35%. Aumenta a chance de esquiva em 8%."
+          }
+        }
+      },
+      {
+        "index": 830,
+        "id": "wpn_2330",
+        "fields": {
+          "name": {
+            "source": "Genbu Mace",
+            "pt": "Maça Genbu"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Reduce damage taken by 10%.",
+            "pt": "Aumenta a precisão em 30%. Reduz o dano recebido em 10%."
+          }
+        }
+      },
+      {
+        "index": 831,
+        "id": "wpn_2331",
+        "fields": {
+          "name": {
+            "source": "Yang Spear",
+            "pt": "Lança Yang"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Increase all attack damage by 10%.",
+            "pt": "Aumenta a precisão em 30%. Aumenta o dano de todos os ataques em 10%."
+          }
+        }
+      },
+      {
+        "index": 832,
+        "id": "wpn_2332",
+        "fields": {
+          "name": {
+            "source": "Byakko Greatsword",
+            "pt": "Espadão Byakko"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Increase critical chance by 12%. Has 15% chance to remove all positive status of the target on every successful weapon attack.",
+            "pt": "Aumenta a precisão em 40%. Aumenta a chance de crítico em 12%. Tem 15% de chance de remover todos os efeitos de estado positivos do alvo a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 833,
+        "id": "wpn_2333",
+        "fields": {
+          "name": {
+            "source": "Suzaku Sword",
+            "pt": "Espada Suzaku"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Inflict 'Burning' when successfully attack with weapon (Reduce 5% HP for 1 turns).",
+            "pt": "Aumenta a precisão em 20%. Inflige Queimadura após um ataque bem-sucedido com a arma (reduz o HP em 5% por 1 turno)."
+          }
+        }
+      },
+      {
+        "index": 834,
+        "id": "wpn_2334",
+        "fields": {
+          "name": {
+            "source": "Golden Glove",
+            "pt": "Luva Dourada"
+          },
+          "description": {
+            "source": "Reduce damage taken by 8%.",
+            "pt": "Reduz o dano recebido em 8%."
+          }
+        }
+      },
+      {
+        "index": 835,
+        "id": "wpn_2335",
+        "fields": {
+          "name": {
+            "source": "Lighning Mace",
+            "pt": "Maça Relâmpago"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Increase critical chance by 15%.",
+            "pt": "Aumenta a precisão em 20%. Aumenta a chance de crítico em 15%."
+          }
+        }
+      },
+      {
+        "index": 836,
+        "id": "wpn_2336",
+        "fields": {
+          "name": {
+            "source": "Sea Wave Blade",
+            "pt": "Lâmina da Onda do Mar"
+          },
+          "description": {
+            "source": "Increase accuracy by 34%. 8% chance to 'Frozen' enemy when successful weapon attack. (Frozen target can’t move but -80% damage taken in 2 turns)",
+            "pt": "Aumenta a precisão em 34%. Tem 8% de chance de congelar o inimigo após um ataque bem-sucedido com a arma. (O alvo congelado não pode se mover, mas recebe 80% menos dano por 2 turnos)"
+          }
+        }
+      },
+      {
+        "index": 837,
+        "id": "wpn_2337",
+        "fields": {
+          "name": {
+            "source": "Spicy Carrot Staff",
+            "pt": "Cajado de Cenoura Picante"
+          },
+          "description": {
+            "source": "Increase accuracy by 28%. Has 30% chance to inflict bloodfeed on successful weapon attack. (Bloodfeed: Recover 15% of damage dealt as HP after attacking)",
+            "pt": "Aumenta a precisão em 28%. Tem 30% de chance de infligir absorção de sangue após um ataque bem-sucedido com a arma. (Absorção de sangue: recupera 15% do dano causado como HP após atacar)"
+          }
+        }
+      },
+      {
+        "index": 838,
+        "id": "wpn_2338",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 45%. Has 40% chance to remove all positive status of the target on every successful weapon attack. Everytime the user of this weapon succesfully land critical hit, Hemorrhage enemy by 4% for 5 turns. (Hemmorrhage : Reduce enemy max HP)",
+            "pt": "Aumenta a precisão em 45%. Tem 40% de chance de remover todos os efeitos de estado positivos do alvo a cada ataque bem-sucedido com a arma. Sempre que o usuário desta arma acerta um golpe crítico, inflige Hemorragia de 4% ao inimigo por 5 turnos. (Hemorragia: reduz o HP máximo do inimigo)"
+          }
+        }
+      },
+      {
+        "index": 839,
+        "id": "wpn_2339",
+        "fields": {
+          "name": {
+            "source": "Wind Rugby Ball",
+            "pt": "Bola de Rúgbi do Vento"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Reduce target max HP 2% for 1 turns.",
+            "pt": "Aumenta a precisão em 20%. Reduz o HP máximo do alvo em 2% por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 840,
+        "id": "wpn_2340",
+        "fields": {
+          "name": {
+            "source": "Iron Golf Club",
+            "pt": "Taco de Golfe de Ferro"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Inflict 'Poison' to target 4% for 1 turns.",
+            "pt": "Aumenta a precisão em 35%. Inflige Veneno de 4% ao alvo por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 841,
+        "id": "wpn_2341",
+        "fields": {
+          "name": {
+            "source": "Blue Racket",
+            "pt": "Raquete Azul"
+          },
+          "description": {
+            "source": "Increase accuracy by 48%. Converts 26% of HP damage taken into CP damage. (ratio 1CP = 2HP)",
+            "pt": "Aumenta a precisão em 48%. Converte 26% do dano recebido no HP em dano ao CP. (Proporção: 1 CP = 2 HP)"
+          }
+        }
+      },
+      {
+        "index": 842,
+        "id": "wpn_2342",
+        "fields": {
+          "name": {
+            "source": "Lightning Volley Ball",
+            "pt": "Bola de Vôlei Relâmpago"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Increase all attack damage by 17% until the end of next turn after using the weapon.",
+            "pt": "Aumenta a precisão em 35%. Aumenta o dano de todos os ataques em 17% até o fim do próximo turno após usar a arma."
+          }
+        }
+      },
+      {
+        "index": 843,
+        "id": "wpn_2343",
+        "fields": {
+          "name": {
+            "source": "Severing Basket Blade",
+            "pt": "Lâmina Cortante de Cesta"
+          },
+          "description": {
+            "source": "Increase accuracy by 38%. Increase dodge chance by 8%. Increase damage by 35% after a successful 'Dodge' for 1 turn.",
+            "pt": "Aumenta a precisão em 38%. Aumenta a chance de esquiva em 8%. Aumenta o dano em 35% por 1 turno após uma esquiva bem-sucedida."
+          }
+        }
+      },
+      {
+        "index": 844,
+        "id": "wpn_2344",
+        "fields": {
+          "name": {
+            "source": "Fencing Blade",
+            "pt": "Lâmina de Esgrima"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Reduce damage taken by 10%. Kill enemies instanly when their HP are less than 6%.",
+            "pt": "Aumenta a precisão em 40%. Reduz o dano recebido em 10%. Mata instantaneamente os inimigos com HP inferior a 6%."
+          }
+        }
+      },
+      {
+        "index": 845,
+        "id": "wpn_2345",
+        "fields": {
+          "name": {
+            "source": "Steel Axe",
+            "pt": "Machado de Aço"
+          },
+          "description": {
+            "source": "Increase accuracy by 30% and attack damage by 10%. Inflict burning when attack with weapon - Reduce 5% HP for 2 turns.",
+            "pt": "Aumenta a precisão em 30% e o dano de ataque em 10%. Inflige Queimadura ao atacar com a arma: reduz o HP em 5% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 846,
+        "id": "wpn_2346",
+        "fields": {
+          "name": {
+            "source": "Moth Fan",
+            "pt": "Leque de Mariposa"
+          },
+          "description": {
+            "source": "Increase accuracy by 35% and increase maximum CP by 750.. Reduce target 12% CP on every successful weapon attack.",
+            "pt": "Aumenta a precisão em 35% e o CP máximo em 750. Reduz o CP do alvo em 12% a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 847,
+        "id": "wpn_2347",
+        "fields": {
+          "name": {
+            "source": "Sawtooth Sword",
+            "pt": "Espada Serrilhada"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Inflict 'Bleeding' by 40% after successful weapon attack.",
+            "pt": "Aumenta a precisão em 35%. Inflige Sangramento de 40% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 848,
+        "id": "wpn_2348",
+        "fields": {
+          "name": {
+            "source": "Sawtooth Biden",
+            "pt": "Bidente Serrilhado"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Increase damage by 120 and Increase critical chance by 10%.",
+            "pt": "Aumenta a precisão em 25%. Aumenta o dano em 120 e a chance de crítico em 10%."
+          }
+        }
+      },
+      {
+        "index": 849,
+        "id": "wpn_2349",
+        "fields": {
+          "name": {
+            "source": "Blue Sea Lance",
+            "pt": "Lança do Mar Azul"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Recover HP by 3% every turn.",
+            "pt": "Aumenta a precisão em 30%. Recupera 3% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 850,
+        "id": "wpn_2350",
+        "fields": {
+          "name": {
+            "source": "Sea Shortspear",
+            "pt": "Lança Curta do Mar"
+          },
+          "description": {
+            "source": "Increase accuracy by 20% and increase all attack damage by 15%.",
+            "pt": "Aumenta a precisão em 20% e o dano de todos os ataques em 15%."
+          }
+        }
+      },
+      {
+        "index": 851,
+        "id": "wpn_2351",
+        "fields": {
+          "name": {
+            "source": "Spear of Rodan",
+            "pt": "Lança de Rodan"
+          },
+          "description": {
+            "source": "Increase accuracy by 15%. Inflict 'Burning' to target 250 for 1 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 15%. Inflige Queimadura de 250 ao alvo por 1 turno após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 852,
+        "id": "wpn_2352",
+        "fields": {
+          "name": {
+            "source": "Spear of Rodan Judgment",
+            "pt": "Lança do Julgamento de Rodan"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Inflict 'Burning' to target 7% for 1 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 30%. Inflige Queimadura de 7% ao alvo por 1 turno após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 853,
+        "id": "wpn_2353",
+        "fields": {
+          "name": {
+            "source": "Scythe of Red Wing",
+            "pt": "Foice da Asa Vermelha"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Burn 3% target max hp for 3 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 35%. Queima 3% do HP máximo do alvo por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 854,
+        "id": "wpn_2354",
+        "fields": {
+          "name": {
+            "source": "Staff of Leak",
+            "pt": "Cajado de Leak"
+          },
+          "description": {
+            "source": "Increase accuracy by 60%",
+            "pt": "Aumenta a precisão em 60%."
+          }
+        }
+      },
+      {
+        "index": 855,
+        "id": "wpn_2355",
+        "fields": {
+          "name": {
+            "source": "Sembrani Rapier",
+            "pt": "Rapieira Sembrani"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%, 28% chance to inflict darkness by 25% for 4 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 35%. Tem 28% de chance de infligir Escuridão de 25% por 4 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 856,
+        "id": "wpn_2356",
+        "fields": {
+          "name": {
+            "source": "Lembuswana Fan",
+            "pt": "Leque Lembuswana"
+          },
+          "description": {
+            "source": "Increase accuracy by 38%. 28% chance to inflict slow and weakens by 25% for 3 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 38%. Tem 28% de chance de infligir Lentidão e Enfraquecimento de 25% por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 857,
+        "id": "wpn_2357",
+        "fields": {
+          "name": {
+            "source": "Golden Garuda Spear",
+            "pt": "Lança Dourada de Garuda"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Increase damage by 225 and reduce damage taken by 30%",
+            "pt": "Aumenta a precisão em 40%. Aumenta o dano em 225 e reduz o dano recebido em 30%."
+          }
+        }
+      },
+      {
+        "index": 858,
+        "id": "wpn_2358",
+        "fields": {
+          "name": {
+            "source": "Sun Karambit Knife",
+            "pt": "Faca Karambit do Sol"
+          },
+          "description": {
+            "source": "Increase accuracy by 45%. 20% chance to clear enemy positive status and reduce 4% enemy max hp upon succesfull weapon attack.",
+            "pt": "Aumenta a precisão em 45%. Tem 20% de chance de remover efeitos de estado positivos do inimigo e reduzir seu HP máximo em 4% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 859,
+        "id": "wpn_2359",
+        "fields": {
+          "name": {
+            "source": "Dragon Ultimate X-Bow (Limited)",
+            "pt": "Besta Suprema do Dragão (Limitada)"
+          },
+          "description": {
+            "source": "Increase accuracy by 48%. Inflict 'Infection' effect upon successful weapon attack by 8% for 3 turns. (Infection effect : Reduce enemy maximum HP overtime and reduce their attack damage by 40%).",
+            "pt": "Aumenta a precisão em 48%. Inflige Infecção de 8% por 3 turnos após um ataque bem-sucedido com a arma. (Efeito de Infecção: reduz o HP máximo do inimigo ao longo do tempo e reduz seu dano de ataque em 40%)."
+          }
+        }
+      },
+      {
+        "index": 860,
+        "id": "wpn_2360",
+        "fields": {
+          "name": {
+            "source": "Broom Stick",
+            "pt": "Cabo de Vassoura"
+          },
+          "description": {
+            "source": "Reduce incoming damage by 150.",
+            "pt": "Reduz o dano recebido em 150."
+          }
+        }
+      },
+      {
+        "index": 861,
+        "id": "wpn_2361",
+        "fields": {
+          "name": {
+            "source": "Garuda Keris",
+            "pt": "Keris de Garuda"
+          },
+          "description": {
+            "source": "Increase all attack damage by 350.",
+            "pt": "Aumenta o dano de todos os ataques em 350."
+          }
+        }
+      },
+      {
+        "index": 862,
+        "id": "wpn_2362",
+        "fields": {
+          "name": {
+            "source": "Brave Eagle Sword",
+            "pt": "Espada da Águia Valente"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Increase purify chance, critical chance, and combustion chance by 7%.",
+            "pt": "Aumenta a precisão em 40%. Aumenta a chance de purificação, de crítico e de combustão em 7%."
+          }
+        }
+      },
+      {
+        "index": 863,
+        "id": "wpn_2363",
+        "fields": {
+          "name": {
+            "source": "Independence Palm-Fiber Broom",
+            "pt": "Vassoura de Fibra de Palmeira da Independência"
+          },
+          "description": {
+            "source": "Increase accuracy by 42%. Reduce enemy max hp instantly by 5% upon successful weapon attack. (Ultimate Weapon in Each House)",
+            "pt": "Aumenta a precisão em 42%. Reduz instantaneamente o HP máximo do inimigo em 5% após um ataque bem-sucedido com a arma. (Arma Suprema de Cada Casa)"
+          }
+        }
+      },
+      {
+        "index": 864,
+        "id": "wpn_2364",
+        "fields": {
+          "name": {
+            "source": "Star Scythe",
+            "pt": "Foice Estelar"
+          },
+          "description": {
+            "source": "Increase accuracy by 45%. Increase dodge chance and all attack damage by 25%.",
+            "pt": "Aumenta a precisão em 45%. Aumenta a chance de esquiva e o dano de todos os ataques em 25%."
+          }
+        }
       }
     ],
     "pending": [
@@ -10918,7 +11610,8 @@
       "Index 682: Internal Injury=Lesão Interna; duration scope ambiguous. Index 683: source description '.' retained. Index 684: Infection=Infecção, verify in client. Indices 690–691: regeneration frequency unspecified, not added. Index 702: exclusive Fadli Weapon name retained.",
       "Index 711: CP damage ratio preserved. Index 714: Restriction=Restrição, verify client. Index 721: Burn 180 has no percent in source. Index 723: Dragon Moderna name and empty description retained. Index 729: Lightning Trenches literal name; verify visual. Index 730: Oblozin retained.",
       "Index 748: Weaken=Enfraquecimento, verify client terminology. Index 754: source HP damage units retained; verify weakening mechanic. Index 755: additional damage duration retained. No unspecified attack triggers added.",
-      "Indices 765–766: fixed HP burn values preserved. Index 783: recovery frequency unspecified. Index 786: Frostbite=Queimadura de Frio, verify client. Index 800: Slow=Lentidão. Index 801: HP owner unspecified. Index 805: Chesire spelling retained."
+      "Indices 765–766: fixed HP burn values preserved. Index 783: recovery frequency unspecified. Index 786: Frostbite=Queimadura de Frio, verify client. Index 800: Slow=Lentidão. Index 801: HP owner unspecified. Index 805: Chesire spelling retained.",
+      "Index 818: Numb=Dormência, verify client. Index 827: removal target unspecified. Index 843: Severing Basket Blade literal provisional name. Index 848: Biden interpreted as Bident. Index 851: Burning fixed 250 preserved. Index 855: Darkness=Escuridão, verify client. Index 856: shared 25% scope ambiguous, retained. Index 858: removal quantity unspecified."
     ]
   },
   "notes": [
