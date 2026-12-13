@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 1065,
-    "changed_fields": 1997,
-    "next_index": 1065,
+    "reviewed_records": 1115,
+    "changed_fields": 2097,
+    "next_index": 1115,
     "entries": [
       {
         "index": 0,
@@ -14393,6 +14393,706 @@
             "pt": "Recompensa de equipe S4: Aumenta a precisão em 35% e a chance de crítico em 10%. Queima 7% do HP máximo do alvo por 2 turnos após um ataque bem-sucedido com a arma."
           }
         }
+      },
+      {
+        "index": 1065,
+        "id": "wpn_8021",
+        "fields": {
+          "name": {
+            "source": "S4 Crew: Decapitating Claymore",
+            "pt": "Equipe S4: Claymore Decapitadora"
+          },
+          "description": {
+            "source": "S4 Crew Reward: Increase accuracy by 35% and all attack damage by 7%. Has 45% chance to recover 15% HP when being attacked.",
+            "pt": "Recompensa de equipe S4: Aumenta a precisão em 35% e o dano de todos os ataques em 7%. Tem 45% de chance de recuperar 15% do HP ao ser atacado."
+          }
+        }
+      },
+      {
+        "index": 1066,
+        "id": "wpn_8022",
+        "fields": {
+          "name": {
+            "source": "S4 Crew: Skyline Rapier",
+            "pt": "Equipe S4: Rapieira do Horizonte"
+          },
+          "description": {
+            "source": "S4 Crew Reward: Increase accuracy by 40%. Recover HP by 15% when being put on a debuff. Bleed enemy upon each weapon attack - additional 350 HP damage for 3 turns.",
+            "pt": "Recompensa de equipe S4: Aumenta a precisão em 40%. Recupera 15% do HP ao receber um efeito negativo. Inflige Sangramento ao inimigo a cada ataque com a arma: 350 de dano adicional ao HP por 3 turnos."
+          }
+        }
+      },
+      {
+        "index": 1067,
+        "id": "wpn_8023",
+        "fields": {
+          "name": {
+            "source": "S4 Crew: Black God Hammer",
+            "pt": "Equipe S4: Martelo do Deus Negro"
+          },
+          "description": {
+            "source": "S4 Crew Reward: Increase accuracy by 35% and maximum HP by 1000. Recover HP by 5% every turn.",
+            "pt": "Recompensa de equipe S4: Aumenta a precisão em 35% e o HP máximo em 1000. Recupera 5% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1068,
+        "id": "wpn_8024",
+        "fields": {
+          "name": {
+            "source": "S5 Crew: Peacock Eye",
+            "pt": "Equipe S5: Olho de Pavão"
+          },
+          "description": {
+            "source": "S5 Crew Reward: Increase accuracy by 35%. Has 40% chances of remove target's positive status effect with weapon attack. Has 50% Chance to inflict bleeding when attack with weapon - Increase 30% damage taken for 2 turns.",
+            "pt": "Recompensa de equipe S5: Aumenta a precisão em 35%. Tem 40% de chance de remover efeitos de estado positivos do alvo ao atacar com a arma. Tem 50% de chance de infligir Sangramento ao atacar com a arma: aumenta o dano recebido em 30% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1069,
+        "id": "wpn_8025",
+        "fields": {
+          "name": {
+            "source": "S5 Crew: Daffodil Shuriken",
+            "pt": "Equipe S5: Shuriken de Narciso"
+          },
+          "description": {
+            "source": "S5 Crew Reward: Increase accuracy by 40%. Reduce target 30% CP on every weapon attack. Has 25% chance to inflict 'Rewind' (Reduce skill cooldown by 1 turn) (Not effective on talent skills).",
+            "pt": "Recompensa de equipe S5: Aumenta a precisão em 40%. Reduz o CP do alvo em 30% a cada ataque com a arma. Tem 25% de chance de infligir Retrocesso (reduz o tempo de recarga das habilidades em 1 turno) (não se aplica às habilidades de talento)."
+          }
+        }
+      },
+      {
+        "index": 1070,
+        "id": "wpn_8026",
+        "fields": {
+          "name": {
+            "source": "S5 Crew: Blazing Sun",
+            "pt": "Equipe S5: Sol Flamejante"
+          },
+          "description": {
+            "source": "S5 Crew Reward: Increase accuracy by 35%. Burns 5% of target's max HP on successful weapon attack for 3 turns. Has 50% chance to reduce enemy's 6% HP upon each weapon attack.",
+            "pt": "Recompensa de equipe S5: Aumenta a precisão em 35%. Queima 5% do HP máximo do alvo por 3 turnos após um ataque bem-sucedido com a arma. Tem 50% de chance de reduzir o HP do inimigo em 6% a cada ataque com a arma."
+          }
+        }
+      },
+      {
+        "index": 1071,
+        "id": "wpn_8027",
+        "fields": {
+          "name": {
+            "source": "S6 Crew: Natural Energy Axe",
+            "pt": "Equipe S6: Machado da Energia Natural"
+          },
+          "description": {
+            "source": "S6 Crew Reward: Increase 35% accuracy and agility by 1. Reduce jutsu CP consumption for 40%.",
+            "pt": "Recompensa de equipe S6: Aumenta a precisão em 35% e a agilidade em 1. Reduz o consumo de CP dos jutsus em 40%."
+          }
+        }
+      },
+      {
+        "index": 1072,
+        "id": "wpn_8028",
+        "fields": {
+          "name": {
+            "source": "S6 Crew: Blood Skull Dagger",
+            "pt": "Equipe S6: Adaga da Caveira Sangrenta"
+          },
+          "description": {
+            "source": "S6 Crew Reward: Increases 35% accuracy. Has 30% chance to remove target's positive status. Kill target instantly when target's HP is less than 12%.",
+            "pt": "Recompensa de equipe S6: Aumenta a precisão em 35%. Tem 30% de chance de remover efeitos de estado positivos do alvo. Mata o alvo instantaneamente quando seu HP está abaixo de 12%."
+          }
+        }
+      },
+      {
+        "index": 1073,
+        "id": "wpn_8029",
+        "fields": {
+          "name": {
+            "source": "S6 Crew: Green Crystal Hammer",
+            "pt": "Equipe S6: Martelo de Cristal Verde"
+          },
+          "description": {
+            "source": "S6 Crew Reward: Increases 35% accuracy and increases all attack damage by 30% until the end of next turn after using the weapon.",
+            "pt": "Recompensa de equipe S6: Aumenta a precisão em 35% e o dano de todos os ataques em 30% até o final do próximo turno após usar a arma."
+          }
+        }
+      },
+      {
+        "index": 1074,
+        "id": "wpn_8030",
+        "fields": {
+          "name": {
+            "source": "S6 Crew: Green Crystal Broadsword",
+            "pt": "Equipe S6: Espada Larga de Cristal Verde"
+          },
+          "description": {
+            "source": "S6 Crew Reward: Increases 40% accuracy and dodge chance by 13%.",
+            "pt": "Recompensa de equipe S6: Aumenta a precisão em 40% e a chance de esquiva em 13%."
+          }
+        }
+      },
+      {
+        "index": 1075,
+        "id": "wpn_8031",
+        "fields": {
+          "name": {
+            "source": "S6 Crew: The Lance of Demise",
+            "pt": "Equipe S6: Lança da Ruína"
+          },
+          "description": {
+            "source": "S6 Crew Reward: Increases 45% accuracy and all attack damage by 7%. Increase combustion chance by 15%.",
+            "pt": "Recompensa de equipe S6: Aumenta a precisão em 45% e o dano de todos os ataques em 7%. Aumenta a chance de combustão em 15%."
+          }
+        }
+      },
+      {
+        "index": 1076,
+        "id": "wpn_8032",
+        "fields": {
+          "name": {
+            "source": "S6 Crew: Bagua Shuriken",
+            "pt": "Equipe S6: Shuriken Bagua"
+          },
+          "description": {
+            "source": "S6 Crew Reward: Increases 40% accuracy. Restore 7% CP and 7% HP every turn.",
+            "pt": "Recompensa de equipe S6: Aumenta a precisão em 40%. Recupera 7% do CP e 7% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1077,
+        "id": "wpn_8033",
+        "fields": {
+          "name": {
+            "source": "S7 Crew: Purple Flame Tachi",
+            "pt": "Equipe S7: Tachi da Chama Roxa"
+          },
+          "description": {
+            "source": "S7 Crew Reward: Increase accuracy by 35%. Inflict burning when attack with weapon - Reduce 8% HP for 2 turns.",
+            "pt": "Recompensa de equipe S7: Aumenta a precisão em 35%. Inflige Queimadura ao atacar com a arma: reduz o HP em 8% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1078,
+        "id": "wpn_8034",
+        "fields": {
+          "name": {
+            "source": "S7 Crew: Sunfire Sickle",
+            "pt": "Equipe S7: Foice do Fogo Solar"
+          },
+          "description": {
+            "source": "S7 Crew Reward: Increase accuracy by 30%. Converts 25% of the damage you take to CP damage. (Ratio: 1 CP = 2 HP) Reduce target 10% CP on every weapon attack.",
+            "pt": "Recompensa de equipe S7: Aumenta a precisão em 30%. Converte 25% do dano recebido em dano ao CP. (Proporção: 1 CP = 2 HP) Reduz o CP do alvo em 10% a cada ataque com a arma."
+          }
+        }
+      },
+      {
+        "index": 1079,
+        "id": "wpn_8035",
+        "fields": {
+          "name": {
+            "source": "S7 Crew: Bagua Shuriken",
+            "pt": "Equipe S7: Shuriken Bagua"
+          },
+          "description": {
+            "source": "S7 Crew Reward: Increase accuracy by 35%. Recovers 5% HP every turn. Has 90% chance to inflict bloodfeed - recover HP after successful weapon attack. (Amount: 40% of the attack damage).",
+            "pt": "Recompensa de equipe S7: Aumenta a precisão em 35%. Recupera 5% do HP a cada turno. Tem 90% de chance de infligir absorção de sangue, recuperando HP após um ataque bem-sucedido com a arma. (Quantidade: 40% do dano do ataque)."
+          }
+        }
+      },
+      {
+        "index": 1080,
+        "id": "wpn_8036",
+        "fields": {
+          "name": {
+            "source": "S7 Crew: Cranium Lance",
+            "pt": "Equipe S7: Lança Craniana"
+          },
+          "description": {
+            "source": "S7 Crew Reward: Increase accuracy by 30%. Has 15% chance to block attack damage when HP is less than 50%. Has 8% chance to block attack damage.",
+            "pt": "Recompensa de equipe S7: Aumenta a precisão em 30%. Tem 15% de chance de bloquear o dano de ataques quando o HP está abaixo de 50%. Tem 8% de chance de bloquear o dano de ataques."
+          }
+        }
+      },
+      {
+        "index": 1081,
+        "id": "wpn_8037",
+        "fields": {
+          "name": {
+            "source": "S7 Crew: Lotus Guardian",
+            "pt": "Equipe S7: Guardião do Lótus"
+          },
+          "description": {
+            "source": "S7 Crew Reward: Increase accuracy by 40% and purify chance by 12%.",
+            "pt": "Recompensa de equipe S7: Aumenta a precisão em 40% e a chance de purificação em 12%."
+          }
+        }
+      },
+      {
+        "index": 1082,
+        "id": "wpn_8038",
+        "fields": {
+          "name": {
+            "source": "S8 Crew: Abaddon's Blade",
+            "pt": "Equipe S8: Lâmina de Abaddon"
+          },
+          "description": {
+            "source": "S8 Crew Reward: A weapon once used by the Angel of the Abyss. Increases accuracy by 45%. Has 100% chance to inflict bloodfeed - recover HP after attack. (Amount: 30% of the attack damage).",
+            "pt": "Recompensa de equipe S8: Uma arma usada outrora pelo Anjo do Abismo. Aumenta a precisão em 45%. Tem 100% de chance de infligir absorção de sangue, recuperando HP após atacar. (Quantidade: 30% do dano do ataque)."
+          }
+        }
+      },
+      {
+        "index": 1083,
+        "id": "wpn_8039",
+        "fields": {
+          "name": {
+            "source": "S8 Crew: Hellverse",
+            "pt": "Equipe S8: Universo Infernal"
+          },
+          "description": {
+            "source": "S8 Crew Reward: A staff made by occultists. Increases accuracy by 35%. 35% of the HP damage received is converted to CP damage (1 CP = 2 HP). Has 35% chance to reduce skill cooldown by 1 turn (Not effective on talent skills).",
+            "pt": "Recompensa de equipe S8: Um cajado feito por ocultistas. Aumenta a precisão em 35%. Converte 35% do dano recebido ao HP em dano ao CP (1 CP = 2 HP). Tem 35% de chance de reduzir o tempo de recarga das habilidades em 1 turno (não se aplica às habilidades de talento)."
+          }
+        }
+      },
+      {
+        "index": 1084,
+        "id": "wpn_8040",
+        "fields": {
+          "name": {
+            "source": "S8 Crew: Shadowfang",
+            "pt": "Equipe S8: Presa das Sombras"
+          },
+          "description": {
+            "source": "S8 Crew Reward: A haunted spear forged from a Hellhound's fang. Increases accuracy by 38%. Has 13% chance to block any damage. Inflicts 'Bleeding' status on every successful weapon attack. (Increases damage taken by 25% for 2 turns).",
+            "pt": "Recompensa de equipe S8: Uma lança assombrada, forjada a partir da presa de um cão infernal. Aumenta a precisão em 38%. Tem 13% de chance de bloquear qualquer dano. Inflige Sangramento a cada ataque bem-sucedido com a arma. (Aumenta o dano recebido em 25% por 2 turnos)."
+          }
+        }
+      },
+      {
+        "index": 1085,
+        "id": "wpn_8041",
+        "fields": {
+          "name": {
+            "source": "S8 Crew: Soul Snatcher",
+            "pt": "Equipe S8: Ladra de Almas"
+          },
+          "description": {
+            "source": "S8 Crew Reward: A dagger that steals the souls of its victims. Increases accuracy by 40% and Max. CP by 600. Bleed enemy upon each weapon attack - additional 400 HP damage for 2 turns.",
+            "pt": "Recompensa de equipe S8: Uma adaga que rouba as almas de suas vítimas. Aumenta a precisão em 40% e o CP máximo em 600. Inflige Sangramento ao inimigo a cada ataque com a arma: 400 de dano adicional ao HP por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1086,
+        "id": "wpn_8042",
+        "fields": {
+          "name": {
+            "source": "S8 Crew: Nether Cleaver",
+            "pt": "Equipe S8: Cutelo do Submundo"
+          },
+          "description": {
+            "source": "S8 Crew Reward: A cursed axe that consumes wandering souls. Increases accuracy by 40% and max HP by 500. Recovers 7% of the user's max HP every turn.",
+            "pt": "Recompensa de equipe S8: Um machado amaldiçoado que consome almas errantes. Aumenta a precisão em 40% e o HP máximo em 500. Recupera 7% do HP máximo do usuário a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1087,
+        "id": "wpn_8043",
+        "fields": {
+          "name": {
+            "source": "S9 Crew: Warring Empire Polearm",
+            "pt": "Equipe S9: Arma de Haste do Império Guerreiro"
+          },
+          "description": {
+            "source": "S9 Crew Reward: A long spear used in an ancient war that never rusts. Increases accuracy by 40% and attack damage by 15%.",
+            "pt": "Recompensa de equipe S9: Uma lança longa que nunca enferruja, usada em uma guerra antiga. Aumenta a precisão em 40% e o dano dos ataques em 15%."
+          }
+        }
+      },
+      {
+        "index": 1088,
+        "id": "wpn_8044",
+        "fields": {
+          "name": {
+            "source": "S9 Crew: Warring Empire Greatsword",
+            "pt": "Equipe S9: Espadão do Império Guerreiro"
+          },
+          "description": {
+            "source": "S9 Crew Reward: A gigantic sword with incredible sharpness that was used in the warring states period. Increases accuracy by 50%. A successful critical strike increases critical chance (cannot be stacked with another concentration) by 40% for 2 turns.",
+            "pt": "Recompensa de equipe S9: Uma espada gigantesca e incrivelmente afiada, usada durante o período dos Estados Combatentes. Aumenta a precisão em 50%. Um golpe crítico bem-sucedido aumenta a chance de crítico em 40% por 2 turnos (não acumula com outra Concentração)."
+          }
+        }
+      },
+      {
+        "index": 1089,
+        "id": "wpn_8045",
+        "fields": {
+          "name": {
+            "source": "S9 Crew: Warring Empire Advisor's Staff",
+            "pt": "Equipe S9: Cajado do Conselheiro do Império Guerreiro"
+          },
+          "description": {
+            "source": "S9 Crew Reward: A powerful staff used by royal advisors. Increases accuracy by 40%. Has 60% chance to 'Transform' enemy for 2 turns. (Transform: Target takes 15% of the damage taken as CP damage and consume more CP by 300%.)",
+            "pt": "Recompensa de equipe S9: Um cajado poderoso usado por conselheiros reais. Aumenta a precisão em 40%. Tem 60% de chance de infligir Transformação ao inimigo por 2 turnos. (Transformação: o alvo recebe 15% do dano recebido como dano ao CP e tem seu consumo de CP aumentado em 300%)."
+          }
+        }
+      },
+      {
+        "index": 1090,
+        "id": "wpn_8046",
+        "fields": {
+          "name": {
+            "source": "S9 Crew: Warring Empire Rapier",
+            "pt": "Equipe S9: Rapieira do Império Guerreiro"
+          },
+          "description": {
+            "source": "S9 Crew Reward: A beautiful rapier used by nobles during warring states period. Increases accuracy by 37%. Increases damage by 40% after a successful 'Dodge' for 1 turn. Inflict 'Bleeding' on successful weapon attack. (25% 'Bleeding' effect for 2 turns).",
+            "pt": "Recompensa de equipe S9: Uma bela rapieira usada por nobres durante o período dos Estados Combatentes. Aumenta a precisão em 37%. Aumenta o dano em 40% por 1 turno após uma esquiva bem-sucedida. Inflige Sangramento após um ataque bem-sucedido com a arma. (Efeito de Sangramento de 25% por 2 turnos)."
+          }
+        }
+      },
+      {
+        "index": 1091,
+        "id": "wpn_8047",
+        "fields": {
+          "name": {
+            "source": "S9 Crew: Warring Empire Godhammer",
+            "pt": "Equipe S9: Martelo Divino do Império Guerreiro"
+          },
+          "description": {
+            "source": "S9 Crew Reward: A powerful hammer used to destroy war defensive wall gates. Increases accuracy by 40%. Inflicts 'Bleeding' status to all attackers for 2 turns. (Bleeding: 75%)",
+            "pt": "Recompensa de equipe S9: Um martelo poderoso usado para destruir os portões das muralhas defensivas de guerra. Aumenta a precisão em 40%. Inflige Sangramento a todos os atacantes por 2 turnos. (Sangramento: 75%)"
+          }
+        }
+      },
+      {
+        "index": 1092,
+        "id": "wpn_8048",
+        "fields": {
+          "name": {
+            "source": "S10 Crew: Frostguard's Saber",
+            "pt": "Equipe S10: Sabre do Guardião Glacial"
+          },
+          "description": {
+            "source": "S10 Crew Reward: Legendary sword of the hero who was imprisoned with ice. Increases accuracy by 37%. Inflicts 'Numb' status for 2 turns and reduce target CP by 15% on every successful weapon attack. (Numb: 40%)",
+            "pt": "Recompensa de equipe S10: Espada lendária do herói aprisionado pelo gelo. Aumenta a precisão em 37%. Inflige Dormência por 2 turnos e reduz o CP do alvo em 15% a cada ataque bem-sucedido com a arma. (Dormência: 40%)"
+          }
+        }
+      },
+      {
+        "index": 1093,
+        "id": "wpn_8049",
+        "fields": {
+          "name": {
+            "source": "S10 Crew: Frostguard's Staff",
+            "pt": "Equipe S10: Cajado do Guardião Glacial"
+          },
+          "description": {
+            "source": "S10 Crew Reward: Staff once owned by the Goddess of Creation. Increases accuracy by 43% and recovers 7% of the user's max HP every turn. Has 15% chance to block incoming damage.",
+            "pt": "Recompensa de equipe S10: Cajado que pertenceu à Deusa da Criação. Aumenta a precisão em 43% e recupera 7% do HP máximo do usuário a cada turno. Tem 15% de chance de bloquear o dano recebido."
+          }
+        }
+      },
+      {
+        "index": 1094,
+        "id": "wpn_8050",
+        "fields": {
+          "name": {
+            "source": "S10 Crew: Frostguard's Rapier",
+            "pt": "Equipe S10: Rapieira do Guardião Glacial"
+          },
+          "description": {
+            "source": "S10 Crew Reward: It is said that this weapon can slay its target without pain. Increases accuracy by 35%. Makes the target bleed on every successful weapon attack for 2 turns. (Bleeding: 700 damage)",
+            "pt": "Recompensa de equipe S10: Dizem que esta arma pode matar seu alvo sem causar dor. Aumenta a precisão em 35%. Faz o alvo sangrar por 2 turnos a cada ataque bem-sucedido com a arma. (Sangramento: 700 de dano)"
+          }
+        }
+      },
+      {
+        "index": 1095,
+        "id": "wpn_8051",
+        "fields": {
+          "name": {
+            "source": "S10 Crew: Frostguard's Halberd",
+            "pt": "Equipe S10: Alabarda do Guardião Glacial"
+          },
+          "description": {
+            "source": "S10 Crew Reward: Weapon used by the northern army that was imbued with ice magic. Increase accuracy by 30%. Has 30% chance to remove all positive status of the target on every successful weapon attack. Each turn start when HP less than 50%, increase critical rate 30% for 2 turns.",
+            "pt": "Recompensa de equipe S10: Arma usada pelo exército do norte, imbuída de magia de gelo. Aumenta a precisão em 30%. Tem 30% de chance de remover todos os efeitos de estado positivos do alvo a cada ataque bem-sucedido com a arma. No início de cada turno, se o HP estiver abaixo de 50%, aumenta a chance de crítico em 30% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1096,
+        "id": "wpn_8052",
+        "fields": {
+          "name": {
+            "source": "S10 Crew: Frostguard's Hammer",
+            "pt": "Equipe S10: Martelo do Guardião Glacial"
+          },
+          "description": {
+            "source": "S10 Crew Reward: A powerful hammer that can break glaciers with ease. Increases accuracy by 35% and 'Purify' chance by 8%. Recovers 7% of the user's max HP when 'Purify' activates.",
+            "pt": "Recompensa de equipe S10: Um martelo poderoso que pode quebrar geleiras com facilidade. Aumenta a precisão em 35% e a chance de purificação em 8%. Recupera 7% do HP máximo do usuário quando a Purificação é ativada."
+          }
+        }
+      },
+      {
+        "index": 1097,
+        "id": "wpn_8053",
+        "fields": {
+          "name": {
+            "source": "S11 Crew: Wood Spirit's Saber",
+            "pt": "Equipe S11: Sabre do Espírito da Madeira"
+          },
+          "description": {
+            "source": "S11 Crew Reward: Increases 40% accuracy. Restore 8% HP and CP every turn.",
+            "pt": "Recompensa de equipe S11: Aumenta a precisão em 40%. Recupera 8% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1098,
+        "id": "wpn_8054",
+        "fields": {
+          "name": {
+            "source": "S11 Crew: Wood Spirit's Saber",
+            "pt": "Equipe S11: Sabre do Espírito da Madeira"
+          },
+          "description": {
+            "source": "S11 Crew Reward: Increase 35% accuracy and agility by 3. Restore 2% HP every turn.",
+            "pt": "Recompensa de equipe S11: Aumenta a precisão em 35% e a agilidade em 3. Recupera 2% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1099,
+        "id": "wpn_8055",
+        "fields": {
+          "name": {
+            "source": "S11 Crew: Wood Spirit's Hammer",
+            "pt": "Equipe S11: Martelo do Espírito da Madeira"
+          },
+          "description": {
+            "source": "S11 Crew Reward: Increase 40% accuracy. Increase critical damage by 40%.",
+            "pt": "Recompensa de equipe S11: Aumenta a precisão em 40%. Aumenta o dano crítico em 40%."
+          }
+        }
+      },
+      {
+        "index": 1100,
+        "id": "wpn_8056",
+        "fields": {
+          "name": {
+            "source": "S11 Crew: Wood Spirit's Halberd",
+            "pt": "Equipe S11: Alabarda do Espírito da Madeira"
+          },
+          "description": {
+            "source": "S11 Crew Reward: Increase 40% accuracy. Increases XP reward by 8000 and gold reward by 6000.",
+            "pt": "Recompensa de equipe S11: Aumenta a precisão em 40%. Aumenta a recompensa de XP em 8000 e a recompensa de ouro em 6000."
+          }
+        }
+      },
+      {
+        "index": 1101,
+        "id": "wpn_8057",
+        "fields": {
+          "name": {
+            "source": "S11 Crew: Wood Spirit's Staff",
+            "pt": "Equipe S11: Cajado do Espírito da Madeira"
+          },
+          "description": {
+            "source": "S11 Crew Reward: Increases accuracy by 35%. Absorbs 25% of the incoming damage in exchange for the user's CP. (Ratio: 1CP = 2HP). Has 20% chance to ignore 50% target's dodge of that turn.",
+            "pt": "Recompensa de equipe S11: Aumenta a precisão em 35%. Absorve 25% do dano recebido em troca do CP do usuário. (Proporção: 1 CP = 2 HP). Tem 20% de chance de ignorar 50% da esquiva do alvo naquele turno."
+          }
+        }
+      },
+      {
+        "index": 1102,
+        "id": "wpn_8058",
+        "fields": {
+          "name": {
+            "source": "S12 Crew: Golden Bujin Tonfa",
+            "pt": "Equipe S12: Tonfa Bujin Dourada"
+          },
+          "description": {
+            "source": "S12 Crew Reward: Increase accuracy by 35%. 32% of damage received will be transferred from HP to CP (Ratio: 1CP = 2HP). Restores 400 CP on every successful weapon attack.",
+            "pt": "Recompensa de equipe S12: Aumenta a precisão em 35%. Transfere 32% do dano recebido do HP para o CP (proporção: 1 CP = 2 HP). Recupera 400 CP a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 1103,
+        "id": "wpn_8059",
+        "fields": {
+          "name": {
+            "source": "S12 Crew: Golden Bujin Kunai",
+            "pt": "Equipe S12: Kunai Bujin Dourada"
+          },
+          "description": {
+            "source": "S12 Crew Reward: Increase accuracy by 35%. Has 50% chance to reduce skill cooldown by 1 turn (Not effective on talent skills)",
+            "pt": "Recompensa de equipe S12: Aumenta a precisão em 35%. Tem 50% de chance de reduzir o tempo de recarga das habilidades em 1 turno (não se aplica às habilidades de talento)."
+          }
+        }
+      },
+      {
+        "index": 1104,
+        "id": "wpn_8060",
+        "fields": {
+          "name": {
+            "source": "S12 Crew: Golden Bujin Tomahawk",
+            "pt": "Equipe S12: Tomahawk Bujin Dourado"
+          },
+          "description": {
+            "source": "S12 Crew Reward: Increase accuracy by 35%. Increases accuracy by 55% whenever current HP is less than 50% for 1 turns.",
+            "pt": "Recompensa de equipe S12: Aumenta a precisão em 35%. Aumenta a precisão em 55% por 1 turno sempre que o HP atual estiver abaixo de 50%."
+          }
+        }
+      },
+      {
+        "index": 1105,
+        "id": "wpn_8061",
+        "fields": {
+          "name": {
+            "source": "S12 Crew: Golden Bujin Shuriken",
+            "pt": "Equipe S12: Shuriken Bujin Dourada"
+          },
+          "description": {
+            "source": "S12 Crew Reward: Increases accuracy by 40%. Increases damage by 35% after a successful 'Dodge' for 1 turn. Restore 550 HP when used to attack.",
+            "pt": "Recompensa de equipe S12: Aumenta a precisão em 40%. Aumenta o dano em 35% por 1 turno após uma esquiva bem-sucedida. Recupera 550 HP ao ser usada para atacar."
+          }
+        }
+      },
+      {
+        "index": 1106,
+        "id": "wpn_8062",
+        "fields": {
+          "name": {
+            "source": "S12 Crew: Golden Bujin Mace",
+            "pt": "Equipe S12: Maça Bujin Dourada"
+          },
+          "description": {
+            "source": "S12 Crew Reward: Increases accuracy by 40%. Has 15% chance to rebound all damage.",
+            "pt": "Recompensa de equipe S12: Aumenta a precisão em 40%. Tem 15% de chance de refletir todo o dano."
+          }
+        }
+      },
+      {
+        "index": 1107,
+        "id": "wpn_8063",
+        "fields": {
+          "name": {
+            "source": "S13 Crew: Slaughter Gunbai",
+            "pt": "Equipe S13: Gunbai do Massacre"
+          },
+          "description": {
+            "source": "S13 Crew Reward: Increase 35% accuracy. Restore 850 CP when used to attack.",
+            "pt": "Recompensa de equipe S13: Aumenta a precisão em 35%. Recupera 850 CP ao ser usado para atacar."
+          }
+        }
+      },
+      {
+        "index": 1108,
+        "id": "wpn_8064",
+        "fields": {
+          "name": {
+            "source": "S13 Crew: Slaughter Scimitar",
+            "pt": "Equipe S13: Cimitarra do Massacre"
+          },
+          "description": {
+            "source": "S13 Crew Reward: Increase 40% accuracy. Additional 700 damage on all attacks.",
+            "pt": "Recompensa de equipe S13: Aumenta a precisão em 40%. Causa 700 de dano adicional em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 1109,
+        "id": "wpn_8065",
+        "fields": {
+          "name": {
+            "source": "S13 Crew: Slaughter Hammer",
+            "pt": "Equipe S13: Martelo do Massacre"
+          },
+          "description": {
+            "source": "S13 Crew Reward: Increases accuracy by 45%. Has 100% chance to increase 35% critical rate when being attacked (1 turn). Blinds enemies who attacks the user for 2 turns. (30% accuracy reduction)",
+            "pt": "Recompensa de equipe S13: Aumenta a precisão em 45%. Tem 100% de chance de aumentar a chance de crítico em 35% ao ser atacado (1 turno). Causa Cegueira aos inimigos que atacam o usuário por 2 turnos. (Redução de precisão de 30%)"
+          }
+        }
+      },
+      {
+        "index": 1110,
+        "id": "wpn_8066",
+        "fields": {
+          "name": {
+            "source": "S13 Crew: Slaughter Shuriken",
+            "pt": "Equipe S13: Shuriken do Massacre"
+          },
+          "description": {
+            "source": "S13 Crew Reward: Increases accuracy by 40% and Max. CP by 650. Recovers 10% of the user's HP when inflicted by debuff status.",
+            "pt": "Recompensa de equipe S13: Aumenta a precisão em 40% e o CP máximo em 650. Recupera 10% do HP do usuário ao receber um efeito negativo."
+          }
+        }
+      },
+      {
+        "index": 1111,
+        "id": "wpn_8067",
+        "fields": {
+          "name": {
+            "source": "S13 Crew: Slaughter Folding Fan",
+            "pt": "Equipe S13: Leque Dobrável do Massacre"
+          },
+          "description": {
+            "source": "S13 Crew Reward: Increase 35% accuracy. Inflict poison when attack with weapon reducing 5% HP for 2 turns. Has 70% chance to inflict bloodfeed - recover HP after attack. (Amount: 80% of the attack damage)",
+            "pt": "Recompensa de equipe S13: Aumenta a precisão em 35%. Inflige Veneno ao atacar com a arma, reduzindo o HP em 5% por 2 turnos. Tem 70% de chance de infligir absorção de sangue, recuperando HP após atacar. (Quantidade: 80% do dano do ataque)"
+          }
+        }
+      },
+      {
+        "index": 1112,
+        "id": "wpn_8068",
+        "fields": {
+          "name": {
+            "source": "S14 Crew: Profound Sickle",
+            "pt": "Equipe S14: Foice Profunda"
+          },
+          "description": {
+            "source": "S14 Crew Reward: Increases accuracy by 35%. Recover HP & CP by 12% when being put on a debuff.",
+            "pt": "Recompensa de equipe S14: Aumenta a precisão em 35%. Recupera 12% do HP e do CP ao receber um efeito negativo."
+          }
+        }
+      },
+      {
+        "index": 1113,
+        "id": "wpn_8069",
+        "fields": {
+          "name": {
+            "source": "S14 Crew: Profound Sai",
+            "pt": "Equipe S14: Sai Profundo"
+          },
+          "description": {
+            "source": "S14 Crew Reward: Increases accuracy by 35%. Recover CP after HP reduction. (Amount: 35% of HP reduction) Recovers 12% of the user's HP & CP after using buffs",
+            "pt": "Recompensa de equipe S14: Aumenta a precisão em 35%. Recupera CP após a redução de HP. (Quantidade: 35% da redução de HP) Recupera 12% do HP e do CP do usuário após usar efeitos positivos."
+          }
+        }
+      },
+      {
+        "index": 1114,
+        "id": "wpn_8070",
+        "fields": {
+          "name": {
+            "source": "S14 Crew: Profound Knife",
+            "pt": "Equipe S14: Faca Profunda"
+          },
+          "description": {
+            "source": "S14 Crew Reward: Increases accuracy by 35%. Reduce jutsu CP consumption for 50%. Has 20% chance to inflict 'Rewind' (Reduce skill cooldown by 1 turn) (Not effective on talent skills)",
+            "pt": "Recompensa de equipe S14: Aumenta a precisão em 35%. Reduz o consumo de CP dos jutsus em 50%. Tem 20% de chance de infligir Retrocesso (reduz o tempo de recarga das habilidades em 1 turno) (não se aplica às habilidades de talento)."
+          }
+        }
       }
     ],
     "pending": [
@@ -14415,7 +15115,8 @@
       "Index 870: reactive force=força reativa, verify client. Index 877: burn trigger not specified separately in source. Index 884: Mechbuser retained. Index 888: Staff of Oblivious provisional name. Index 901: recovery interpreted as percentage of maximum HP/CP. Indices 909–914: clan season labels and Spirit designation preserved in translation.",
       "Batch 20: HP basis unspecified in S7; CP owner unspecified in S8; Lesão Interna provisional; fixed Burn values preserved; S33 and S3 Numb triggers not added; season and variant labels retained.",
       "Batch 21: S35/S36 duplicate Demon Shark Blade name retained with distinct season labels; S8 CP owner unspecified; S33 Numb trigger unspecified; fixed burn and freeze mitigation values preserved.",
-      "Batch 22: Shadow War=Guerra das Sombras, Crew=Equipe provisional UI labels; wpn_6083 S46 name/S45 description mismatch preserved; wpn_7010 reversed HP/CP ratio preserved; wpn_7009 Blaze=Chamas distinct from Burn; wpn_8011 Dwan spelling retained; wpn_8004 Transform and wpn_8009 parry provisional; unspecified triggers not added."
+      "Batch 22: Shadow War=Guerra das Sombras, Crew=Equipe provisional UI labels; wpn_6083 S46 name/S45 description mismatch preserved; wpn_7010 reversed HP/CP ratio preserved; wpn_7009 Blaze=Chamas distinct from Burn; wpn_8011 Dwan spelling retained; wpn_8004 Transform and wpn_8009 parry provisional; unspecified triggers not added.",
+      "Batch 23: Rewind=Retrocesso, combustion=combustão and concentration=Concentração provisional UI terms; wpn_8036 two independent block chances retained; wpn_8053/wpn_8054 duplicate source names retained; wpn_8057 partial dodge wording and wpn_8060 accuracy conditions retained; wpn_8047/8050 fixed or percentage bleeding values preserved."
     ]
   },
   "notes": [
