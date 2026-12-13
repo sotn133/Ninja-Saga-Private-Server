@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 645,
-    "changed_fields": 1167,
-    "next_index": 645,
+    "reviewed_records": 675,
+    "changed_fields": 1224,
+    "next_index": 675,
     "entries": [
       {
         "index": 0,
@@ -8554,6 +8554,414 @@
             "pt": "Aumenta a precisão em 15%. Aumenta o dano de todos os ataques em 150."
           }
         }
+      },
+      {
+        "index": 645,
+        "id": "wpn_2145",
+        "fields": {
+          "name": {
+            "source": "Red and Blue Surfboard Spear",
+            "pt": "Lança de Prancha de Surfe Vermelha e Azul"
+          },
+          "description": {
+            "source": "Increase accuracy by 20% and instantly reduce enemy max HP by 4% upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 20% e reduz instantaneamente o HP máximo do inimigo em 4% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 646,
+        "id": "wpn_2146",
+        "fields": {
+          "name": {
+            "source": "Summer Schmitar",
+            "pt": "Cimitarra de Verão"
+          },
+          "description": {
+            "source": "Increase accuracy by 20% and inflict bloodfeed upon successful weapon attack. (50% amount)",
+            "pt": "Aumenta a precisão em 20% e inflige absorção de sangue após um ataque bem-sucedido com a arma. (Quantidade de 50%)"
+          }
+        }
+      },
+      {
+        "index": 647,
+        "id": "wpn_2147",
+        "fields": {
+          "name": {
+            "source": "Octopus Spear",
+            "pt": "Lança de Polvo"
+          },
+          "description": {
+            "source": "Increase accuracy by 20% and purify chance by 7%",
+            "pt": "Aumenta a precisão em 20% e a chance de purificação em 7%."
+          }
+        }
+      },
+      {
+        "index": 648,
+        "id": "wpn_2148",
+        "fields": {
+          "name": {
+            "source": "Lifeguard White Bag",
+            "pt": "Bolsa Branca de Salva-Vidas"
+          },
+          "description": {
+            "source": "Increase 20% accuracy. Inflict 'Burn' by 3% for 4 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Inflige Queimadura de 3% por 4 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 649,
+        "id": "wpn_2149",
+        "fields": {
+          "name": {
+            "source": "Bandit Knife",
+            "pt": "Faca de Bandido"
+          },
+          "description": {
+            "source": "Increase 20% accuracy. Inflict 'Distract' by 25% for 2 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Inflige Distração de 25% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 650,
+        "id": "wpn_2150",
+        "fields": {
+          "name": {
+            "source": "Unique Pirate Sword",
+            "pt": "Espada Pirata Única"
+          },
+          "description": {
+            "source": "Increase 18% accuracy. Recover CP by 5% every turn.",
+            "pt": "Aumenta a precisão em 18%. Recupera 5% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 651,
+        "id": "wpn_2151",
+        "fields": {
+          "name": {
+            "source": "Yellow Katana",
+            "pt": "Katana Amarela"
+          },
+          "description": {
+            "source": "Increase 18% accuracy. Recover HP by 5% every turn.",
+            "pt": "Aumenta a precisão em 18%. Recupera 5% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 652,
+        "id": "wpn_2152",
+        "fields": {
+          "name": {
+            "source": "Thunder Sword",
+            "pt": "Espada do Trovão"
+          },
+          "description": {
+            "source": "Increase 25% accuracy. Increase critical chance by 15%.",
+            "pt": "Aumenta a precisão em 25%. Aumenta a chance de crítico em 15%."
+          }
+        }
+      },
+      {
+        "index": 653,
+        "id": "wpn_2153",
+        "fields": {
+          "name": {
+            "source": "Green Aura Greatsword",
+            "pt": "Espadão de Aura Verde"
+          },
+          "description": {
+            "source": "Increase 25% accuracy. Increase dodge chance by 10%.",
+            "pt": "Aumenta a precisão em 25%. Aumenta a chance de esquiva em 10%."
+          }
+        }
+      },
+      {
+        "index": 654,
+        "id": "wpn_2154",
+        "fields": {
+          "name": {
+            "source": "Ordinary Sword",
+            "pt": "Espada Comum"
+          },
+          "description": {
+            "source": "Increase 25% accuracy. Ignore enemy dodge by 8%.",
+            "pt": "Aumenta a precisão em 25%. Ignora 8% da esquiva do inimigo."
+          }
+        }
+      },
+      {
+        "index": 655,
+        "id": "wpn_2155",
+        "fields": {
+          "name": {
+            "source": "Blue Wave Sword",
+            "pt": "Espada da Onda Azul"
+          },
+          "description": {
+            "source": "Increase Accuracy 25% and burn enemy max HP by 4% for 3 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 25% e queima 4% do HP máximo do inimigo por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 656,
+        "id": "wpn_2156",
+        "fields": {
+          "name": {
+            "source": "Nata Spear",
+            "pt": "Lança Nata"
+          },
+          "description": {
+            "source": "Increase accuracy by 25% and Poison target by 4% for 3 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 25% e envenena o alvo em 4% por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 657,
+        "id": "wpn_2157",
+        "fields": {
+          "name": {
+            "source": "Black Giant Sword",
+            "pt": "Espada Gigante Negra"
+          },
+          "description": {
+            "source": "Increase accuracy by 20% and increase all attack damage by 13%",
+            "pt": "Aumenta a precisão em 20% e o dano de todos os ataques em 13%."
+          }
+        }
+      },
+      {
+        "index": 658,
+        "id": "wpn_2158",
+        "fields": {
+          "name": {
+            "source": "Ogre Lightning Dagger",
+            "pt": "Adaga do Relâmpago do Ogro"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Recover 5% HP every turn and reduce enemy HP by 250 upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Recupera 5% do HP a cada turno e reduz o HP do inimigo em 250 após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 659,
+        "id": "wpn_2159",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 25%. Inflict 'Demonic Curse' by 6% and 'Dark Curse' by 50% to enemy for 4 turns.",
+            "pt": "Aumenta a precisão em 25%. Inflige Maldição Demoníaca de 6% e Maldição Sombria de 50% ao inimigo por 4 turnos."
+          }
+        }
+      },
+      {
+        "index": 660,
+        "id": "wpn_2160",
+        "fields": {
+          "name": {
+            "source": "Draco Sword",
+            "pt": "Espada Draco"
+          },
+          "description": {
+            "source": "Increase 30% accuracy. inflict 'Demonic Curse' by 4% for 4 turns and 'Bleeding' by 50% for 4 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 30%. Inflige Maldição Demoníaca de 4% por 4 turnos e Sangramento de 50% por 4 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 661,
+        "id": "wpn_2161",
+        "fields": {
+          "name": {
+            "source": "Golden Hammer of Justice",
+            "pt": "Martelo Dourado da Justiça"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Recover 12% HP when Purify",
+            "pt": "Aumenta a precisão em 40%. Recupera 12% do HP ao purificar."
+          }
+        }
+      },
+      {
+        "index": 662,
+        "id": "wpn_2162",
+        "fields": {
+          "name": {
+            "source": "Star Stick Ribbon",
+            "pt": "Bastão Estelar com Fita"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Recover HP dan CP by 5% every turn.",
+            "pt": "Aumenta a precisão em 30%. Recupera 5% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 663,
+        "id": "wpn_2163",
+        "fields": {
+          "name": {
+            "source": "Mist Naginata",
+            "pt": "Naginata da Névoa"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Inflict 35% Bleeding for 1 turn when succesfully weapon attack.",
+            "pt": "Aumenta a precisão em 25%. Inflige Sangramento de 35% por 1 turno após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 664,
+        "id": "wpn_2164",
+        "fields": {
+          "name": {
+            "source": "Ancient Skull Sword",
+            "pt": "Espada da Caveira Antiga"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Inflict Poison by 6% for 1 turn when succesfully weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Inflige Veneno de 6% por 1 turno após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 665,
+        "id": "wpn_2165",
+        "fields": {
+          "name": {
+            "source": "Heirloom of Lost Kingdom",
+            "pt": "Relíquia do Reino Perdido"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Increase agility by 3. Kill enemies instanly when their HP are less than 15% upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 35%. Aumenta a agilidade em 3. Mata instantaneamente os inimigos com HP inferior a 15% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 666,
+        "id": "wpn_2166",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 30%. Increase all attack damage by 250",
+            "pt": "Aumenta a precisão em 30%. Aumenta o dano de todos os ataques em 250."
+          }
+        }
+      },
+      {
+        "index": 667,
+        "id": "wpn_2167",
+        "fields": {
+          "name": {
+            "source": "Bamboo Poison",
+            "pt": "Bambu Venenoso"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Inflict Poison to target 6% for 2 turn",
+            "pt": "Aumenta a precisão em 30%. Inflige Veneno de 6% ao alvo por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 668,
+        "id": "wpn_2168",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 30%. 15% chance to Remove all positive status.",
+            "pt": "Aumenta a precisão em 30%. Tem 15% de chance de remover todos os efeitos de estado positivos."
+          }
+        }
+      },
+      {
+        "index": 669,
+        "id": "wpn_2169",
+        "fields": {
+          "name": {
+            "source": "Ancient Garuda Spear",
+            "pt": "Lança Antiga de Garuda"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Recover HP and CP by 500 upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 30%. Recupera 500 HP e CP após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 670,
+        "id": "wpn_2170",
+        "fields": {
+          "name": {
+            "source": "Gold Bird Staff",
+            "pt": "Cajado do Pássaro Dourado"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Recover HP by 5% every turn.",
+            "pt": "Aumenta a precisão em 30%. Recupera 5% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 671,
+        "id": "wpn_2171",
+        "fields": {
+          "name": {
+            "source": "Garuda Staff",
+            "pt": "Cajado de Garuda"
+          },
+          "description": {
+            "source": "Increase all attack damage by 8%.",
+            "pt": "Aumenta o dano de todos os ataques em 8%."
+          }
+        }
+      },
+      {
+        "index": 672,
+        "id": "wpn_2172",
+        "fields": {
+          "name": {
+            "source": "Star Stick",
+            "pt": "Bastão Estelar"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Reduce damage taken by 100.",
+            "pt": "Aumenta a precisão em 20%. Reduz o dano recebido em 100."
+          }
+        }
+      },
+      {
+        "index": 673,
+        "id": "wpn_2173",
+        "fields": {
+          "name": {
+            "source": "Purple Magatama Keris",
+            "pt": "Keris Magatama Roxo"
+          },
+          "description": {
+            "source": "Increase all attack damage by 350.",
+            "pt": "Aumenta o dano de todos os ataques em 350."
+          }
+        }
+      },
+      {
+        "index": 674,
+        "id": "wpn_2174",
+        "fields": {
+          "name": {
+            "source": "Slicing Steel Blade",
+            "pt": "Lâmina Cortante de Aço"
+          },
+          "description": {
+            "source": "Increase accuracy 40%. Everytime the user of this weapon succesfully land critical hit, Hemorrhage enemy by 4% for 4 turns. (Hemmorrhage : Reduce enemy max HP)",
+            "pt": "Aumenta a precisão em 40%. Sempre que o usuário desta arma acerta um golpe crítico, inflige Hemorragia de 4% ao inimigo por 4 turnos. (Hemorragia: reduz o HP máximo do inimigo)"
+          }
+        }
       }
     ],
     "pending": [
@@ -8566,7 +8974,8 @@
       "Index 521: Deflate Sword Origin has unclear original name; provisional literal translation. Index 544: Baton of Freedom regeneration frequency unspecified in original; not added.",
       "Indices 556, 560, 575, 578: unclear original terms Disarter, Scarlet Gealm, Thunderblood Scrimmage and Pricess; provisional translations, review with assets.",
       "Index 587: Blaze translated as Chamas to distinguish from Burn. Index 614: duration wording '500 HP 3 turn' interpreted as duration, verify in game. Index 618: HP recovery frequency unspecified, retained.",
-      "Index 632: Dismantle translated as Desmantelamento provisionally; verify effect terminology in client."
+      "Index 632: Dismantle translated as Desmantelamento provisionally; verify effect terminology in client.",
+      "Indices 646, 668: bloodfeed amount and removal target unspecified in source; preserved. Indices 649, 659, 674: Distract=Distração, Demonic Curse=Maldição Demoníaca, Hemorrhage=Hemorragia (distinct from Bleeding=Sangramento); verify in client."
     ]
   },
   "notes": [
