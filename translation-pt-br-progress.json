@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 2379,
-    "changed_fields": 4577,
-    "next_index": 2379,
+    "reviewed_records": 2598,
+    "changed_fields": 5013,
+    "next_index": 2598,
     "entries": [
       {
         "index": 0,
@@ -32597,6 +32597,3063 @@
             "pt": "Serve para trocar por recompensas durante o evento dos Jogos Mundiais de Mestres de 2025."
           }
         }
+      },
+      {
+        "index": 2379,
+        "id": "material_2192",
+        "fields": {
+          "name": {
+            "source": "Moth Feather",
+            "pt": "Pena de Mariposa"
+          },
+          "description": {
+            "source": "This Moth Feather can be used to exchange reward during Summer Kaiju Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Verão Kaiju de 2025."
+          }
+        }
+      },
+      {
+        "index": 2380,
+        "id": "material_2193",
+        "fields": {
+          "name": {
+            "source": "Rodan Claw",
+            "pt": "Garra de Rodan"
+          },
+          "description": {
+            "source": "This Rodan Claw can be used to exchange reward during Summer Kaiju Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Verão Kaiju de 2025."
+          }
+        }
+      },
+      {
+        "index": 2381,
+        "id": "material_2194",
+        "fields": {
+          "name": {
+            "source": "Zilla Fang",
+            "pt": "Presa de Zilla"
+          },
+          "description": {
+            "source": "This Zilla Fang can be used to exchange reward during Summer Kaiju Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Verão Kaiju de 2025."
+          }
+        }
+      },
+      {
+        "index": 2382,
+        "id": "material_2195",
+        "fields": {
+          "name": {
+            "source": "Monster Coin",
+            "pt": "Moeda de Monstro"
+          },
+          "description": {
+            "source": "This Monster Coin can be used to exchange reward during Summer Kaiju Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Verão Kaiju de 2025."
+          }
+        }
+      },
+      {
+        "index": 2383,
+        "id": "material_2196",
+        "fields": {
+          "name": {
+            "source": "Monster Soul",
+            "pt": "Alma de Monstro"
+          },
+          "description": {
+            "source": "This Monster Soul can be used to exchange reward during Summer Kaiju Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Verão Kaiju de 2025."
+          }
+        }
+      },
+      {
+        "index": 2384,
+        "id": "material_2197",
+        "fields": {
+          "name": {
+            "source": "Legacy Coin",
+            "pt": "Moeda do Legado"
+          },
+          "description": {
+            "source": "This Legacy Coin can be used to exchange reward during Independence Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Independência de 2025."
+          }
+        }
+      },
+      {
+        "index": 2385,
+        "id": "material_2198",
+        "fields": {
+          "name": {
+            "source": "Corrupted Energy",
+            "pt": "Energia Corrompida"
+          },
+          "description": {
+            "source": "This Corrupted Energy can be used to exchange reward during Independence Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Independência de 2025."
+          }
+        }
+      },
+      {
+        "index": 2386,
+        "id": "material_2199",
+        "fields": {
+          "name": {
+            "source": "Leak Aura Fang",
+            "pt": "Presa da Aura de Leak"
+          },
+          "description": {
+            "source": "This Leak Aura Fang can be used to exchange reward during Independence Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Independência de 2025."
+          }
+        }
+      },
+      {
+        "index": 2387,
+        "id": "material_2200",
+        "fields": {
+          "name": {
+            "source": "Lembuswana Crown",
+            "pt": "Coroa de Lembuswana"
+          },
+          "description": {
+            "source": "This Lembuswana Crown can be used to exchange reward during Independence Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Independência de 2025."
+          }
+        }
+      },
+      {
+        "index": 2388,
+        "id": "material_2201",
+        "fields": {
+          "name": {
+            "source": "Besukih Divine Ring",
+            "pt": "Anel Divino de Besukih"
+          },
+          "description": {
+            "source": "This Besukih Divine Ring can be used to exchange reward during Independence Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Independência de 2025."
+          }
+        }
+      },
+      {
+        "index": 2389,
+        "id": "material_2202",
+        "fields": {
+          "name": {
+            "source": "Sembrani Tiara",
+            "pt": "Tiara de Sembrani"
+          },
+          "description": {
+            "source": "This Sembrani Tiara can be used to exchange reward during Independence Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Independência de 2025."
+          }
+        }
+      },
+      {
+        "index": 2390,
+        "id": "material_2203",
+        "fields": {
+          "name": {
+            "source": "Ahool Claw",
+            "pt": "Garra de Ahool"
+          },
+          "description": {
+            "source": "This Ahool Claw can be used to exchange reward during Independence Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Independência de 2025."
+          }
+        }
+      },
+      {
+        "index": 2391,
+        "id": "material_2204",
+        "fields": {
+          "name": {
+            "source": "Yang Dragon Claw",
+            "pt": "Garra do Dragão Yang"
+          },
+          "description": {
+            "source": "This Yang Dragon Claw can be used to exchange reward during Yin Yang Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento Yin Yang de 2025."
+          }
+        }
+      },
+      {
+        "index": 2392,
+        "id": "material_2205",
+        "fields": {
+          "name": {
+            "source": "Dragon Crystal",
+            "pt": "Cristal de Dragão"
+          },
+          "description": {
+            "source": "This Dragon Crystal can be used to exchange reward during Yin Yang Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento Yin Yang de 2025."
+          }
+        }
+      },
+      {
+        "index": 2393,
+        "id": "material_2206",
+        "fields": {
+          "name": {
+            "source": "Mark of Yin Tiger",
+            "pt": "Marca do Tigre Yin"
+          },
+          "description": {
+            "source": "This Mark of Yin Tiger can be used to exchange reward during Yin Yang Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento Yin Yang de 2025."
+          }
+        }
+      },
+      {
+        "index": 2394,
+        "id": "material_2207",
+        "fields": {
+          "name": {
+            "source": "Tiger Crystal",
+            "pt": "Cristal de Tigre"
+          },
+          "description": {
+            "source": "This Tiger Crystal can be used to exchange reward during Yin Yang Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento Yin Yang de 2025."
+          }
+        }
+      },
+      {
+        "index": 2395,
+        "id": "material_2208",
+        "fields": {
+          "name": {
+            "source": "Taoist Emblem",
+            "pt": "Emblema Taoista"
+          },
+          "description": {
+            "source": "This Taoist Emblem can be used to exchange reward during Yin Yang Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento Yin Yang de 2025."
+          }
+        }
+      },
+      {
+        "index": 2396,
+        "id": "material_2209",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Head",
+            "pt": "Cabeça de Abóbora"
+          },
+          "description": {
+            "source": "This Pumpkin Head can be used to exchange reward during Halloween Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2025."
+          }
+        }
+      },
+      {
+        "index": 2397,
+        "id": "material_2210",
+        "fields": {
+          "name": {
+            "source": "Skeleton Ninja Armor",
+            "pt": "Armadura de Ninja Esqueleto"
+          },
+          "description": {
+            "source": "This Skeleton Ninja Armor can be used to exchange reward during Halloween Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2025."
+          }
+        }
+      },
+      {
+        "index": 2398,
+        "id": "material_2211",
+        "fields": {
+          "name": {
+            "source": "Broken Katana",
+            "pt": "Katana Quebrada"
+          },
+          "description": {
+            "source": "This Broken Katana can be used to exchange reward during Halloween Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2025."
+          }
+        }
+      },
+      {
+        "index": 2399,
+        "id": "material_2212",
+        "fields": {
+          "name": {
+            "source": "King Pumpkin Crown",
+            "pt": "Coroa do Rei Abóbora"
+          },
+          "description": {
+            "source": "This King Pumpkin Crown can be used to exchange reward during Halloween Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2025."
+          }
+        }
+      },
+      {
+        "index": 2400,
+        "id": "material_2213",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Fork",
+            "pt": "Garfo de Abóbora"
+          },
+          "description": {
+            "source": "This Pumpkin Fork can be used to exchange reward during Halloween Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2025."
+          }
+        }
+      },
+      {
+        "index": 2401,
+        "id": "material_2214",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Head & Bone",
+            "pt": "Cabeça de Abóbora e Osso"
+          },
+          "description": {
+            "source": "This Pumpkin Head & Bone can be used to exchange reward during Halloween Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2025."
+          }
+        }
+      },
+      {
+        "index": 2402,
+        "id": "material_2215",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Coin",
+            "pt": "Moeda de Abóbora"
+          },
+          "description": {
+            "source": "This Pumpkin Coin can be used to Draw reward during Halloween Event 2025",
+            "pt": "Serve para sortear recompensas durante o evento de Halloween de 2025."
+          }
+        }
+      },
+      {
+        "index": 2403,
+        "id": "material_2216",
+        "fields": {
+          "name": {
+            "source": "Spirit Hell Core",
+            "pt": "Núcleo Espiritual Infernal"
+          },
+          "description": {
+            "source": "This Spirit Hell Core can be used to exchange reward during Confronting Death Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento Enfrentando a Morte de 2025."
+          }
+        }
+      },
+      {
+        "index": 2404,
+        "id": "material_2217",
+        "fields": {
+          "name": {
+            "source": "Hellworm Meat",
+            "pt": "Carne de Verme Infernal"
+          },
+          "description": {
+            "source": "This Hellworm Meat can be used to exchange reward during Confronting Death Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento Enfrentando a Morte de 2025."
+          }
+        }
+      },
+      {
+        "index": 2405,
+        "id": "material_2218",
+        "fields": {
+          "name": {
+            "source": "Cerberus Claw",
+            "pt": "Garra de Cérbero"
+          },
+          "description": {
+            "source": "This Cerberus Claw can be used to exchange reward during Confronting Death Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento Enfrentando a Morte de 2025."
+          }
+        }
+      },
+      {
+        "index": 2406,
+        "id": "material_2219",
+        "fields": {
+          "name": {
+            "source": "Hades Soul",
+            "pt": "Alma de Hades"
+          },
+          "description": {
+            "source": "This Hades Soul can be used to exchange reward during Confronting Death Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento Enfrentando a Morte de 2025."
+          }
+        }
+      },
+      {
+        "index": 2407,
+        "id": "material_2220",
+        "fields": {
+          "name": {
+            "source": "Hell Badge",
+            "pt": "Insígnia Infernal"
+          },
+          "description": {
+            "source": "This Hell Badge can be used to exchange reward during Confronting Death Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento Enfrentando a Morte de 2025."
+          }
+        }
+      },
+      {
+        "index": 2408,
+        "id": "material_2221",
+        "fields": {
+          "name": {
+            "source": "Feast Corn",
+            "pt": "Milho do Banquete"
+          },
+          "description": {
+            "source": "This Feast Corn can be used to exchange reward during Thanksgiving Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Ação de Graças de 2025."
+          }
+        }
+      },
+      {
+        "index": 2409,
+        "id": "material_2222",
+        "fields": {
+          "name": {
+            "source": "Cornfield Sword",
+            "pt": "Espada do Milharal"
+          },
+          "description": {
+            "source": "This Cornfield Sword can be used to exchange reward during Thanksgiving Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Ação de Graças de 2025."
+          }
+        }
+      },
+      {
+        "index": 2410,
+        "id": "material_2223",
+        "fields": {
+          "name": {
+            "source": "Cranberry Core",
+            "pt": "Núcleo de Cranberry"
+          },
+          "description": {
+            "source": "This Cranberry Core can be used to exchange reward during Thanksgiving Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Ação de Graças de 2025."
+          }
+        }
+      },
+      {
+        "index": 2411,
+        "id": "material_2224",
+        "fields": {
+          "name": {
+            "source": "Farmer Basket",
+            "pt": "Cesta de Fazendeiro"
+          },
+          "description": {
+            "source": "This Farmer Basket can be used to exchange reward during Thanksgiving Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Ação de Graças de 2025."
+          }
+        }
+      },
+      {
+        "index": 2412,
+        "id": "material_2225",
+        "fields": {
+          "name": {
+            "source": "Turkey Belt",
+            "pt": "Cinto de Peru"
+          },
+          "description": {
+            "source": "This Turkey Belt can be used to exchange reward during Thanksgiving Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Ação de Graças de 2025."
+          }
+        }
+      },
+      {
+        "index": 2413,
+        "id": "material_2226",
+        "fields": {
+          "name": {
+            "source": "Silent Night Whisper Charm",
+            "pt": "Amuleto do Sussurro da Noite Silenciosa"
+          },
+          "description": {
+            "source": "This Silent Night Whisper Charm can be used to exchange reward during Christmas Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Natal de 2025."
+          }
+        }
+      },
+      {
+        "index": 2414,
+        "id": "material_2227",
+        "fields": {
+          "name": {
+            "source": "Ice Spirit Jar",
+            "pt": "Pote de Espírito de Gelo"
+          },
+          "description": {
+            "source": "This Ice Spirit Jar can be used to exchange reward during Christmas Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Natal de 2025."
+          }
+        }
+      },
+      {
+        "index": 2415,
+        "id": "material_2228",
+        "fields": {
+          "name": {
+            "source": "Crystal Shard",
+            "pt": "Fragmento de Cristal"
+          },
+          "description": {
+            "source": "This Crystal Shard can be used to exchange reward during Christmas Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Natal de 2025."
+          }
+        }
+      },
+      {
+        "index": 2416,
+        "id": "material_2229",
+        "fields": {
+          "name": {
+            "source": "Frost Bound Spirit Seal",
+            "pt": "Selo de Espírito Preso ao Gelo"
+          },
+          "description": {
+            "source": "This Frost Bound Spirit Seal can be used to exchange reward during Christmas Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Natal de 2025."
+          }
+        }
+      },
+      {
+        "index": 2417,
+        "id": "material_2230",
+        "fields": {
+          "name": {
+            "source": "Snowy Jar",
+            "pt": "Pote Nevado"
+          },
+          "description": {
+            "source": "This Snowy Jar can be used to exchange reward during Christmas Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Natal de 2025."
+          }
+        }
+      },
+      {
+        "index": 2418,
+        "id": "material_2231",
+        "fields": {
+          "name": {
+            "source": "Soul Crystal",
+            "pt": "Cristal de Alma"
+          },
+          "description": {
+            "source": "This Soul Crystal can be used to Draw reward during Christmas Event 2025",
+            "pt": "Serve para sortear recompensas durante o evento de Natal de 2025."
+          }
+        }
+      },
+      {
+        "index": 2419,
+        "id": "material_2232",
+        "fields": {
+          "name": {
+            "source": "Kyunoki Fang",
+            "pt": "Presa de Kyunoki"
+          },
+          "description": {
+            "source": "This Kyunoki Fang can be used to exchange reward during Phantom Kyunoki Event 2026.",
+            "pt": "Serve para trocar por recompensas durante o evento do Kyunoki Fantasma de 2026."
+          }
+        }
+      },
+      {
+        "index": 2420,
+        "id": "material_2233",
+        "fields": {
+          "name": {
+            "source": "Kyunoki Claw",
+            "pt": "Garra de Kyunoki"
+          },
+          "description": {
+            "source": "This Kyunoki Claw can be used to exchange reward during Phantom Kyunoki Event 2026.",
+            "pt": "Serve para trocar por recompensas durante o evento do Kyunoki Fantasma de 2026."
+          }
+        }
+      },
+      {
+        "index": 2421,
+        "id": "material_2234",
+        "fields": {
+          "name": {
+            "source": "Kyunoki Horn",
+            "pt": "Chifre de Kyunoki"
+          },
+          "description": {
+            "source": "This Kyunoki Horn can be used to exchange reward during Phantom Kyunoki Event 2026.",
+            "pt": "Serve para trocar por recompensas durante o evento do Kyunoki Fantasma de 2026."
+          }
+        }
+      },
+      {
+        "index": 2422,
+        "id": "essential_01",
+        "fields": {
+          "name": {
+            "source": "Rename Badge",
+            "pt": "Insígnia de Mudança de Nome"
+          },
+          "description": {
+            "source": "This Badge can be used to Change your Name.",
+            "pt": "Esta insígnia pode ser usada para mudar seu nome."
+          }
+        }
+      },
+      {
+        "index": 2423,
+        "id": "essential_02",
+        "fields": {
+          "name": {
+            "source": "Ninja Blood Gan",
+            "pt": "Gan de Sangue Ninja"
+          },
+          "description": {
+            "source": "This Gan can be used to Reset your Talent.",
+            "pt": "Este Gan pode ser usado para redefinir seu talento."
+          }
+        }
+      },
+      {
+        "index": 2424,
+        "id": "essential_03",
+        "fields": {
+          "name": {
+            "source": "Mini Talent Pill",
+            "pt": "Pílula de Talento Mini"
+          },
+          "description": {
+            "source": "Get 5 TP when used. Jounin limited.",
+            "pt": "Recebe 5 TP ao ser usada. Exclusiva para jounin."
+          }
+        }
+      },
+      {
+        "index": 2425,
+        "id": "essential_04",
+        "fields": {
+          "name": {
+            "source": "Small Talent Pill",
+            "pt": "Pílula de Talento Pequena"
+          },
+          "description": {
+            "source": "Get 10 TP when used. Jounin limited.",
+            "pt": "Recebe 10 TP ao ser usada. Exclusiva para jounin."
+          }
+        }
+      },
+      {
+        "index": 2426,
+        "id": "essential_05",
+        "fields": {
+          "name": {
+            "source": "Medium Talent Pill",
+            "pt": "Pílula de Talento Média"
+          },
+          "description": {
+            "source": "Get 20 TP when used. Jounin limited.",
+            "pt": "Recebe 20 TP ao ser usada. Exclusiva para jounin."
+          }
+        }
+      },
+      {
+        "index": 2427,
+        "id": "essential_06",
+        "fields": {
+          "name": {
+            "source": "Large Talent Pill",
+            "pt": "Pílula de Talento Grande"
+          },
+          "description": {
+            "source": "Get 50 TP when used. Jounin limited.",
+            "pt": "Recebe 50 TP ao ser usada. Exclusiva para jounin."
+          }
+        }
+      },
+      {
+        "index": 2428,
+        "id": "essential_07",
+        "fields": {
+          "name": {
+            "source": "Special Talent Pill",
+            "pt": "Pílula de Talento Especial"
+          },
+          "description": {
+            "source": "Get 100 TP when used. Jounin limited.",
+            "pt": "Recebe 100 TP ao ser usada. Exclusiva para jounin."
+          }
+        }
+      },
+      {
+        "index": 2429,
+        "id": "essential_08",
+        "fields": {
+          "name": {
+            "source": "Sage Talent Pill",
+            "pt": "Pílula de Talento Sábia"
+          },
+          "description": {
+            "source": "Get 200 TP when used. Jounin limited.",
+            "pt": "Recebe 200 TP ao ser usada. Exclusiva para jounin."
+          }
+        }
+      },
+      {
+        "index": 2430,
+        "id": "essential_09",
+        "fields": {
+          "name": {
+            "source": "Magatama Bag",
+            "pt": "Bolsa de Magatamas"
+          },
+          "description": {
+            "source": "Get some magatama when used.",
+            "pt": "Recebe algumas magatamas ao ser usada."
+          }
+        }
+      },
+      {
+        "index": 2431,
+        "id": "essential_10",
+        "fields": {
+          "name": {
+            "source": "Scroll of Wisdom",
+            "pt": "Pergaminho da Sabedoria"
+          },
+          "description": {
+            "source": "With Secret Scroll of Wisdom, you can instantly learn level 1-80 skills from one school.",
+            "pt": "Com o Pergaminho Secreto da Sabedoria, você pode aprender instantaneamente habilidades dos níveis 1-80 de uma escola."
+          }
+        }
+      },
+      {
+        "index": 2432,
+        "id": "essential_11",
+        "fields": {
+          "name": {
+            "source": "Ninja Seal Gan",
+            "pt": "Gan de Selamento Ninja"
+          },
+          "description": {
+            "source": "This Gan can be used to Reset your Senjutsu.",
+            "pt": "Este Gan pode ser usado para redefinir seu senjutsu."
+          }
+        }
+      },
+      {
+        "index": 2433,
+        "id": "essential_12",
+        "fields": {
+          "name": {
+            "source": "Fire Ninja Bag",
+            "pt": "Bolsa do Ninja do Fogo"
+          },
+          "description": {
+            "source": "This Fire Ninja Bag can be used to Claim Fire Ninja Bundle which include (Weapon, Back Item, Hair, Set). (Welcome Login Reward)",
+            "pt": "Esta bolsa pode ser usada para resgatar o pacote do Ninja do Fogo, que inclui arma, item de costas, cabelo e traje. (Recompensa de login de boas-vindas)"
+          }
+        }
+      },
+      {
+        "index": 2434,
+        "id": "essential_13",
+        "fields": {
+          "name": {
+            "source": "Shadow Assasin Bag",
+            "pt": "Bolsa do Assassino das Sombras"
+          },
+          "description": {
+            "source": "This Shadow Assasin Bag can be used to Claim Shadow Assasin Bundle which include (Weapon, Back Item, Hair, Set). (Welcome Mission Reward)",
+            "pt": "Esta bolsa pode ser usada para resgatar o pacote do Assassino das Sombras, que inclui arma, item de costas, cabelo e traje. (Recompensa de missão de boas-vindas)"
+          }
+        }
+      },
+      {
+        "index": 2435,
+        "id": "essential_14",
+        "fields": {
+          "name": {
+            "source": "Christmas Fukubukuro Bag",
+            "pt": "Bolsa Fukubukuro de Natal"
+          },
+          "description": {
+            "source": "This Christmas Fukubukuro Bag can be used to Claim 1 of 3 new christmas consumable (Gingerbread, Candy Cane, Cupcake)",
+            "pt": "Esta bolsa pode ser usada para resgatar 1 de 3 novos consumíveis de Natal (Biscoito de Gengibre, Bengala Doce, Cupcake)."
+          }
+        }
+      },
+      {
+        "index": 2436,
+        "id": "set_01_0",
+        "fields": {
+          "name": {
+            "source": "Newbie Costume Male",
+            "pt": "Traje Masculino de Iniciante"
+          },
+          "description": {
+            "source": "Newbie Costume Male",
+            "pt": "Traje Masculino de Iniciante"
+          }
+        }
+      },
+      {
+        "index": 2437,
+        "id": "set_01_1",
+        "fields": {
+          "name": {
+            "source": "Newbie Costume Female",
+            "pt": "Traje Feminino de Iniciante"
+          },
+          "description": {
+            "source": "Newbie Costume Female",
+            "pt": "Traje Feminino de Iniciante"
+          }
+        }
+      },
+      {
+        "index": 2438,
+        "id": "set_03_0",
+        "fields": {
+          "name": {
+            "source": "Light Combat Armor",
+            "pt": "Armadura Leve de Combate"
+          },
+          "description": {
+            "source": "Light Combat Armor",
+            "pt": "Armadura Leve de Combate"
+          }
+        }
+      },
+      {
+        "index": 2439,
+        "id": "set_03_1",
+        "fields": {
+          "name": {
+            "source": "Sun Track Suit",
+            "pt": "Agasalho Esportivo Solar"
+          },
+          "description": {
+            "source": "Sun Track Suit",
+            "pt": "Agasalho Esportivo Solar"
+          }
+        }
+      },
+      {
+        "index": 2440,
+        "id": "set_04_0",
+        "fields": {
+          "name": {
+            "source": "Green Track Suit",
+            "pt": "Agasalho Esportivo Verde"
+          },
+          "description": {
+            "source": "Green Track Suit",
+            "pt": "Agasalho Esportivo Verde"
+          }
+        }
+      },
+      {
+        "index": 2441,
+        "id": "set_04_1",
+        "fields": {
+          "name": {
+            "source": "Red Long Sleeve",
+            "pt": "Roupa Vermelha de Manga Longa"
+          },
+          "description": {
+            "source": "Red Long Sleeve",
+            "pt": "Roupa Vermelha de Manga Longa"
+          }
+        }
+      },
+      {
+        "index": 2442,
+        "id": "set_05_0",
+        "fields": {
+          "name": {
+            "source": "Blue Casual Wear",
+            "pt": "Roupa Casual Azul"
+          },
+          "description": {
+            "source": "Blue Casual Wear",
+            "pt": "Roupa Casual Azul"
+          }
+        }
+      },
+      {
+        "index": 2443,
+        "id": "set_05_1",
+        "fields": {
+          "name": {
+            "source": "Female Sanin Clothing",
+            "pt": "Traje Feminino de Sanin"
+          },
+          "description": {
+            "source": "Female Sanin Clothing",
+            "pt": "Traje Feminino de Sanin"
+          }
+        }
+      },
+      {
+        "index": 2444,
+        "id": "set_06_0",
+        "fields": {
+          "name": {
+            "source": "Green Casual Wear",
+            "pt": "Roupa Casual Verde"
+          },
+          "description": {
+            "source": "Green Casual Wear",
+            "pt": "Roupa Casual Verde"
+          }
+        }
+      },
+      {
+        "index": 2445,
+        "id": "set_06_1",
+        "fields": {
+          "name": {
+            "source": "Black Sleek Suit",
+            "pt": "Traje Preto Elegante"
+          },
+          "description": {
+            "source": "Black Sleek Suit",
+            "pt": "Traje Preto Elegante"
+          }
+        }
+      },
+      {
+        "index": 2446,
+        "id": "set_07_0",
+        "fields": {
+          "name": {
+            "source": "Blue Casual Wear",
+            "pt": "Roupa Casual Azul"
+          },
+          "description": {
+            "source": "Blue Casual Wear",
+            "pt": "Roupa Casual Azul"
+          }
+        }
+      },
+      {
+        "index": 2447,
+        "id": "set_07_1",
+        "fields": {
+          "name": {
+            "source": "Red Sleek Garment",
+            "pt": "Vestimenta Vermelha Elegante"
+          },
+          "description": {
+            "source": "Red Sleek Garment",
+            "pt": "Vestimenta Vermelha Elegante"
+          }
+        }
+      },
+      {
+        "index": 2448,
+        "id": "set_08_0",
+        "fields": {
+          "name": {
+            "source": "Simple Casual Garment",
+            "pt": "Vestimenta Casual Simples"
+          },
+          "description": {
+            "source": "Simple Casual Garment",
+            "pt": "Vestimenta Casual Simples"
+          }
+        }
+      },
+      {
+        "index": 2449,
+        "id": "set_08_1",
+        "fields": {
+          "name": {
+            "source": "Fine Casual Jacket",
+            "pt": "Jaqueta Casual Refinada"
+          },
+          "description": {
+            "source": "Fine Casual Jacket",
+            "pt": "Jaqueta Casual Refinada"
+          }
+        }
+      },
+      {
+        "index": 2450,
+        "id": "set_09_0",
+        "fields": {
+          "name": {
+            "source": "Adventurer Suit",
+            "pt": "Traje de Aventureiro"
+          },
+          "description": {
+            "source": "Adventurer Suit",
+            "pt": "Traje de Aventureiro"
+          }
+        }
+      },
+      {
+        "index": 2451,
+        "id": "set_09_1",
+        "fields": {
+          "name": {
+            "source": "Red Sakura Print",
+            "pt": "Estampa Sakura Vermelha"
+          },
+          "description": {
+            "source": "Red Sakura Print",
+            "pt": "Estampa Sakura Vermelha"
+          }
+        }
+      },
+      {
+        "index": 2452,
+        "id": "set_10_0",
+        "fields": {
+          "name": {
+            "source": "Desert Garment",
+            "pt": "Vestimenta do Deserto"
+          },
+          "description": {
+            "source": "Desert Garment",
+            "pt": "Vestimenta do Deserto"
+          }
+        }
+      },
+      {
+        "index": 2453,
+        "id": "set_10_1",
+        "fields": {
+          "name": {
+            "source": "Elegant Sakura Print",
+            "pt": "Estampa Sakura Elegante"
+          },
+          "description": {
+            "source": "Elegant Sakura Print",
+            "pt": "Estampa Sakura Elegante"
+          }
+        }
+      },
+      {
+        "index": 2454,
+        "id": "set_11_0",
+        "fields": {
+          "name": {
+            "source": "Puppeteer Suit",
+            "pt": "Traje de Marionetista"
+          },
+          "description": {
+            "source": "Puppeteer Suit",
+            "pt": "Traje de Marionetista"
+          }
+        }
+      },
+      {
+        "index": 2455,
+        "id": "set_11_1",
+        "fields": {
+          "name": {
+            "source": "Casual Skirt",
+            "pt": "Saia Casual"
+          },
+          "description": {
+            "source": "Casual Skirt",
+            "pt": "Saia Casual"
+          }
+        }
+      },
+      {
+        "index": 2456,
+        "id": "set_12_0",
+        "fields": {
+          "name": {
+            "source": "Spring Wear",
+            "pt": "Roupa de Primavera"
+          },
+          "description": {
+            "source": "Spring Wear",
+            "pt": "Roupa de Primavera"
+          }
+        }
+      },
+      {
+        "index": 2457,
+        "id": "set_12_1",
+        "fields": {
+          "name": {
+            "source": "Oriental Silk",
+            "pt": "Seda Oriental"
+          },
+          "description": {
+            "source": "Oriental Silk",
+            "pt": "Seda Oriental"
+          }
+        }
+      },
+      {
+        "index": 2458,
+        "id": "set_13_0",
+        "fields": {
+          "name": {
+            "source": "Heavy Combat Armor",
+            "pt": "Armadura Pesada de Combate"
+          },
+          "description": {
+            "source": "Heavy Combat Armor",
+            "pt": "Armadura Pesada de Combate"
+          }
+        }
+      },
+      {
+        "index": 2459,
+        "id": "set_13_1",
+        "fields": {
+          "name": {
+            "source": "Close-Fitting Wear",
+            "pt": "Roupa Justa"
+          },
+          "description": {
+            "source": "Close-Fitting Wear",
+            "pt": "Roupa Justa"
+          }
+        }
+      },
+      {
+        "index": 2460,
+        "id": "set_14_0",
+        "fields": {
+          "name": {
+            "source": "Black Elegant Suit",
+            "pt": "Traje Elegante Preto"
+          },
+          "description": {
+            "source": "Black Elegant Suit",
+            "pt": "Traje Elegante Preto"
+          }
+        }
+      },
+      {
+        "index": 2461,
+        "id": "set_14_1",
+        "fields": {
+          "name": {
+            "source": "Light Combat Armor",
+            "pt": "Armadura Leve de Combate"
+          },
+          "description": {
+            "source": "Light Combat Armor",
+            "pt": "Armadura Leve de Combate"
+          }
+        }
+      },
+      {
+        "index": 2462,
+        "id": "set_15_0",
+        "fields": {
+          "name": {
+            "source": "Black Training Outfit",
+            "pt": "Traje Preto de Treino"
+          },
+          "description": {
+            "source": "Black Training Outfit",
+            "pt": "Traje Preto de Treino"
+          }
+        }
+      },
+      {
+        "index": 2463,
+        "id": "set_15_1",
+        "fields": {}
+      },
+      {
+        "index": 2464,
+        "id": "set_16_0",
+        "fields": {
+          "name": {
+            "source": "Yinyang Gear",
+            "pt": "Equipamento Yin Yang"
+          },
+          "description": {
+            "source": "Yinyang Gear",
+            "pt": "Equipamento Yin Yang"
+          }
+        }
+      },
+      {
+        "index": 2465,
+        "id": "set_16_1",
+        "fields": {
+          "name": {
+            "source": "Yinyang Gear",
+            "pt": "Equipamento Yin Yang"
+          },
+          "description": {
+            "source": "Yinyang Gear",
+            "pt": "Equipamento Yin Yang"
+          }
+        }
+      },
+      {
+        "index": 2466,
+        "id": "set_17_0",
+        "fields": {
+          "name": {
+            "source": "Elegant Adventurer Suit",
+            "pt": "Traje Elegante de Aventureiro"
+          },
+          "description": {
+            "source": "Elegant Adventurer Suit",
+            "pt": "Traje Elegante de Aventureiro"
+          }
+        }
+      },
+      {
+        "index": 2467,
+        "id": "set_17_1",
+        "fields": {
+          "name": {
+            "source": "Elegant Skirt Wear",
+            "pt": "Traje Elegante com Saia"
+          },
+          "description": {
+            "source": "Elegant Skirt Wear",
+            "pt": "Traje Elegante com Saia"
+          }
+        }
+      },
+      {
+        "index": 2468,
+        "id": "set_18_0",
+        "fields": {
+          "name": {
+            "source": "Black Ops Track Jacket",
+            "pt": "Jaqueta Esportiva de Operações Especiais"
+          },
+          "description": {
+            "source": "Black Ops Track Jacket",
+            "pt": "Jaqueta Esportiva de Operações Especiais"
+          }
+        }
+      },
+      {
+        "index": 2469,
+        "id": "set_18_1",
+        "fields": {
+          "name": {
+            "source": "Black Ops Track Jacket",
+            "pt": "Jaqueta Esportiva de Operações Especiais"
+          },
+          "description": {
+            "source": "Black Ops Track Jacket",
+            "pt": "Jaqueta Esportiva de Operações Especiais"
+          }
+        }
+      },
+      {
+        "index": 2470,
+        "id": "set_19_0",
+        "fields": {
+          "name": {
+            "source": "Gold Running Wear",
+            "pt": "Roupa Dourada de Corrida"
+          },
+          "description": {
+            "source": "Gold Running Wear",
+            "pt": "Roupa Dourada de Corrida"
+          }
+        }
+      },
+      {
+        "index": 2471,
+        "id": "set_19_1",
+        "fields": {
+          "name": {
+            "source": "Muraski Print",
+            "pt": "Estampa Muraski"
+          },
+          "description": {
+            "source": "Muraski Print",
+            "pt": "Estampa Muraski"
+          }
+        }
+      },
+      {
+        "index": 2472,
+        "id": "set_20_0",
+        "fields": {
+          "name": {
+            "source": "Light-duty Gear",
+            "pt": "Equipamento de Serviço Leve"
+          },
+          "description": {
+            "source": "Light-duty Gear",
+            "pt": "Equipamento de Serviço Leve"
+          }
+        }
+      },
+      {
+        "index": 2473,
+        "id": "set_20_1",
+        "fields": {
+          "name": {
+            "source": "Floral Mini Yukata",
+            "pt": "Mini Yukata Floral"
+          },
+          "description": {
+            "source": "Floral Mini Yukata",
+            "pt": "Mini Yukata Floral"
+          }
+        }
+      },
+      {
+        "index": 2474,
+        "id": "set_21_0",
+        "fields": {
+          "name": {
+            "source": "Heavy Waistcoat Armor",
+            "pt": "Colete de Armadura Pesada"
+          },
+          "description": {
+            "source": "Heavy Waistcoat Armor",
+            "pt": "Colete de Armadura Pesada"
+          }
+        }
+      },
+      {
+        "index": 2475,
+        "id": "set_21_1",
+        "fields": {
+          "name": {
+            "source": "Night Assassin Suit",
+            "pt": "Traje de Assassino Noturno"
+          },
+          "description": {
+            "source": "Night Assassin Suit",
+            "pt": "Traje de Assassino Noturno"
+          }
+        }
+      },
+      {
+        "index": 2476,
+        "id": "set_22_0",
+        "fields": {
+          "name": {
+            "source": "Wildness Suit",
+            "pt": "Traje Selvagem"
+          },
+          "description": {
+            "source": "Wildness Suit",
+            "pt": "Traje Selvagem"
+          }
+        }
+      },
+      {
+        "index": 2477,
+        "id": "set_22_1",
+        "fields": {
+          "name": {
+            "source": "Chinese Track Suit",
+            "pt": "Agasalho Esportivo Chinês"
+          },
+          "description": {
+            "source": "Chinese Track Suit",
+            "pt": "Agasalho Esportivo Chinês"
+          }
+        }
+      },
+      {
+        "index": 2478,
+        "id": "set_23_0",
+        "fields": {
+          "name": {
+            "source": "Green Training Wear",
+            "pt": "Roupa Verde de Treino"
+          },
+          "description": {
+            "source": "Green Training Wear",
+            "pt": "Roupa Verde de Treino"
+          }
+        }
+      },
+      {
+        "index": 2479,
+        "id": "set_23_1",
+        "fields": {
+          "name": {
+            "source": "Advance Training Wear",
+            "pt": "Roupa de Treino Avançada"
+          },
+          "description": {
+            "source": "Advance Training Wear",
+            "pt": "Roupa de Treino Avançada"
+          }
+        }
+      },
+      {
+        "index": 2480,
+        "id": "set_24_0",
+        "fields": {
+          "name": {
+            "source": "Leisure Wear",
+            "pt": "Roupa de Lazer"
+          },
+          "description": {
+            "source": "Leisure Wear",
+            "pt": "Roupa de Lazer"
+          }
+        }
+      },
+      {
+        "index": 2481,
+        "id": "set_24_1",
+        "fields": {
+          "name": {
+            "source": "Ninja Scarf Wear",
+            "pt": "Roupa Ninja com Cachecol"
+          },
+          "description": {
+            "source": "Ninja Scarf Wear",
+            "pt": "Roupa Ninja com Cachecol"
+          }
+        }
+      },
+      {
+        "index": 2482,
+        "id": "set_25_0",
+        "fields": {
+          "name": {
+            "source": "Artist Suit",
+            "pt": "Traje de Artista"
+          },
+          "description": {
+            "source": "Artist Suit",
+            "pt": "Traje de Artista"
+          }
+        }
+      },
+      {
+        "index": 2483,
+        "id": "set_25_1",
+        "fields": {
+          "name": {
+            "source": "Exquisite Ninja Suit",
+            "pt": "Traje Ninja Refinado"
+          },
+          "description": {
+            "source": "Exquisite Ninja Suit",
+            "pt": "Traje Ninja Refinado"
+          }
+        }
+      },
+      {
+        "index": 2484,
+        "id": "set_26_0",
+        "fields": {
+          "name": {
+            "source": "Speedy Jacket Gear",
+            "pt": "Equipamento com Jaqueta de Velocidade"
+          },
+          "description": {
+            "source": "Speedy Jacket Gear",
+            "pt": "Equipamento com Jaqueta de Velocidade"
+          }
+        }
+      },
+      {
+        "index": 2485,
+        "id": "set_26_1",
+        "fields": {
+          "name": {
+            "source": "Speedy Tactical Suit",
+            "pt": "Traje Tático de Velocidade"
+          },
+          "description": {
+            "source": "Speedy Tactical Suit",
+            "pt": "Traje Tático de Velocidade"
+          }
+        }
+      },
+      {
+        "index": 2486,
+        "id": "set_27_0",
+        "fields": {
+          "name": {
+            "source": "Scarves Leisure Wear",
+            "pt": "Roupa de Lazer com Cachecóis"
+          },
+          "description": {
+            "source": "Scarves Leisure Wear",
+            "pt": "Roupa de Lazer com Cachecóis"
+          }
+        }
+      },
+      {
+        "index": 2487,
+        "id": "set_27_1",
+        "fields": {
+          "name": {
+            "source": "Silk Training Wear",
+            "pt": "Roupa de Treino de Seda"
+          },
+          "description": {
+            "source": "Silk Training Wear",
+            "pt": "Roupa de Treino de Seda"
+          }
+        }
+      },
+      {
+        "index": 2488,
+        "id": "set_28_0",
+        "fields": {
+          "name": {
+            "source": "Flex Suit",
+            "pt": "Traje Flexível"
+          },
+          "description": {
+            "source": "Flex Suit",
+            "pt": "Traje Flexível"
+          }
+        }
+      },
+      {
+        "index": 2489,
+        "id": "set_28_1",
+        "fields": {
+          "name": {
+            "source": "Young Style Wear",
+            "pt": "Roupa de Estilo Jovem"
+          },
+          "description": {
+            "source": "Young Style Wear",
+            "pt": "Roupa de Estilo Jovem"
+          }
+        }
+      },
+      {
+        "index": 2490,
+        "id": "set_29_0",
+        "fields": {
+          "name": {
+            "source": "Vagrant Ninja Suit",
+            "pt": "Traje de Ninja Errante"
+          },
+          "description": {
+            "source": "Vagrant Ninja Suit",
+            "pt": "Traje de Ninja Errante"
+          }
+        }
+      },
+      {
+        "index": 2491,
+        "id": "set_29_1",
+        "fields": {
+          "name": {
+            "source": "Oriental Silk Yukata",
+            "pt": "Yukata de Seda Oriental"
+          },
+          "description": {
+            "source": "Oriental Silk Yukata",
+            "pt": "Yukata de Seda Oriental"
+          }
+        }
+      },
+      {
+        "index": 2492,
+        "id": "set_30_0",
+        "fields": {
+          "name": {
+            "source": "Green Battle Bodysuit",
+            "pt": "Macacão Verde de Combate"
+          },
+          "description": {
+            "source": "Green Battle Bodysuit",
+            "pt": "Macacão Verde de Combate"
+          }
+        }
+      },
+      {
+        "index": 2493,
+        "id": "set_30_1",
+        "fields": {
+          "name": {
+            "source": "Star Sporty Wear",
+            "pt": "Roupa Esportiva Estelar"
+          },
+          "description": {
+            "source": "Star Sporty Wear",
+            "pt": "Roupa Esportiva Estelar"
+          }
+        }
+      },
+      {
+        "index": 2494,
+        "id": "set_31_0",
+        "fields": {
+          "name": {
+            "source": "Grid Outfit",
+            "pt": "Traje Quadriculado"
+          },
+          "description": {
+            "source": "Grid Outfit",
+            "pt": "Traje Quadriculado"
+          }
+        }
+      },
+      {
+        "index": 2495,
+        "id": "set_31_1",
+        "fields": {
+          "name": {
+            "source": "Light Ninja Outfit",
+            "pt": "Traje Ninja Leve"
+          },
+          "description": {
+            "source": "Light Ninja Outfit",
+            "pt": "Traje Ninja Leve"
+          }
+        }
+      },
+      {
+        "index": 2496,
+        "id": "set_32_0",
+        "fields": {
+          "name": {
+            "source": "Black Sleek Suit",
+            "pt": "Traje Preto Elegante"
+          },
+          "description": {
+            "source": "Black Sleek Suit",
+            "pt": "Traje Preto Elegante"
+          }
+        }
+      },
+      {
+        "index": 2497,
+        "id": "set_32_1",
+        "fields": {
+          "name": {
+            "source": "Pink Vest Casual Wear",
+            "pt": "Roupa Casual com Colete Rosa"
+          },
+          "description": {
+            "source": "Pink Vest Casual Wear",
+            "pt": "Roupa Casual com Colete Rosa"
+          }
+        }
+      },
+      {
+        "index": 2498,
+        "id": "set_33_0",
+        "fields": {
+          "name": {
+            "source": "Special Jounin Action Suit",
+            "pt": "Traje de Ação de Jounin Especial"
+          },
+          "description": {
+            "source": "Special Jounin Action Suit",
+            "pt": "Traje de Ação de Jounin Especial"
+          }
+        }
+      },
+      {
+        "index": 2499,
+        "id": "set_33_1",
+        "fields": {
+          "name": {
+            "source": "Japanese Sakura Yukata",
+            "pt": "Yukata Japonês de Sakura"
+          },
+          "description": {
+            "source": "Japanese Sakura Yukata",
+            "pt": "Yukata Japonês de Sakura"
+          }
+        }
+      },
+      {
+        "index": 2500,
+        "id": "set_101_0",
+        "fields": {
+          "name": {
+            "source": "Ninja Assassin Clothing",
+            "pt": "Traje de Ninja Assassino"
+          },
+          "description": {
+            "source": "Ninja Assassin Clothing",
+            "pt": "Traje de Ninja Assassino"
+          }
+        }
+      },
+      {
+        "index": 2501,
+        "id": "set_101_1",
+        "fields": {
+          "name": {
+            "source": "Ninja Assassin Clothing",
+            "pt": "Traje de Ninja Assassino"
+          },
+          "description": {
+            "source": "Ninja Assassin Clothing",
+            "pt": "Traje de Ninja Assassino"
+          }
+        }
+      },
+      {
+        "index": 2502,
+        "id": "set_102_0",
+        "fields": {
+          "name": {
+            "source": "Phoenix Clothing",
+            "pt": "Traje de Fênix"
+          },
+          "description": {
+            "source": "Phoenix Clothing",
+            "pt": "Traje de Fênix"
+          }
+        }
+      },
+      {
+        "index": 2503,
+        "id": "set_102_1",
+        "fields": {
+          "name": {
+            "source": "Phoenix Clothing",
+            "pt": "Traje de Fênix"
+          },
+          "description": {
+            "source": "Phoenix Clothing",
+            "pt": "Traje de Fênix"
+          }
+        }
+      },
+      {
+        "index": 2504,
+        "id": "set_103_0",
+        "fields": {
+          "name": {
+            "source": "Wind Ninja Outfit",
+            "pt": "Traje de Ninja do Vento"
+          },
+          "description": {
+            "source": "Awarded for logging into the game during the open beta before January 1st.",
+            "pt": "Concedido por entrar no jogo durante o beta aberto antes de 1º de janeiro."
+          }
+        }
+      },
+      {
+        "index": 2505,
+        "id": "set_103_1",
+        "fields": {
+          "name": {
+            "source": "Wind Ninja Outfit",
+            "pt": "Traje de Ninja do Vento"
+          },
+          "description": {
+            "source": "Awarded for logging into the game during the open beta before January 1st.",
+            "pt": "Concedido por entrar no jogo durante o beta aberto antes de 1º de janeiro."
+          }
+        }
+      },
+      {
+        "index": 2506,
+        "id": "set_104_0",
+        "fields": {
+          "name": {
+            "source": "Phantom Combat Suit",
+            "pt": "Traje Fantasma de Combate"
+          },
+          "description": {
+            "source": "A full set of iron gear, for the toughest ninjas.",
+            "pt": "Um conjunto completo de equipamentos de ferro, para os ninjas mais resistentes."
+          }
+        }
+      },
+      {
+        "index": 2507,
+        "id": "set_104_1",
+        "fields": {
+          "name": {
+            "source": "Phantom Combat Suit",
+            "pt": "Traje Fantasma de Combate"
+          },
+          "description": {
+            "source": "A full set of iron gear, for the toughest ninjas.",
+            "pt": "Um conjunto completo de equipamentos de ferro, para os ninjas mais resistentes."
+          }
+        }
+      },
+      {
+        "index": 2508,
+        "id": "set_105_0",
+        "fields": {
+          "name": {
+            "source": "Iron Ninja Armor",
+            "pt": "Armadura Ninja de Ferro"
+          },
+          "description": {
+            "source": "The Ninja Armor that is made with Iron and Steel.",
+            "pt": "Armadura ninja feita de ferro e aço."
+          }
+        }
+      },
+      {
+        "index": 2509,
+        "id": "set_105_1",
+        "fields": {
+          "name": {
+            "source": "Iron Ninja Armor",
+            "pt": "Armadura Ninja de Ferro"
+          },
+          "description": {
+            "source": "The Ninja Armor that is made with Iron and Steel.",
+            "pt": "Armadura ninja feita de ferro e aço."
+          }
+        }
+      },
+      {
+        "index": 2510,
+        "id": "set_106_0",
+        "fields": {
+          "name": {
+            "source": "2022 Battle Suit",
+            "pt": "Traje de Combate de 2022"
+          },
+          "description": {
+            "source": "An awesome way to kickstart the new year with !",
+            "pt": "Uma maneira incrível de começar o ano novo!"
+          }
+        }
+      },
+      {
+        "index": 2511,
+        "id": "set_106_1",
+        "fields": {
+          "name": {
+            "source": "2022 Battle Suit",
+            "pt": "Traje de Combate de 2022"
+          },
+          "description": {
+            "source": "An awesome way to kickstart the new year with !",
+            "pt": "Uma maneira incrível de começar o ano novo!"
+          }
+        }
+      },
+      {
+        "index": 2512,
+        "id": "set_107_0",
+        "fields": {
+          "name": {
+            "source": "2022 Elite Battle Suit",
+            "pt": "Traje de Combate de Elite de 2022"
+          },
+          "description": {
+            "source": "An awesome way to kickstart the new year with !",
+            "pt": "Uma maneira incrível de começar o ano novo!"
+          }
+        }
+      },
+      {
+        "index": 2513,
+        "id": "set_107_1",
+        "fields": {
+          "name": {
+            "source": "2022 Elite Battle Suit",
+            "pt": "Traje de Combate de Elite de 2022"
+          },
+          "description": {
+            "source": "An awesome way to kickstart the new year with !",
+            "pt": "Uma maneira incrível de começar o ano novo!"
+          }
+        }
+      },
+      {
+        "index": 2514,
+        "id": "set_108_0",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2515,
+        "id": "set_108_1",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2516,
+        "id": "set_109_0",
+        "fields": {
+          "name": {
+            "source": "Crimson Christmas Set",
+            "pt": "Conjunto Carmesim de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2517,
+        "id": "set_109_1",
+        "fields": {
+          "name": {
+            "source": "Crimson Christmas Set",
+            "pt": "Conjunto Carmesim de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2518,
+        "id": "set_110_0",
+        "fields": {
+          "name": {
+            "source": "Ice Village Elite Ninja Suit",
+            "pt": "Traje de Ninja de Elite da Vila do Gelo"
+          },
+          "description": {
+            "source": "Ice Village Elite Ninja Suit",
+            "pt": "Traje de Ninja de Elite da Vila do Gelo"
+          }
+        }
+      },
+      {
+        "index": 2519,
+        "id": "set_110_1",
+        "fields": {
+          "name": {
+            "source": "Ice Village Elite Ninja Suit",
+            "pt": "Traje de Ninja de Elite da Vila do Gelo"
+          },
+          "description": {
+            "source": "Ice Village Elite Ninja Suit",
+            "pt": "Traje de Ninja de Elite da Vila do Gelo"
+          }
+        }
+      },
+      {
+        "index": 2520,
+        "id": "set_111_0",
+        "fields": {
+          "name": {
+            "source": "Snowman Pajama Set",
+            "pt": "Conjunto de Pijama de Boneco de Neve"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2521,
+        "id": "set_111_1",
+        "fields": {
+          "name": {
+            "source": "Snowman Pajama Set",
+            "pt": "Conjunto de Pijama de Boneco de Neve"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2522,
+        "id": "set_112_0",
+        "fields": {
+          "name": {
+            "source": "Red Formal Set",
+            "pt": "Conjunto Formal Vermelho"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2022"
+          }
+        }
+      },
+      {
+        "index": 2523,
+        "id": "set_112_1",
+        "fields": {
+          "name": {
+            "source": "Red Formal Set",
+            "pt": "Conjunto Formal Vermelho"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2022"
+          }
+        }
+      },
+      {
+        "index": 2524,
+        "id": "set_113_0",
+        "fields": {
+          "name": {
+            "source": "Glacial Clothing",
+            "pt": "Traje Glacial"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2525,
+        "id": "set_113_1",
+        "fields": {
+          "name": {
+            "source": "Glacial Clothing",
+            "pt": "Traje Glacial"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2526,
+        "id": "set_114_0",
+        "fields": {
+          "name": {
+            "source": "Angel Robe",
+            "pt": "Túnica de Anjo"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set (Premium User Only)",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021 (Apenas para usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 2527,
+        "id": "set_114_1",
+        "fields": {
+          "name": {
+            "source": "Angel Robe",
+            "pt": "Túnica de Anjo"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set (Premium User Only)",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021 (Apenas para usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 2528,
+        "id": "set_115_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Suit",
+            "pt": "Traje de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2529,
+        "id": "set_115_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Suit",
+            "pt": "Traje de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2530,
+        "id": "set_116_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Suit",
+            "pt": "Traje de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2531,
+        "id": "set_116_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Suit",
+            "pt": "Traje de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2532,
+        "id": "set_117_0",
+        "fields": {
+          "name": {
+            "source": "Reindeer Costume",
+            "pt": "Fantasia de Rena"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2533,
+        "id": "set_117_1",
+        "fields": {
+          "name": {
+            "source": "Reindeer Costume",
+            "pt": "Fantasia de Rena"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2534,
+        "id": "set_118_0",
+        "fields": {
+          "name": {
+            "source": "Reindeer Costume",
+            "pt": "Fantasia de Rena"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2535,
+        "id": "set_118_1",
+        "fields": {
+          "name": {
+            "source": "Reindeer Costume",
+            "pt": "Fantasia de Rena"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2536,
+        "id": "set_119_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Tree Outfit",
+            "pt": "Fantasia de Árvore de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2537,
+        "id": "set_119_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Tree Outfit",
+            "pt": "Fantasia de Árvore de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2538,
+        "id": "set_120_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Tree Outfit",
+            "pt": "Fantasia de Árvore de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2539,
+        "id": "set_120_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Tree Outfit",
+            "pt": "Fantasia de Árvore de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2540,
+        "id": "set_121_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Snowman Outfit",
+            "pt": "Fantasia Natalina de Boneco de Neve"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2541,
+        "id": "set_121_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Snowman Outfit",
+            "pt": "Fantasia Natalina de Boneco de Neve"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2542,
+        "id": "set_122_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Snowman Outfit",
+            "pt": "Fantasia Natalina de Boneco de Neve"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2543,
+        "id": "set_122_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Snowman Outfit",
+            "pt": "Fantasia Natalina de Boneco de Neve"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2544,
+        "id": "set_123_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Elf Outfit",
+            "pt": "Fantasia de Elfo de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2545,
+        "id": "set_123_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Elf Outfit",
+            "pt": "Fantasia de Elfo de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2546,
+        "id": "set_124_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Elf Outfit",
+            "pt": "Fantasia de Elfo de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2547,
+        "id": "set_124_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Elf Outfit",
+            "pt": "Fantasia de Elfo de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2548,
+        "id": "set_125_0",
+        "fields": {
+          "name": {
+            "source": "Traditional Christmas Outfit",
+            "pt": "Traje Tradicional de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2549,
+        "id": "set_125_1",
+        "fields": {
+          "name": {
+            "source": "Traditional Christmas Outfit",
+            "pt": "Traje Tradicional de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2550,
+        "id": "set_126_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Snowman Outfit",
+            "pt": "Fantasia Natalina de Boneco de Neve"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2551,
+        "id": "set_126_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Snowman Outfit",
+            "pt": "Fantasia Natalina de Boneco de Neve"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2552,
+        "id": "set_127_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Snowman Outfit",
+            "pt": "Fantasia Natalina de Boneco de Neve"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2553,
+        "id": "set_127_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Snowman Outfit",
+            "pt": "Fantasia Natalina de Boneco de Neve"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2554,
+        "id": "set_128_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Tree Outfit",
+            "pt": "Fantasia de Árvore de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2555,
+        "id": "set_128_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Tree Outfit",
+            "pt": "Fantasia de Árvore de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2556,
+        "id": "set_129_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Tree Outfit",
+            "pt": "Fantasia de Árvore de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2557,
+        "id": "set_129_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Tree Outfit",
+            "pt": "Fantasia de Árvore de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2558,
+        "id": "set_130_0",
+        "fields": {
+          "name": {
+            "source": "Santa Christmas Set",
+            "pt": "Conjunto Natalino do Papai Noel"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2559,
+        "id": "set_130_1",
+        "fields": {
+          "name": {
+            "source": "Santa Christmas Set",
+            "pt": "Conjunto Natalino do Papai Noel"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2560,
+        "id": "set_131_0",
+        "fields": {
+          "name": {
+            "source": "Arctic Scout Set",
+            "pt": "Conjunto de Explorador Ártico"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2561,
+        "id": "set_131_1",
+        "fields": {
+          "name": {
+            "source": "Arctic Scout Set",
+            "pt": "Conjunto de Explorador Ártico"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Event Set",
+            "pt": "Conjunto Limitado do Evento de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 2562,
+        "id": "set_132_0",
+        "fields": {
+          "name": {
+            "source": "Wedding Kimono",
+            "pt": "Kimono de Casamento"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2563,
+        "id": "set_132_1",
+        "fields": {
+          "name": {
+            "source": "Wedding Kimono",
+            "pt": "Kimono de Casamento"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2564,
+        "id": "set_133_0",
+        "fields": {
+          "name": {
+            "source": "Heart Shinobi Uniform",
+            "pt": "Uniforme Shinobi de Coração"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2565,
+        "id": "set_133_1",
+        "fields": {
+          "name": {
+            "source": "Heart Shinobi Uniform",
+            "pt": "Uniforme Shinobi de Coração"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2566,
+        "id": "set_134_0",
+        "fields": {
+          "name": {
+            "source": "School Uniform",
+            "pt": "Uniforme Escolar"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2567,
+        "id": "set_134_1",
+        "fields": {
+          "name": {
+            "source": "School Uniform",
+            "pt": "Uniforme Escolar"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2568,
+        "id": "set_135_0",
+        "fields": {
+          "name": {
+            "source": "Rococo Formal Attire",
+            "pt": "Traje Formal Rococó"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2569,
+        "id": "set_135_1",
+        "fields": {
+          "name": {
+            "source": "Rococo Formal Attire",
+            "pt": "Traje Formal Rococó"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2570,
+        "id": "set_136_0",
+        "fields": {
+          "name": {
+            "source": "Japanese Kimono",
+            "pt": "Kimono Japonês"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2571,
+        "id": "set_136_1",
+        "fields": {
+          "name": {
+            "source": "Japanese Kimono",
+            "pt": "Kimono Japonês"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2572,
+        "id": "set_137_0",
+        "fields": {
+          "name": {
+            "source": "Valentines Day Tuxedo (Black)",
+            "pt": "Smoking do Dia dos Namorados (Preto)"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2573,
+        "id": "set_137_1",
+        "fields": {
+          "name": {
+            "source": "Valentines Day Formal Dress (Red)",
+            "pt": "Vestido Formal do Dia dos Namorados (Vermelho)"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2574,
+        "id": "set_138_0",
+        "fields": {
+          "name": {
+            "source": "Valentines Day Tuxedo (White)",
+            "pt": "Smoking do Dia dos Namorados (Branco)"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2575,
+        "id": "set_138_1",
+        "fields": {
+          "name": {
+            "source": "Valentines Day Formal Dress (Pink)",
+            "pt": "Vestido Formal do Dia dos Namorados (Rosa)"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2576,
+        "id": "set_139_0",
+        "fields": {
+          "name": {
+            "source": "Star Night Jinbei with Geta",
+            "pt": "Jinbei de Noite Estrelada com Geta"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2577,
+        "id": "set_139_1",
+        "fields": {
+          "name": {
+            "source": "Star Night Yukata with Sakura Obi",
+            "pt": "Yukata de Noite Estrelada com Obi de Sakura"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2578,
+        "id": "set_140_0",
+        "fields": {
+          "name": {
+            "source": "Party Shirt",
+            "pt": "Camisa de Festa"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2579,
+        "id": "set_140_1",
+        "fields": {
+          "name": {
+            "source": "Party Skirt",
+            "pt": "Saia de Festa"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2580,
+        "id": "set_141_0",
+        "fields": {
+          "name": {
+            "source": "Valentine Dating Suit",
+            "pt": "Traje para Encontro do Dia dos Namorados"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2581,
+        "id": "set_141_1",
+        "fields": {
+          "name": {
+            "source": "Valentine Dating Skirt",
+            "pt": "Saia para Encontro do Dia dos Namorados"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2582,
+        "id": "set_142_0",
+        "fields": {
+          "name": {
+            "source": "Blood Fire Armor",
+            "pt": "Armadura de Fogo Sanguíneo"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2583,
+        "id": "set_142_1",
+        "fields": {
+          "name": {
+            "source": "Blood Fire Armor",
+            "pt": "Armadura de Fogo Sanguíneo"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2584,
+        "id": "set_831_0",
+        "fields": {
+          "name": {
+            "source": "Elite Fire Ninja Suit",
+            "pt": "Traje de Ninja de Elite do Fogo"
+          },
+          "description": {
+            "source": "Limited from Welcome Package Gift",
+            "pt": "Exclusivo do presente do Pacote de Boas-Vindas"
+          }
+        }
+      },
+      {
+        "index": 2585,
+        "id": "set_831_1",
+        "fields": {
+          "name": {
+            "source": "Elite Fire Ninja Suit",
+            "pt": "Traje de Ninja de Elite do Fogo"
+          },
+          "description": {
+            "source": "Limited from Welcome Package Gift",
+            "pt": "Exclusivo do presente do Pacote de Boas-Vindas"
+          }
+        }
+      },
+      {
+        "index": 2586,
+        "id": "set_144_0",
+        "fields": {
+          "name": {
+            "source": "Flame Warrior Armor",
+            "pt": "Armadura de Guerreiro das Chamas"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2587,
+        "id": "set_144_1",
+        "fields": {
+          "name": {
+            "source": "Flame Warrior Armor",
+            "pt": "Armadura de Guerreiro das Chamas"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2588,
+        "id": "set_145_0",
+        "fields": {
+          "name": {
+            "source": "Crimson Armor",
+            "pt": "Armadura Carmesim"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2589,
+        "id": "set_145_1",
+        "fields": {
+          "name": {
+            "source": "Crimson Armor",
+            "pt": "Armadura Carmesim"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2590,
+        "id": "set_146_0",
+        "fields": {
+          "name": {
+            "source": "Ninja Valentine Suit",
+            "pt": "Traje Ninja do Dia dos Namorados"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2591,
+        "id": "set_146_1",
+        "fields": {
+          "name": {
+            "source": "Ninja Valentine Suit",
+            "pt": "Traje Ninja do Dia dos Namorados"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2592,
+        "id": "set_147_0",
+        "fields": {
+          "name": {
+            "source": "Gutsy Ninja Costume",
+            "pt": "Traje de Ninja Corajoso"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2593,
+        "id": "set_147_1",
+        "fields": {
+          "name": {
+            "source": "Gutsy Ninja Costume",
+            "pt": "Traje de Ninja Corajoso"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2594,
+        "id": "set_148_0",
+        "fields": {
+          "name": {
+            "source": "Traditional Valentines Costume",
+            "pt": "Traje Tradicional do Dia dos Namorados"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2595,
+        "id": "set_148_1",
+        "fields": {
+          "name": {
+            "source": "Traditional Valentines Costume",
+            "pt": "Traje Tradicional do Dia dos Namorados"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2596,
+        "id": "set_149_0",
+        "fields": {
+          "name": {
+            "source": "Winter Ninja Armor",
+            "pt": "Armadura Ninja de Inverno"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2597,
+        "id": "set_149_1",
+        "fields": {
+          "name": {
+            "source": "Winter Ninja Armor",
+            "pt": "Armadura Ninja de Inverno"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
       }
     ],
     "pending": [
@@ -32629,7 +35686,8 @@
       "Batch 29: completed back category. Shared value/scope wording preserved for back_2350/2351/2364/2375/6003/6018/6029/6032/6036/6038/6043/7000/7011; back_6004 agility percentage preserved; back_6005/8004/8010/8012/8026 recovery frequency unspecified; back_6005 purify not explicitly chance; back_2376 dodge owner unspecified; back_2385/6033/7006 HP owner unspecified; back_6030 fixed burn 300; back_6028 SP preserved; back_8015/8016 SS8 description labels preserved distinct from S8 names; back_8027 restriction applies to any skills, back_6007/8028 frozen damage reduction 80% retained; back_6047 Not Available translated. Mechbuser, Leak, Sembrani, Lembuswana, Syal, proper names retained; back_2337/2367/2378/6017/6043/7012 names provisional pending visual review.",
       "Batch 30: completed accessory category and item_01–34. Shared value scope preserved for accessory_2080/2098/2124/7003/7007; accessory_13 combustion not explicitly chance; accessory_29 restriction specifically ninjutsu; accessory_43 two separate HP recoveries; accessory_2004 malformed '4% turns' interpreted as per turn, verify; accessory_2109/2118 recovery frequency unspecified; accessory_2119 block wording retained; item_24 resource not explicitly specified after 800, not added; Wold, LOBAK, Warjan, Kupat, Giok, Wulmar and other proper names retained. Accessory_30/2005/2013/2056/2088/2090/2096/2101/2122 name or spelling provisional pending visual review.",
       "Batch 31: completed remaining item category (item_35–58), followed by materials through material_941. SageMie, Foll, Gan, Kari Gumi, Sengyi and proper names retained; material_58 Valentine's name/Christmas description mismatch preserved; material_601/610 source paw terminology preserved; material_774 Five Dragon wording provisional; event and gacha UI labels, stamina=vigor, material market=Mercado de Materiais and Dragon Hunt=Caçada ao Dragão provisional pending client review. Item_53 literal % retained; original HP/CP/SP/MP and quantities preserved.",
-      "Batch 32: material_2001–2191, excluding absent IDs 2049/2050. Source mismatches material_2006/2007 Peci and Ramadhan description, material_2056 Ketupat, material_2106 Beast Core Coin and material_2154 Snake Scale preserved; unquantified energy in material_2055/2069/2075/2087 retained; material_2107–2109 2k/5k/10k retained. Proper terms Ketupat, Sarung, Peci, Angpao, Kupat, Tepok, Yeoui, Chainer, Salus, Kari Mori, Yosuzume, Garuda, Treant, Trishula, Kappa, Ebisu, Taiko, Kirin retained. Material_2092 Multiple of Love, 2123 Piece Armor Chainer, 2151 Pitch Energy Core, 2169 Paddy and 2189 Leviathan Poin Coin provisional pending visual review; event UI labels provisional. Obvious source spelling errors localized without changing mechanics."
+      "Batch 32: material_2001–2191, excluding absent IDs 2049/2050. Source mismatches material_2006/2007 Peci and Ramadhan description, material_2056 Ketupat, material_2106 Beast Core Coin and material_2154 Snake Scale preserved; unquantified energy in material_2055/2069/2075/2087 retained; material_2107–2109 2k/5k/10k retained. Proper terms Ketupat, Sarung, Peci, Angpao, Kupat, Tepok, Yeoui, Chainer, Salus, Kari Mori, Yosuzume, Garuda, Treant, Trishula, Kappa, Ebisu, Taiko, Kirin retained. Material_2092 Multiple of Love, 2123 Piece Armor Chainer, 2151 Pitch Energy Core, 2169 Paddy and 2189 Leviathan Poin Coin provisional pending visual review; event UI labels provisional. Obvious source spelling errors localized without changing mechanics.",
+      "Batch 33: completed material and essential categories, then set_01_0 through set_149_1 (inclusive). Preserved material event years, Draw vs exchange, essential TP quantities and Jounin restriction, skill levels 1-80 and one school, bundle contents, 1 of 3 consumables, premium restriction, original Christmas year mismatches and repeated set names. Material_2192 Moth Feather, 2229 Frost Bound Spirit Seal, 2223 Cranberry Core, set_19_1 Muraski Print, set_05_1 Sanin spelling and ambiguous clothing names provisional pending asset review. Gan, Fukubukuro, Kaiju, Kyunoki, proper names retained. Event names and bundle labels provisional until in-game verification."
     ]
   },
   "notes": [
