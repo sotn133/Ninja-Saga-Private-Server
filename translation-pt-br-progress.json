@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 4096,
-    "changed_fields": 7751,
-    "next_index": 4096,
+    "reviewed_records": 4498,
+    "changed_fields": 8531,
+    "next_index": 4498,
     "entries": [
       {
         "index": 0,
@@ -55594,6 +55594,5538 @@
             "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 42"
           }
         }
+      },
+      {
+        "index": 4096,
+        "id": "set_6172_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 43 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 43"
+          }
+        }
+      },
+      {
+        "index": 4097,
+        "id": "set_6172_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 43 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 43"
+          }
+        }
+      },
+      {
+        "index": 4098,
+        "id": "set_6173_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 43 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 43"
+          }
+        }
+      },
+      {
+        "index": 4099,
+        "id": "set_6173_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 43 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 43"
+          }
+        }
+      },
+      {
+        "index": 4100,
+        "id": "set_6174_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 43 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 43"
+          }
+        }
+      },
+      {
+        "index": 4101,
+        "id": "set_6174_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 43 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 43"
+          }
+        }
+      },
+      {
+        "index": 4102,
+        "id": "set_6175_0",
+        "fields": {
+          "name": {
+            "source": "S43 Costume",
+            "pt": "S43 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 43",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 43"
+          }
+        }
+      },
+      {
+        "index": 4103,
+        "id": "set_6175_1",
+        "fields": {
+          "name": {
+            "source": "S43 Costume",
+            "pt": "S43 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 43",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 43"
+          }
+        }
+      },
+      {
+        "index": 4104,
+        "id": "set_6176_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 44 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 44"
+          }
+        }
+      },
+      {
+        "index": 4105,
+        "id": "set_6176_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 44 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 44"
+          }
+        }
+      },
+      {
+        "index": 4106,
+        "id": "set_6177_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 44 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 44"
+          }
+        }
+      },
+      {
+        "index": 4107,
+        "id": "set_6177_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 44 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 44"
+          }
+        }
+      },
+      {
+        "index": 4108,
+        "id": "set_6178_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 44 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 44"
+          }
+        }
+      },
+      {
+        "index": 4109,
+        "id": "set_6178_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 44 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 44"
+          }
+        }
+      },
+      {
+        "index": 4110,
+        "id": "set_6179_0",
+        "fields": {
+          "name": {
+            "source": "S44 Costume",
+            "pt": "S44 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 44",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 44"
+          }
+        }
+      },
+      {
+        "index": 4111,
+        "id": "set_6179_1",
+        "fields": {
+          "name": {
+            "source": "S44 Costume",
+            "pt": "S44 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 44",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 44"
+          }
+        }
+      },
+      {
+        "index": 4112,
+        "id": "set_6180_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 45 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 45"
+          }
+        }
+      },
+      {
+        "index": 4113,
+        "id": "set_6180_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 45 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 45"
+          }
+        }
+      },
+      {
+        "index": 4114,
+        "id": "set_6181_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 45 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 45"
+          }
+        }
+      },
+      {
+        "index": 4115,
+        "id": "set_6181_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 45 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 45"
+          }
+        }
+      },
+      {
+        "index": 4116,
+        "id": "set_6182_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 45 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 45"
+          }
+        }
+      },
+      {
+        "index": 4117,
+        "id": "set_6182_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 45 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 45"
+          }
+        }
+      },
+      {
+        "index": 4118,
+        "id": "set_6183_0",
+        "fields": {
+          "name": {
+            "source": "S45 Costume",
+            "pt": "S45 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 45",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 45"
+          }
+        }
+      },
+      {
+        "index": 4119,
+        "id": "set_6183_1",
+        "fields": {
+          "name": {
+            "source": "S45 Costume",
+            "pt": "S45 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 45",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 45"
+          }
+        }
+      },
+      {
+        "index": 4120,
+        "id": "set_6184_0",
+        "fields": {
+          "name": {
+            "source": "S46 Champion",
+            "pt": "S46 Campeão"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 46 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 46"
+          }
+        }
+      },
+      {
+        "index": 4121,
+        "id": "set_6184_1",
+        "fields": {
+          "name": {
+            "source": "S46 Champion",
+            "pt": "S46 Campeão"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 46 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 46"
+          }
+        }
+      },
+      {
+        "index": 4122,
+        "id": "set_6185_0",
+        "fields": {
+          "name": {
+            "source": "S46 Runner Up",
+            "pt": "S46 Vice-campeão"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 46 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 46"
+          }
+        }
+      },
+      {
+        "index": 4123,
+        "id": "set_6185_1",
+        "fields": {
+          "name": {
+            "source": "S46 Runner Up",
+            "pt": "S46 Vice-campeão"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 46 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 46"
+          }
+        }
+      },
+      {
+        "index": 4124,
+        "id": "set_6186_0",
+        "fields": {
+          "name": {
+            "source": "S46 Runner Up",
+            "pt": "S46 Vice-campeão"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 46 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 46"
+          }
+        }
+      },
+      {
+        "index": 4125,
+        "id": "set_6186_1",
+        "fields": {
+          "name": {
+            "source": "S46 Runner Up",
+            "pt": "S46 Vice-campeão"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 46 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 46"
+          }
+        }
+      },
+      {
+        "index": 4126,
+        "id": "set_6187_0",
+        "fields": {
+          "name": {
+            "source": "S46 Costume",
+            "pt": "S46 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 46",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 46"
+          }
+        }
+      },
+      {
+        "index": 4127,
+        "id": "set_6187_1",
+        "fields": {
+          "name": {
+            "source": "S46 Costume",
+            "pt": "S46 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 46",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 46"
+          }
+        }
+      },
+      {
+        "index": 4128,
+        "id": "set_7000_0",
+        "fields": {
+          "name": {
+            "source": "S0 Shadow War Champion",
+            "pt": "S0 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 0 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 0"
+          }
+        }
+      },
+      {
+        "index": 4129,
+        "id": "set_7000_1",
+        "fields": {
+          "name": {
+            "source": "S0 Shadow War Champion",
+            "pt": "S0 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 0 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 0"
+          }
+        }
+      },
+      {
+        "index": 4130,
+        "id": "set_7001_0",
+        "fields": {
+          "name": {
+            "source": "S0 Shadow War Runner Up",
+            "pt": "S0 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 0 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 0"
+          }
+        }
+      },
+      {
+        "index": 4131,
+        "id": "set_7001_1",
+        "fields": {
+          "name": {
+            "source": "S0 Shadow War Runner Up",
+            "pt": "S0 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 0 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 0"
+          }
+        }
+      },
+      {
+        "index": 4132,
+        "id": "set_7002_0",
+        "fields": {
+          "name": {
+            "source": "S0 Shadow War Participant",
+            "pt": "S0 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 0",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 0"
+          }
+        }
+      },
+      {
+        "index": 4133,
+        "id": "set_7002_1",
+        "fields": {
+          "name": {
+            "source": "S0 Shadow War Participant",
+            "pt": "S0 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 0",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 0"
+          }
+        }
+      },
+      {
+        "index": 4134,
+        "id": "set_7003_0",
+        "fields": {
+          "name": {
+            "source": "S1 Shadow War Champion",
+            "pt": "S1 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 1 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 1"
+          }
+        }
+      },
+      {
+        "index": 4135,
+        "id": "set_7003_1",
+        "fields": {
+          "name": {
+            "source": "S1 Shadow War Champion",
+            "pt": "S1 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 1 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 1"
+          }
+        }
+      },
+      {
+        "index": 4136,
+        "id": "set_7004_0",
+        "fields": {
+          "name": {
+            "source": "S1 Shadow War Runner Up",
+            "pt": "S1 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 1 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 1"
+          }
+        }
+      },
+      {
+        "index": 4137,
+        "id": "set_7004_1",
+        "fields": {
+          "name": {
+            "source": "S1 Shadow War Runner Up",
+            "pt": "S1 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 1 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 1"
+          }
+        }
+      },
+      {
+        "index": 4138,
+        "id": "set_7005_0",
+        "fields": {
+          "name": {
+            "source": "S1 Shadow War Participant",
+            "pt": "S1 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 1",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 1"
+          }
+        }
+      },
+      {
+        "index": 4139,
+        "id": "set_7005_1",
+        "fields": {
+          "name": {
+            "source": "S1 Shadow War Participant",
+            "pt": "S1 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 1",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 1"
+          }
+        }
+      },
+      {
+        "index": 4140,
+        "id": "set_7006_0",
+        "fields": {
+          "name": {
+            "source": "S2 Shadow War Champion",
+            "pt": "S2 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 2 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 2"
+          }
+        }
+      },
+      {
+        "index": 4141,
+        "id": "set_7006_1",
+        "fields": {
+          "name": {
+            "source": "S2 Shadow War Champion",
+            "pt": "S2 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 2 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 2"
+          }
+        }
+      },
+      {
+        "index": 4142,
+        "id": "set_7007_0",
+        "fields": {
+          "name": {
+            "source": "S2 Shadow War Runner Up",
+            "pt": "S2 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 2 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 2"
+          }
+        }
+      },
+      {
+        "index": 4143,
+        "id": "set_7007_1",
+        "fields": {
+          "name": {
+            "source": "S2 Shadow War Runner Up",
+            "pt": "S2 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 2 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 2"
+          }
+        }
+      },
+      {
+        "index": 4144,
+        "id": "set_7008_0",
+        "fields": {
+          "name": {
+            "source": "S2 Shadow War Participant",
+            "pt": "S2 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 2",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 2"
+          }
+        }
+      },
+      {
+        "index": 4145,
+        "id": "set_7008_1",
+        "fields": {
+          "name": {
+            "source": "S2 Shadow War Participant",
+            "pt": "S2 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 2",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 2"
+          }
+        }
+      },
+      {
+        "index": 4146,
+        "id": "set_7009_0",
+        "fields": {
+          "name": {
+            "source": "S3 Shadow War Champion",
+            "pt": "S3 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 3 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 3"
+          }
+        }
+      },
+      {
+        "index": 4147,
+        "id": "set_7009_1",
+        "fields": {
+          "name": {
+            "source": "S3 Shadow War Champion",
+            "pt": "S3 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 3 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 3"
+          }
+        }
+      },
+      {
+        "index": 4148,
+        "id": "set_7010_0",
+        "fields": {
+          "name": {
+            "source": "S3 Shadow War Runner Up",
+            "pt": "S3 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 3 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 3"
+          }
+        }
+      },
+      {
+        "index": 4149,
+        "id": "set_7010_1",
+        "fields": {
+          "name": {
+            "source": "S3 Shadow War Runner Up",
+            "pt": "S3 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 3 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 3"
+          }
+        }
+      },
+      {
+        "index": 4150,
+        "id": "set_7011_0",
+        "fields": {
+          "name": {
+            "source": "S3 Shadow War Participant",
+            "pt": "S3 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 3",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 3"
+          }
+        }
+      },
+      {
+        "index": 4151,
+        "id": "set_7011_1",
+        "fields": {
+          "name": {
+            "source": "S3 Shadow War Participant",
+            "pt": "S3 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 3",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 3"
+          }
+        }
+      },
+      {
+        "index": 4152,
+        "id": "set_7012_0",
+        "fields": {
+          "name": {
+            "source": "S4 Shadow War Champion",
+            "pt": "S4 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 4 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 4"
+          }
+        }
+      },
+      {
+        "index": 4153,
+        "id": "set_7012_1",
+        "fields": {
+          "name": {
+            "source": "S4 Shadow War Champion",
+            "pt": "S4 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 4 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 4"
+          }
+        }
+      },
+      {
+        "index": 4154,
+        "id": "set_7013_0",
+        "fields": {
+          "name": {
+            "source": "S4 Shadow War Runner Up",
+            "pt": "S4 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 4 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 4"
+          }
+        }
+      },
+      {
+        "index": 4155,
+        "id": "set_7013_1",
+        "fields": {
+          "name": {
+            "source": "S4 Shadow War Runner Up",
+            "pt": "S4 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 4 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 4"
+          }
+        }
+      },
+      {
+        "index": 4156,
+        "id": "set_7014_0",
+        "fields": {
+          "name": {
+            "source": "S4 Shadow War Participant",
+            "pt": "S4 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 4",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 4"
+          }
+        }
+      },
+      {
+        "index": 4157,
+        "id": "set_7014_1",
+        "fields": {
+          "name": {
+            "source": "S4 Shadow War Participant",
+            "pt": "S4 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 4",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 4"
+          }
+        }
+      },
+      {
+        "index": 4158,
+        "id": "set_7015_0",
+        "fields": {
+          "name": {
+            "source": "S5 Shadow War Champion",
+            "pt": "S5 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 5 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 5"
+          }
+        }
+      },
+      {
+        "index": 4159,
+        "id": "set_7015_1",
+        "fields": {
+          "name": {
+            "source": "S5 Shadow War Champion",
+            "pt": "S5 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 5 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 5"
+          }
+        }
+      },
+      {
+        "index": 4160,
+        "id": "set_7016_0",
+        "fields": {
+          "name": {
+            "source": "S5 Shadow War Runner Up",
+            "pt": "S5 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 5 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 5"
+          }
+        }
+      },
+      {
+        "index": 4161,
+        "id": "set_7016_1",
+        "fields": {
+          "name": {
+            "source": "S5 Shadow War Runner Up",
+            "pt": "S5 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 5 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 5"
+          }
+        }
+      },
+      {
+        "index": 4162,
+        "id": "set_7017_0",
+        "fields": {
+          "name": {
+            "source": "S5 Shadow War Participant",
+            "pt": "S5 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 5",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 5"
+          }
+        }
+      },
+      {
+        "index": 4163,
+        "id": "set_7017_1",
+        "fields": {
+          "name": {
+            "source": "S5 Shadow War Participant",
+            "pt": "S5 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 5",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 5"
+          }
+        }
+      },
+      {
+        "index": 4164,
+        "id": "set_7018_0",
+        "fields": {
+          "name": {
+            "source": "S6 Shadow War Champion",
+            "pt": "S6 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 6 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 6"
+          }
+        }
+      },
+      {
+        "index": 4165,
+        "id": "set_7018_1",
+        "fields": {
+          "name": {
+            "source": "S6 Shadow War Champion",
+            "pt": "S6 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 6 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 6"
+          }
+        }
+      },
+      {
+        "index": 4166,
+        "id": "set_7019_0",
+        "fields": {
+          "name": {
+            "source": "S6 Shadow War Runner Up",
+            "pt": "S6 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 6 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 6"
+          }
+        }
+      },
+      {
+        "index": 4167,
+        "id": "set_7019_1",
+        "fields": {
+          "name": {
+            "source": "S6 Shadow War Runner Up",
+            "pt": "S6 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 6 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 6"
+          }
+        }
+      },
+      {
+        "index": 4168,
+        "id": "set_7020_0",
+        "fields": {
+          "name": {
+            "source": "S6 Shadow War Participant",
+            "pt": "S6 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 6",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 6"
+          }
+        }
+      },
+      {
+        "index": 4169,
+        "id": "set_7020_1",
+        "fields": {
+          "name": {
+            "source": "S6 Shadow War Participant",
+            "pt": "S6 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 6",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 6"
+          }
+        }
+      },
+      {
+        "index": 4170,
+        "id": "set_7021_0",
+        "fields": {
+          "name": {
+            "source": "S7 Shadow War Champion",
+            "pt": "S7 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 7 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 7"
+          }
+        }
+      },
+      {
+        "index": 4171,
+        "id": "set_7021_1",
+        "fields": {
+          "name": {
+            "source": "S7 Shadow War Champion",
+            "pt": "S7 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 7 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 7"
+          }
+        }
+      },
+      {
+        "index": 4172,
+        "id": "set_7022_0",
+        "fields": {
+          "name": {
+            "source": "S7 Shadow War Runner Up",
+            "pt": "S7 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 7 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 7"
+          }
+        }
+      },
+      {
+        "index": 4173,
+        "id": "set_7022_1",
+        "fields": {
+          "name": {
+            "source": "S7 Shadow War Runner Up",
+            "pt": "S7 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 7 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 7"
+          }
+        }
+      },
+      {
+        "index": 4174,
+        "id": "set_7023_0",
+        "fields": {
+          "name": {
+            "source": "S7 Shadow War Participant",
+            "pt": "S7 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 7",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 7"
+          }
+        }
+      },
+      {
+        "index": 4175,
+        "id": "set_7023_1",
+        "fields": {
+          "name": {
+            "source": "S7 Shadow War Participant",
+            "pt": "S7 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 7",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 7"
+          }
+        }
+      },
+      {
+        "index": 4176,
+        "id": "set_7024_0",
+        "fields": {
+          "name": {
+            "source": "S8 Shadow War Champion",
+            "pt": "S8 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 8 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 8"
+          }
+        }
+      },
+      {
+        "index": 4177,
+        "id": "set_7024_1",
+        "fields": {
+          "name": {
+            "source": "S8 Shadow War Champion",
+            "pt": "S8 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 8 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 8"
+          }
+        }
+      },
+      {
+        "index": 4178,
+        "id": "set_7025_0",
+        "fields": {
+          "name": {
+            "source": "S8 Shadow War Runner Up",
+            "pt": "S8 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 8 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 8"
+          }
+        }
+      },
+      {
+        "index": 4179,
+        "id": "set_7025_1",
+        "fields": {
+          "name": {
+            "source": "S8 Shadow War Runner Up",
+            "pt": "S8 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 8 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 8"
+          }
+        }
+      },
+      {
+        "index": 4180,
+        "id": "set_7026_0",
+        "fields": {
+          "name": {
+            "source": "S8 Shadow War Participant",
+            "pt": "S8 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 8",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 8"
+          }
+        }
+      },
+      {
+        "index": 4181,
+        "id": "set_7026_1",
+        "fields": {
+          "name": {
+            "source": "S8 Shadow War Participant",
+            "pt": "S8 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 8",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 8"
+          }
+        }
+      },
+      {
+        "index": 4182,
+        "id": "set_7027_0",
+        "fields": {
+          "name": {
+            "source": "S9 Shadow War Champion",
+            "pt": "S9 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 9 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 9"
+          }
+        }
+      },
+      {
+        "index": 4183,
+        "id": "set_7027_1",
+        "fields": {
+          "name": {
+            "source": "S9 Shadow War Champion",
+            "pt": "S9 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 9 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 9"
+          }
+        }
+      },
+      {
+        "index": 4184,
+        "id": "set_7028_0",
+        "fields": {
+          "name": {
+            "source": "S9 Shadow War Runner Up",
+            "pt": "S9 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 9 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 9"
+          }
+        }
+      },
+      {
+        "index": 4185,
+        "id": "set_7028_1",
+        "fields": {
+          "name": {
+            "source": "S9 Shadow War Runner Up",
+            "pt": "S9 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 9 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 9"
+          }
+        }
+      },
+      {
+        "index": 4186,
+        "id": "set_7029_0",
+        "fields": {
+          "name": {
+            "source": "S9 Shadow War Participant",
+            "pt": "S9 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 9",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 9"
+          }
+        }
+      },
+      {
+        "index": 4187,
+        "id": "set_7029_1",
+        "fields": {
+          "name": {
+            "source": "S9 Shadow War Participant",
+            "pt": "S9 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 9",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 9"
+          }
+        }
+      },
+      {
+        "index": 4188,
+        "id": "set_7030_0",
+        "fields": {
+          "name": {
+            "source": "S10 Shadow War Champion",
+            "pt": "S10 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 10 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 10"
+          }
+        }
+      },
+      {
+        "index": 4189,
+        "id": "set_7030_1",
+        "fields": {
+          "name": {
+            "source": "S10 Shadow War Champion",
+            "pt": "S10 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 10 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 10"
+          }
+        }
+      },
+      {
+        "index": 4190,
+        "id": "set_7031_0",
+        "fields": {
+          "name": {
+            "source": "S10 Shadow War Runner Up",
+            "pt": "S10 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 10 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 10"
+          }
+        }
+      },
+      {
+        "index": 4191,
+        "id": "set_7031_1",
+        "fields": {
+          "name": {
+            "source": "S10 Shadow War Runner Up",
+            "pt": "S10 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 10 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 10"
+          }
+        }
+      },
+      {
+        "index": 4192,
+        "id": "set_7032_0",
+        "fields": {
+          "name": {
+            "source": "S10 Shadow War Participant",
+            "pt": "S10 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 10",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 10"
+          }
+        }
+      },
+      {
+        "index": 4193,
+        "id": "set_7032_1",
+        "fields": {
+          "name": {
+            "source": "S10 Shadow War Participant",
+            "pt": "S10 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 10",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 10"
+          }
+        }
+      },
+      {
+        "index": 4194,
+        "id": "set_7033_0",
+        "fields": {
+          "name": {
+            "source": "S11 Shadow War Champion",
+            "pt": "S11 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 11 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 11"
+          }
+        }
+      },
+      {
+        "index": 4195,
+        "id": "set_7033_1",
+        "fields": {
+          "name": {
+            "source": "S11 Shadow War Champion",
+            "pt": "S11 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 11 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 11"
+          }
+        }
+      },
+      {
+        "index": 4196,
+        "id": "set_7034_0",
+        "fields": {
+          "name": {
+            "source": "S11 Shadow War Runner Up",
+            "pt": "S11 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 11 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 11"
+          }
+        }
+      },
+      {
+        "index": 4197,
+        "id": "set_7034_1",
+        "fields": {
+          "name": {
+            "source": "S11 Shadow War Runner Up",
+            "pt": "S11 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 11 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 11"
+          }
+        }
+      },
+      {
+        "index": 4198,
+        "id": "set_7035_0",
+        "fields": {
+          "name": {
+            "source": "S11 Shadow War Participant",
+            "pt": "S11 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 11",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 11"
+          }
+        }
+      },
+      {
+        "index": 4199,
+        "id": "set_7035_1",
+        "fields": {
+          "name": {
+            "source": "S11 Shadow War Participant",
+            "pt": "S11 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 11",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 11"
+          }
+        }
+      },
+      {
+        "index": 4200,
+        "id": "set_7036_0",
+        "fields": {
+          "name": {
+            "source": "S12 Shadow War Champion",
+            "pt": "S12 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 12 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 12"
+          }
+        }
+      },
+      {
+        "index": 4201,
+        "id": "set_7036_1",
+        "fields": {
+          "name": {
+            "source": "S12 Shadow War Champion",
+            "pt": "S12 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 12 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 12"
+          }
+        }
+      },
+      {
+        "index": 4202,
+        "id": "set_7037_0",
+        "fields": {
+          "name": {
+            "source": "S12 Shadow War Runner Up",
+            "pt": "S12 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 12 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 12"
+          }
+        }
+      },
+      {
+        "index": 4203,
+        "id": "set_7037_1",
+        "fields": {
+          "name": {
+            "source": "S12 Shadow War Runner Up",
+            "pt": "S12 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 12 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 12"
+          }
+        }
+      },
+      {
+        "index": 4204,
+        "id": "set_7038_0",
+        "fields": {
+          "name": {
+            "source": "S12 Shadow War Participant",
+            "pt": "S12 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 12",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 12"
+          }
+        }
+      },
+      {
+        "index": 4205,
+        "id": "set_7038_1",
+        "fields": {
+          "name": {
+            "source": "S12 Shadow War Participant",
+            "pt": "S12 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 12",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 12"
+          }
+        }
+      },
+      {
+        "index": 4206,
+        "id": "set_7039_0",
+        "fields": {
+          "name": {
+            "source": "S13 Shadow War Champion",
+            "pt": "S13 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 13 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 13"
+          }
+        }
+      },
+      {
+        "index": 4207,
+        "id": "set_7039_1",
+        "fields": {
+          "name": {
+            "source": "S13 Shadow War Champion",
+            "pt": "S13 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 13 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 13"
+          }
+        }
+      },
+      {
+        "index": 4208,
+        "id": "set_7040_0",
+        "fields": {
+          "name": {
+            "source": "S13 Shadow War Runner Up",
+            "pt": "S13 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 13 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 13"
+          }
+        }
+      },
+      {
+        "index": 4209,
+        "id": "set_7040_1",
+        "fields": {
+          "name": {
+            "source": "S13 Shadow War Runner Up",
+            "pt": "S13 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 13 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 13"
+          }
+        }
+      },
+      {
+        "index": 4210,
+        "id": "set_7041_0",
+        "fields": {
+          "name": {
+            "source": "S13 Shadow War Participant",
+            "pt": "S13 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 13",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 13"
+          }
+        }
+      },
+      {
+        "index": 4211,
+        "id": "set_7041_1",
+        "fields": {
+          "name": {
+            "source": "S13 Shadow War Participant",
+            "pt": "S13 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 13",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 13"
+          }
+        }
+      },
+      {
+        "index": 4212,
+        "id": "set_7042_0",
+        "fields": {
+          "name": {
+            "source": "S14 Shadow War Champion",
+            "pt": "S14 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 14 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 14"
+          }
+        }
+      },
+      {
+        "index": 4213,
+        "id": "set_7042_1",
+        "fields": {
+          "name": {
+            "source": "S14 Shadow War Champion",
+            "pt": "S14 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 14 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 14"
+          }
+        }
+      },
+      {
+        "index": 4214,
+        "id": "set_7043_0",
+        "fields": {
+          "name": {
+            "source": "S14 Shadow War Runner Up",
+            "pt": "S14 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 14 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 14"
+          }
+        }
+      },
+      {
+        "index": 4215,
+        "id": "set_7043_1",
+        "fields": {
+          "name": {
+            "source": "S14 Shadow War Runner Up",
+            "pt": "S14 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 14 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 14"
+          }
+        }
+      },
+      {
+        "index": 4216,
+        "id": "set_7044_0",
+        "fields": {
+          "name": {
+            "source": "S14 Shadow War Participant",
+            "pt": "S14 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 14",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 14"
+          }
+        }
+      },
+      {
+        "index": 4217,
+        "id": "set_7044_1",
+        "fields": {
+          "name": {
+            "source": "S14 Shadow War Participant",
+            "pt": "S14 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 14",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 14"
+          }
+        }
+      },
+      {
+        "index": 4218,
+        "id": "set_7045_0",
+        "fields": {
+          "name": {
+            "source": "S15 Shadow War Champion",
+            "pt": "S15 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 15 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 15"
+          }
+        }
+      },
+      {
+        "index": 4219,
+        "id": "set_7045_1",
+        "fields": {
+          "name": {
+            "source": "S15 Shadow War Champion",
+            "pt": "S15 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 15 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 15"
+          }
+        }
+      },
+      {
+        "index": 4220,
+        "id": "set_7046_0",
+        "fields": {
+          "name": {
+            "source": "S15 Shadow War Runner Up",
+            "pt": "S15 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 15 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 15"
+          }
+        }
+      },
+      {
+        "index": 4221,
+        "id": "set_7046_1",
+        "fields": {
+          "name": {
+            "source": "S15 Shadow War Runner Up",
+            "pt": "S15 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 15 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 15"
+          }
+        }
+      },
+      {
+        "index": 4222,
+        "id": "set_7047_0",
+        "fields": {
+          "name": {
+            "source": "S15 Shadow War Participant",
+            "pt": "S15 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 15",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 15"
+          }
+        }
+      },
+      {
+        "index": 4223,
+        "id": "set_7047_1",
+        "fields": {
+          "name": {
+            "source": "S15 Shadow War Participant",
+            "pt": "S15 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 15",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 15"
+          }
+        }
+      },
+      {
+        "index": 4224,
+        "id": "set_7048_0",
+        "fields": {
+          "name": {
+            "source": "S16 Shadow War Champion",
+            "pt": "S16 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 16 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 16"
+          }
+        }
+      },
+      {
+        "index": 4225,
+        "id": "set_7048_1",
+        "fields": {
+          "name": {
+            "source": "S16 Shadow War Champion",
+            "pt": "S16 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 16 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 16"
+          }
+        }
+      },
+      {
+        "index": 4226,
+        "id": "set_7049_0",
+        "fields": {
+          "name": {
+            "source": "S16 Shadow War Runner Up",
+            "pt": "S16 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 16 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 16"
+          }
+        }
+      },
+      {
+        "index": 4227,
+        "id": "set_7049_1",
+        "fields": {
+          "name": {
+            "source": "S16 Shadow War Runner Up",
+            "pt": "S16 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 16 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 16"
+          }
+        }
+      },
+      {
+        "index": 4228,
+        "id": "set_7050_0",
+        "fields": {
+          "name": {
+            "source": "S16 Shadow War Participant",
+            "pt": "S16 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 16",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 16"
+          }
+        }
+      },
+      {
+        "index": 4229,
+        "id": "set_7050_1",
+        "fields": {
+          "name": {
+            "source": "S16 Shadow War Participant",
+            "pt": "S16 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 16",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 16"
+          }
+        }
+      },
+      {
+        "index": 4230,
+        "id": "set_7051_0",
+        "fields": {
+          "name": {
+            "source": "S17 Shadow War Champion",
+            "pt": "S17 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 17 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 17"
+          }
+        }
+      },
+      {
+        "index": 4231,
+        "id": "set_7051_1",
+        "fields": {
+          "name": {
+            "source": "S17 Shadow War Champion",
+            "pt": "S17 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 17 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 17"
+          }
+        }
+      },
+      {
+        "index": 4232,
+        "id": "set_7052_0",
+        "fields": {
+          "name": {
+            "source": "S17 Shadow War Runner Up",
+            "pt": "S17 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 17 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 17"
+          }
+        }
+      },
+      {
+        "index": 4233,
+        "id": "set_7052_1",
+        "fields": {
+          "name": {
+            "source": "S17 Shadow War Runner Up",
+            "pt": "S17 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 17 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 17"
+          }
+        }
+      },
+      {
+        "index": 4234,
+        "id": "set_7053_0",
+        "fields": {
+          "name": {
+            "source": "S17 Shadow War Participant",
+            "pt": "S17 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 17",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 17"
+          }
+        }
+      },
+      {
+        "index": 4235,
+        "id": "set_7053_1",
+        "fields": {
+          "name": {
+            "source": "S17 Shadow War Participant",
+            "pt": "S17 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 17",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 17"
+          }
+        }
+      },
+      {
+        "index": 4236,
+        "id": "set_7054_0",
+        "fields": {
+          "name": {
+            "source": "S18 Shadow War Champion",
+            "pt": "S18 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 18 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 18"
+          }
+        }
+      },
+      {
+        "index": 4237,
+        "id": "set_7054_1",
+        "fields": {
+          "name": {
+            "source": "S18 Shadow War Champion",
+            "pt": "S18 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 18 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 18"
+          }
+        }
+      },
+      {
+        "index": 4238,
+        "id": "set_7055_0",
+        "fields": {
+          "name": {
+            "source": "S18 Shadow War Runner Up",
+            "pt": "S18 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 18 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 18"
+          }
+        }
+      },
+      {
+        "index": 4239,
+        "id": "set_7055_1",
+        "fields": {
+          "name": {
+            "source": "S18 Shadow War Runner Up",
+            "pt": "S18 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 18 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 18"
+          }
+        }
+      },
+      {
+        "index": 4240,
+        "id": "set_7056_0",
+        "fields": {
+          "name": {
+            "source": "S18 Shadow War Participant",
+            "pt": "S18 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 18",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 18"
+          }
+        }
+      },
+      {
+        "index": 4241,
+        "id": "set_7056_1",
+        "fields": {
+          "name": {
+            "source": "S18 Shadow War Participant",
+            "pt": "S18 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 18",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 18"
+          }
+        }
+      },
+      {
+        "index": 4242,
+        "id": "set_7057_0",
+        "fields": {
+          "name": {
+            "source": "S19 Shadow War Champion",
+            "pt": "S19 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 19 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 19"
+          }
+        }
+      },
+      {
+        "index": 4243,
+        "id": "set_7057_1",
+        "fields": {
+          "name": {
+            "source": "S19 Shadow War Champion",
+            "pt": "S19 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 19 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 19"
+          }
+        }
+      },
+      {
+        "index": 4244,
+        "id": "set_7058_0",
+        "fields": {
+          "name": {
+            "source": "S19 Shadow War Runner Up",
+            "pt": "S19 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 19 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 19"
+          }
+        }
+      },
+      {
+        "index": 4245,
+        "id": "set_7058_1",
+        "fields": {
+          "name": {
+            "source": "S19 Shadow War Runner Up",
+            "pt": "S19 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 19 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 19"
+          }
+        }
+      },
+      {
+        "index": 4246,
+        "id": "set_7059_0",
+        "fields": {
+          "name": {
+            "source": "S19 Shadow War Participant",
+            "pt": "S19 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 19",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 19"
+          }
+        }
+      },
+      {
+        "index": 4247,
+        "id": "set_7059_1",
+        "fields": {
+          "name": {
+            "source": "S19 Shadow War Participant",
+            "pt": "S19 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 19",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 19"
+          }
+        }
+      },
+      {
+        "index": 4248,
+        "id": "set_7060_0",
+        "fields": {
+          "name": {
+            "source": "S20 Shadow War Champion",
+            "pt": "S20 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 20 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 20"
+          }
+        }
+      },
+      {
+        "index": 4249,
+        "id": "set_7060_1",
+        "fields": {
+          "name": {
+            "source": "S20 Shadow War Champion",
+            "pt": "S20 Campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 20 Champion",
+            "pt": "Recompensa de vestimenta para o campeão da Guerra das Sombras da temporada 20"
+          }
+        }
+      },
+      {
+        "index": 4250,
+        "id": "set_7061_0",
+        "fields": {
+          "name": {
+            "source": "S20 Shadow War Runner Up",
+            "pt": "S20 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 20 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 20"
+          }
+        }
+      },
+      {
+        "index": 4251,
+        "id": "set_7061_1",
+        "fields": {
+          "name": {
+            "source": "S20 Shadow War Runner Up",
+            "pt": "S20 Vice-campeão da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 20 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão da Guerra das Sombras da temporada 20"
+          }
+        }
+      },
+      {
+        "index": 4252,
+        "id": "set_7062_0",
+        "fields": {
+          "name": {
+            "source": "S20 Shadow War Participant",
+            "pt": "S20 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 20",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 20"
+          }
+        }
+      },
+      {
+        "index": 4253,
+        "id": "set_7062_1",
+        "fields": {
+          "name": {
+            "source": "S20 Shadow War Participant",
+            "pt": "S20 Participante da Guerra das Sombras"
+          },
+          "description": {
+            "source": "Clothing reward for Shadow War Season 20",
+            "pt": "Recompensa de vestimenta da Guerra das Sombras da temporada 20"
+          }
+        }
+      },
+      {
+        "index": 4254,
+        "id": "hair_01_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4255,
+        "id": "hair_01_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4256,
+        "id": "hair_02_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4257,
+        "id": "hair_02_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4258,
+        "id": "hair_03_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4259,
+        "id": "hair_03_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4260,
+        "id": "hair_04_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4261,
+        "id": "hair_04_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4262,
+        "id": "hair_05_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4263,
+        "id": "hair_05_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4264,
+        "id": "hair_06_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4265,
+        "id": "hair_06_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4266,
+        "id": "hair_07_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4267,
+        "id": "hair_07_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4268,
+        "id": "hair_08_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4269,
+        "id": "hair_08_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4270,
+        "id": "hair_09_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4271,
+        "id": "hair_09_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4272,
+        "id": "hair_10_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4273,
+        "id": "hair_10_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4274,
+        "id": "hair_11_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4275,
+        "id": "hair_11_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4276,
+        "id": "hair_12_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4277,
+        "id": "hair_12_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4278,
+        "id": "hair_13_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4279,
+        "id": "hair_13_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4280,
+        "id": "hair_14_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4281,
+        "id": "hair_14_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4282,
+        "id": "hair_15_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4283,
+        "id": "hair_15_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4284,
+        "id": "hair_16_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4285,
+        "id": "hair_16_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4286,
+        "id": "hair_17_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4287,
+        "id": "hair_17_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4288,
+        "id": "hair_18_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4289,
+        "id": "hair_18_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4290,
+        "id": "hair_19_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4291,
+        "id": "hair_19_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4292,
+        "id": "hair_20_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4293,
+        "id": "hair_20_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4294,
+        "id": "hair_21_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4295,
+        "id": "hair_21_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4296,
+        "id": "hair_22_0",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4297,
+        "id": "hair_22_1",
+        "fields": {
+          "name": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          },
+          "description": {
+            "source": "Starter Hairstyle",
+            "pt": "Penteado Inicial"
+          }
+        }
+      },
+      {
+        "index": 4298,
+        "id": "hair_31_0",
+        "fields": {
+          "name": {
+            "source": "Ninja Assassin Hairstyle",
+            "pt": "Penteado de Ninja Assassino"
+          },
+          "description": {
+            "source": "Ninja Assassin Hairstyle",
+            "pt": "Penteado de Ninja Assassino"
+          }
+        }
+      },
+      {
+        "index": 4299,
+        "id": "hair_31_1",
+        "fields": {
+          "name": {
+            "source": "Ninja Assassin Hairstyle",
+            "pt": "Penteado de Ninja Assassino"
+          },
+          "description": {
+            "source": "Ninja Assassin Hairstyle",
+            "pt": "Penteado de Ninja Assassino"
+          }
+        }
+      },
+      {
+        "index": 4300,
+        "id": "hair_32_0",
+        "fields": {
+          "name": {
+            "source": "Phoenix Hairstyle",
+            "pt": "Penteado de Fênix"
+          },
+          "description": {
+            "source": "Phoenix Hairstyle",
+            "pt": "Penteado de Fênix"
+          }
+        }
+      },
+      {
+        "index": 4301,
+        "id": "hair_32_1",
+        "fields": {
+          "name": {
+            "source": "Phoenix Hairstyle",
+            "pt": "Penteado de Fênix"
+          },
+          "description": {
+            "source": "Phoenix Hairstyle",
+            "pt": "Penteado de Fênix"
+          }
+        }
+      },
+      {
+        "index": 4302,
+        "id": "hair_33_0",
+        "fields": {
+          "name": {
+            "source": "Wind Warrior Style",
+            "pt": "Estilo do Guerreiro do Vento"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de aniversário."
+          }
+        }
+      },
+      {
+        "index": 4303,
+        "id": "hair_33_1",
+        "fields": {
+          "name": {
+            "source": "Wind Warrior Style",
+            "pt": "Estilo do Guerreiro do Vento"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de aniversário."
+          }
+        }
+      },
+      {
+        "index": 4304,
+        "id": "hair_34_0",
+        "fields": {
+          "name": {
+            "source": "Phantom Mask",
+            "pt": "Máscara Fantasma"
+          },
+          "description": {
+            "source": "A phantom mask, made out of iron.",
+            "pt": "Uma máscara fantasma, feita de ferro."
+          }
+        }
+      },
+      {
+        "index": 4305,
+        "id": "hair_34_1",
+        "fields": {
+          "name": {
+            "source": "Phantom Mask",
+            "pt": "Máscara Fantasma"
+          },
+          "description": {
+            "source": "A phantom mask, made out of iron.",
+            "pt": "Uma máscara fantasma, feita de ferro."
+          }
+        }
+      },
+      {
+        "index": 4306,
+        "id": "hair_35_0",
+        "fields": {
+          "name": {
+            "source": "Iron Ninja Mask",
+            "pt": "Máscara Ninja de Ferro"
+          },
+          "description": {
+            "source": "A phantom mask, made out of golden and iron.",
+            "pt": "Uma máscara fantasma, feita de ouro e ferro."
+          }
+        }
+      },
+      {
+        "index": 4307,
+        "id": "hair_35_1",
+        "fields": {
+          "name": {
+            "source": "Iron Ninja Mask",
+            "pt": "Máscara Ninja de Ferro"
+          },
+          "description": {
+            "source": "A phantom mask, made out of golden and iron.",
+            "pt": "Uma máscara fantasma, feita de ouro e ferro."
+          }
+        }
+      },
+      {
+        "index": 4308,
+        "id": "hair_36_0",
+        "fields": {
+          "name": {
+            "source": "Santa Hat",
+            "pt": "Gorro de Papai Noel"
+          },
+          "description": {
+            "source": "A very christmasy santa hat.",
+            "pt": "Um gorro de Papai Noel bem natalino."
+          }
+        }
+      },
+      {
+        "index": 4309,
+        "id": "hair_36_1",
+        "fields": {
+          "name": {
+            "source": "Santa Hat",
+            "pt": "Gorro de Papai Noel"
+          },
+          "description": {
+            "source": "A very christmasy santa hat.",
+            "pt": "Um gorro de Papai Noel bem natalino."
+          }
+        }
+      },
+      {
+        "index": 4310,
+        "id": "hair_37_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Hat",
+            "pt": "Gorro de Natal"
+          },
+          "description": {
+            "source": "A very christmasy hat.",
+            "pt": "Um gorro bem natalino."
+          }
+        }
+      },
+      {
+        "index": 4311,
+        "id": "hair_37_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Hat",
+            "pt": "Gorro de Natal"
+          },
+          "description": {
+            "source": "A very christmasy hat.",
+            "pt": "Um gorro bem natalino."
+          }
+        }
+      },
+      {
+        "index": 4312,
+        "id": "hair_38_0",
+        "fields": {
+          "name": {
+            "source": "Angel Hairstyle",
+            "pt": "Penteado de Anjo"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 4313,
+        "id": "hair_38_1",
+        "fields": {
+          "name": {
+            "source": "Angel Hairstyle",
+            "pt": "Penteado de Anjo"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 4314,
+        "id": "hair_39_0",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 4315,
+        "id": "hair_39_1",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 4316,
+        "id": "hair_40_0",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 4317,
+        "id": "hair_40_1",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 4318,
+        "id": "hair_41_0",
+        "fields": {
+          "name": {
+            "source": "White Christmas Tree Hairstyle",
+            "pt": "Penteado de Árvore de Natal Branca"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 4319,
+        "id": "hair_41_1",
+        "fields": {
+          "name": {
+            "source": "White Christmas Tree Hairstyle",
+            "pt": "Penteado de Árvore de Natal Branca"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 4320,
+        "id": "hair_42_0",
+        "fields": {
+          "name": {
+            "source": "Black Reindeer Hairstyle",
+            "pt": "Penteado de Rena Negra"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 4321,
+        "id": "hair_42_1",
+        "fields": {
+          "name": {
+            "source": "Black Reindeer Hairstyle",
+            "pt": "Penteado de Rena Negra"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 4322,
+        "id": "hair_43_0",
+        "fields": {
+          "name": {
+            "source": "Brown Red Reindeer Hairstyle",
+            "pt": "Penteado de Rena Marrom e Vermelha"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 4323,
+        "id": "hair_43_1",
+        "fields": {
+          "name": {
+            "source": "Brown Red Reindeer Hairstyle",
+            "pt": "Penteado de Rena Marrom e Vermelha"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 4324,
+        "id": "hair_44_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Elf Hairstyle",
+            "pt": "Penteado de Elfo Natalino"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 4325,
+        "id": "hair_44_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Elf Hairstyle",
+            "pt": "Penteado de Elfo Natalino"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 4326,
+        "id": "hair_45_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Bandana Hairstyle",
+            "pt": "Penteado com Bandana Natalina"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 4327,
+        "id": "hair_45_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Bandana Hairstyle",
+            "pt": "Penteado com Bandana Natalina"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 4328,
+        "id": "hair_46_0",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 4329,
+        "id": "hair_46_1",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 4330,
+        "id": "hair_47_0",
+        "fields": {
+          "name": {
+            "source": "Shock Snowman Hairstyle",
+            "pt": "Penteado de Boneco de Neve Assustado"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 4331,
+        "id": "hair_47_1",
+        "fields": {
+          "name": {
+            "source": "Shock Snowman Hairstyle",
+            "pt": "Penteado de Boneco de Neve Assustado"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 4332,
+        "id": "hair_48_0",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 4333,
+        "id": "hair_48_1",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle.",
+            "pt": "Penteado limitado de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 4334,
+        "id": "hair_49_0",
+        "fields": {
+          "name": {
+            "source": "Frosty Hairstyle",
+            "pt": "Penteado Gelado"
+          },
+          "description": {
+            "source": "Frosty Hairstyle",
+            "pt": "Penteado Gelado"
+          }
+        }
+      },
+      {
+        "index": 4335,
+        "id": "hair_49_1",
+        "fields": {
+          "name": {
+            "source": "Frosty Hairstyle",
+            "pt": "Penteado Gelado"
+          },
+          "description": {
+            "source": "Frosty Hairstyle",
+            "pt": "Penteado Gelado"
+          }
+        }
+      },
+      {
+        "index": 4336,
+        "id": "hair_50_0",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4337,
+        "id": "hair_50_1",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4338,
+        "id": "hair_51_0",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4339,
+        "id": "hair_51_1",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4340,
+        "id": "hair_52_0",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4341,
+        "id": "hair_52_1",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4342,
+        "id": "hair_53_0",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4343,
+        "id": "hair_53_1",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4344,
+        "id": "hair_54_0",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4345,
+        "id": "hair_54_1",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4346,
+        "id": "hair_55_0",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4347,
+        "id": "hair_55_1",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4348,
+        "id": "hair_56_0",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4349,
+        "id": "hair_56_1",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4350,
+        "id": "hair_57_0",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4351,
+        "id": "hair_57_1",
+        "fields": {
+          "name": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado Limitado de Natal de 2021"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4352,
+        "id": "hair_58_0",
+        "fields": {
+          "name": {
+            "source": "Santas Hat Hairstyle",
+            "pt": "Penteado com Gorro de Papai Noel"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4353,
+        "id": "hair_58_1",
+        "fields": {
+          "name": {
+            "source": "Santas Hat Hairstyle",
+            "pt": "Penteado com Gorro de Papai Noel"
+          },
+          "description": {
+            "source": "Limited Christmas 2021 Hairstyle",
+            "pt": "Penteado limitado de Natal de 2021"
+          }
+        }
+      },
+      {
+        "index": 4354,
+        "id": "hair_60_0",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4355,
+        "id": "hair_60_1",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4356,
+        "id": "hair_61_0",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4357,
+        "id": "hair_61_1",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4358,
+        "id": "hair_62_0",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4359,
+        "id": "hair_62_1",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4360,
+        "id": "hair_63_0",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4361,
+        "id": "hair_63_1",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4362,
+        "id": "hair_64_0",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4363,
+        "id": "hair_64_1",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4364,
+        "id": "hair_65_0",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4365,
+        "id": "hair_65_1",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4366,
+        "id": "hair_66_0",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4367,
+        "id": "hair_66_1",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4368,
+        "id": "hair_67_0",
+        "fields": {
+          "name": {
+            "source": "2022 Fashion Hair Style",
+            "pt": "Penteado da Moda de 2022"
+          },
+          "description": {
+            "source": "2022 Fashion Hair Style",
+            "pt": "Penteado da Moda de 2022"
+          }
+        }
+      },
+      {
+        "index": 4369,
+        "id": "hair_67_1",
+        "fields": {
+          "name": {
+            "source": "2022 Fashion Hair Style",
+            "pt": "Penteado da Moda de 2022"
+          },
+          "description": {
+            "source": "2022 Fashion Hair Style",
+            "pt": "Penteado da Moda de 2022"
+          }
+        }
+      },
+      {
+        "index": 4370,
+        "id": "hair_68_0",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4371,
+        "id": "hair_68_1",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4372,
+        "id": "hair_69_0",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4373,
+        "id": "hair_69_1",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4374,
+        "id": "hair_70_0",
+        "fields": {
+          "name": {
+            "source": "Handsome Hairstyle",
+            "pt": "Penteado Charmoso"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4375,
+        "id": "hair_70_1",
+        "fields": {
+          "name": {
+            "source": "Pretty Hairstyle",
+            "pt": "Penteado Gracioso"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4376,
+        "id": "hair_71_0",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4377,
+        "id": "hair_71_1",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4378,
+        "id": "hair_72_0",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4379,
+        "id": "hair_72_1",
+        "fields": {
+          "name": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado Limitado do Dia dos Namorados de 2022"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4380,
+        "id": "hair_73_0",
+        "fields": {
+          "name": {
+            "source": "Crimson Style",
+            "pt": "Estilo Carmesim"
+          }
+        }
+      },
+      {
+        "index": 4381,
+        "id": "hair_73_1",
+        "fields": {
+          "name": {
+            "source": "Crimson Style",
+            "pt": "Estilo Carmesim"
+          }
+        }
+      },
+      {
+        "index": 4382,
+        "id": "hair_74_0",
+        "fields": {
+          "name": {
+            "source": "Stardust Hair",
+            "pt": "Cabelo de Poeira Estelar"
+          }
+        }
+      },
+      {
+        "index": 4383,
+        "id": "hair_74_1",
+        "fields": {
+          "name": {
+            "source": "Stardust Hair",
+            "pt": "Cabelo de Poeira Estelar"
+          }
+        }
+      },
+      {
+        "index": 4384,
+        "id": "hair_75_0",
+        "fields": {
+          "name": {
+            "source": "Marine Top Hat",
+            "pt": "Cartola da Marinha"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4385,
+        "id": "hair_75_1",
+        "fields": {
+          "name": {
+            "source": "Marine Top Hat",
+            "pt": "Cartola da Marinha"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Hairstyle",
+            "pt": "Penteado limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4386,
+        "id": "hair_76_0",
+        "fields": {
+          "name": {
+            "source": "Hunting Celebration Mask",
+            "pt": "Máscara de Celebração da Caçada"
+          },
+          "description": {
+            "source": "Limited Valentines Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 4387,
+        "id": "hair_76_1",
+        "fields": {
+          "name": {
+            "source": "Hunting Celebration Mask",
+            "pt": "Máscara de Celebração da Caçada"
+          },
+          "description": {
+            "source": "Limited Valentines Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 4388,
+        "id": "hair_77_0",
+        "fields": {
+          "name": {
+            "source": "Cupid Hair",
+            "pt": "Cabelo de Cupido"
+          },
+          "description": {
+            "source": "Limited Valentines Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 4389,
+        "id": "hair_77_1",
+        "fields": {
+          "name": {
+            "source": "Cupid Hair",
+            "pt": "Cabelo de Cupido"
+          },
+          "description": {
+            "source": "Limited Valentines Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 4390,
+        "id": "hair_78_0",
+        "fields": {
+          "name": {
+            "source": "Exiled Ninja Hair",
+            "pt": "Cabelo de Ninja Exilado"
+          },
+          "description": {
+            "source": "Limited Draw Reward Valentines 2022",
+            "pt": "Recompensa limitada do sorteio do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4391,
+        "id": "hair_78_1",
+        "fields": {
+          "name": {
+            "source": "Exiled Ninja Hair",
+            "pt": "Cabelo de Ninja Exilado"
+          },
+          "description": {
+            "source": "Limited Draw Reward Valentines 2022",
+            "pt": "Recompensa limitada do sorteio do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 4392,
+        "id": "hair_338_0",
+        "fields": {
+          "name": {
+            "source": "Summer Stylish Hair",
+            "pt": "Cabelo Estiloso de Verão"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição limitada de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4393,
+        "id": "hair_338_1",
+        "fields": {
+          "name": {
+            "source": "Summer Stylish Hair",
+            "pt": "Cabelo Estiloso de Verão"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição limitada de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4394,
+        "id": "hair_354_0",
+        "fields": {
+          "name": {
+            "source": "Fire Ninja Style",
+            "pt": "Estilo de Ninja do Fogo"
+          },
+          "description": {
+            "source": "Limited from Welcome Package Gift",
+            "pt": "Exclusivo do presente do Pacote de Boas-Vindas"
+          }
+        }
+      },
+      {
+        "index": 4395,
+        "id": "hair_354_1",
+        "fields": {
+          "name": {
+            "source": "Fire Ninja Sytle",
+            "pt": "Estilo de Ninja do Fogo"
+          },
+          "description": {
+            "source": "Limited from Welcome Package Gift",
+            "pt": "Exclusivo do presente do Pacote de Boas-Vindas"
+          }
+        }
+      },
+      {
+        "index": 4396,
+        "id": "hair_394_0",
+        "fields": {
+          "name": {
+            "source": "Summer Sytle",
+            "pt": "Estilo de Verão"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição limitada de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4397,
+        "id": "hair_394_1",
+        "fields": {
+          "name": {
+            "source": "Summer Sytle",
+            "pt": "Estilo de Verão"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição limitada de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4398,
+        "id": "hair_395_0",
+        "fields": {
+          "name": {
+            "source": "Anbu Mask",
+            "pt": "Máscara ANBU"
+          }
+        }
+      },
+      {
+        "index": 4399,
+        "id": "hair_395_1",
+        "fields": {
+          "name": {
+            "source": "Anbu Mask",
+            "pt": "Máscara ANBU"
+          }
+        }
+      },
+      {
+        "index": 4400,
+        "id": "hair_90_0",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4401,
+        "id": "hair_90_1",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4402,
+        "id": "hair_96_0",
+        "fields": {
+          "name": {
+            "source": "Hanami Hairstyle",
+            "pt": "Penteado Hanami"
+          },
+          "description": {
+            "source": "Limited Hanami Hairstyle",
+            "pt": "Penteado limitado do Hanami"
+          }
+        }
+      },
+      {
+        "index": 4403,
+        "id": "hair_96_1",
+        "fields": {
+          "name": {
+            "source": "Hanami Hairstyle",
+            "pt": "Penteado Hanami"
+          },
+          "description": {
+            "source": "Limited Hanami Hairstyle",
+            "pt": "Penteado limitado do Hanami"
+          }
+        }
+      },
+      {
+        "index": 4404,
+        "id": "hair_95_0",
+        "fields": {
+          "name": {
+            "source": "Hanami Hairstyle",
+            "pt": "Penteado Hanami"
+          },
+          "description": {
+            "source": "Limited Hanami Hairstyle",
+            "pt": "Penteado limitado do Hanami"
+          }
+        }
+      },
+      {
+        "index": 4405,
+        "id": "hair_95_1",
+        "fields": {
+          "name": {
+            "source": "Hanami Hairstyle",
+            "pt": "Penteado Hanami"
+          },
+          "description": {
+            "source": "Limited Hanami Hairstyle",
+            "pt": "Penteado limitado do Hanami"
+          }
+        }
+      },
+      {
+        "index": 4406,
+        "id": "hair_84_0",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4407,
+        "id": "hair_84_1",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4408,
+        "id": "hair_93_0",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4409,
+        "id": "hair_93_1",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4410,
+        "id": "hair_83_0",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4411,
+        "id": "hair_83_1",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4412,
+        "id": "hair_89_0",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4413,
+        "id": "hair_89_1",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4414,
+        "id": "hair_86_0",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4415,
+        "id": "hair_86_1",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4416,
+        "id": "hair_92_0",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4417,
+        "id": "hair_92_1",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4418,
+        "id": "hair_97_0",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4419,
+        "id": "hair_97_1",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4420,
+        "id": "hair_80_0",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4421,
+        "id": "hair_80_1",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4422,
+        "id": "hair_81_0",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4423,
+        "id": "hair_81_1",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4424,
+        "id": "hair_79_0",
+        "fields": {
+          "name": {
+            "source": "Crimson Guard Helmet",
+            "pt": "Elmo da Guarda Carmesim"
+          },
+          "description": {
+            "source": "Crimson Guard Helmet",
+            "pt": "Elmo da Guarda Carmesim"
+          }
+        }
+      },
+      {
+        "index": 4425,
+        "id": "hair_79_1",
+        "fields": {
+          "name": {
+            "source": "Crimson Guard Helmet",
+            "pt": "Elmo da Guarda Carmesim"
+          },
+          "description": {
+            "source": "Crimson Guard Helmet",
+            "pt": "Elmo da Guarda Carmesim"
+          }
+        }
+      },
+      {
+        "index": 4426,
+        "id": "hair_98_0",
+        "fields": {
+          "name": {
+            "source": "Hanami Draw Hairstyle",
+            "pt": "Penteado do Sorteio de Hanami"
+          },
+          "description": {
+            "source": "Limited Hanami Event Hairstyle",
+            "pt": "Penteado limitado do evento de Hanami"
+          }
+        }
+      },
+      {
+        "index": 4427,
+        "id": "hair_98_1",
+        "fields": {
+          "name": {
+            "source": "Hanami Draw Hairstyle",
+            "pt": "Penteado do Sorteio de Hanami"
+          },
+          "description": {
+            "source": "Limited Hanami Event Hairstyle",
+            "pt": "Penteado limitado do evento de Hanami"
+          }
+        }
+      },
+      {
+        "index": 4428,
+        "id": "hair_110_0",
+        "fields": {
+          "name": {
+            "source": "Summer 2022 Hairstyle",
+            "pt": "Penteado de Verão de 2022"
+          },
+          "description": {
+            "source": "Limited Summer 2022 Hairstyle",
+            "pt": "Penteado limitado de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4429,
+        "id": "hair_110_1",
+        "fields": {
+          "name": {
+            "source": "Summer 2022 Hairstyle",
+            "pt": "Penteado de Verão de 2022"
+          },
+          "description": {
+            "source": "Limited Summer 2022 Hairstyle",
+            "pt": "Penteado limitado de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4430,
+        "id": "hair_87_0",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4431,
+        "id": "hair_87_1",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4432,
+        "id": "hair_94_0",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4433,
+        "id": "hair_94_1",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4434,
+        "id": "hair_82_0",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4435,
+        "id": "hair_82_1",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4436,
+        "id": "hair_85_0",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4437,
+        "id": "hair_85_1",
+        "fields": {
+          "name": {
+            "source": "Hanami 2022 Hairstyle",
+            "pt": "Penteado Hanami de 2022"
+          },
+          "description": {
+            "source": "Limited Hanami 2022 Hairstyle",
+            "pt": "Penteado limitado do Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 4438,
+        "id": "hair_298_0",
+        "fields": {
+          "name": {
+            "source": "Opening Kimono Hairstyle",
+            "pt": "Penteado de Kimono de Abertura"
+          },
+          "description": {
+            "source": "Limited Opening Packages 2022",
+            "pt": "Pacotes Limitados de Abertura de 2022"
+          }
+        }
+      },
+      {
+        "index": 4439,
+        "id": "hair_298_1",
+        "fields": {
+          "name": {
+            "source": "Opening Kimono Hairstyle",
+            "pt": "Penteado de Kimono de Abertura"
+          },
+          "description": {
+            "source": "Limited Opening Packages 2022",
+            "pt": "Pacotes Limitados de Abertura de 2022"
+          }
+        }
+      },
+      {
+        "index": 4440,
+        "id": "hair_305_0",
+        "fields": {
+          "name": {
+            "source": "Gakuran Hairstyle",
+            "pt": "Penteado Gakuran"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição limitada de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4441,
+        "id": "hair_305_1",
+        "fields": {
+          "name": {
+            "source": "Sailor Fuku Hairstyle",
+            "pt": "Penteado Sailor Fuku"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição limitada de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4442,
+        "id": "hair_193_0",
+        "fields": {
+          "name": {
+            "source": "Red Devil Headgear Limited Hairstyle",
+            "pt": "Penteado Limitado com Adereço de Diabo Vermelho"
+          },
+          "description": {
+            "source": "Limited For Halloween Event 2022",
+            "pt": "Exclusivo do evento de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4443,
+        "id": "hair_193_1",
+        "fields": {
+          "name": {
+            "source": "Red Devil Headgear Limited Hairstyle",
+            "pt": "Penteado Limitado com Adereço de Diabo Vermelho"
+          },
+          "description": {
+            "source": "Limited For Halloween Event 2022",
+            "pt": "Exclusivo do evento de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4444,
+        "id": "hair_306_0",
+        "fields": {
+          "name": {
+            "source": "Scarecrow Mask",
+            "pt": "Máscara de Espantalho"
+          },
+          "description": {
+            "source": "Halloween 2022 Scarecrow Limited Package",
+            "pt": "Pacote limitado de espantalho do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4445,
+        "id": "hair_306_1",
+        "fields": {
+          "name": {
+            "source": "Scarecrow Mask",
+            "pt": "Máscara de Espantalho"
+          },
+          "description": {
+            "source": "Halloween 2022 Scarecrow Limited Package",
+            "pt": "Pacote limitado de espantalho do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4446,
+        "id": "hair_307_0",
+        "fields": {
+          "name": {
+            "source": "Haunted Pumpkin Hairstyle",
+            "pt": "Penteado de Abóbora Assombrada"
+          },
+          "description": {
+            "source": "Halloween 2022 Limited Hairstyle",
+            "pt": "Penteado limitado do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4447,
+        "id": "hair_307_1",
+        "fields": {
+          "name": {
+            "source": "Haunted Pumpkin Hairstyle",
+            "pt": "Penteado de Abóbora Assombrada"
+          },
+          "description": {
+            "source": "Halloween 2022 Limited Hairstyle",
+            "pt": "Penteado limitado do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4448,
+        "id": "hair_308_0",
+        "fields": {
+          "name": {
+            "source": "Ninja Reaper Hairstyle",
+            "pt": "Penteado de Ninja Ceifador"
+          },
+          "description": {
+            "source": "Halloween 2022 Limited Hairstyle",
+            "pt": "Penteado limitado do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4449,
+        "id": "hair_308_1",
+        "fields": {
+          "name": {
+            "source": "Ninja Reaper Hairstyle",
+            "pt": "Penteado de Ninja Ceifador"
+          },
+          "description": {
+            "source": "Halloween 2022 Limited Hairstyle",
+            "pt": "Penteado limitado do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4450,
+        "id": "hair_329_0",
+        "fields": {
+          "name": {
+            "source": "Cloud Style Hairstyle",
+            "pt": "Penteado em Estilo de Nuvem"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição limitada de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4451,
+        "id": "hair_329_1",
+        "fields": {
+          "name": {
+            "source": "Cloud Style Hairstyle",
+            "pt": "Penteado em Estilo de Nuvem"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição limitada de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4452,
+        "id": "hair_91_0",
+        "fields": {
+          "name": {
+            "source": "One Eyed Mask",
+            "pt": "Máscara de Um Olho"
+          },
+          "description": {
+            "source": "Limited Opening Packages 2022",
+            "pt": "Pacotes Limitados de Abertura de 2022"
+          }
+        }
+      },
+      {
+        "index": 4453,
+        "id": "hair_91_1",
+        "fields": {
+          "name": {
+            "source": "One Eyed Mask",
+            "pt": "Máscara de Um Olho"
+          },
+          "description": {
+            "source": "Limited Opening Packages 2022",
+            "pt": "Pacotes Limitados de Abertura de 2022"
+          }
+        }
+      },
+      {
+        "index": 4454,
+        "id": "hair_144_0",
+        "fields": {
+          "name": {
+            "source": "Easter Event Hairstyle",
+            "pt": "Penteado do Evento de Páscoa"
+          },
+          "description": {
+            "source": "Easter Event Limited Hairstyle",
+            "pt": "Penteado limitado do evento de Páscoa"
+          }
+        }
+      },
+      {
+        "index": 4455,
+        "id": "hair_144_1",
+        "fields": {
+          "name": {
+            "source": "Easter Event Hairstyle",
+            "pt": "Penteado do Evento de Páscoa"
+          },
+          "description": {
+            "source": "Easter Event Limited Hairstyle",
+            "pt": "Penteado limitado do evento de Páscoa"
+          }
+        }
+      },
+      {
+        "index": 4456,
+        "id": "hair_145_0",
+        "fields": {
+          "name": {
+            "source": "Easter Event Hairstyle",
+            "pt": "Penteado do Evento de Páscoa"
+          },
+          "description": {
+            "source": "Easter Event Limited Hairstyle",
+            "pt": "Penteado limitado do evento de Páscoa"
+          }
+        }
+      },
+      {
+        "index": 4457,
+        "id": "hair_145_1",
+        "fields": {
+          "name": {
+            "source": "Easter Event Hairstyle",
+            "pt": "Penteado do Evento de Páscoa"
+          },
+          "description": {
+            "source": "Easter Event Limited Hairstyle",
+            "pt": "Penteado limitado do evento de Páscoa"
+          }
+        }
+      },
+      {
+        "index": 4458,
+        "id": "hair_146_0",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4459,
+        "id": "hair_146_1",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4460,
+        "id": "hair_147_0",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4461,
+        "id": "hair_147_1",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4462,
+        "id": "hair_148_0",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4463,
+        "id": "hair_148_1",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4464,
+        "id": "hair_149_0",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4465,
+        "id": "hair_149_1",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4466,
+        "id": "hair_151_0",
+        "fields": {
+          "name": {
+            "source": "Summer 2022 Hairstyle",
+            "pt": "Penteado de Verão de 2022"
+          },
+          "description": {
+            "source": "Limited Summer 2022 Hairstyle",
+            "pt": "Penteado limitado de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4467,
+        "id": "hair_151_1",
+        "fields": {
+          "name": {
+            "source": "Summer 2022 Hairstyle",
+            "pt": "Penteado de Verão de 2022"
+          },
+          "description": {
+            "source": "Limited Summer 2022 Hairstyle",
+            "pt": "Penteado limitado de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4468,
+        "id": "hair_152_0",
+        "fields": {
+          "name": {
+            "source": "Summer 2022 Hairstyle",
+            "pt": "Penteado de Verão de 2022"
+          },
+          "description": {
+            "source": "Limited Summer 2022 Hairstyle",
+            "pt": "Penteado limitado de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4469,
+        "id": "hair_152_1",
+        "fields": {
+          "name": {
+            "source": "Summer 2022 Hairstyle",
+            "pt": "Penteado de Verão de 2022"
+          },
+          "description": {
+            "source": "Limited Summer 2022 Hairstyle",
+            "pt": "Penteado limitado de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4470,
+        "id": "hair_167_0",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4471,
+        "id": "hair_167_1",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4472,
+        "id": "hair_153_0",
+        "fields": {
+          "name": {
+            "source": "Vampire Halloween 2022 Hairstyle",
+            "pt": "Penteado de Vampiro do Halloween de 2022"
+          },
+          "description": {
+            "source": "Limited Halloween 2022 Hairstyle",
+            "pt": "Penteado limitado do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4473,
+        "id": "hair_153_1",
+        "fields": {
+          "name": {
+            "source": "Vampire Halloween 2022 Hairstyle",
+            "pt": "Penteado de Vampiro do Halloween de 2022"
+          },
+          "description": {
+            "source": "Limited Halloween 2022 Hairstyle",
+            "pt": "Penteado limitado do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4474,
+        "id": "hair_154_0",
+        "fields": {
+          "name": {
+            "source": "Magician Halloween 2022 Hairstyle",
+            "pt": "Penteado de Mágico do Halloween de 2022"
+          },
+          "description": {
+            "source": "Limited Halloween 2022 Hairstyle",
+            "pt": "Penteado limitado do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4475,
+        "id": "hair_154_1",
+        "fields": {
+          "name": {
+            "source": "Magician Halloween 2022 Hairstyle",
+            "pt": "Penteado de Mágico do Halloween de 2022"
+          },
+          "description": {
+            "source": "Limited Halloween 2022 Hairstyle",
+            "pt": "Penteado limitado do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4476,
+        "id": "hair_194_0",
+        "fields": {
+          "name": {
+            "source": "Pirate Halloween 2022 Hairstyle",
+            "pt": "Penteado de Pirata do Halloween de 2022"
+          },
+          "description": {
+            "source": "Limited Halloween 2022 Hairstyle",
+            "pt": "Penteado limitado do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4477,
+        "id": "hair_194_1",
+        "fields": {
+          "name": {
+            "source": "Pirate Halloween 2022 Hairstyle",
+            "pt": "Penteado de Pirata do Halloween de 2022"
+          },
+          "description": {
+            "source": "Limited Halloween 2022 Hairstyle",
+            "pt": "Penteado limitado do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4478,
+        "id": "hair_195_0",
+        "fields": {
+          "name": {
+            "source": "Beast Halloween 2022 Hairstyle",
+            "pt": "Penteado de Fera do Halloween de 2022"
+          },
+          "description": {
+            "source": "Limited Halloween 2022 Hairstyle",
+            "pt": "Penteado limitado do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4479,
+        "id": "hair_195_1",
+        "fields": {
+          "name": {
+            "source": "Beast Halloween 2022 Hairstyle",
+            "pt": "Penteado de Fera do Halloween de 2022"
+          },
+          "description": {
+            "source": "Limited Halloween 2022 Hairstyle",
+            "pt": "Penteado limitado do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4480,
+        "id": "hair_276_0",
+        "fields": {
+          "name": {
+            "source": "Hunter Hat Halloween 2022 Hairstyle",
+            "pt": "Penteado com Chapéu de Caçador do Halloween de 2022"
+          },
+          "description": {
+            "source": "Limited Halloween 2022 Hairstyle",
+            "pt": "Penteado limitado do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4481,
+        "id": "hair_276_1",
+        "fields": {
+          "name": {
+            "source": "Hunter Hat Halloween 2022 Hairstyle",
+            "pt": "Penteado com Chapéu de Caçador do Halloween de 2022"
+          },
+          "description": {
+            "source": "Limited Halloween 2022 Hairstyle",
+            "pt": "Penteado limitado do Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 4482,
+        "id": "hair_184_0",
+        "fields": {
+          "name": {
+            "source": "Mask of Tenson",
+            "pt": "Máscara de Tenson"
+          },
+          "description": {
+            "source": "Mask of Tenson",
+            "pt": "Máscara de Tenson"
+          }
+        }
+      },
+      {
+        "index": 4483,
+        "id": "hair_184_1",
+        "fields": {
+          "name": {
+            "source": "Mask of Tenson",
+            "pt": "Máscara de Tenson"
+          },
+          "description": {
+            "source": "Mask of Tenson",
+            "pt": "Máscara de Tenson"
+          }
+        }
+      },
+      {
+        "index": 4484,
+        "id": "hair_221_0",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4485,
+        "id": "hair_221_1",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4486,
+        "id": "hair_222_0",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4487,
+        "id": "hair_222_1",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4488,
+        "id": "hair_224_0",
+        "fields": {
+          "name": {
+            "source": "Spring Sakura Style",
+            "pt": "Estilo Sakura de Primavera"
+          },
+          "description": {
+            "source": "Limited Summer Popsicle 2022 Hairstyle",
+            "pt": "Penteado limitado do Picolé de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4489,
+        "id": "hair_224_1",
+        "fields": {
+          "name": {
+            "source": "Spring Sakura Style",
+            "pt": "Estilo Sakura de Primavera"
+          },
+          "description": {
+            "source": "Limited Summer Popsicle 2022 Hairstyle",
+            "pt": "Penteado limitado do Picolé de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4490,
+        "id": "hair_259_0",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4491,
+        "id": "hair_289_0",
+        "fields": {
+          "name": {
+            "source": "Sacred White Hairstyle",
+            "pt": "Penteado Branco Sagrado"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4492,
+        "id": "hair_289_1",
+        "fields": {
+          "name": {
+            "source": "Sacred White Hairstyle",
+            "pt": "Penteado Branco Sagrado"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4493,
+        "id": "hair_292_0",
+        "fields": {
+          "name": {
+            "source": "Summer 2022 Hairstyle",
+            "pt": "Penteado de Verão de 2022"
+          },
+          "description": {
+            "source": "Limited Summer 2022 Hairstyle",
+            "pt": "Penteado limitado de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4494,
+        "id": "hair_292_1",
+        "fields": {
+          "name": {
+            "source": "Summer 2022 Hairstyle",
+            "pt": "Penteado de Verão de 2022"
+          },
+          "description": {
+            "source": "Limited Summer 2022 Hairstyle",
+            "pt": "Penteado limitado de verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 4495,
+        "id": "hair_263_0",
+        "fields": {
+          "name": {
+            "source": "Rock Helmet",
+            "pt": "Elmo de Rocha"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4496,
+        "id": "hair_263_1",
+        "fields": {
+          "name": {
+            "source": "Rock Helmet",
+            "pt": "Elmo de Rocha"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 4497,
+        "id": "hair_259_1",
+        "fields": {
+          "name": {
+            "source": "Easter 2022 Hairstyle",
+            "pt": "Penteado de Páscoa de 2022"
+          },
+          "description": {
+            "source": "Limited Easter 2022 Hairstyle",
+            "pt": "Penteado limitado de Páscoa de 2022"
+          }
+        }
       }
     ],
     "pending": [
@@ -55632,7 +61164,8 @@
       "Batch 35: set_839_0 through set_2085_1 in library order. Preserved constellation collection, event years, squadron ordinals, variant colors, Koko/Gamis, Kyonoki/Kyunoki mismatch, Pigun, Garuda, Dayak, Paskibra/Paskibraka, TBD and blank descriptions. Ambiguous Twister and pirate envoy names provisional pending visual review.",
       "Batch 36: set_2086_0 through set_2237_1 in library order. Repeated Independence Cloth and Special Easter Set names preserved; years, ordinals, clothing variants and proper terms Koko, Gamis, Abaya, Magatama, Sakura, Pigsy, Leatherface, Isotakeru, Taiyou, Eid, Gobi, Rokubi, Nanabi, Hachibi, Kyubi, Sagejek, Hanyaoni and Nen retained. Black Code, Participant Race, Valentine Custom Party, Summer Light and other ambiguous clothing or event names provisional pending visual review.",
       "Batch 37: set_2238_0 through set_2387_1 in library order. Repeated source names retained, including missing Wonderland Valentine 2 label. Preserved all variant numbers, season 0, 2025 and gender distinctions. Proper names Chainer, Treant, Garuda, Mark 1 Zord, Kappa, Yokai, Darkhaze, Volga Frost, Chesire, Shichifukujin, Seiryuu, Genbu, Byakko, Suzaku, Shangri-La, Kaiju, Rodan, Leak, Sembrani, Lembuswana, Mekkorvath and Franken retained. Shadowstride, Pumpkin Grass, Heaven Rift and event labels provisional pending visual review.",
-      "Batch 38: set_2388_0 through set_6171_1 in library order. Preserved all clan proper names and capitalization, season numbers and explicit ranks; repeated Runner Up labels retained without assigning third place; S40 duplicate runner-up names retained. New Year 2026 clothing description says Hairstyle; translated as written. Mechbuser, Cerbe, Kitsune, Ars and Yuki retained; ambiguous feast names and event labels provisional pending visual review."
+      "Batch 38: set_2388_0 through set_6171_1 in library order. Preserved all clan proper names and capitalization, season numbers and explicit ranks; repeated Runner Up labels retained without assigning third place; S40 duplicate runner-up names retained. New Year 2026 clothing description says Hairstyle; translated as written. Mechbuser, Cerbe, Kitsune, Ars and Yuki retained; ambiguous feast names and event labels provisional pending visual review.",
+      "Batch 39: set_6172_0 through hair_259_1 in library order. Completed set category and began hair category. Preserved all clan names, season numbers, repeated runner-up labels, Christmas years, empty descriptions and original hairstyle labels for masks and headgear. Shadow War=Guerra das Sombras, Hanami, Gakuran, Sailor Fuku, ANBU and Tenson retained. Shock Snowman, Marine Top Hat, Opening Kimono, Frosty and other ambiguous cosmetic names provisional pending visual review."
     ]
   },
   "notes": [
