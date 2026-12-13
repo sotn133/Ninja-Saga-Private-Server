@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 1635,
-    "changed_fields": 3111,
-    "next_index": 1635,
+    "reviewed_records": 1815,
+    "changed_fields": 3471,
+    "next_index": 1815,
     "entries": [
       {
         "index": 0,
@@ -22269,6 +22269,2526 @@
             "pt": "Ignora a chance de esquiva do inimigo em 10%. Recupera 200 HP a cada turno."
           }
         }
+      },
+      {
+        "index": 1635,
+        "id": "back_2323",
+        "fields": {
+          "name": {
+            "source": "Beast Turtle Shell",
+            "pt": "Casco da Besta Tartaruga"
+          },
+          "description": {
+            "source": "Reduce damage taken by 111.",
+            "pt": "Reduz o dano recebido em 111."
+          }
+        }
+      },
+      {
+        "index": 1636,
+        "id": "back_2324",
+        "fields": {
+          "name": {
+            "source": "Yang Double Sickle",
+            "pt": "Foice Dupla Yang"
+          },
+          "description": {
+            "source": "Recover 3% HP & CP every turn.",
+            "pt": "Recupera 3% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1637,
+        "id": "back_2325",
+        "fields": {
+          "name": {
+            "source": "Spirit of White Tiger",
+            "pt": "Espírito do Tigre Branco"
+          },
+          "description": {
+            "source": "Increase max HP & CP by 600 and Increase purify chance by 7%.",
+            "pt": "Aumenta o HP e o CP máximos em 600 e a chance de purificação em 7%."
+          }
+        }
+      },
+      {
+        "index": 1638,
+        "id": "back_2326",
+        "fields": {
+          "name": {
+            "source": "Vermilion Wings",
+            "pt": "Asas Vermelhas"
+          },
+          "description": {
+            "source": "Increase combustion chance by 10%.",
+            "pt": "Aumenta a chance de combustão em 10%."
+          }
+        }
+      },
+      {
+        "index": 1639,
+        "id": "back_2327",
+        "fields": {
+          "name": {
+            "source": "Golden Egg Lance",
+            "pt": "Lança do Ovo Dourado"
+          },
+          "description": {
+            "source": "Recover 100 HP every turn.",
+            "pt": "Recupera 100 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1640,
+        "id": "back_2328",
+        "fields": {
+          "name": {
+            "source": "Twin Lighning Mace",
+            "pt": "Maças Gêmeas de Relâmpago"
+          },
+          "description": {
+            "source": "Increase all attack damage by 8%.",
+            "pt": "Aumenta o dano de todos os ataques em 8%."
+          }
+        }
+      },
+      {
+        "index": 1641,
+        "id": "back_2329",
+        "fields": {
+          "name": {
+            "source": "Flying Staff Rabbit",
+            "pt": "Coelho do Cajado Voador"
+          },
+          "description": {
+            "source": "Increase purify chance by 5%.",
+            "pt": "Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1642,
+        "id": "back_2330",
+        "fields": {
+          "name": {
+            "source": "Fiery Bird Mini Staff",
+            "pt": "Minicajado do Pássaro Flamejante"
+          },
+          "description": {
+            "source": "Has 16% chance to apply 'Restriction' on enemies who attack the user for 1 turn.",
+            "pt": "Tem 16% de chance de infligir Restrição aos inimigos que atacarem o usuário, por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 1643,
+        "id": "back_2331",
+        "fields": {
+          "name": {
+            "source": "Bunny Balloon",
+            "pt": "Balão de Coelhinho"
+          },
+          "description": {
+            "source": "Recover 5% max CP every turn.",
+            "pt": "Recupera 5% do CP máximo a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1644,
+        "id": "back_2332",
+        "fields": {
+          "name": {
+            "source": "Marsh Daggers",
+            "pt": "Adagas do Pântano"
+          },
+          "description": {
+            "source": "15% chance to absorb 1% attacker max HP. Reduce damage taken by 200.",
+            "pt": "Tem 15% de chance de absorver 1% do HP máximo do atacante. Reduz o dano recebido em 200."
+          }
+        }
+      },
+      {
+        "index": 1645,
+        "id": "back_2333",
+        "fields": {
+          "name": {
+            "source": "Tackle Bag",
+            "pt": "Bolsa de Pesca"
+          },
+          "description": {
+            "source": "Reduce damage taken by 99.",
+            "pt": "Reduz o dano recebido em 99."
+          }
+        }
+      },
+      {
+        "index": 1646,
+        "id": "back_2334",
+        "fields": {
+          "name": {
+            "source": "Golf Bag",
+            "pt": "Bolsa de Golfe"
+          },
+          "description": {
+            "source": "Recover HP and CP by 150 every turn.",
+            "pt": "Recupera 150 HP e CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1647,
+        "id": "back_2335",
+        "fields": {
+          "name": {
+            "source": "Racket Bag",
+            "pt": "Bolsa de Raquete"
+          },
+          "description": {
+            "source": "Increase purify chance by 8%. Increase maximum CP by 800.",
+            "pt": "Aumenta a chance de purificação em 8%. Aumenta o CP máximo em 800."
+          }
+        }
+      },
+      {
+        "index": 1648,
+        "id": "back_2336",
+        "fields": {
+          "name": {
+            "source": "Volley Ball Bag",
+            "pt": "Bolsa de Vôlei"
+          },
+          "description": {
+            "source": "Increase maximum HP by 900.",
+            "pt": "Aumenta o HP máximo em 900."
+          }
+        }
+      },
+      {
+        "index": 1649,
+        "id": "back_2337",
+        "fields": {
+          "name": {
+            "source": "Outer Basketball",
+            "pt": "Bola de Basquete Externa"
+          },
+          "description": {
+            "source": "Reduce damage taken by 275. Recovers 1% of the user max HP every turn.",
+            "pt": "Reduz o dano recebido em 275. Recupera 1% do HP máximo do usuário a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1650,
+        "id": "back_2338",
+        "fields": {
+          "name": {
+            "source": "Fencing Cape",
+            "pt": "Capa de Esgrima"
+          },
+          "description": {
+            "source": "Increase agility by 8.",
+            "pt": "Aumenta a agilidade em 8."
+          }
+        }
+      },
+      {
+        "index": 1651,
+        "id": "back_2339",
+        "fields": {
+          "name": {
+            "source": "Golden Football (Limited)",
+            "pt": "Bola de Futebol Dourada (Limitada)"
+          },
+          "description": {
+            "source": "Increase agility by 3 and increase critical damage by 75%.",
+            "pt": "Aumenta a agilidade em 3 e o dano crítico em 75%."
+          }
+        }
+      },
+      {
+        "index": 1652,
+        "id": "back_2340",
+        "fields": {
+          "name": {
+            "source": "Flying Mothra",
+            "pt": "Mothra Voadora"
+          },
+          "description": {
+            "source": "Increase purify chance by 7%. Has 25% chance to reduce attackers damage by 35% for 2 turns.",
+            "pt": "Aumenta a chance de purificação em 7%. Tem 25% de chance de reduzir o dano dos atacantes em 35% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1653,
+        "id": "back_2341",
+        "fields": {
+          "name": {
+            "source": "Moth Wing",
+            "pt": "Asa de Mariposa"
+          },
+          "description": {
+            "source": "Increase agility by 8. Increase dodge chance by 8%.",
+            "pt": "Aumenta a agilidade em 8. Aumenta a chance de esquiva em 8%."
+          }
+        }
+      },
+      {
+        "index": 1654,
+        "id": "back_2342",
+        "fields": {
+          "name": {
+            "source": "Blue Shark",
+            "pt": "Tubarão Azul"
+          },
+          "description": {
+            "source": "Increase maximum CP by 800.",
+            "pt": "Aumenta o CP máximo em 800."
+          }
+        }
+      },
+      {
+        "index": 1655,
+        "id": "back_2343",
+        "fields": {
+          "name": {
+            "source": "Yellow Surfboard",
+            "pt": "Prancha de Surfe Amarela"
+          },
+          "description": {
+            "source": "Recover HP by 3% every turn.",
+            "pt": "Recupera 3% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1656,
+        "id": "back_2344",
+        "fields": {
+          "name": {
+            "source": "Summer Backpack",
+            "pt": "Mochila de Verão"
+          },
+          "description": {
+            "source": "Recover 100 HP each turn and reduce damage taken by 99.",
+            "pt": "Recupera 100 HP a cada turno e reduz o dano recebido em 99."
+          }
+        }
+      },
+      {
+        "index": 1657,
+        "id": "back_2345",
+        "fields": {
+          "name": {
+            "source": "Shark Flag",
+            "pt": "Bandeira de Tubarão"
+          },
+          "description": {
+            "source": "Increase maximum HP by 5%.",
+            "pt": "Aumenta o HP máximo em 5%."
+          }
+        }
+      },
+      {
+        "index": 1658,
+        "id": "back_2346",
+        "fields": {
+          "name": {
+            "source": "Koi Flag",
+            "pt": "Bandeira Koi"
+          },
+          "description": {
+            "source": "Increase critical chance by 8%.",
+            "pt": "Aumenta a chance de crítico em 8%."
+          }
+        }
+      },
+      {
+        "index": 1659,
+        "id": "back_2347",
+        "fields": {
+          "name": {
+            "source": "Wings of Rodan",
+            "pt": "Asas de Rodan"
+          },
+          "description": {
+            "source": "Increase combustion chance by 5% and Increase maximum HP by 230.",
+            "pt": "Aumenta a chance de combustão em 5% e o HP máximo em 230."
+          }
+        }
+      },
+      {
+        "index": 1660,
+        "id": "back_2348",
+        "fields": {
+          "name": {
+            "source": "Wings of Rodan Judgment",
+            "pt": "Asas do Julgamento de Rodan"
+          },
+          "description": {
+            "source": "Increase combustion chance by 15% and Increase maximum HP by 10%",
+            "pt": "Aumenta a chance de combustão em 15% e o HP máximo em 10%."
+          }
+        }
+      },
+      {
+        "index": 1661,
+        "id": "back_2349",
+        "fields": {
+          "name": {
+            "source": "Red Wings of Menace",
+            "pt": "Asas Vermelhas da Ameaça"
+          },
+          "description": {
+            "source": "Reduce incoming attack damage by 250. Increase purify chance by 5%.",
+            "pt": "Reduz o dano de ataques recebidos em 250. Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1662,
+        "id": "back_2350",
+        "fields": {
+          "name": {
+            "source": "Curse of Leak",
+            "pt": "Maldição de Leak"
+          },
+          "description": {
+            "source": "Reduce incoming damage and increase damage dealt by 200. Increase critical chance by 5%",
+            "pt": "Reduz o dano recebido e aumenta o dano causado em 200. Aumenta a chance de crítico em 5%."
+          }
+        }
+      },
+      {
+        "index": 1663,
+        "id": "back_2351",
+        "fields": {
+          "name": {
+            "source": "Sembrani Wing",
+            "pt": "Asa Sembrani"
+          },
+          "description": {
+            "source": "Increase accuracy and attack damage by 7%.",
+            "pt": "Aumenta a precisão e o dano de ataque em 7%."
+          }
+        }
+      },
+      {
+        "index": 1664,
+        "id": "back_2352",
+        "fields": {
+          "name": {
+            "source": "Lembuswana Wing",
+            "pt": "Asa Lembuswana"
+          },
+          "description": {
+            "source": "Increase purify chance by 5%. Recover 100 HP every turn.",
+            "pt": "Aumenta a chance de purificação em 5%. Recupera 100 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1665,
+        "id": "back_2353",
+        "fields": {
+          "name": {
+            "source": "Garuda Wing",
+            "pt": "Asa Garuda"
+          },
+          "description": {
+            "source": "Increase agility by 10.",
+            "pt": "Aumenta a agilidade em 10."
+          }
+        }
+      },
+      {
+        "index": 1666,
+        "id": "back_2354",
+        "fields": {
+          "name": {
+            "source": "Sun Ring",
+            "pt": "Anel do Sol"
+          },
+          "description": {
+            "source": "Recover HP and CP by 180 every turn.",
+            "pt": "Recupera 180 HP e CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1667,
+        "id": "back_2355",
+        "fields": {
+          "name": {
+            "source": "Independence Multi Pole",
+            "pt": "Mastro Múltiplo da Independência"
+          },
+          "description": {
+            "source": "Increase agility by 5. 5% chance to absorb attacker HP by 2%.",
+            "pt": "Aumenta a agilidade em 5. Tem 5% de chance de absorver 2% do HP do atacante."
+          }
+        }
+      },
+      {
+        "index": 1668,
+        "id": "back_2356",
+        "fields": {
+          "name": {
+            "source": "Independence Chicken",
+            "pt": "Galinha da Independência"
+          },
+          "description": {
+            "source": "10% chance to stun attacker for 2 turns.",
+            "pt": "Tem 10% de chance de infligir Atordoamento ao atacante por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1669,
+        "id": "back_2357",
+        "fields": {
+          "name": {
+            "source": "Brave Eagle Ring",
+            "pt": "Anel da Águia Valente"
+          },
+          "description": {
+            "source": "Increase max HP and CP by 500.",
+            "pt": "Aumenta o HP e o CP máximos em 500."
+          }
+        }
+      },
+      {
+        "index": 1670,
+        "id": "back_2358",
+        "fields": {
+          "name": {
+            "source": "Dust Pan",
+            "pt": "Pá de Lixo"
+          },
+          "description": {
+            "source": "8% chance to block incoming damage.",
+            "pt": "Tem 8% de chance de bloquear dano recebido."
+          }
+        }
+      },
+      {
+        "index": 1671,
+        "id": "back_2359",
+        "fields": {
+          "name": {
+            "source": "Independence Twin Flag",
+            "pt": "Bandeiras Gêmeas da Independência"
+          },
+          "description": {
+            "source": "Increase critical chance by 10%. Increase all attack damage by 100.",
+            "pt": "Aumenta a chance de crítico em 10%. Aumenta o dano de todos os ataques em 100."
+          }
+        }
+      },
+      {
+        "index": 1672,
+        "id": "back_2360",
+        "fields": {
+          "name": {
+            "source": "Tail Blade Reactor",
+            "pt": "Reator de Lâmina Caudal"
+          },
+          "description": {
+            "source": "20% chance to absorb 2% attacker max HP. Recover 300 CP every turn.",
+            "pt": "Tem 20% de chance de absorver 2% do HP máximo do atacante. Recupera 300 CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1673,
+        "id": "back_2361",
+        "fields": {
+          "name": {
+            "source": "Ominous Scroll",
+            "pt": "Pergaminho Sinistro"
+          },
+          "description": {
+            "source": "Reduce damage taken by 150. 10% chance to absorb 2% attacker max hp.",
+            "pt": "Reduz o dano recebido em 150. Tem 10% de chance de absorver 2% do HP máximo do atacante."
+          }
+        }
+      },
+      {
+        "index": 1674,
+        "id": "back_2362",
+        "fields": {
+          "name": {
+            "source": "Aqua Ronin Scroll",
+            "pt": "Pergaminho do Ronin Aquático"
+          },
+          "description": {
+            "source": "10% chance to freeze attacker for 2 turns.",
+            "pt": "Tem 10% de chance de infligir Congelamento ao atacante por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1675,
+        "id": "back_2363",
+        "fields": {
+          "name": {
+            "source": "Yin Yang Mirror (Yin)",
+            "pt": "Espelho Yin-Yang (Yin)"
+          },
+          "description": {
+            "source": "Increase max HP and CP by 10%.",
+            "pt": "Aumenta o HP e o CP máximos em 10%."
+          }
+        }
+      },
+      {
+        "index": 1676,
+        "id": "back_2364",
+        "fields": {
+          "name": {
+            "source": "Yin Yang Mirror (Yang)",
+            "pt": "Espelho Yin-Yang (Yang)"
+          },
+          "description": {
+            "source": "Increase purify chance and reactive force chance by 7%.",
+            "pt": "Aumenta as chances de purificação e de força reativa em 7%."
+          }
+        }
+      },
+      {
+        "index": 1677,
+        "id": "back_2365",
+        "fields": {
+          "name": {
+            "source": "Orbit of Duality",
+            "pt": "Órbita da Dualidade"
+          },
+          "description": {
+            "source": "Increase purify chance by 10% but reduce user dodge chance by 5%.",
+            "pt": "Aumenta a chance de purificação em 10%, mas reduz a chance de esquiva do usuário em 5%."
+          }
+        }
+      },
+      {
+        "index": 1678,
+        "id": "back_2366",
+        "fields": {
+          "name": {
+            "source": "Twin Eclipse Scythes",
+            "pt": "Foices Gêmeas do Eclipse"
+          },
+          "description": {
+            "source": "Reduce damage taken by 150. Increase critical chance by 5%.",
+            "pt": "Reduz o dano recebido em 150. Aumenta a chance de crítico em 5%."
+          }
+        }
+      },
+      {
+        "index": 1679,
+        "id": "back_2367",
+        "fields": {
+          "name": {
+            "source": "Robe of Unruling Verdict",
+            "pt": "Manto do Veredito Insurgente"
+          },
+          "description": {
+            "source": "Recover 250 HP & CP every turn.",
+            "pt": "Recupera 250 HP e CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1680,
+        "id": "back_2368",
+        "fields": {
+          "name": {
+            "source": "Spirit of Wind Tear",
+            "pt": "Espírito da Lágrima do Vento"
+          },
+          "description": {
+            "source": "Increase agility by 6. Recover 2% HP and CP each turn.",
+            "pt": "Aumenta a agilidade em 6. Recupera 2% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1681,
+        "id": "back_2369",
+        "fields": {
+          "name": {
+            "source": "Grim Reliquary",
+            "pt": "Relicário Sombrio"
+          },
+          "description": {
+            "source": "Has 10% chance to absorb 1% HP of enemy who attack you. Recover HP by 150 every turn.",
+            "pt": "Tem 10% de chance de absorver 1% do HP do inimigo que atacar você. Recupera 150 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1682,
+        "id": "back_2370",
+        "fields": {
+          "name": {
+            "source": "Mechbuser Wings",
+            "pt": "Asas Mechbuser"
+          },
+          "description": {
+            "source": "Increase agility by 5. Reduce damage taken by 250.",
+            "pt": "Aumenta a agilidade em 5. Reduz o dano recebido em 250."
+          }
+        }
+      },
+      {
+        "index": 1683,
+        "id": "back_2371",
+        "fields": {
+          "name": {
+            "source": "Orient Scabbard",
+            "pt": "Bainha Oriental"
+          },
+          "description": {
+            "source": "Increase maximum CP by 7%.",
+            "pt": "Aumenta o CP máximo em 7%."
+          }
+        }
+      },
+      {
+        "index": 1684,
+        "id": "back_2372",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Bag",
+            "pt": "Bolsa de Abóbora"
+          },
+          "description": {
+            "source": "Increase max HP by 500.",
+            "pt": "Aumenta o HP máximo em 500."
+          }
+        }
+      },
+      {
+        "index": 1685,
+        "id": "back_2373",
+        "fields": {
+          "name": {
+            "source": "Sealing Pumpkin",
+            "pt": "Abóbora de Selamento"
+          },
+          "description": {
+            "source": "Increase max CP by 500.",
+            "pt": "Aumenta o CP máximo em 500."
+          }
+        }
+      },
+      {
+        "index": 1686,
+        "id": "back_2374",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Ring",
+            "pt": "Anel de Abóbora"
+          },
+          "description": {
+            "source": "Reduce damage taken by 200 and increase reactive force by 3%.",
+            "pt": "Reduz o dano recebido em 200 e aumenta a força reativa em 3%."
+          }
+        }
+      },
+      {
+        "index": 1687,
+        "id": "back_2375",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Target",
+            "pt": "Alvo de Abóbora"
+          },
+          "description": {
+            "source": "Increase critical chance and critical damage by 10%.",
+            "pt": "Aumenta a chance de crítico e o dano crítico em 10%."
+          }
+        }
+      },
+      {
+        "index": 1688,
+        "id": "back_2376",
+        "fields": {
+          "name": {
+            "source": "Dusk Knight Arms (Sword & Shield)",
+            "pt": "Armamento do Cavaleiro do Crepúsculo (Espada e Escudo)"
+          },
+          "description": {
+            "source": "Ignore dodge by 15%. Increase purify chance by 8%",
+            "pt": "Ignora a esquiva em 15%. Aumenta a chance de purificação em 8%."
+          }
+        }
+      },
+      {
+        "index": 1689,
+        "id": "back_2377",
+        "fields": {
+          "name": {
+            "source": "Dawn Knight Pumpkin",
+            "pt": "Abóbora do Cavaleiro da Alvorada"
+          },
+          "description": {
+            "source": "Increase purify chance by 5%. Recover 8% user max hp when purify.",
+            "pt": "Aumenta a chance de purificação em 5%. Recupera 8% do HP máximo do usuário ao purificar."
+          }
+        }
+      },
+      {
+        "index": 1690,
+        "id": "back_2378",
+        "fields": {
+          "name": {
+            "source": "Demonfang Spinner",
+            "pt": "Disco Giratório Presa Demoníaca"
+          },
+          "description": {
+            "source": "Increase all attack damage by 200.",
+            "pt": "Aumenta o dano de todos os ataques em 200."
+          }
+        }
+      },
+      {
+        "index": 1691,
+        "id": "back_2379",
+        "fields": {
+          "name": {
+            "source": "Shadeveil Apparition",
+            "pt": "Aparição do Véu Sombrio"
+          },
+          "description": {
+            "source": "20% chance to stun attacker for 2 turns.",
+            "pt": "Tem 20% de chance de infligir Atordoamento ao atacante por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1692,
+        "id": "back_2380",
+        "fields": {
+          "name": {
+            "source": "Talismanic Sealstorm",
+            "pt": "Tempestade de Selos Talismânicos"
+          },
+          "description": {
+            "source": "Recover HP by 8% with every charge",
+            "pt": "Recupera 8% do HP a cada carregamento."
+          }
+        }
+      },
+      {
+        "index": 1693,
+        "id": "back_2381",
+        "fields": {
+          "name": {
+            "source": "Lantern of Eternal Night",
+            "pt": "Lanterna da Noite Eterna"
+          },
+          "description": {
+            "source": "Recover HP by 250 every turn.",
+            "pt": "Recupera 250 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1694,
+        "id": "back_2382",
+        "fields": {
+          "name": {
+            "source": "Banners of the Undying Horde",
+            "pt": "Estandartes da Horda Imortal"
+          },
+          "description": {
+            "source": "20% chance to chaos attacker for 2 turns.",
+            "pt": "Tem 20% de chance de infligir Caos ao atacante por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1695,
+        "id": "back_2383",
+        "fields": {
+          "name": {
+            "source": "Emblem of the Sunburst",
+            "pt": "Emblema da Explosão Solar"
+          },
+          "description": {
+            "source": "Recover 250 CP every turn and reduce damage taken by 250.",
+            "pt": "Recupera 250 CP a cada turno e reduz o dano recebido em 250."
+          }
+        }
+      },
+      {
+        "index": 1696,
+        "id": "back_2384",
+        "fields": {
+          "name": {
+            "source": "Multitude of Curses",
+            "pt": "Multidão de Maldições"
+          },
+          "description": {
+            "source": "Reduce damage taken by 100. 5% chance to absorb 1% enemy max HP when user is attacked",
+            "pt": "Reduz o dano recebido em 100. Tem 5% de chance de absorver 1% do HP máximo do inimigo quando o usuário for atacado."
+          }
+        }
+      },
+      {
+        "index": 1697,
+        "id": "back_2385",
+        "fields": {
+          "name": {
+            "source": "Curse of Vengeance",
+            "pt": "Maldição da Vingança"
+          },
+          "description": {
+            "source": "When HP is under 40%, increase accuracy by 10% for 2 turns.",
+            "pt": "Quando o HP estiver abaixo de 40%, aumenta a precisão em 10% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1698,
+        "id": "back_2386",
+        "fields": {
+          "name": {
+            "source": "Helheim Imp Wings",
+            "pt": "Asas do Diabrete de Helheim"
+          },
+          "description": {
+            "source": "Recover 250 HP every turn and increase purify chance by 2%.",
+            "pt": "Recupera 250 HP a cada turno e aumenta a chance de purificação em 2%."
+          }
+        }
+      },
+      {
+        "index": 1699,
+        "id": "back_2387",
+        "fields": {
+          "name": {
+            "source": "Gravemourn Aegis",
+            "pt": "Égide do Lamento Sepulcral"
+          },
+          "description": {
+            "source": "Reduce damage taken by 250 and increase purify chance by 5%.",
+            "pt": "Reduz o dano recebido em 250 e aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1700,
+        "id": "back_2388",
+        "fields": {
+          "name": {
+            "source": "Spirit of the Golden Kitsune",
+            "pt": "Espírito da Kitsune Dourada"
+          },
+          "description": {
+            "source": "Increase max HP by 10% and increase dodge chance by 15%.",
+            "pt": "Aumenta o HP máximo em 10% e a chance de esquiva em 15%."
+          }
+        }
+      },
+      {
+        "index": 1701,
+        "id": "back_2389",
+        "fields": {
+          "name": {
+            "source": "Turkey Balloon",
+            "pt": "Balão de Peru"
+          },
+          "description": {
+            "source": "Recover 300 HP every turn.",
+            "pt": "Recupera 300 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1702,
+        "id": "back_2390",
+        "fields": {
+          "name": {
+            "source": "Feast Frying Pan",
+            "pt": "Frigideira do Banquete"
+          },
+          "description": {
+            "source": "Recover 100 HP & CP each turn.",
+            "pt": "Recupera 100 HP e CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1703,
+        "id": "back_2391",
+        "fields": {
+          "name": {
+            "source": "Corn Bag",
+            "pt": "Bolsa de Milho"
+          },
+          "description": {
+            "source": "Increase maximum HP by 3%.",
+            "pt": "Aumenta o HP máximo em 3%."
+          }
+        }
+      },
+      {
+        "index": 1704,
+        "id": "back_2392",
+        "fields": {
+          "name": {
+            "source": "Small Dried Fish Bag",
+            "pt": "Bolsa Pequena de Peixe Seco"
+          },
+          "description": {
+            "source": "Increase purify chance by 8%.",
+            "pt": "Aumenta a chance de purificação em 8%."
+          }
+        }
+      },
+      {
+        "index": 1705,
+        "id": "back_2393",
+        "fields": {
+          "name": {
+            "source": "Large Dried Fish Bag",
+            "pt": "Bolsa Grande de Peixe Seco"
+          },
+          "description": {
+            "source": "Increase dodge chance by 10%.",
+            "pt": "Aumenta a chance de esquiva em 10%."
+          }
+        }
+      },
+      {
+        "index": 1706,
+        "id": "back_2394",
+        "fields": {
+          "name": {
+            "source": "Feast Abomination Wing",
+            "pt": "Asa da Abominação do Banquete"
+          },
+          "description": {
+            "source": "Increase agility by 5",
+            "pt": "Aumenta a agilidade em 5."
+          }
+        }
+      },
+      {
+        "index": 1707,
+        "id": "back_2395",
+        "fields": {
+          "name": {
+            "source": "Blood Omen Spikes",
+            "pt": "Espinhos do Presságio de Sangue"
+          },
+          "description": {
+            "source": "Increase maximum HP by 10%.",
+            "pt": "Aumenta o HP máximo em 10%."
+          }
+        }
+      },
+      {
+        "index": 1708,
+        "id": "back_2396",
+        "fields": {
+          "name": {
+            "source": "Ars Forbidden Grimoire",
+            "pt": "Grimório Proibido Ars"
+          },
+          "description": {
+            "source": "Increase max CP by 20%. Recover 6% of max CP every turn.",
+            "pt": "Aumenta o CP máximo em 20%. Recupera 6% do CP máximo a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1709,
+        "id": "back_2397",
+        "fields": {
+          "name": {
+            "source": "Ice Mirror",
+            "pt": "Espelho de Gelo"
+          },
+          "description": {
+            "source": "18% chance to freeze attacker for 2 turns. Recover CP by 300 every turn.",
+            "pt": "Tem 18% de chance de infligir Congelamento ao atacante por 2 turnos. Recupera 300 CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1710,
+        "id": "back_2398",
+        "fields": {
+          "name": {
+            "source": "Ice Lotus Spirit Crest",
+            "pt": "Brasão do Espírito do Lótus de Gelo"
+          },
+          "description": {
+            "source": "Increase max CP by 1000. Recover CP by 4% each turn.",
+            "pt": "Aumenta o CP máximo em 1000. Recupera 4% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1711,
+        "id": "back_2399",
+        "fields": {
+          "name": {
+            "source": "Christmas Chibi Jar",
+            "pt": "Pote Chibi de Natal"
+          },
+          "description": {
+            "source": "Reduce damage taken by 200.",
+            "pt": "Reduz o dano recebido em 200."
+          }
+        }
+      },
+      {
+        "index": 1712,
+        "id": "back_2400",
+        "fields": {
+          "name": {
+            "source": "Christmas Cap",
+            "pt": "Gorro de Natal"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%.",
+            "pt": "Aumenta a precisão em 20%."
+          }
+        }
+      },
+      {
+        "index": 1713,
+        "id": "back_2401",
+        "fields": {
+          "name": {
+            "source": "Yuki Mantle",
+            "pt": "Manto Yuki"
+          },
+          "description": {
+            "source": "Increase all attack damage by 300.",
+            "pt": "Aumenta o dano de todos os ataques em 300."
+          }
+        }
+      },
+      {
+        "index": 1714,
+        "id": "back_2402",
+        "fields": {
+          "name": {
+            "source": "Christmas Frost Halo",
+            "pt": "Auréola Gélida de Natal"
+          },
+          "description": {
+            "source": "Increase all attack damage by 10%.",
+            "pt": "Aumenta o dano de todos os ataques em 10%."
+          }
+        }
+      },
+      {
+        "index": 1715,
+        "id": "back_2403",
+        "fields": {
+          "name": {
+            "source": "Christmas Mirror",
+            "pt": "Espelho de Natal"
+          },
+          "description": {
+            "source": "Increase max HP by 10%.",
+            "pt": "Aumenta o HP máximo em 10%."
+          }
+        }
+      },
+      {
+        "index": 1716,
+        "id": "back_2404",
+        "fields": {
+          "name": {
+            "source": "Christmas Bells",
+            "pt": "Sinos de Natal"
+          },
+          "description": {
+            "source": "Increase purify chance 5%.",
+            "pt": "Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1717,
+        "id": "back_2405",
+        "fields": {
+          "name": {
+            "source": "Crystal Frost Wings",
+            "pt": "Asas de Cristal Gélido"
+          },
+          "description": {
+            "source": "Recover HP & CP 300 every turn.",
+            "pt": "Recupera 300 HP e CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1718,
+        "id": "back_2406",
+        "fields": {
+          "name": {
+            "source": "Raw Crystal Flake",
+            "pt": "Floco de Cristal Bruto"
+          },
+          "description": {
+            "source": "75% chance to inflict Bleeding to attacker by 25% for 3 turns.",
+            "pt": "Tem 75% de chance de infligir Sangramento de 25% ao atacante por 3 turnos."
+          }
+        }
+      },
+      {
+        "index": 1719,
+        "id": "back_6001",
+        "fields": {
+          "name": {
+            "source": "S0 Samurai Armament",
+            "pt": "S0 Armamento Samurai"
+          },
+          "description": {
+            "source": "S0 Clan Reward. Increase Combustion Chance by 10% and increase agility by 2.",
+            "pt": "Recompensa de clã S0: Aumenta a chance de combustão em 10% e a agilidade em 2."
+          }
+        }
+      },
+      {
+        "index": 1720,
+        "id": "back_6002",
+        "fields": {
+          "name": {
+            "source": "S1 Clan: Secret Scroll",
+            "pt": "Clã S1: Pergaminho Secreto"
+          },
+          "description": {
+            "source": "S1 Clan Reward. Increase max HP & CP by 8%, regen HP & CP by 5% every turn and increase agility by 2.",
+            "pt": "Recompensa de clã S1: Aumenta o HP e o CP máximos em 8%, regenera 5% do HP e do CP a cada turno e aumenta a agilidade em 2."
+          }
+        }
+      },
+      {
+        "index": 1721,
+        "id": "back_6003",
+        "fields": {
+          "name": {
+            "source": "S2 Clan: Relentless Red-Coated Wakizashi",
+            "pt": "Clã S2: Wakizashi Implacável de Revestimento Vermelho"
+          },
+          "description": {
+            "source": "S2 Clan Reward. A sword once used by a samurai who was greatly feared for his bravery. Increase all damage and Increase Accuracy by 15%.",
+            "pt": "Recompensa de clã S2: Uma espada outrora usada por um samurai muito temido por sua bravura. Aumenta todo o dano e a precisão em 15%."
+          }
+        }
+      },
+      {
+        "index": 1722,
+        "id": "back_6004",
+        "fields": {
+          "name": {
+            "source": "S3 Clan: Onikakushi Flutes",
+            "pt": "Clã S3: Flautas Onikakushi"
+          },
+          "description": {
+            "source": "S3 Clan Reward: Increase Agility by 5%.",
+            "pt": "Recompensa de clã S3: Aumenta a agilidade em 5%."
+          }
+        }
+      },
+      {
+        "index": 1723,
+        "id": "back_6005",
+        "fields": {
+          "name": {
+            "source": "S4 Clan: Sakura Petal",
+            "pt": "Clã S4: Pétala Sakura"
+          },
+          "description": {
+            "source": "S4 Clan Reward: Regen 3% HP and purify by 8%.",
+            "pt": "Recompensa de clã S4: Regenera 3% do HP e aumenta a purificação em 8%."
+          }
+        }
+      },
+      {
+        "index": 1724,
+        "id": "back_6006",
+        "fields": {
+          "name": {
+            "source": "S5 Clan: Crystal Tides",
+            "pt": "Clã S5: Marés de Cristal"
+          },
+          "description": {
+            "source": "S5 Clan Reward: 25% Chance to Block Incoming Damage",
+            "pt": "Recompensa de clã S5: Tem 25% de chance de bloquear dano recebido."
+          }
+        }
+      },
+      {
+        "index": 1725,
+        "id": "back_6007",
+        "fields": {
+          "name": {
+            "source": "S6 Clan: Crescent Moon Banner",
+            "pt": "Clã S6: Estandarte da Lua Crescente"
+          },
+          "description": {
+            "source": "S6 Clan Reward: 25% chance to freeze target 1 turn when attack with weapon. 'Frozen' target cannot move but damage taken is reduced by 80%",
+            "pt": "Recompensa de clã S6: Tem 25% de chance de infligir Congelamento ao alvo por 1 turno ao atacar com a arma. O alvo Congelado não pode se mover, mas o dano recebido é reduzido em 80%."
+          }
+        }
+      },
+      {
+        "index": 1726,
+        "id": "back_6008",
+        "fields": {
+          "name": {
+            "source": "S7 Clan: Feather Blade",
+            "pt": "Clã S7: Lâmina de Pena"
+          },
+          "description": {
+            "source": "S7 Clan Reward: Increase Max HP by 20%",
+            "pt": "Recompensa de clã S7: Aumenta o HP máximo em 20%."
+          }
+        }
+      },
+      {
+        "index": 1727,
+        "id": "back_6009",
+        "fields": {
+          "name": {
+            "source": "S8 Clan: Scroll of Golden Snake",
+            "pt": "Clã S8: Pergaminho da Serpente Dourada"
+          },
+          "description": {
+            "source": "S8 Clan Reward: 40% chance to inflict 'Slow' to enemy by 30% who attacks the user for 2 turns and increase purify chance by 5%.",
+            "pt": "Recompensa de clã S8: Tem 40% de chance de infligir Lentidão de 30% ao inimigo que atacar o usuário, por 2 turnos, e aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1728,
+        "id": "back_6010",
+        "fields": {
+          "name": {
+            "source": "S9 Clan: Akazonae Gunbai",
+            "pt": "Clã S9: Gunbai Akazonae"
+          },
+          "description": {
+            "source": "S9 Clan Reward: Increase dodge chance by 12%, increase critical chance by 10%.",
+            "pt": "Recompensa de clã S9: Aumenta a chance de esquiva em 12% e a chance de crítico em 10%."
+          }
+        }
+      },
+      {
+        "index": 1729,
+        "id": "back_6011",
+        "fields": {
+          "name": {
+            "source": "S10 Clan: Kikyo Umbrella",
+            "pt": "Clã S10: Guarda-chuva Kikyo"
+          },
+          "description": {
+            "source": "S10 Clan Reward: Increase all attack damage 15% and reduce damage taken by 150",
+            "pt": "Recompensa de clã S10: Aumenta o dano de todos os ataques em 15% e reduz o dano recebido em 150."
+          }
+        }
+      },
+      {
+        "index": 1730,
+        "id": "back_6012",
+        "fields": {
+          "name": {
+            "source": "S11 Clan: Tensho Compass",
+            "pt": "Clã S11: Bússola Tensho"
+          },
+          "description": {
+            "source": "S11 Clan Reward: Increase damage by 10% and recover HP by 5% every turns.",
+            "pt": "Recompensa de clã S11: Aumenta o dano em 10% e recupera 5% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1731,
+        "id": "back_6013",
+        "fields": {
+          "name": {
+            "source": "S12 Clan: Blood Evil Gourd",
+            "pt": "Clã S12: Cabaça Maligna de Sangue"
+          },
+          "description": {
+            "source": "S12 Clan Reward: Increase critical chance by 15%",
+            "pt": "Recompensa de clã S12: Aumenta a chance de crítico em 15%."
+          }
+        }
+      },
+      {
+        "index": 1732,
+        "id": "back_6014",
+        "fields": {
+          "name": {
+            "source": "S13 Clan: Kishu Twin Blades",
+            "pt": "Clã S13: Lâminas Gêmeas Kishu"
+          },
+          "description": {
+            "source": "S13 Clan Reward: Increase max CP by 15%.",
+            "pt": "Recompensa de clã S13: Aumenta o CP máximo em 15%."
+          }
+        }
+      },
+      {
+        "index": 1733,
+        "id": "back_6015",
+        "fields": {
+          "name": {
+            "source": "S14 Clan: Yabusa Knife",
+            "pt": "Clã S14: Faca Yabusa"
+          },
+          "description": {
+            "source": "S14 Clan Reward: Increase max HP and max CP by 600 also increase dodge chance by 8%.",
+            "pt": "Recompensa de clã S14: Aumenta o HP e o CP máximos em 600 e também aumenta a chance de esquiva em 8%."
+          }
+        }
+      },
+      {
+        "index": 1734,
+        "id": "back_6016",
+        "fields": {
+          "name": {
+            "source": "S15 Clan: Seitenken",
+            "pt": "Clã S15: Seitenken"
+          },
+          "description": {
+            "source": "S15 Clan Reward: Ignore enemy dodge rate by 15% and regen 5% HP every turn.",
+            "pt": "Recompensa de clã S15: Ignora a chance de esquiva do inimigo em 15% e regenera 5% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1735,
+        "id": "back_6017",
+        "fields": {
+          "name": {
+            "source": "S16 Clan: King Kong Ring",
+            "pt": "Clã S16: Anel King Kong"
+          },
+          "description": {
+            "source": "S16 Clan Reward: Recover CP by 7% every turn. Increase purify chance by 10%.",
+            "pt": "Recompensa de clã S16: Recupera 7% do CP a cada turno. Aumenta a chance de purificação em 10%."
+          }
+        }
+      },
+      {
+        "index": 1736,
+        "id": "back_6018",
+        "fields": {
+          "name": {
+            "source": "S17 Clan: Paper Envoy of God",
+            "pt": "Clã S17: Emissário de Papel de Deus"
+          },
+          "description": {
+            "source": "S17 Clan Reward: Increase attack damage and reduce damage taken by 10%. Increase agility by 5.",
+            "pt": "Recompensa de clã S17: Aumenta o dano de ataque e reduz o dano recebido em 10%. Aumenta a agilidade em 5."
+          }
+        }
+      },
+      {
+        "index": 1737,
+        "id": "back_6019",
+        "fields": {
+          "name": {
+            "source": "S18 Clan: Kamimachi Lantern",
+            "pt": "Clã S18: Lanterna Kamimachi"
+          },
+          "description": {
+            "source": "S18 Clan Reward: Increase 14% critical rate, and recover HP by 5% every turn.",
+            "pt": "Recompensa de clã S18: Aumenta a chance de crítico em 14% e recupera 5% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1738,
+        "id": "back_6020",
+        "fields": {
+          "name": {
+            "source": "S19 Clan: Magatama Soul Barrel",
+            "pt": "Clã S19: Barril da Alma Magatama"
+          },
+          "description": {
+            "source": "S19 Clan Reward: Recover HP and CP by 10% when put under debuff.",
+            "pt": "Recompensa de clã S19: Recupera 10% do HP e do CP ao receber um efeito negativo."
+          }
+        }
+      },
+      {
+        "index": 1739,
+        "id": "back_6021",
+        "fields": {
+          "name": {
+            "source": "S20 Clan: Empire Battle Gear",
+            "pt": "Clã S20: Equipamento de Batalha do Império"
+          },
+          "description": {
+            "source": "S20 Clan Reward: 10% chance absorb damage and convert to HP, increase max hp by 10%.",
+            "pt": "Recompensa de clã S20: Tem 10% de chance de absorver dano e convertê-lo em HP. Aumenta o HP máximo em 10%."
+          }
+        }
+      },
+      {
+        "index": 1740,
+        "id": "back_6022",
+        "fields": {
+          "name": {
+            "source": "S21 Clan: Rokulin Gunbai",
+            "pt": "Clã S21: Gunbai Rokulin"
+          },
+          "description": {
+            "source": "S21 Clan Reward: Ignore target’s dodge rate by 15%, 30% chance to reduce 35% attacker dodge chance for 2 turns.",
+            "pt": "Recompensa de clã S21: Ignora a chance de esquiva do alvo em 15%. Tem 30% de chance de reduzir a chance de esquiva do atacante em 35% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1741,
+        "id": "back_6023",
+        "fields": {
+          "name": {
+            "source": "S22 Clan: Shinnoto Monk’s Staff",
+            "pt": "Clã S22: Cajado do Monge Shinnoto"
+          },
+          "description": {
+            "source": "S22 Clan Reward: Increase 11% critical rate, and reduce damage received by 11%.",
+            "pt": "Recompensa de clã S22: Aumenta a chance de crítico em 11% e reduz o dano recebido em 11%."
+          }
+        }
+      },
+      {
+        "index": 1742,
+        "id": "back_6024",
+        "fields": {
+          "name": {
+            "source": "S23 Clan: Meschiken",
+            "pt": "Clã S23: Meschiken"
+          },
+          "description": {
+            "source": "S23 Clan Reward: Recover CP after HP reduction. (Amount: 40% of HP reduction)",
+            "pt": "Recompensa de clã S23: Recupera CP após a redução de HP. (Valor: 40% da redução de HP.)"
+          }
+        }
+      },
+      {
+        "index": 1743,
+        "id": "back_6025",
+        "fields": {
+          "name": {
+            "source": "S24 Clan: Junsei Ring",
+            "pt": "Clã S24: Anel Junsei"
+          },
+          "description": {
+            "source": "S24 Clan Reward: Increase max HP by 10% and increase combustion chance by 10%.",
+            "pt": "Recompensa de clã S24: Aumenta o HP máximo em 10% e a chance de combustão em 10%."
+          }
+        }
+      },
+      {
+        "index": 1744,
+        "id": "back_6026",
+        "fields": {
+          "name": {
+            "source": "S25 Clan: Musha Pipa",
+            "pt": "Clã S25: Pipa Musha"
+          },
+          "description": {
+            "source": "S25 Clan Reward: Reduce damage taken by 300. Increase user agility by 10.",
+            "pt": "Recompensa de clã S25: Reduz o dano recebido em 300. Aumenta a agilidade do usuário em 10."
+          }
+        }
+      },
+      {
+        "index": 1745,
+        "id": "back_6027",
+        "fields": {
+          "name": {
+            "source": "S26 Clan: Bashosen",
+            "pt": "Clã S26: Bashosen"
+          },
+          "description": {
+            "source": "S26 Clan Reward: Increase accuracy by 20% and 25% chance to reduce attacker accuracy by 35% for 3 turn.",
+            "pt": "Recompensa de clã S26: Aumenta a precisão em 20% e tem 25% de chance de reduzir a precisão do atacante em 35% por 3 turnos."
+          }
+        }
+      },
+      {
+        "index": 1746,
+        "id": "back_6028",
+        "fields": {
+          "name": {
+            "source": "S27 Clan: Golden Gourd",
+            "pt": "Clã S27: Cabaça Dourada"
+          },
+          "description": {
+            "source": "S27 Clan Reward: Recover 15% HP with every charge, Increase SP recovery every turn by 8%.",
+            "pt": "Recompensa de clã S27: Recupera 15% do HP a cada carregamento e aumenta a recuperação de SP a cada turno em 8%."
+          }
+        }
+      },
+      {
+        "index": 1747,
+        "id": "back_6029",
+        "fields": {
+          "name": {
+            "source": "S28 Clan: Orochi Statue",
+            "pt": "Clã S28: Estátua Orochi"
+          },
+          "description": {
+            "source": "S28 Clan Reward: Increase attack damage and purify chance by 10%.",
+            "pt": "Recompensa de clã S28: Aumenta o dano de ataque e a chance de purificação em 10%."
+          }
+        }
+      },
+      {
+        "index": 1748,
+        "id": "back_6030",
+        "fields": {
+          "name": {
+            "source": "S29 Clan: Verdant Syal",
+            "pt": "Clã S29: Syal Verdejante"
+          },
+          "description": {
+            "source": "S29 Clan Reward: Increase max hp by 600. 33% chance to burn attacker HP by 300 for 2 turns.",
+            "pt": "Recompensa de clã S29: Aumenta o HP máximo em 600. Tem 33% de chance de infligir Queimadura ao atacante, reduzindo seu HP em 300 por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1749,
+        "id": "back_6031",
+        "fields": {
+          "name": {
+            "source": "S30 Clan: Sword Tattoo Ring",
+            "pt": "Clã S30: Anel da Tatuagem de Espada"
+          },
+          "description": {
+            "source": "S30 Clan Reward: Increase max HP by 10% and increase reactive force chance by 15%",
+            "pt": "Recompensa de clã S30: Aumenta o HP máximo em 10% e a chance de força reativa em 15%."
+          }
+        }
+      },
+      {
+        "index": 1750,
+        "id": "back_6032",
+        "fields": {
+          "name": {
+            "source": "S31 Clan: Yabusa Dual Head Spear",
+            "pt": "Clã S31: Lança de Ponta Dupla Yabusa"
+          },
+          "description": {
+            "source": "S31 Clan Reward: Increase damage and critical rate by 15%.",
+            "pt": "Recompensa de clã S31: Aumenta o dano e a chance de crítico em 15%."
+          }
+        }
+      },
+      {
+        "index": 1751,
+        "id": "back_6033",
+        "fields": {
+          "name": {
+            "source": "S32 Clan: Black Senbu",
+            "pt": "Clã S32: Senbu Negro"
+          },
+          "description": {
+            "source": "S32 Clan Reward: Recover HP by 300 every turn. When HP is under 40%, increase damage by 30% for 2 turns.",
+            "pt": "Recompensa de clã S32: Recupera 300 HP a cada turno. Quando o HP estiver abaixo de 40%, aumenta o dano em 30% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1752,
+        "id": "back_6034",
+        "fields": {
+          "name": {
+            "source": "S33 Clan: Book of Fate",
+            "pt": "Clã S33: Livro do Destino"
+          },
+          "description": {
+            "source": "S33 Clan Reward: Increase max HP & CP by 8%",
+            "pt": "Recompensa de clã S33: Aumenta o HP e o CP máximos em 8%."
+          }
+        }
+      },
+      {
+        "index": 1753,
+        "id": "back_6035",
+        "fields": {
+          "name": {
+            "source": "S34 Clan: Wooden Name Tag",
+            "pt": "Clã S34: Placa de Nome de Madeira"
+          },
+          "description": {
+            "source": "S34 Clan Reward: Recover CP after HP reduction. (Amount: 30% of HP reduction).",
+            "pt": "Recompensa de clã S34: Recupera CP após a redução de HP. (Valor: 30% da redução de HP.)"
+          }
+        }
+      },
+      {
+        "index": 1754,
+        "id": "back_6036",
+        "fields": {
+          "name": {
+            "source": "S35 Clan: Mini Taiko",
+            "pt": "Clã S35: Mini Taiko"
+          },
+          "description": {
+            "source": "S35 Clan Reward: Increase critical chance and damage by 10%.",
+            "pt": "Recompensa de clã S35: Aumenta a chance de crítico e o dano em 10%."
+          }
+        }
+      },
+      {
+        "index": 1755,
+        "id": "back_6037",
+        "fields": {
+          "name": {
+            "source": "S36 Clan: Wind Chakra Magatama",
+            "pt": "Clã S36: Magatama do Chakra do Vento"
+          },
+          "description": {
+            "source": "S36 Clan Reward: Increase accuracy by 10%. When user hp is under 40% increase critical chance by 10%.",
+            "pt": "Recompensa de clã S36: Aumenta a precisão em 10%. Quando o HP do usuário estiver abaixo de 40%, aumenta a chance de crítico em 10%."
+          }
+        }
+      },
+      {
+        "index": 1756,
+        "id": "back_6038",
+        "fields": {
+          "name": {
+            "source": "S37 Clan: Ring of Chakra Flame",
+            "pt": "Clã S37: Anel da Chama de Chakra"
+          },
+          "description": {
+            "source": "S37 Clan Reward: Increase attack damage and combustion chance by 10%.",
+            "pt": "Recompensa de clã S37: Aumenta o dano de ataque e a chance de combustão em 10%."
+          }
+        }
+      },
+      {
+        "index": 1757,
+        "id": "back_6039",
+        "fields": {
+          "name": {
+            "source": "S38 Clan: Genrei Fan",
+            "pt": "Clã S38: Leque Genrei"
+          },
+          "description": {
+            "source": "S38 Clan Reward: Increase max CP by 50% but reduce max. HP by 20%.",
+            "pt": "Recompensa de clã S38: Aumenta o CP máximo em 50%, mas reduz o HP máximo em 20%."
+          }
+        }
+      },
+      {
+        "index": 1758,
+        "id": "back_6040",
+        "fields": {
+          "name": {
+            "source": "S39 Clan: Spike Hammer",
+            "pt": "Clã S39: Martelo Espinhoso"
+          },
+          "description": {
+            "source": "S39 Clan Reward: Increase accuracy by 15% but reduce max HP by 10%.",
+            "pt": "Recompensa de clã S39: Aumenta a precisão em 15%, mas reduz o HP máximo em 10%."
+          }
+        }
+      },
+      {
+        "index": 1759,
+        "id": "back_6041",
+        "fields": {
+          "name": {
+            "source": "S40 Clan: Gozen Breeze Back Item",
+            "pt": "Clã S40: Acessório de Costas Brisa Gozen"
+          },
+          "description": {
+            "source": "S40 Clan Reward: Recover 9% HP with every charge.",
+            "pt": "Recompensa de clã S40: Recupera 9% do HP a cada carregamento."
+          }
+        }
+      },
+      {
+        "index": 1760,
+        "id": "back_6042",
+        "fields": {
+          "name": {
+            "source": "S41 Clan: Dragon Gunnery",
+            "pt": "Clã S41: Artilharia do Dragão"
+          },
+          "description": {
+            "source": "S41 Clan Reward: Increase 25% Combustion chance. Ignore enemy's dodge rate by 5%.",
+            "pt": "Recompensa de clã S41: Aumenta a chance de combustão em 25%. Ignora a chance de esquiva do inimigo em 5%."
+          }
+        }
+      },
+      {
+        "index": 1761,
+        "id": "back_6043",
+        "fields": {
+          "name": {
+            "source": "S42 Clan: Tendo Tips",
+            "pt": "Clã S42: Pontas Tendo"
+          },
+          "description": {
+            "source": "S42 Clan Reward: Increase attack damage and reduces damage received by 12%.",
+            "pt": "Recompensa de clã S42: Aumenta o dano de ataque e reduz o dano recebido em 12%."
+          }
+        }
+      },
+      {
+        "index": 1762,
+        "id": "back_6044",
+        "fields": {
+          "name": {
+            "source": "S43 Clan: Extreme Lotus",
+            "pt": "Clã S43: Lótus Extremo"
+          },
+          "description": {
+            "source": "S43 Clan Reward: The back item contains 30% chance to absorb 3% HP of enemy which makes attack on you.",
+            "pt": "Recompensa de clã S43: O acessório de costas tem 30% de chance de absorver 3% do HP do inimigo que atacar você."
+          }
+        }
+      },
+      {
+        "index": 1763,
+        "id": "back_6045",
+        "fields": {
+          "name": {
+            "source": "S44 Clan: Earth Caller",
+            "pt": "Clã S44: Invocador da Terra"
+          },
+          "description": {
+            "source": "S44 Clan Reward: Increases attack damage by 12% and max HP by 15%.",
+            "pt": "Recompensa de clã S44: Aumenta o dano de ataque em 12% e o HP máximo em 15%."
+          }
+        }
+      },
+      {
+        "index": 1764,
+        "id": "back_6046",
+        "fields": {
+          "name": {
+            "source": "S45 Clan: Oblivion Ward",
+            "pt": "Clã S45: Proteção do Esquecimento"
+          },
+          "description": {
+            "source": "S45 Clan Reward: Increases max HP by 10% and max CP by 6%.",
+            "pt": "Recompensa de clã S45: Aumenta o HP máximo em 10% e o CP máximo em 6%."
+          }
+        }
+      },
+      {
+        "index": 1765,
+        "id": "back_6047",
+        "fields": {
+          "name": {
+            "source": "S46 Clan: Holy Drum",
+            "pt": "Clã S46: Tambor Sagrado"
+          },
+          "description": {
+            "source": "S46 Clan Reward: Not Available",
+            "pt": "Recompensa de clã S46: Indisponível."
+          }
+        }
+      },
+      {
+        "index": 1766,
+        "id": "back_7000",
+        "fields": {
+          "name": {
+            "source": "S0 Shadow War: Fire Spirit",
+            "pt": "Guerra das Sombras S0: Espírito de Fogo"
+          },
+          "description": {
+            "source": "S0 Shadow War Reward: Increase damage dealt and reduce damage taken by 300. Also increase dodge chance by 7%.",
+            "pt": "Recompensa de guerra das sombras S0: Aumenta o dano causado e reduz o dano recebido em 300. Também aumenta a chance de esquiva em 7%."
+          }
+        }
+      },
+      {
+        "index": 1767,
+        "id": "back_7001",
+        "fields": {
+          "name": {
+            "source": "S2 Shadow War: Wind Cloak",
+            "pt": "Guerra das Sombras S2: Manto do Vento"
+          },
+          "description": {
+            "source": "S2 Shadow War Reward: Increase all attack damage 20% and dodge chance by 10%.",
+            "pt": "Recompensa de guerra das sombras S2: Aumenta o dano de todos os ataques em 20% e a chance de esquiva em 10%."
+          }
+        }
+      },
+      {
+        "index": 1768,
+        "id": "back_7002",
+        "fields": {
+          "name": {
+            "source": "S3 Shadow War: Senju Herritage",
+            "pt": "Guerra das Sombras S3: Herança Senju"
+          },
+          "description": {
+            "source": "S3 Shadow War Reward: Recover HP by 7% every turn. Increase max HP by 15%.",
+            "pt": "Recompensa de guerra das sombras S3: Recupera 7% do HP a cada turno. Aumenta o HP máximo em 15%."
+          }
+        }
+      },
+      {
+        "index": 1769,
+        "id": "back_7003",
+        "fields": {
+          "name": {
+            "source": "S4 Shadow War: Lightning Harness",
+            "pt": "Guerra das Sombras S4: Arnês de Relâmpago"
+          },
+          "description": {
+            "source": "S4 Shadow War Reward: Increase critical chance by 18% and increase accuracy by 8%.",
+            "pt": "Recompensa de guerra das sombras S4: Aumenta a chance de crítico em 18% e a precisão em 8%."
+          }
+        }
+      },
+      {
+        "index": 1770,
+        "id": "back_7004",
+        "fields": {
+          "name": {
+            "source": "S5 Shadow War: Sand Gourd",
+            "pt": "Guerra das Sombras S5: Cabaça de Areia"
+          },
+          "description": {
+            "source": "S5 Shadow War Reward: 15% chance to convert incoming damage into CP.",
+            "pt": "Recompensa de guerra das sombras S5: Tem 15% de chance de converter dano recebido em CP."
+          }
+        }
+      },
+      {
+        "index": 1771,
+        "id": "back_7005",
+        "fields": {
+          "name": {
+            "source": "S6 Shadow War: Feline Cursed Tail",
+            "pt": "Guerra das Sombras S6: Cauda Felina Amaldiçoada"
+          },
+          "description": {
+            "source": "S6 Shadow War Reward: Immune to burn and increase agility by 15.",
+            "pt": "Recompensa de guerra das sombras S6: Concede imunidade à Queimadura e aumenta a agilidade em 15."
+          }
+        }
+      },
+      {
+        "index": 1772,
+        "id": "back_7006",
+        "fields": {
+          "name": {
+            "source": "S7 Shadow War: Aegis of Three Tails",
+            "pt": "Guerra das Sombras S7: Égide de Três Caudas"
+          },
+          "description": {
+            "source": "S7 Shadow War Reward: Increase max HP and CP by 10%. When each turn start with HP less than 25%, increase critical rate 30% for 1 turn.",
+            "pt": "Recompensa de guerra das sombras S7: Aumenta o HP e o CP máximos em 10%. No início de cada turno, se o HP estiver abaixo de 25%, aumenta a chance de crítico em 30% por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 1773,
+        "id": "back_7007",
+        "fields": {
+          "name": {
+            "source": "S8 Shadow War: Fiery Kong Tail",
+            "pt": "Guerra das Sombras S8: Cauda Flamejante de Kong"
+          },
+          "description": {
+            "source": "S8 Shadow War Reward: Increase all attack damage by 350. Increase accuracy by 10%.",
+            "pt": "Recompensa de guerra das sombras S8: Aumenta o dano de todos os ataques em 350. Aumenta a precisão em 10%."
+          }
+        }
+      },
+      {
+        "index": 1774,
+        "id": "back_7008",
+        "fields": {
+          "name": {
+            "source": "S9 Shadow War: Sacred Tusk Mantle",
+            "pt": "Guerra das Sombras S9: Manto da Presa Sagrada"
+          },
+          "description": {
+            "source": "S9 Shadow War Reward: Increase combustion chance by 10%. 12% chance to convert damage taken into HP.",
+            "pt": "Recompensa de guerra das sombras S9: Aumenta a chance de combustão em 10%. Tem 12% de chance de converter o dano recebido em HP."
+          }
+        }
+      },
+      {
+        "index": 1775,
+        "id": "back_7009",
+        "fields": {
+          "name": {
+            "source": "S11 Shadow War: Kabutomushi Wings",
+            "pt": "Guerra das Sombras S11: Asas Kabutomushi"
+          },
+          "description": {
+            "source": "S11 Shadow War Reward: Increase max HP by 10%. Increase dodge chance by 30% for 2 turn everytime the user HP is less than 40%.",
+            "pt": "Recompensa de guerra das sombras S11: Aumenta o HP máximo em 10%. Aumenta a chance de esquiva em 30% por 2 turnos sempre que o HP do usuário estiver abaixo de 40%."
+          }
+        }
+      },
+      {
+        "index": 1776,
+        "id": "back_7010",
+        "fields": {
+          "name": {
+            "source": "S13 Shadow War: Chakra Crystalized Aura",
+            "pt": "Guerra das Sombras S13: Aura de Chakra Cristalizado"
+          },
+          "description": {
+            "source": "S13 Shadow War Reward: Increase critical chance by 14%, 15% chance to absorb 2% attacker max HP.",
+            "pt": "Recompensa de guerra das sombras S13: Aumenta a chance de crítico em 14%. Tem 15% de chance de absorver 2% do HP máximo do atacante."
+          }
+        }
+      },
+      {
+        "index": 1777,
+        "id": "back_7011",
+        "fields": {
+          "name": {
+            "source": "S14 Shadow War: Truth-Seeking Ball",
+            "pt": "Guerra das Sombras S14: Esfera da Busca da Verdade"
+          },
+          "description": {
+            "source": "S14 Shadow War Reward: Increase damage dealt and reduce damage taken by 350. Also increase agility by 6.",
+            "pt": "Recompensa de guerra das sombras S14: Aumenta o dano causado e reduz o dano recebido em 350. Também aumenta a agilidade em 6."
+          }
+        }
+      },
+      {
+        "index": 1778,
+        "id": "back_7012",
+        "fields": {
+          "name": {
+            "source": "S16 Shadow War: Veilbinder Scabbard",
+            "pt": "Guerra das Sombras S16: Bainha do Guardião do Véu"
+          },
+          "description": {
+            "source": "S16 Shadow War Reward: Increase agility by 20. Recover HP and CP by 3% every turn.",
+            "pt": "Recompensa de guerra das sombras S16: Aumenta a agilidade em 20. Recupera 3% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1779,
+        "id": "back_7013",
+        "fields": {
+          "name": {
+            "source": "S17 Shadow War: Infernal Bonefiend",
+            "pt": "Guerra das Sombras S17: Demônio Ósseo Infernal"
+          },
+          "description": {
+            "source": "S17 Shadow War Reward: Increase damage by 20%. Also increase critical chance by 10%.",
+            "pt": "Recompensa de guerra das sombras S17: Aumenta o dano em 20%. Também aumenta a chance de crítico em 10%."
+          }
+        }
+      },
+      {
+        "index": 1780,
+        "id": "back_7014",
+        "fields": {
+          "name": {
+            "source": "S18 Shadow War: Abyssal Wrath Arms",
+            "pt": "Guerra das Sombras S18: Armamento da Ira Abissal"
+          },
+          "description": {
+            "source": "S18 Shadow War Reward: Reduce damage taken by 425. Increase purify chance by 6%. Recover CP by 4% every turn.",
+            "pt": "Recompensa de guerra das sombras S18: Reduz o dano recebido em 425. Aumenta a chance de purificação em 6%. Recupera 4% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1781,
+        "id": "back_7015",
+        "fields": {
+          "name": {
+            "source": "S19 Shadow War: Blue July Soul",
+            "pt": "Guerra das Sombras S19: Alma Azul de Julho"
+          },
+          "description": {
+            "source": "S19 Shadow War Reward: Recover 320 HP & CP every turn. Increase purify chance by 7%",
+            "pt": "Recompensa de guerra das sombras S19: Recupera 320 HP e CP a cada turno. Aumenta a chance de purificação em 7%."
+          }
+        }
+      },
+      {
+        "index": 1782,
+        "id": "back_7016",
+        "fields": {
+          "name": {
+            "source": "S20 Shadow War: Wings of Agony",
+            "pt": "Guerra das Sombras S20: Asas da Agonia"
+          },
+          "description": {
+            "source": "S20 Shadow War Reward: Increase damage by 222 and increase accuracy by 10%.",
+            "pt": "Recompensa de guerra das sombras S20: Aumenta o dano em 222 e a precisão em 10%."
+          }
+        }
+      },
+      {
+        "index": 1783,
+        "id": "back_8001",
+        "fields": {
+          "name": {
+            "source": "S0 Crew: Fin of the Sea",
+            "pt": "Equipe S0: Nadadeira do Mar"
+          },
+          "description": {
+            "source": "S0 Crew Reward: Increase agility by 3 points. Increase accuracy by 15%.",
+            "pt": "Recompensa de equipe S0: Aumenta a agilidade em 3 pontos. Aumenta a precisão em 15%."
+          }
+        }
+      },
+      {
+        "index": 1784,
+        "id": "back_8002",
+        "fields": {
+          "name": {
+            "source": "S0 Crew: Water Sapphire Crystal",
+            "pt": "Equipe S0: Cristal de Safira da Água"
+          },
+          "description": {
+            "source": "S0 Crew Reward: Pure frost essence of crystal. Has 28% chance to freeze attackers for 2 turns.",
+            "pt": "Recompensa de equipe S0: Essência gélida pura de cristal. Tem 28% de chance de infligir Congelamento aos atacantes por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1785,
+        "id": "back_8003",
+        "fields": {
+          "name": {
+            "source": "S0 Crew: Chain of Sapphire Crystal",
+            "pt": "Equipe S0: Corrente de Cristal de Safira"
+          },
+          "description": {
+            "source": "S0 Crew Reward: Increase purify chance by 13%.",
+            "pt": "Recompensa de equipe S0: Aumenta a chance de purificação em 13%."
+          }
+        }
+      },
+      {
+        "index": 1786,
+        "id": "back_8004",
+        "fields": {
+          "name": {
+            "source": "S1 Crew: Helianthus",
+            "pt": "Equipe S1: Helianthus"
+          },
+          "description": {
+            "source": "S1 Crew Reward: Restores HP & CP by 5%. Increase purify chance by 5%.",
+            "pt": "Recompensa de equipe S1: Recupera 5% do HP e do CP. Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1787,
+        "id": "back_8005",
+        "fields": {
+          "name": {
+            "source": "S1 Crew: Angelic Silverware",
+            "pt": "Equipe S1: Prataria Angelical"
+          },
+          "description": {
+            "source": "S1 Crew Reward: Increase dodge rate by 5%. Reduce damage taken by 9%.",
+            "pt": "Recompensa de equipe S1: Aumenta a chance de esquiva em 5%. Reduz o dano recebido em 9%."
+          }
+        }
+      },
+      {
+        "index": 1788,
+        "id": "back_8006",
+        "fields": {
+          "name": {
+            "source": "S2 Crew: Solar Aura",
+            "pt": "Equipe S2: Aura Solar"
+          },
+          "description": {
+            "source": "S2 Crew Reward: Increase agility by 3 and accuracy by 7%.",
+            "pt": "Recompensa de equipe S2: Aumenta a agilidade em 3 e a precisão em 7%."
+          }
+        }
+      },
+      {
+        "index": 1789,
+        "id": "back_8007",
+        "fields": {
+          "name": {
+            "source": "S2 Crew: Scroll Capsule",
+            "pt": "Equipe S2: Cápsula de Pergaminho"
+          },
+          "description": {
+            "source": "S2 Crew Reward: Increase attack damage by 8%. Recover 7% CP after dealing damage.",
+            "pt": "Recompensa de equipe S2: Aumenta o dano de ataque em 8%. Recupera 7% do CP após causar dano."
+          }
+        }
+      },
+      {
+        "index": 1790,
+        "id": "back_8008",
+        "fields": {
+          "name": {
+            "source": "S3 Crew: Fossil of Magatama",
+            "pt": "Equipe S3: Fóssil de Magatama"
+          },
+          "description": {
+            "source": "S3 Crew Reward: Increase purify chance by 6%. Has 10% chance to convert damage taken to HP positively.",
+            "pt": "Recompensa de equipe S3: Aumenta a chance de purificação em 6%. Tem 10% de chance de converter o dano recebido em recuperação de HP."
+          }
+        }
+      },
+      {
+        "index": 1791,
+        "id": "back_8009",
+        "fields": {
+          "name": {
+            "source": "S3 Crew: Energetical Can",
+            "pt": "Equipe S3: Lata Energética"
+          },
+          "description": {
+            "source": "S3 Crew Reward: Increase attack damage by 10% and combustion chance by 18%.",
+            "pt": "Recompensa de equipe S3: Aumenta o dano de ataque em 10% e a chance de combustão em 18%."
+          }
+        }
+      },
+      {
+        "index": 1792,
+        "id": "back_8010",
+        "fields": {
+          "name": {
+            "source": "S4 Crew: Bladed Wings",
+            "pt": "Equipe S4: Asas Laminadas"
+          },
+          "description": {
+            "source": "S4 Crew Reward: Reduce damage taken by 400. Recovers 1% of the user's max HP.",
+            "pt": "Recompensa de equipe S4: Reduz o dano recebido em 400. Recupera 1% do HP máximo do usuário."
+          }
+        }
+      },
+      {
+        "index": 1793,
+        "id": "back_8011",
+        "fields": {
+          "name": {
+            "source": "S5 Crew: Possessed Koto",
+            "pt": "Equipe S5: Koto Possuído"
+          },
+          "description": {
+            "source": "S5 Crew Reward: Increase purify chance by 7%. Reduce jutsu CP consumption for 10%. Has 15% chance to stun target when attack with weapon for 1 turn.",
+            "pt": "Recompensa de equipe S5: Aumenta a chance de purificação em 7%. Reduz o consumo de CP dos jutsus em 10%. Tem 15% de chance de infligir Atordoamento ao alvo por 1 turno ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 1794,
+        "id": "back_8012",
+        "fields": {
+          "name": {
+            "source": "S5 Crew: The Guider",
+            "pt": "Equipe S5: O Guia"
+          },
+          "description": {
+            "source": "S5 Crew Reward: Increase purify chance by 7%. Recover 8% HP when purify. Recovers 4% of the user's max HP.",
+            "pt": "Recompensa de equipe S5: Aumenta a chance de purificação em 7%. Recupera 8% do HP ao purificar. Recupera 4% do HP máximo do usuário."
+          }
+        }
+      },
+      {
+        "index": 1795,
+        "id": "back_8013",
+        "fields": {
+          "name": {
+            "source": "S5 Crew: Umbrella of Spiritual Pulse",
+            "pt": "Equipe S5: Guarda-chuva do Pulso Espiritual"
+          },
+          "description": {
+            "source": "S5 Crew Reward: Recover CP after HP reduction. (Amount: 10% of HP reduction) Recover 5% CP every turn if current CP is less than 50%. Has 8% chance to reduce skill cooldown by 1 turn at the start of each turn. (Not effective on talent skills)",
+            "pt": "Recompensa de equipe S5: Recupera CP após a redução de HP. (Valor: 10% da redução de HP.) Recupera 5% do CP a cada turno se o CP atual estiver abaixo de 50%. Tem 8% de chance de reduzir o tempo de recarga das habilidades em 1 turno no início de cada turno. (Não se aplica às habilidades de talento.)"
+          }
+        }
+      },
+      {
+        "index": 1796,
+        "id": "back_8014",
+        "fields": {
+          "name": {
+            "source": "S7 Crew: Gorgeous Butterfly",
+            "pt": "Equipe S7: Borboleta Deslumbrante"
+          },
+          "description": {
+            "source": "S7 Crew Reward: Increase agility by 2. Recover 20% extra CP when charge.",
+            "pt": "Recompensa de equipe S7: Aumenta a agilidade em 2. Recupera 20% adicionais de CP ao carregar."
+          }
+        }
+      },
+      {
+        "index": 1797,
+        "id": "back_8015",
+        "fields": {
+          "name": {
+            "source": "S8 Crew: Underworld Bulwark",
+            "pt": "Equipe S8: Baluarte do Submundo"
+          },
+          "description": {
+            "source": "SS8 Crew Reward: A phantom shield with demon soul. Reduce damage taken by 10%.",
+            "pt": "Recompensa de equipe SS8: Um escudo fantasmagórico com alma demoníaca. Reduz o dano recebido em 10%."
+          }
+        }
+      },
+      {
+        "index": 1798,
+        "id": "back_8016",
+        "fields": {
+          "name": {
+            "source": "S8 Crew: Sign of Corruption",
+            "pt": "Equipe S8: Sinal da Corrupção"
+          },
+          "description": {
+            "source": "SS8 Crew Reward: Wings with an ominous aura. Increases agility by 3.",
+            "pt": "Recompensa de equipe SS8: Asas com uma aura sinistra. Aumenta a agilidade em 3."
+          }
+        }
+      },
+      {
+        "index": 1799,
+        "id": "back_8017",
+        "fields": {
+          "name": {
+            "source": "S9 Crew: Warring Empire Bulwark",
+            "pt": "Equipe S9: Baluarte do Império em Guerra"
+          },
+          "description": {
+            "source": "S9 Crew Reward: A strong and sturdy shield. Reduces damage taken by 35% but reduces the user's agility by 15.",
+            "pt": "Recompensa de equipe S9: Um escudo forte e resistente. Reduz o dano recebido em 35%, mas reduz a agilidade do usuário em 15."
+          }
+        }
+      },
+      {
+        "index": 1800,
+        "id": "back_8018",
+        "fields": {
+          "name": {
+            "source": "S9 Crew: Warring Empire Guarding Bow",
+            "pt": "Equipe S9: Arco de Guarda do Império em Guerra"
+          },
+          "description": {
+            "source": "S9 Crew Reward: An ancient enchanted bow with great range used in warfare. Increases accuracy by 10%. Restore 250 HP every turn.",
+            "pt": "Recompensa de equipe S9: Um arco ancestral encantado de grande alcance, usado em guerras. Aumenta a precisão em 10%. Recupera 250 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1801,
+        "id": "back_8019",
+        "fields": {
+          "name": {
+            "source": "S10 Crew: Frostguard's Bow",
+            "pt": "Equipe S10: Arco do Guardião Glacial"
+          },
+          "description": {
+            "source": "S10 Crew Reward: A magical bow that has a very long range. Reduce target 8% CP on every weapon attack.",
+            "pt": "Recompensa de equipe S10: Um arco mágico de alcance muito longo. Reduz o CP do alvo em 8% a cada ataque com a arma."
+          }
+        }
+      },
+      {
+        "index": 1802,
+        "id": "back_8020",
+        "fields": {
+          "name": {
+            "source": "S10 Crew: Frostguard's Shield",
+            "pt": "Equipe S10: Escudo do Guardião Glacial"
+          },
+          "description": {
+            "source": "S10 Crew Reward: Shield of the valiant warrior Tundra. Increase agility by 2. Has 17% Chance to stun target when attack with weapon for 1 turn.",
+            "pt": "Recompensa de equipe S10: Escudo do valente guerreiro Tundra. Aumenta a agilidade em 2. Tem 17% de chance de infligir Atordoamento ao alvo por 1 turno ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 1803,
+        "id": "back_8021",
+        "fields": {
+          "name": {
+            "source": "S11 Crew: Wood Spirit's Shield",
+            "pt": "Equipe S11: Escudo do Espírito da Madeira"
+          },
+          "description": {
+            "source": "S11 Crew Reward: Increase max HP by 9% and 20% chance to absorb 3% HP of enemy who attack you.",
+            "pt": "Recompensa de equipe S11: Aumenta o HP máximo em 9% e tem 20% de chance de absorver 3% do HP do inimigo que atacar você."
+          }
+        }
+      },
+      {
+        "index": 1804,
+        "id": "back_8022",
+        "fields": {
+          "name": {
+            "source": "S11 Crew: Wood Spirit's Bow",
+            "pt": "Equipe S11: Arco do Espírito da Madeira"
+          },
+          "description": {
+            "source": "S11 Crew Reward: Increase critical chance 13%.",
+            "pt": "Recompensa de equipe S11: Aumenta a chance de crítico em 13%."
+          }
+        }
+      },
+      {
+        "index": 1805,
+        "id": "back_8023",
+        "fields": {
+          "name": {
+            "source": "S12 Crew: Golden Bujin Jitte",
+            "pt": "Equipe S12: Jitte Dourado Bujin"
+          },
+          "description": {
+            "source": "S12 Crew Reward: Increase dodge rate by 10%.",
+            "pt": "Recompensa de equipe S12: Aumenta a chance de esquiva em 10%."
+          }
+        }
+      },
+      {
+        "index": 1806,
+        "id": "back_8024",
+        "fields": {
+          "name": {
+            "source": "S12 Crew: Golden Bujin Ax",
+            "pt": "Equipe S12: Machado Dourado Bujin"
+          },
+          "description": {
+            "source": "S12 Crew Reward: Increase attack damage by 20% but increase damage taken by 12%.",
+            "pt": "Recompensa de equipe S12: Aumenta o dano de ataque em 20%, mas aumenta o dano recebido em 12%."
+          }
+        }
+      },
+      {
+        "index": 1807,
+        "id": "back_8025",
+        "fields": {
+          "name": {
+            "source": "S13 Crew: Slaughter Giant Axe",
+            "pt": "Equipe S13: Machado Gigante do Massacre"
+          },
+          "description": {
+            "source": "S13 Crew Reward: Increase max. HP by 20% but reduce max. CP by 35%.",
+            "pt": "Recompensa de equipe S13: Aumenta o HP máximo em 20%, mas reduz o CP máximo em 35%."
+          }
+        }
+      },
+      {
+        "index": 1808,
+        "id": "back_8026",
+        "fields": {
+          "name": {
+            "source": "S13 Crew: Slaughter Double Sickle",
+            "pt": "Equipe S13: Foice Dupla do Massacre"
+          },
+          "description": {
+            "source": "S13 Crew Reward: Recover HP by 1%. 20% chances of using Jutsu without CP.",
+            "pt": "Recompensa de equipe S13: Recupera 1% do HP. Tem 20% de chance de usar jutsu sem gastar CP."
+          }
+        }
+      },
+      {
+        "index": 1809,
+        "id": "back_8027",
+        "fields": {
+          "name": {
+            "source": "S14 Crew: Profound Tentacles",
+            "pt": "Equipe S14: Tentáculos Profundos"
+          },
+          "description": {
+            "source": "S14 Crew Reward: 35% chance to restrict enemy who attack user for 1 turn. (Restriction) target will not be able to use any skills.",
+            "pt": "Recompensa de equipe S14: Tem 35% de chance de infligir Restrição ao inimigo que atacar o usuário, por 1 turno. (Restrição) O alvo não poderá usar nenhuma habilidade."
+          }
+        }
+      },
+      {
+        "index": 1810,
+        "id": "back_8028",
+        "fields": {
+          "name": {
+            "source": "S14 Crew: Profound Pincers",
+            "pt": "Equipe S14: Pinças Profundas"
+          },
+          "description": {
+            "source": "S14 Crew Reward: 20% chance to freeze enemy who attack user (1 turn). 'Frozen' target cannot move but damage taken is reduced by 80%.",
+            "pt": "Recompensa de equipe S14: Tem 20% de chance de infligir Congelamento ao inimigo que atacar o usuário (1 turno). O alvo Congelado não pode se mover, mas o dano recebido é reduzido em 80%."
+          }
+        }
+      },
+      {
+        "index": 1811,
+        "id": "back_8029",
+        "fields": {
+          "name": {
+            "source": "S15 Crew: Frozen Huge Sword",
+            "pt": "Equipe S15: Espada Gigantesca Congelada"
+          },
+          "description": {
+            "source": "S15 Crew Reward: Recover 26% extra CP on each charge.",
+            "pt": "Recompensa de equipe S15: Recupera 26% adicionais de CP a cada carregamento."
+          }
+        }
+      },
+      {
+        "index": 1812,
+        "id": "back_8030",
+        "fields": {
+          "name": {
+            "source": "S15 Crew: Frozen Large Sword",
+            "pt": "Equipe S15: Espada Grande Congelada"
+          },
+          "description": {
+            "source": "S15 Crew Reward: Increase 7% purify chance.",
+            "pt": "Recompensa de equipe S15: Aumenta a chance de purificação em 7%."
+          }
+        }
+      },
+      {
+        "index": 1813,
+        "id": "back_8031",
+        "fields": {
+          "name": {
+            "source": "S16 Crew: Umbra Fire Wheel",
+            "pt": "Equipe S16: Roda de Fogo Umbra"
+          },
+          "description": {
+            "source": "S16 Crew Reward: Additional 170 HP damage upon all attack.",
+            "pt": "Recompensa de equipe S16: Causa 170 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 1814,
+        "id": "back_8032",
+        "fields": {
+          "name": {
+            "source": "S16 Crew: Umbra Steel Wheel",
+            "pt": "Equipe S16: Roda de Aço Umbra"
+          },
+          "description": {
+            "source": "S16 Crew Reward: Reduce damage taken by 270.",
+            "pt": "Recompensa de equipe S16: Reduz o dano recebido em 270."
+          }
+        }
       }
     ],
     "pending": [
@@ -22297,7 +24817,8 @@
       "Batch 25: back_81 empty description preserved; Aka-Tsuki, Sakura Wah, Hanagara Dama/Hagoita, Peom, Kari, Sharin, Kyubi and Gobi spellings retained; back_78/536/298 recovery frequency unspecified; back_94/95 wording '50 of user's max' retained without inventing percent; back_378 unspecified damage direction preserved; back_900 trigger unspecified; back_797 Opening Packages and back_428 Axe Hammer Suit provisional names; charge wording provisional.",
       "Batch 26: back_84 empty description preserved; back_430 SP retained exactly; back_427 recovery trigger unspecified; back_2030 rare chance unquantified; back_2035 enemy damage wording retained, back_2037 shared 3% scope retained, back_2039 recovery frequency unspecified; back_2048 combustion not explicitly chance in source; Fadli Serenity, Dekasaurus, Tetangal, Pigun, RI, Bedug and Japanese names preserved; back_154/315/675/2045 names provisional pending asset review.",
       "Batch 27: Disarter, Scarlet Gealm, Sternflame, Lumping, Kabocha Monsuta, Horibyeong, Warjan, Kupat, Moonaqua, Meisou, Draco and Terrance retained or provisionally localized; back_2070/2073 recovery frequency unspecified; back_2075 combustion not explicitly chance; back_2081 distinct 21% chance and effect retained; back_2088 damage direction unspecified; back_2120 fixed 250 HP weakening preserved; back_2132 HP owner unspecified; back_2143 burn basis unspecified; back_2148 HP owner unspecified; back_2150 attacker HP retained. Names back_2057/2061/2062/2085/2146 provisional where visual context unavailable.",
-      "Batch 28: back_2174/2192 empty descriptions retained; shared percentages kept without expanding effects for back_2173/2175/2206/2208/2230/2263/2268; back_2167/2191/2292/2310 recovery frequency not specified; back_2186/2235 original wording interpreted as chance and duration, verify in game; back_2257/2271 HP owner not added; back_2258 SP retained; back_2261 fixed 200 burn retained; back_2280 Rewind glossary retained; back_2169 Fear=Medo provisional; back_2154/2167/2169/2179/2190/2241/2273/2292 and other ambiguous names provisional pending asset review; proper names and source spellings retained where applicable."
+      "Batch 28: back_2174/2192 empty descriptions retained; shared percentages kept without expanding effects for back_2173/2175/2206/2208/2230/2263/2268; back_2167/2191/2292/2310 recovery frequency not specified; back_2186/2235 original wording interpreted as chance and duration, verify in game; back_2257/2271 HP owner not added; back_2258 SP retained; back_2261 fixed 200 burn retained; back_2280 Rewind glossary retained; back_2169 Fear=Medo provisional; back_2154/2167/2169/2179/2190/2241/2273/2292 and other ambiguous names provisional pending asset review; proper names and source spellings retained where applicable.",
+      "Batch 29: completed back category. Shared value/scope wording preserved for back_2350/2351/2364/2375/6003/6018/6029/6032/6036/6038/6043/7000/7011; back_6004 agility percentage preserved; back_6005/8004/8010/8012/8026 recovery frequency unspecified; back_6005 purify not explicitly chance; back_2376 dodge owner unspecified; back_2385/6033/7006 HP owner unspecified; back_6030 fixed burn 300; back_6028 SP preserved; back_8015/8016 SS8 description labels preserved distinct from S8 names; back_8027 restriction applies to any skills, back_6007/8028 frozen damage reduction 80% retained; back_6047 Not Available translated. Mechbuser, Leak, Sembrani, Lembuswana, Syal, proper names retained; back_2337/2367/2378/6017/6043/7012 names provisional pending visual review."
     ]
   },
   "notes": [
