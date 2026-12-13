@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 1115,
-    "changed_fields": 2097,
-    "next_index": 1115,
+    "reviewed_records": 1165,
+    "changed_fields": 2197,
+    "next_index": 1165,
     "entries": [
       {
         "index": 0,
@@ -15093,6 +15093,706 @@
             "pt": "Recompensa de equipe S14: Aumenta a precisão em 35%. Reduz o consumo de CP dos jutsus em 50%. Tem 20% de chance de infligir Retrocesso (reduz o tempo de recarga das habilidades em 1 turno) (não se aplica às habilidades de talento)."
           }
         }
+      },
+      {
+        "index": 1115,
+        "id": "wpn_8071",
+        "fields": {
+          "name": {
+            "source": "S14 Crew: Profound Tachi",
+            "pt": "Equipe S14: Tachi Profunda"
+          },
+          "description": {
+            "source": "S14 Crew Reward: Increases accuracy by 45% and all attack damage by 18%.",
+            "pt": "Recompensa de equipe S14: Aumenta a precisão em 45% e o dano de todos os ataques em 18%."
+          }
+        }
+      },
+      {
+        "index": 1116,
+        "id": "wpn_8072",
+        "fields": {
+          "name": {
+            "source": "S14 Crew: Profound Sensu",
+            "pt": "Equipe S14: Sensu Profundo"
+          },
+          "description": {
+            "source": "S14 Crew Reward: Increases accuracy by 40% and purify chance by 10%. Recover 10% HP when purify.",
+            "pt": "Recompensa de equipe S14: Aumenta a precisão em 40% e a chance de purificação em 10%. Recupera 10% do HP quando a Purificação é ativada."
+          }
+        }
+      },
+      {
+        "index": 1117,
+        "id": "wpn_8073",
+        "fields": {
+          "name": {
+            "source": "S15 Crew: Frozen Nunchaku",
+            "pt": "Equipe S15: Nunchaku Congelado"
+          },
+          "description": {
+            "source": "S15 Crew Reward: Increases accurary by 38% and dodge chance by 8%. 20% chance to block attack damage.",
+            "pt": "Recompensa de equipe S15: Aumenta a precisão em 38% e a chance de esquiva em 8%. Tem 20% de chance de bloquear o dano de ataques."
+          }
+        }
+      },
+      {
+        "index": 1118,
+        "id": "wpn_8074",
+        "fields": {
+          "name": {
+            "source": "S15 Crew: Frozen Yuanyang Yue",
+            "pt": "Equipe S15: Yuanyang Yue Congelado"
+          },
+          "description": {
+            "source": "S15 Crew Reward: Increases accurary by 35%. Recover HP by 8% every turn. Increases critical rate by 35% whenever HP is less than 70% for 1 turn.",
+            "pt": "Recompensa de equipe S15: Aumenta a precisão em 35%. Recupera 8% do HP a cada turno. Aumenta a chance de crítico em 35% por 1 turno sempre que o HP estiver abaixo de 70%."
+          }
+        }
+      },
+      {
+        "index": 1119,
+        "id": "wpn_8075",
+        "fields": {
+          "name": {
+            "source": "S15 Crew: Frozen Jitte",
+            "pt": "Equipe S15: Jitte Congelado"
+          },
+          "description": {
+            "source": "S15 Crew Reward: Increases accurary by 40% and critical chance by 25%.",
+            "pt": "Recompensa de equipe S15: Aumenta a precisão em 40% e a chance de crítico em 25%."
+          }
+        }
+      },
+      {
+        "index": 1120,
+        "id": "wpn_8076",
+        "fields": {
+          "name": {
+            "source": "S15 Crew: Frozen Triple Dagger",
+            "pt": "Equipe S15: Adaga Tripla Congelada"
+          },
+          "description": {
+            "source": "S15 Crew Reward: Increases accurary by 42%. Increase 20% reactive force chance.",
+            "pt": "Recompensa de equipe S15: Aumenta a precisão em 42%. Aumenta a chance de força reativa em 20%."
+          }
+        }
+      },
+      {
+        "index": 1121,
+        "id": "wpn_8077",
+        "fields": {
+          "name": {
+            "source": "S15 Crew: Frozen Triple Dagger",
+            "pt": "Equipe S15: Adaga Tripla Congelada"
+          },
+          "description": {
+            "source": "S15 Crew Reward: Increases 44% accurary. Increase all attack damage by 17% and reduce damage taken by 20% until the end of next turn after using the weapon.",
+            "pt": "Recompensa de equipe S15: Aumenta a precisão em 44%. Aumenta o dano de todos os ataques em 17% e reduz o dano recebido em 20% até o final do próximo turno após usar a arma."
+          }
+        }
+      },
+      {
+        "index": 1122,
+        "id": "wpn_8078",
+        "fields": {
+          "name": {
+            "source": "S16 Crew: Umbra Sword",
+            "pt": "Equipe S16: Espada da Umbra"
+          },
+          "description": {
+            "source": "S16 Crew Reward: Increase accuracy by 35%. Has 30% chances of remove target's positive status effect with weapon attack. Has 30% chance to inflict 'Rewind' (Reduce skill cooldown by 1 turn) (Not effective on talent skills)",
+            "pt": "Recompensa de equipe S16: Aumenta a precisão em 35%. Tem 30% de chance de remover efeitos de estado positivos do alvo ao atacar com a arma. Tem 30% de chance de infligir Retrocesso (reduz o tempo de recarga das habilidades em 1 turno) (não se aplica às habilidades de talento)."
+          }
+        }
+      },
+      {
+        "index": 1123,
+        "id": "wpn_8079",
+        "fields": {
+          "name": {
+            "source": "S16 Crew: Umbra Machete",
+            "pt": "Equipe S16: Facão da Umbra"
+          },
+          "description": {
+            "source": "S16 Crew Reward: Increase accuracy by 33%. Has 70% chance to reduce enemy's 10% current HP upon each weapon attack. Has 35% Chance to inflict bleeding when attack with weapon - Increase 40% damage taken for 1 turn.",
+            "pt": "Recompensa de equipe S16: Aumenta a precisão em 33%. Tem 70% de chance de reduzir o HP atual do inimigo em 10% a cada ataque com a arma. Tem 35% de chance de infligir Sangramento ao atacar com a arma: aumenta o dano recebido em 40% por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 1124,
+        "id": "wpn_8080",
+        "fields": {
+          "name": {
+            "source": "S16 Crew: Umbra Chain Blade",
+            "pt": "Equipe S16: Lâmina com Corrente da Umbra"
+          },
+          "description": {
+            "source": "S16 Crew Reward: Increase accuracy by 35%. 10% chance of inflicting Chaos to target for 1 turn with weapon attack and 15% chance to restrict target when attack with weapon (cannot use skill for 1 turn)",
+            "pt": "Recompensa de equipe S16: Aumenta a precisão em 35%. Tem 10% de chance de infligir Caos ao alvo por 1 turno ao atacar com a arma e 15% de chance de infligir Restrição ao alvo ao atacar com a arma (não pode usar habilidades por 1 turno)."
+          }
+        }
+      },
+      {
+        "index": 1125,
+        "id": "wpn_8081",
+        "fields": {
+          "name": {
+            "source": "S16 Crew: Umbra Bladed Scepter",
+            "pt": "Equipe S16: Cetro Laminado da Umbra"
+          },
+          "description": {
+            "source": "S16 Crew Reward: Increase accuracy by 40%. Burns 6% of target's max HP on successful weapon attack for 2 turns. Converts 33% of the damage you take to CP damage. (Ratio: 1 CP = 2 HP)",
+            "pt": "Recompensa de equipe S16: Aumenta a precisão em 40%. Queima 6% do HP máximo do alvo por 2 turnos após um ataque bem-sucedido com a arma. Converte 33% do dano recebido em dano ao CP. (Proporção: 1 CP = 2 HP)"
+          }
+        }
+      },
+      {
+        "index": 1126,
+        "id": "wpn_8082",
+        "fields": {
+          "name": {
+            "source": "S16 Crew: Umbra Half Moon Scimitar",
+            "pt": "Equipe S16: Cimitarra de Meia-Lua da Umbra"
+          },
+          "description": {
+            "source": "S16 Crew Reward: Increase 45% accuracy and agility by 3. Kill enemies instantly when their HP are less than 16%.",
+            "pt": "Recompensa de equipe S16: Aumenta a precisão em 45% e a agilidade em 3. Mata os inimigos instantaneamente quando seu HP está abaixo de 16%."
+          }
+        }
+      },
+      {
+        "index": 1127,
+        "id": "back_01",
+        "fields": {
+          "name": {
+            "source": "Ninja Bag",
+            "pt": "Mochila Ninja"
+          },
+          "description": {
+            "source": "Reduce damage taken by 5%.",
+            "pt": "Reduz o dano recebido em 5%."
+          }
+        }
+      },
+      {
+        "index": 1128,
+        "id": "back_02",
+        "fields": {
+          "name": {
+            "source": "Straw Hat",
+            "pt": "Chapéu de Palha"
+          },
+          "description": {
+            "source": "Increase dodge rate by 3%.",
+            "pt": "Aumenta a chance de esquiva em 3%."
+          }
+        }
+      },
+      {
+        "index": 1129,
+        "id": "back_03",
+        "fields": {
+          "name": {
+            "source": "Dark Blade",
+            "pt": "Lâmina Sombria"
+          },
+          "description": {
+            "source": "Increase critical rate by 2% and ignore 2% of the target's dodge.",
+            "pt": "Aumenta a chance de crítico em 2% e ignora 2% da esquiva do alvo."
+          }
+        }
+      },
+      {
+        "index": 1130,
+        "id": "back_04",
+        "fields": {
+          "name": {
+            "source": "Sealing Barrel",
+            "pt": "Barril de Selamento"
+          },
+          "description": {
+            "source": "Increase user's maximum HP by 50.",
+            "pt": "Aumenta o HP máximo do usuário em 50."
+          }
+        }
+      },
+      {
+        "index": 1131,
+        "id": "back_05",
+        "fields": {
+          "name": {
+            "source": "Folding Fan: Shino",
+            "pt": "Leque Dobrável: Shino"
+          },
+          "description": {
+            "source": "Increase accuracy by 3%.",
+            "pt": "Aumenta a precisão em 3%."
+          }
+        }
+      },
+      {
+        "index": 1132,
+        "id": "back_06",
+        "fields": {
+          "name": {
+            "source": "Hidden Green Umbrella",
+            "pt": "Guarda-Chuva Verde Oculto"
+          },
+          "description": {
+            "source": "Increase damage by 5%.",
+            "pt": "Aumenta o dano em 5%."
+          }
+        }
+      },
+      {
+        "index": 1133,
+        "id": "back_07",
+        "fields": {
+          "name": {
+            "source": "Mini Scroll",
+            "pt": "Minipergaminho"
+          },
+          "description": {
+            "source": "Recover 2% HP every turn.",
+            "pt": "Recupera 2% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1134,
+        "id": "back_08",
+        "fields": {
+          "name": {
+            "source": "War Flag: Furinkazan",
+            "pt": "Bandeira de Guerra: Furinkazan"
+          },
+          "description": {
+            "source": "Recover 2% CP every turn.",
+            "pt": "Recupera 2% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1135,
+        "id": "back_09",
+        "fields": {
+          "name": {
+            "source": "Golden Cudgel",
+            "pt": "Clava Dourada"
+          },
+          "description": {
+            "source": "Increase accuracy by 2% and recover 2% hp every turn.",
+            "pt": "Aumenta a precisão em 2% e recupera 2% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1136,
+        "id": "back_18",
+        "fields": {
+          "name": {
+            "source": "Puppet: Spider",
+            "pt": "Marionete: Aranha"
+          },
+          "description": {
+            "source": "Increase all attack damage by 10%.",
+            "pt": "Aumenta o dano de todos os ataques em 10%."
+          }
+        }
+      },
+      {
+        "index": 1137,
+        "id": "back_21",
+        "fields": {
+          "name": {
+            "source": "Falcon",
+            "pt": "Falcão"
+          },
+          "description": {
+            "source": "Increase dodge rate by 6%.",
+            "pt": "Aumenta a chance de esquiva em 6%."
+          }
+        }
+      },
+      {
+        "index": 1138,
+        "id": "back_22",
+        "fields": {
+          "name": {
+            "source": "Swordfish",
+            "pt": "Peixe-Espada"
+          },
+          "description": {
+            "source": "Increase purify rate by 5%.",
+            "pt": "Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1139,
+        "id": "back_23",
+        "fields": {
+          "name": {
+            "source": "Butterfly Wings",
+            "pt": "Asas de Borboleta"
+          },
+          "description": {
+            "source": "Increase agility by 1.",
+            "pt": "Aumenta a agilidade em 1."
+          }
+        }
+      },
+      {
+        "index": 1140,
+        "id": "back_24",
+        "fields": {
+          "name": {
+            "source": "Deadwood Pipa",
+            "pt": "Pipa de Madeira Seca"
+          },
+          "description": {
+            "source": "Increase critical rate and critical damage by 5%.",
+            "pt": "Aumenta a chance de crítico e o dano crítico em 5%."
+          }
+        }
+      },
+      {
+        "index": 1141,
+        "id": "back_41",
+        "fields": {
+          "name": {
+            "source": "Karasu Miya Falcon",
+            "pt": "Falcão Karasu Miya"
+          },
+          "description": {
+            "source": "Increase dodge rate by 6%.",
+            "pt": "Aumenta a chance de esquiva em 6%."
+          }
+        }
+      },
+      {
+        "index": 1142,
+        "id": "back_42",
+        "fields": {
+          "name": {
+            "source": "Tail of Jyubi",
+            "pt": "Cauda do Jyubi"
+          },
+          "description": {
+            "source": "Increase attack damage by 15% but reduce max. CP by 30%.",
+            "pt": "Aumenta o dano dos ataques em 15%, mas reduz o CP máximo em 30%."
+          }
+        }
+      },
+      {
+        "index": 1143,
+        "id": "back_43",
+        "fields": {
+          "name": {
+            "source": "Wind Sharin",
+            "pt": "Sharin do Vento"
+          },
+          "description": {
+            "source": "Increase dodge rate by 2%.",
+            "pt": "Aumenta a chance de esquiva em 2%."
+          }
+        }
+      },
+      {
+        "index": 1144,
+        "id": "back_44",
+        "fields": {
+          "name": {
+            "source": "Angel Wings",
+            "pt": "Asas de Anjo"
+          },
+          "description": {
+            "source": "Increase 3% attack damage and ignore 3% of targets dodge.",
+            "pt": "Aumenta o dano dos ataques em 3% e ignora 3% da esquiva dos alvos."
+          }
+        }
+      },
+      {
+        "index": 1145,
+        "id": "back_45",
+        "fields": {
+          "name": {
+            "source": "Snowflake",
+            "pt": "Floco de Neve"
+          },
+          "description": {
+            "source": "3% chance to freeze enemy who attack user (1 turn). (Frozen target cannot move but damage taken is reduced by 80%.)",
+            "pt": "Tem 3% de chance de congelar o inimigo que atacar o usuário (1 turno). (O alvo congelado não pode se mover, mas recebe 80% menos dano.)"
+          }
+        }
+      },
+      {
+        "index": 1146,
+        "id": "back_46",
+        "fields": {
+          "name": {
+            "source": "Blessed Kitty",
+            "pt": "Gatinho Abençoado"
+          },
+          "description": {
+            "source": "Blesses his master everyday, which increases damage by 3% and heals 1% HP in every turn.",
+            "pt": "Abençoa seu mestre todos os dias, aumentando o dano em 3% e recuperando 1% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1147,
+        "id": "back_47",
+        "fields": {
+          "name": {
+            "source": "Ancient Pipe",
+            "pt": "Cachimbo Antigo"
+          },
+          "description": {
+            "source": "5% chance to restrict enemy who attack user for 1 turn. (Restriction) target will not be able to use ninjutsu skills.",
+            "pt": "Tem 5% de chance de infligir Restrição ao inimigo que atacar o usuário por 1 turno. (Restrição) O alvo não poderá usar habilidades de ninjutsu."
+          }
+        }
+      },
+      {
+        "index": 1148,
+        "id": "back_48",
+        "fields": {
+          "name": {
+            "source": "Crystal Ice Mirror",
+            "pt": "Espelho de Cristal de Gelo"
+          },
+          "description": {
+            "source": "5% chance to freeze enemy who attack user (1 turn). 'Frozen' target cannot move but damage taken is reduced by 80%",
+            "pt": "Tem 5% de chance de congelar o inimigo que atacar o usuário (1 turno). O alvo congelado não pode se mover, mas recebe 80% menos dano."
+          }
+        }
+      },
+      {
+        "index": 1149,
+        "id": "back_49",
+        "fields": {
+          "name": {
+            "source": "Christmas Bag",
+            "pt": "Saco de Natal"
+          },
+          "description": {
+            "source": "Reduce damage taken by 10 HP",
+            "pt": "Reduz o dano recebido em 10 HP."
+          }
+        }
+      },
+      {
+        "index": 1150,
+        "id": "back_50",
+        "fields": {
+          "name": {
+            "source": "Roasted Turkey",
+            "pt": "Peru Assado"
+          },
+          "description": {
+            "source": "Restore 20 HP every turn.",
+            "pt": "Recupera 20 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1151,
+        "id": "back_51",
+        "fields": {
+          "name": {
+            "source": "Fairy Wings",
+            "pt": "Asas de Fada"
+          },
+          "description": {
+            "source": "Fairy wings that owned by a fairy. Increase agility by 1.",
+            "pt": "Asas que pertenciam a uma fada. Aumenta a agilidade em 1."
+          }
+        }
+      },
+      {
+        "index": 1152,
+        "id": "back_52",
+        "fields": {
+          "name": {
+            "source": "Extra Large Presents Bag",
+            "pt": "Saco de Presentes Extragrande"
+          },
+          "description": {
+            "source": "A large present bag, but nobody knows what it contains. Recover 3% CP every turn.",
+            "pt": "Um saco grande de presentes, mas ninguém sabe o que contém. Recupera 3% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1153,
+        "id": "back_53",
+        "fields": {
+          "name": {
+            "source": "Holiday Doll",
+            "pt": "Boneco Festivo"
+          },
+          "description": {
+            "source": "Expecting Santa every year! Increases critical and dodge rate by 3%.",
+            "pt": "Espera pelo Papai Noel todos os anos! Aumenta a chance de crítico e de esquiva em 3%."
+          }
+        }
+      },
+      {
+        "index": 1154,
+        "id": "back_54",
+        "fields": {
+          "name": {
+            "source": "Blizzard",
+            "pt": "Nevasca"
+          },
+          "description": {
+            "source": "Increases users agility by 1. Has 7% chance to convert damage taken into HP.",
+            "pt": "Aumenta a agilidade do usuário em 1. Tem 7% de chance de converter o dano recebido em HP."
+          }
+        }
+      },
+      {
+        "index": 1155,
+        "id": "back_55",
+        "fields": {
+          "name": {
+            "source": "Rose Bouquet",
+            "pt": "Buquê de Rosas"
+          },
+          "description": {
+            "source": "Recover CP by extra 5% per charge.",
+            "pt": "Recupera 5% adicionais de CP por carregamento."
+          }
+        }
+      },
+      {
+        "index": 1156,
+        "id": "back_56",
+        "fields": {
+          "name": {
+            "source": "Gold Wand",
+            "pt": "Varinha de Ouro"
+          },
+          "description": {
+            "source": "Ignore 5% targets dodge.",
+            "pt": "Ignora 5% da esquiva dos alvos."
+          }
+        }
+      },
+      {
+        "index": 1157,
+        "id": "back_57",
+        "fields": {
+          "name": {
+            "source": "Charming Aura (Red)",
+            "pt": "Aura Encantadora (Vermelha)"
+          },
+          "description": {
+            "source": "2022 Valentines day limited aura, increase all damage 2%.",
+            "pt": "Aura de edição limitada do Dia dos Namorados de 2022, aumenta todo o dano em 2%."
+          }
+        }
+      },
+      {
+        "index": 1158,
+        "id": "back_58",
+        "fields": {
+          "name": {
+            "source": "Charming Aura (Pink)",
+            "pt": "Aura Encantadora (Rosa)"
+          },
+          "description": {
+            "source": "2022 Valentines day limited aura, reduce damage by 2%.",
+            "pt": "Aura de edição limitada do Dia dos Namorados de 2022, reduz o dano em 2%."
+          }
+        }
+      },
+      {
+        "index": 1159,
+        "id": "back_59",
+        "fields": {
+          "name": {
+            "source": "Charming Aura (Black)",
+            "pt": "Aura Encantadora (Preta)"
+          },
+          "description": {
+            "source": "2022 Valentines day limited aura, increase critical chance by 2%.",
+            "pt": "Aura de edição limitada do Dia dos Namorados de 2022, aumenta a chance de crítico em 2%."
+          }
+        }
+      },
+      {
+        "index": 1160,
+        "id": "back_60",
+        "fields": {
+          "name": {
+            "source": "Blue Cloud Umbrella",
+            "pt": "Guarda-Chuva de Nuvem Azul"
+          },
+          "description": {
+            "source": "Ignore 6% of targets dodge.",
+            "pt": "Ignora 6% da esquiva dos alvos."
+          }
+        }
+      },
+      {
+        "index": 1161,
+        "id": "back_61",
+        "fields": {
+          "name": {
+            "source": "Eternal Love Scroll",
+            "pt": "Pergaminho do Amor Eterno"
+          },
+          "description": {
+            "source": "Increase 5% Combustion chance and reduce 1% damage taken.",
+            "pt": "Aumenta a chance de combustão em 5% e reduz o dano recebido em 1%."
+          }
+        }
+      },
+      {
+        "index": 1162,
+        "id": "back_62",
+        "fields": {
+          "name": {
+            "source": "Love Missile",
+            "pt": "Míssil do Amor"
+          },
+          "description": {
+            "source": "Additional 60 HP damage upon all attack.",
+            "pt": "Causa 60 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 1163,
+        "id": "back_63",
+        "fields": {
+          "name": {
+            "source": "Engagement Ring",
+            "pt": "Anel de Noivado"
+          },
+          "description": {
+            "source": "Additional 20 HP damage upon all attack.",
+            "pt": "Causa 20 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 1164,
+        "id": "back_64",
+        "fields": {
+          "name": {
+            "source": "Love Ribbon",
+            "pt": "Laço do Amor"
+          },
+          "description": {
+            "source": "Additional 40 HP damage upon all attack.",
+            "pt": "Causa 40 de dano adicional ao HP em todos os ataques."
+          }
+        }
       }
     ],
     "pending": [
@@ -15116,7 +15816,8 @@
       "Batch 20: HP basis unspecified in S7; CP owner unspecified in S8; Lesão Interna provisional; fixed Burn values preserved; S33 and S3 Numb triggers not added; season and variant labels retained.",
       "Batch 21: S35/S36 duplicate Demon Shark Blade name retained with distinct season labels; S8 CP owner unspecified; S33 Numb trigger unspecified; fixed burn and freeze mitigation values preserved.",
       "Batch 22: Shadow War=Guerra das Sombras, Crew=Equipe provisional UI labels; wpn_6083 S46 name/S45 description mismatch preserved; wpn_7010 reversed HP/CP ratio preserved; wpn_7009 Blaze=Chamas distinct from Burn; wpn_8011 Dwan spelling retained; wpn_8004 Transform and wpn_8009 parry provisional; unspecified triggers not added.",
-      "Batch 23: Rewind=Retrocesso, combustion=combustão and concentration=Concentração provisional UI terms; wpn_8036 two independent block chances retained; wpn_8053/wpn_8054 duplicate source names retained; wpn_8057 partial dodge wording and wpn_8060 accuracy conditions retained; wpn_8047/8050 fixed or percentage bleeding values preserved."
+      "Batch 23: Rewind=Retrocesso, combustion=combustão and concentration=Concentração provisional UI terms; wpn_8036 two independent block chances retained; wpn_8053/wpn_8054 duplicate source names retained; wpn_8057 partial dodge wording and wpn_8060 accuracy conditions retained; wpn_8047/8050 fixed or percentage bleeding values preserved.",
+      "Batch 24: duplicate original names wpn_8076/8077 retained; Umbra, Sharin, Jyubi and Yuanyang Yue proper terms retained; Chaos=Caos, charge=carregamento provisional; back_58 source does not specify damage direction, preserved; back_49 fixed HP and back_54 unspecified conversion amount preserved."
     ]
   },
   "notes": [
