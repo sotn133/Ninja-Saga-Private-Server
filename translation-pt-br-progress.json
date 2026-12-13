@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 2190,
-    "changed_fields": 4208,
-    "next_index": 2190,
+    "reviewed_records": 2379,
+    "changed_fields": 4577,
+    "next_index": 2379,
     "entries": [
       {
         "index": 0,
@@ -29987,6 +29987,2616 @@
             "pt": "Restaura 50 de vigor (apenas para batalhas de equipe)."
           }
         }
+      },
+      {
+        "index": 2190,
+        "id": "material_2001",
+        "fields": {
+          "description": {
+            "source": "This Ketupat can be used as Ramadhan Event Battle Requirement during Ramadhan Event 2022.",
+            "pt": "Este Ketupat pode ser usado como requisito para batalhas no evento de Ramadã de 2022."
+          }
+        }
+      },
+      {
+        "index": 2191,
+        "id": "material_2002",
+        "fields": {
+          "description": {
+            "source": "This Sarung can be used to forge item in material market during Ramadhan Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ramadã de 2022."
+          }
+        }
+      },
+      {
+        "index": 2192,
+        "id": "material_2003",
+        "fields": {
+          "description": {
+            "source": "This Peci can be used to forge item in material market during Ramadhan Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ramadã de 2022."
+          }
+        }
+      },
+      {
+        "index": 2193,
+        "id": "material_2004",
+        "fields": {
+          "name": {
+            "source": "Pirate Pearl 1",
+            "pt": "Pérola Pirata 1"
+          },
+          "description": {
+            "source": "This Pirate Pearl can be used to forge item in material market during Pirate Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento Pirata de 2022."
+          }
+        }
+      },
+      {
+        "index": 2194,
+        "id": "material_2005",
+        "fields": {
+          "name": {
+            "source": "Pirate Pearl 2",
+            "pt": "Pérola Pirata 2"
+          },
+          "description": {
+            "source": "This Pirate Pearl can be used to forge item in material market during Pirate Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento Pirata de 2022."
+          }
+        }
+      },
+      {
+        "index": 2195,
+        "id": "material_2006",
+        "fields": {
+          "name": {
+            "source": "Pirate Pearl 3",
+            "pt": "Pérola Pirata 3"
+          },
+          "description": {
+            "source": "This Peci can be used to forge item in material market during Ramadhan Event 2022.",
+            "pt": "Este Peci pode ser usado para forjar itens no Mercado de Materiais durante o evento de Ramadã de 2022."
+          }
+        }
+      },
+      {
+        "index": 2196,
+        "id": "material_2007",
+        "fields": {
+          "name": {
+            "source": "Pirate Pearl 4",
+            "pt": "Pérola Pirata 4"
+          },
+          "description": {
+            "source": "This Peci can be used to forge item in material market during Ramadhan Event 2022.",
+            "pt": "Este Peci pode ser usado para forjar itens no Mercado de Materiais durante o evento de Ramadã de 2022."
+          }
+        }
+      },
+      {
+        "index": 2197,
+        "id": "material_2008",
+        "fields": {
+          "name": {
+            "source": "Pirate Pearl 5",
+            "pt": "Pérola Pirata 5"
+          },
+          "description": {
+            "source": "This Pirate Pearl can be used to forge item in material market during Pirate Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento Pirata de 2022."
+          }
+        }
+      },
+      {
+        "index": 2198,
+        "id": "material_2009",
+        "fields": {
+          "name": {
+            "source": "Pirate Pearl 6",
+            "pt": "Pérola Pirata 6"
+          },
+          "description": {
+            "source": "This Pirate Pearl can be used to forge item in material market during Pirate Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento Pirata de 2022."
+          }
+        }
+      },
+      {
+        "index": 2199,
+        "id": "material_2010",
+        "fields": {
+          "name": {
+            "source": "Pirate Pearl 7",
+            "pt": "Pérola Pirata 7"
+          },
+          "description": {
+            "source": "This Pirate Pearl can be used to forge item in material market during Pirate Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento Pirata de 2022."
+          }
+        }
+      },
+      {
+        "index": 2200,
+        "id": "material_2011",
+        "fields": {
+          "name": {
+            "source": "Pirate Coin",
+            "pt": "Moeda Pirata"
+          },
+          "description": {
+            "source": "This Pirate Coin can be used to Draw reward in the gacha during Pirate Event 2022.",
+            "pt": "Serve para sortear recompensas no gacha durante o evento Pirata de 2022."
+          }
+        }
+      },
+      {
+        "index": 2201,
+        "id": "material_2012",
+        "fields": {
+          "name": {
+            "source": "Serpent's Eye",
+            "pt": "Olho de Serpente"
+          },
+          "description": {
+            "source": "This Serpent's Eye can be used to fight special enemy during Pirate Event 2022.",
+            "pt": "Serve para lutar contra um inimigo especial durante o evento Pirata de 2022."
+          }
+        }
+      },
+      {
+        "index": 2202,
+        "id": "material_2013",
+        "fields": {
+          "name": {
+            "source": "Blue Surfboard",
+            "pt": "Prancha de Surfe Azul"
+          },
+          "description": {
+            "source": "This Blue Surfboard can be used to forge item in material market during Summer Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Verão de 2022."
+          }
+        }
+      },
+      {
+        "index": 2203,
+        "id": "material_2014",
+        "fields": {
+          "name": {
+            "source": "Beach Ball",
+            "pt": "Bola de Praia"
+          },
+          "description": {
+            "source": "This Beach Ball can be used to forge item in material market during Summer Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Verão de 2022."
+          }
+        }
+      },
+      {
+        "index": 2204,
+        "id": "material_2015",
+        "fields": {
+          "name": {
+            "source": "Paper Bird",
+            "pt": "Pássaro de Papel"
+          },
+          "description": {
+            "source": "This Paper Bird can be used to fight special enemy during Summer Event 2022..",
+            "pt": "Serve para lutar contra um inimigo especial durante o evento de Verão de 2022."
+          }
+        }
+      },
+      {
+        "index": 2205,
+        "id": "material_2016",
+        "fields": {
+          "name": {
+            "source": "Black Glasses",
+            "pt": "Óculos Pretos"
+          },
+          "description": {
+            "source": "This Black Glasses can be used to fight special enemy during Summer Event 2022.",
+            "pt": "Serve para lutar contra um inimigo especial durante o evento de Verão de 2022."
+          }
+        }
+      },
+      {
+        "index": 2206,
+        "id": "material_2017",
+        "fields": {
+          "name": {
+            "source": "White Shell",
+            "pt": "Concha Branca"
+          },
+          "description": {
+            "source": "This White Shell can be used to Draw reward in the gacha during Summer Event 2022.",
+            "pt": "Serve para sortear recompensas no gacha durante o evento de Verão de 2022."
+          }
+        }
+      },
+      {
+        "index": 2207,
+        "id": "material_2018",
+        "fields": {
+          "name": {
+            "source": "Taoist Magic Figure",
+            "pt": "Figura Mágica Taoista"
+          },
+          "description": {
+            "source": "This Taoist Magic Figure can be used to forge item in material market during Kojima Return Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento do Retorno de Kojima de 2022."
+          }
+        }
+      },
+      {
+        "index": 2208,
+        "id": "material_2019",
+        "fields": {
+          "name": {
+            "source": "Scarf",
+            "pt": "Cachecol"
+          },
+          "description": {
+            "source": "This Scarf can be used to forge item in material market during Summer Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Verão de 2022."
+          }
+        }
+      },
+      {
+        "index": 2209,
+        "id": "material_2020",
+        "fields": {
+          "name": {
+            "source": "Litte Octopus",
+            "pt": "Polvo Pequeno"
+          },
+          "description": {
+            "source": "This Litte Octopus can be used to forge item in material market during Summer Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Verão de 2022."
+          }
+        }
+      },
+      {
+        "index": 2210,
+        "id": "material_2021",
+        "fields": {
+          "name": {
+            "source": "Amulet Pass",
+            "pt": "Passe de Amuleto"
+          },
+          "description": {
+            "source": "This Amulet Pass can be used to fight Awakened Kojima during Kojima Return Event 2022.",
+            "pt": "Este passe de amuleto pode ser usado para lutar contra Kojima Desperto durante o evento do Retorno de Kojima de 2022."
+          }
+        }
+      },
+      {
+        "index": 2211,
+        "id": "material_2022",
+        "fields": {
+          "description": {
+            "source": "This Mini Yeoui can be used to forge item in material market during Fighter Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Lutadores de 2022."
+          }
+        }
+      },
+      {
+        "index": 2212,
+        "id": "material_2023",
+        "fields": {
+          "name": {
+            "source": "Radar Finder",
+            "pt": "Radar de Busca"
+          },
+          "description": {
+            "source": "This Radar Finder can be used to forge item in material market during Fighter Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Lutadores de 2022."
+          }
+        }
+      },
+      {
+        "index": 2213,
+        "id": "material_2024",
+        "fields": {
+          "name": {
+            "source": "Scout Glasses",
+            "pt": "Óculos de Explorador"
+          },
+          "description": {
+            "source": "This Scout Glasses can be used to forge item in material market during Fighter Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Lutadores de 2022."
+          }
+        }
+      },
+      {
+        "index": 2214,
+        "id": "material_2025",
+        "fields": {
+          "name": {
+            "source": "Bamboo",
+            "pt": "Bambu"
+          },
+          "description": {
+            "source": "This Bamboo can be used to forge item in material market during Independence Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Independência de 2022."
+          }
+        }
+      },
+      {
+        "index": 2215,
+        "id": "material_2026",
+        "fields": {
+          "name": {
+            "source": "Flag",
+            "pt": "Bandeira"
+          },
+          "description": {
+            "source": "This Flag can be used to forge item in material market during Independence Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Independência de 2022."
+          }
+        }
+      },
+      {
+        "index": 2216,
+        "id": "material_2027",
+        "fields": {
+          "name": {
+            "source": "Garuda Coin",
+            "pt": "Moeda Garuda"
+          },
+          "description": {
+            "source": "This Garuda Coin can be used to Draw reward in the gacha during Independence Event 2022.",
+            "pt": "Serve para sortear recompensas no gacha durante o evento de Independência de 2022."
+          }
+        }
+      },
+      {
+        "index": 2217,
+        "id": "material_2028",
+        "fields": {
+          "name": {
+            "source": "Void Mask",
+            "pt": "Máscara do Vazio"
+          },
+          "description": {
+            "source": "This Void Mask can be used to fight enemy during Afterlife Event 2022.",
+            "pt": "Serve para lutar contra um inimigo durante o evento do Além de 2022."
+          }
+        }
+      },
+      {
+        "index": 2218,
+        "id": "material_2029",
+        "fields": {
+          "name": {
+            "source": "Reaper Badge",
+            "pt": "Insígnia do Ceifador"
+          },
+          "description": {
+            "source": "This Reaper Badge can be used to forge item in material market during Afterlife Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento do Além de 2022."
+          }
+        }
+      },
+      {
+        "index": 2219,
+        "id": "material_2030",
+        "fields": {
+          "name": {
+            "source": "Star Badge",
+            "pt": "Insígnia de Estrela"
+          },
+          "description": {
+            "source": "This Star Badge can be used to fight enemy during Thousand Years Event 2022.",
+            "pt": "Serve para lutar contra um inimigo durante o evento dos Mil Anos de 2022."
+          }
+        }
+      },
+      {
+        "index": 2220,
+        "id": "material_2031",
+        "fields": {
+          "name": {
+            "source": "Valkryie Helmet",
+            "pt": "Elmo de Valquíria"
+          },
+          "description": {
+            "source": "This Vakryie Helmet can be used to forge item in material market during Thousand Years Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento dos Mil Anos de 2022."
+          }
+        }
+      },
+      {
+        "index": 2221,
+        "id": "material_2032",
+        "fields": {
+          "name": {
+            "source": "White Reaper Hat",
+            "pt": "Chapéu Branco do Ceifador"
+          },
+          "description": {
+            "source": "This White Reaper Hat can be used to forge item in material market during Thousand Years Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento dos Mil Anos de 2022."
+          }
+        }
+      },
+      {
+        "index": 2222,
+        "id": "material_2033",
+        "fields": {
+          "name": {
+            "source": "White Reaper Scarf",
+            "pt": "Cachecol Branco do Ceifador"
+          },
+          "description": {
+            "source": "This White Reaper Scarf can be used to forge item in material market during Thousand Years Event 2022.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento dos Mil Anos de 2022."
+          }
+        }
+      },
+      {
+        "index": 2223,
+        "id": "material_2034",
+        "fields": {
+          "name": {
+            "source": "Red Angpao",
+            "pt": "Angpao Vermelho"
+          },
+          "description": {
+            "source": "This Red Angpao can be used to forge item in material market during Chinese New Year Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ano-Novo Chinês de 2023."
+          }
+        }
+      },
+      {
+        "index": 2224,
+        "id": "material_2035",
+        "fields": {
+          "name": {
+            "source": "Green Candy (Energy)",
+            "pt": "Doce Verde (Energia)"
+          },
+          "description": {
+            "source": "This Green Candy (Energy) can be used to fight enemy during Valentine Event 2022.",
+            "pt": "Serve para lutar contra um inimigo durante o evento do Dia dos Namorados de 2022."
+          }
+        }
+      },
+      {
+        "index": 2225,
+        "id": "material_2036",
+        "fields": {
+          "name": {
+            "source": "Red Candy (Energy)",
+            "pt": "Doce Vermelho (Energia)"
+          },
+          "description": {
+            "source": "This Red Candy (Energy) can be used to fight enemy during Valentine Event 2022.",
+            "pt": "Serve para lutar contra um inimigo durante o evento do Dia dos Namorados de 2022."
+          }
+        }
+      },
+      {
+        "index": 2226,
+        "id": "material_2037",
+        "fields": {
+          "name": {
+            "source": "Purple Candy",
+            "pt": "Doce Roxo"
+          },
+          "description": {
+            "source": "This Purple Candy can be used to forge item in material market during Valentine Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento do Dia dos Namorados de 2023."
+          }
+        }
+      },
+      {
+        "index": 2227,
+        "id": "material_2038",
+        "fields": {
+          "name": {
+            "source": "Candy Cane",
+            "pt": "Bengala Doce"
+          },
+          "description": {
+            "source": "This Candy Cane can be used to forge item in material market during Valentine Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento do Dia dos Namorados de 2023."
+          }
+        }
+      },
+      {
+        "index": 2228,
+        "id": "material_2039",
+        "fields": {
+          "name": {
+            "source": "Mix Candy",
+            "pt": "Doces Variados"
+          },
+          "description": {
+            "source": "This Mix Candy can be used to forge item in material market during Valentine Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento do Dia dos Namorados de 2023."
+          }
+        }
+      },
+      {
+        "index": 2229,
+        "id": "material_2040",
+        "fields": {
+          "name": {
+            "source": "Love Coin",
+            "pt": "Moeda do Amor"
+          },
+          "description": {
+            "source": "This Love Coin can be used to Draw reward in the gacha during Valentine Event 2023.",
+            "pt": "Serve para sortear recompensas no gacha durante o evento do Dia dos Namorados de 2023."
+          }
+        }
+      },
+      {
+        "index": 2230,
+        "id": "material_2041",
+        "fields": {
+          "name": {
+            "source": "Dorimaru Feather",
+            "pt": "Pena de Dorimaru"
+          },
+          "description": {
+            "source": "This Dorimaru Feather can be used to forge item in material market during Anniversary Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Aniversário de 2023."
+          }
+        }
+      },
+      {
+        "index": 2231,
+        "id": "material_2042",
+        "fields": {
+          "name": {
+            "source": "Dummy Straw",
+            "pt": "Palha de Boneco de Treino"
+          },
+          "description": {
+            "source": "This Dummy Straw can be used to forge item in material market during Anniversary Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Aniversário de 2023."
+          }
+        }
+      },
+      {
+        "index": 2232,
+        "id": "material_2043",
+        "fields": {
+          "name": {
+            "source": "Carnival Badges",
+            "pt": "Insígnias de Carnaval"
+          },
+          "description": {
+            "source": "This Carnival Badge can be collected to claim reward during Anniversary Event 2023.",
+            "pt": "Esta insígnia de Carnaval pode ser coletada para resgatar recompensas durante o evento de Aniversário de 2023."
+          }
+        }
+      },
+      {
+        "index": 2233,
+        "id": "material_2044",
+        "fields": {
+          "name": {
+            "source": "Anniversary Coupon",
+            "pt": "Cupom de Aniversário"
+          },
+          "description": {
+            "source": "This Anniversary Coupon can be used to Draw reward during Anniversary Event 2023.",
+            "pt": "Serve para sortear recompensas durante o evento de Aniversário de 2023."
+          }
+        }
+      },
+      {
+        "index": 2234,
+        "id": "material_2045",
+        "fields": {
+          "name": {
+            "source": "Torn Cloth",
+            "pt": "Tecido Rasgado"
+          },
+          "description": {
+            "source": "This Torn Cloth can be used to forge item in material market during Ramadhan Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ramadã de 2023."
+          }
+        }
+      },
+      {
+        "index": 2235,
+        "id": "material_2046",
+        "fields": {
+          "description": {
+            "source": "This Kupat can be used to forge item in material market during Ramadhan Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ramadã de 2023."
+          }
+        }
+      },
+      {
+        "index": 2236,
+        "id": "material_2047",
+        "fields": {
+          "name": {
+            "source": "Skeleton Head",
+            "pt": "Crânio"
+          },
+          "description": {
+            "source": "This Skeleton Head can be used to forge item in material market during Ramadhan Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ramadã de 2023."
+          }
+        }
+      },
+      {
+        "index": 2237,
+        "id": "material_2048",
+        "fields": {
+          "name": {
+            "source": "Sapphire Crystal",
+            "pt": "Cristal de Safira"
+          },
+          "description": {
+            "source": "This Sapphire Crystal can be used to fight enemy during Ramadhan Event 2023.",
+            "pt": "Serve para lutar contra um inimigo durante o evento de Ramadã de 2023."
+          }
+        }
+      },
+      {
+        "index": 2238,
+        "id": "material_2051",
+        "fields": {
+          "name": {
+            "source": "Kari Mori Necklace",
+            "pt": "Colar Kari Mori"
+          },
+          "description": {
+            "source": "This Kari Mori Necklace can be used to fight enemy during Easter Event 2023.",
+            "pt": "Serve para lutar contra um inimigo durante o evento de Páscoa de 2023."
+          }
+        }
+      },
+      {
+        "index": 2239,
+        "id": "material_2052",
+        "fields": {
+          "name": {
+            "source": "Yosuzume Mask",
+            "pt": "Máscara Yosuzume"
+          },
+          "description": {
+            "source": "This Yosuzume Mask can be used to fight enemy during Easter Event 2023.",
+            "pt": "Serve para lutar contra um inimigo durante o evento de Páscoa de 2023."
+          }
+        }
+      },
+      {
+        "index": 2240,
+        "id": "material_2053",
+        "fields": {
+          "name": {
+            "source": "Carrot Coin",
+            "pt": "Moeda de Cenoura"
+          },
+          "description": {
+            "source": "This Carrot Coin can be used to Draw reward during Easter Event 2023.",
+            "pt": "Serve para sortear recompensas durante o evento de Páscoa de 2023."
+          }
+        }
+      },
+      {
+        "index": 2241,
+        "id": "material_2054",
+        "fields": {
+          "name": {
+            "source": "Easter Puzzle Piece",
+            "pt": "Peça de Quebra-cabeça de Páscoa"
+          },
+          "description": {
+            "source": "This Easter Puzzle Piece can be used to forge item in material market during Easter Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Páscoa de 2023."
+          }
+        }
+      },
+      {
+        "index": 2242,
+        "id": "material_2055",
+        "fields": {
+          "name": {
+            "source": "Carrot Capsule",
+            "pt": "Cápsula de Cenoura"
+          },
+          "description": {
+            "source": "This Carrot Capsule can be used to recover Energy points during Easter Event 2023.",
+            "pt": "Serve para recuperar pontos de energia durante o evento de Páscoa de 2023."
+          }
+        }
+      },
+      {
+        "index": 2243,
+        "id": "material_2056",
+        "fields": {
+          "name": {
+            "source": "Sakura Tournament Ticket",
+            "pt": "Bilhete do Torneio Sakura"
+          },
+          "description": {
+            "source": "This Ketupat can be used as Sakura Tournament Battle Requirement during Sakura Tournament Event 2023.",
+            "pt": "Este Ketupat pode ser usado como requisito para batalhas do Torneio Sakura durante o evento do Torneio Sakura de 2023."
+          }
+        }
+      },
+      {
+        "index": 2244,
+        "id": "material_2057",
+        "fields": {
+          "name": {
+            "source": "Sakura Coin",
+            "pt": "Moeda Sakura"
+          },
+          "description": {
+            "source": "This Sakura Coin can be used to Draw reward during Sakura Tournament Event 2023.",
+            "pt": "Serve para sortear recompensas durante o evento do Torneio Sakura de 2023."
+          }
+        }
+      },
+      {
+        "index": 2245,
+        "id": "material_2058",
+        "fields": {
+          "name": {
+            "source": "Sakura Ribbon (Gold)",
+            "pt": "Faixa Sakura (Dourada)"
+          },
+          "description": {
+            "source": "This Sakura Ribbon (Gold) can be used to forge item in material market during Sakura Tournament Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento do Torneio Sakura de 2023."
+          }
+        }
+      },
+      {
+        "index": 2246,
+        "id": "material_2059",
+        "fields": {
+          "name": {
+            "source": "Sakura Ribbon (Silver)",
+            "pt": "Faixa Sakura (Prateada)"
+          },
+          "description": {
+            "source": "This Sakura Ribbon (Silver) can be used to forge item in material market during Sakura Tournament Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento do Torneio Sakura de 2023."
+          }
+        }
+      },
+      {
+        "index": 2247,
+        "id": "material_2060",
+        "fields": {
+          "name": {
+            "source": "Blue Wings",
+            "pt": "Asas Azuis"
+          },
+          "description": {
+            "source": "This Blue Wings can be used to forge item in material market during Salus Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento Salus de 2023."
+          }
+        }
+      },
+      {
+        "index": 2248,
+        "id": "material_2061",
+        "fields": {
+          "name": {
+            "source": "Mini White Shield",
+            "pt": "Mini Escudo Branco"
+          },
+          "description": {
+            "source": "This Mini White Shield can be used to forge item in material market during Salus Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento Salus de 2023."
+          }
+        }
+      },
+      {
+        "index": 2249,
+        "id": "material_2062",
+        "fields": {
+          "name": {
+            "source": "Shield Capsule",
+            "pt": "Cápsula de Escudo"
+          },
+          "description": {
+            "source": "This Shield Capsule can be used to recover 20 Energy points during Salus Event 2023.",
+            "pt": "Serve para recuperar 20 pontos de energia durante o evento Salus de 2023."
+          }
+        }
+      },
+      {
+        "index": 2250,
+        "id": "material_2063",
+        "fields": {
+          "name": {
+            "source": "Redeem Ticket",
+            "pt": "Bilhete de Resgate"
+          },
+          "description": {
+            "source": "This Redeem Ticket can be used to exchange for special reward in Redeem Ticket Reward Selection.",
+            "pt": "Este bilhete de resgate pode ser usado para trocar por uma recompensa especial na Seleção de Recompensas do Bilhete de Resgate."
+          }
+        }
+      },
+      {
+        "index": 2251,
+        "id": "material_2064",
+        "fields": {
+          "name": {
+            "source": "Orc Scarf",
+            "pt": "Cachecol de Orc"
+          },
+          "description": {
+            "source": "This Orc Scarf can be used to forge item in material market during Summer Storm Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento da Tempestade de Verão de 2023."
+          }
+        }
+      },
+      {
+        "index": 2252,
+        "id": "material_2065",
+        "fields": {
+          "name": {
+            "source": "Orc Helmet",
+            "pt": "Elmo de Orc"
+          },
+          "description": {
+            "source": "This Orc Helmet can be used to forge item in material market during Summer Storm Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento da Tempestade de Verão de 2023."
+          }
+        }
+      },
+      {
+        "index": 2253,
+        "id": "material_2066",
+        "fields": {
+          "name": {
+            "source": "Orc Remnant",
+            "pt": "Restos de Orc"
+          },
+          "description": {
+            "source": "This Orc Remnant can be used to forge item in material market during Summer Storm Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento da Tempestade de Verão de 2023."
+          }
+        }
+      },
+      {
+        "index": 2254,
+        "id": "material_2067",
+        "fields": {
+          "name": {
+            "source": "Rune Stone",
+            "pt": "Pedra Rúnica"
+          },
+          "description": {
+            "source": "This Rune Stone can be used to forge item in material market during Summer Storm Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento da Tempestade de Verão de 2023."
+          }
+        }
+      },
+      {
+        "index": 2255,
+        "id": "material_2068",
+        "fields": {
+          "name": {
+            "source": "Monster Coin",
+            "pt": "Moeda de Monstro"
+          },
+          "description": {
+            "source": "This Monster Coin can be used to Draw reward during Summer Storm Event 2023.",
+            "pt": "Serve para sortear recompensas durante o evento da Tempestade de Verão de 2023."
+          }
+        }
+      },
+      {
+        "index": 2256,
+        "id": "material_2069",
+        "fields": {
+          "name": {
+            "source": "Monster Capsule",
+            "pt": "Cápsula de Monstro"
+          },
+          "description": {
+            "source": "This Monster Capsule can be used to recover Energy points during Summer Storm Event 2023.",
+            "pt": "Serve para recuperar pontos de energia durante o evento da Tempestade de Verão de 2023."
+          }
+        }
+      },
+      {
+        "index": 2257,
+        "id": "material_2070",
+        "fields": {
+          "name": {
+            "source": "Garuda Headband",
+            "pt": "Bandana Garuda"
+          },
+          "description": {
+            "source": "This Garuda Headband can be used to forge item in material market during Garuda Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento Garuda de 2023."
+          }
+        }
+      },
+      {
+        "index": 2258,
+        "id": "material_2071",
+        "fields": {
+          "name": {
+            "source": "Jeweled Eye",
+            "pt": "Olho Adornado com Joias"
+          },
+          "description": {
+            "source": "This Jeweled Eye can be used to forge item in material market during Garuda Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento Garuda de 2023."
+          }
+        }
+      },
+      {
+        "index": 2259,
+        "id": "material_2072",
+        "fields": {
+          "name": {
+            "source": "Garuda Armor Piece",
+            "pt": "Fragmento de Armadura Garuda"
+          },
+          "description": {
+            "source": "This Garuda Armor Piece can be used to forge item in material market during Garuda Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento Garuda de 2023."
+          }
+        }
+      },
+      {
+        "index": 2260,
+        "id": "material_2073",
+        "fields": {
+          "name": {
+            "source": "Red Ribbon Chest",
+            "pt": "Baú com Faixa Vermelha"
+          },
+          "description": {
+            "source": "This Red Ribbon Chest can be used to forge item in material market during Garuda Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento Garuda de 2023."
+          }
+        }
+      },
+      {
+        "index": 2261,
+        "id": "material_2074",
+        "fields": {
+          "name": {
+            "source": "Garuda Coin",
+            "pt": "Moeda Garuda"
+          },
+          "description": {
+            "source": "This Garuda Coin can be used to Draw reward during Garuda Event 2023.",
+            "pt": "Serve para sortear recompensas durante o evento Garuda de 2023."
+          }
+        }
+      },
+      {
+        "index": 2262,
+        "id": "material_2075",
+        "fields": {
+          "name": {
+            "source": "Garuda Essence Energy",
+            "pt": "Essência Energética de Garuda"
+          },
+          "description": {
+            "source": "This Garuda Essence Energy can be used to recover Energy points during Garuda Event 2023.",
+            "pt": "Serve para recuperar pontos de energia durante o evento Garuda de 2023."
+          }
+        }
+      },
+      {
+        "index": 2263,
+        "id": "material_2076",
+        "fields": {
+          "name": {
+            "source": "Mysterious Core",
+            "pt": "Núcleo Misterioso"
+          },
+          "description": {
+            "source": "This Mysterious Core can be used to forge item in material market during Monster Hunter Event.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Caça a Monstros."
+          }
+        }
+      },
+      {
+        "index": 2264,
+        "id": "material_2077",
+        "fields": {
+          "name": {
+            "source": "Mysterious Bone",
+            "pt": "Osso Misterioso"
+          },
+          "description": {
+            "source": "This Mysterious Bone can be used to forge item in material market during Monster Hunter Event.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Caça a Monstros."
+          }
+        }
+      },
+      {
+        "index": 2265,
+        "id": "material_2078",
+        "fields": {
+          "name": {
+            "source": "Eternal Core",
+            "pt": "Núcleo Eterno"
+          },
+          "description": {
+            "source": "This Eternal Core can be used to forge item in material market during Monster Hunter Event.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Caça a Monstros."
+          }
+        }
+      },
+      {
+        "index": 2266,
+        "id": "material_2079",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Coin",
+            "pt": "Moeda de Abóbora"
+          },
+          "description": {
+            "source": "This Pumpkin Coin can be used to Draw reward during Halloween Event 2023.",
+            "pt": "Serve para sortear recompensas durante o evento de Halloween de 2023."
+          }
+        }
+      },
+      {
+        "index": 2267,
+        "id": "material_2080",
+        "fields": {
+          "name": {
+            "source": "Griffin Feather Hair Pins",
+            "pt": "Grampos de Cabelo de Pena de Grifo"
+          },
+          "description": {
+            "source": "This Griffin Feather Hair Pins can be used to forge item in material market during Thanksgiving Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ação de Graças de 2023."
+          }
+        }
+      },
+      {
+        "index": 2268,
+        "id": "material_2081",
+        "fields": {
+          "name": {
+            "source": "Cooked Griffin Head",
+            "pt": "Cabeça de Grifo Cozida"
+          },
+          "description": {
+            "source": "This Cooked Griffin Head can be used to forge item in material market during Thanksgiving Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ação de Graças de 2023."
+          }
+        }
+      },
+      {
+        "index": 2269,
+        "id": "material_2082",
+        "fields": {
+          "name": {
+            "source": "Griffin Drumstick",
+            "pt": "Coxa de Grifo"
+          },
+          "description": {
+            "source": "This Griffin Drumstick can be used to forge item in material market during Thanksgiving Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ação de Graças de 2023."
+          }
+        }
+      },
+      {
+        "index": 2270,
+        "id": "material_2083",
+        "fields": {
+          "name": {
+            "source": "Reindeer Beel",
+            "pt": "Sino de Rena"
+          },
+          "description": {
+            "source": "This Reindeer Beel can be used to forge item in material market during Christmas Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Natal de 2023."
+          }
+        }
+      },
+      {
+        "index": 2271,
+        "id": "material_2084",
+        "fields": {
+          "name": {
+            "source": "Monkey Bell",
+            "pt": "Sino de Macaco"
+          },
+          "description": {
+            "source": "This Monkey Bell can be used to forge item in material market during Christmas Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Natal de 2023."
+          }
+        }
+      },
+      {
+        "index": 2272,
+        "id": "material_2085",
+        "fields": {
+          "name": {
+            "source": "Ape Armband",
+            "pt": "Braçadeira de Macaco"
+          },
+          "description": {
+            "source": "This Ape Armband can be used to forge item in material market during Christmas Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Natal de 2023."
+          }
+        }
+      },
+      {
+        "index": 2273,
+        "id": "material_2086",
+        "fields": {
+          "name": {
+            "source": "Santa Coin",
+            "pt": "Moeda do Papai Noel"
+          },
+          "description": {
+            "source": "This Santa Coin can be used to Draw reward during Christmas Event 2023.",
+            "pt": "Serve para sortear recompensas durante o evento de Natal de 2023."
+          }
+        }
+      },
+      {
+        "index": 2274,
+        "id": "material_2087",
+        "fields": {
+          "name": {
+            "source": "Christmas Cookie",
+            "pt": "Biscoito de Natal"
+          },
+          "description": {
+            "source": "This Christmas Cookie can be used to recover Energy points during Christmas Event 2023.",
+            "pt": "Serve para recuperar pontos de energia durante o evento de Natal de 2023."
+          }
+        }
+      },
+      {
+        "index": 2275,
+        "id": "material_2088",
+        "fields": {
+          "name": {
+            "source": "Gnome Gloves",
+            "pt": "Luvas de Gnomo"
+          },
+          "description": {
+            "source": "This Gnome Gloves can be used to forge item in material market during Christmas Event 2023.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Natal de 2023."
+          }
+        }
+      },
+      {
+        "index": 2276,
+        "id": "material_2089",
+        "fields": {
+          "name": {
+            "source": "Dragon Head",
+            "pt": "Cabeça de Dragão"
+          },
+          "description": {
+            "source": "This Dragon Head can be used to to forge item in material market during Chinese New Year Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ano-Novo Chinês de 2024."
+          }
+        }
+      },
+      {
+        "index": 2277,
+        "id": "material_2090",
+        "fields": {
+          "name": {
+            "source": "Broken Chocolate Thief Commander Mask",
+            "pt": "Máscara Quebrada do Comandante Ladrão de Chocolate"
+          },
+          "description": {
+            "source": "This Broken Chocolate Thief Commander Mask can be used to forge item in material market during Valentine Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento do Dia dos Namorados de 2024."
+          }
+        }
+      },
+      {
+        "index": 2278,
+        "id": "material_2091",
+        "fields": {
+          "name": {
+            "source": "Love Letter",
+            "pt": "Carta de Amor"
+          },
+          "description": {
+            "source": "This Love Letter can be used to forge item in material market during Valentine Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento do Dia dos Namorados de 2024."
+          }
+        }
+      },
+      {
+        "index": 2279,
+        "id": "material_2092",
+        "fields": {
+          "name": {
+            "source": "Multiple of Love",
+            "pt": "Múltiplo do Amor"
+          },
+          "description": {
+            "source": "This Multiple of Love can be used to forge item in material market during Valentine Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento do Dia dos Namorados de 2024."
+          }
+        }
+      },
+      {
+        "index": 2280,
+        "id": "material_2093",
+        "fields": {
+          "name": {
+            "source": "Choco Ball",
+            "pt": "Bola de Chocolate"
+          },
+          "description": {
+            "source": "This Choco Ball can be used to forge item in material market during Valentine Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento do Dia dos Namorados de 2024."
+          }
+        }
+      },
+      {
+        "index": 2281,
+        "id": "material_2094",
+        "fields": {
+          "name": {
+            "source": "Melted Chocolate",
+            "pt": "Chocolate Derretido"
+          },
+          "description": {
+            "source": "This Melted Chocolate can be used to forge item in material market during Valentine Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento do Dia dos Namorados de 2024."
+          }
+        }
+      },
+      {
+        "index": 2282,
+        "id": "material_2095",
+        "fields": {
+          "name": {
+            "source": "Kupat Coin",
+            "pt": "Moeda Kupat"
+          },
+          "description": {
+            "source": "This Kupat Coin can be used to forge item in material market during Ramadhan Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ramadã de 2024."
+          }
+        }
+      },
+      {
+        "index": 2283,
+        "id": "material_2096",
+        "fields": {
+          "name": {
+            "source": "Black Cloth",
+            "pt": "Tecido Preto"
+          },
+          "description": {
+            "source": "This Black Cloth can be used to forge item in material market during Ramadhan Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ramadã de 2024."
+          }
+        }
+      },
+      {
+        "index": 2284,
+        "id": "material_2097",
+        "fields": {
+          "name": {
+            "source": "Special Envelope",
+            "pt": "Envelope Especial"
+          },
+          "description": {
+            "source": "This Special Envelope can be used to forge item in material market during Ramadhan Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ramadã de 2024."
+          }
+        }
+      },
+      {
+        "index": 2285,
+        "id": "material_2098",
+        "fields": {
+          "description": {
+            "source": "This Tepok can be used to forge item in material market during Ramadhan Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ramadã de 2024."
+          }
+        }
+      },
+      {
+        "index": 2286,
+        "id": "material_2099",
+        "fields": {
+          "name": {
+            "source": "Multi-Flavor Drink",
+            "pt": "Bebida de Vários Sabores"
+          },
+          "description": {
+            "source": "This Multi-Flavor Drink can be used to forge item in material market during Ramadhan Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Ramadã de 2024."
+          }
+        }
+      },
+      {
+        "index": 2287,
+        "id": "material_2100",
+        "fields": {
+          "name": {
+            "source": "Gobi Ear",
+            "pt": "Orelha de Gobi"
+          },
+          "description": {
+            "source": "This Gobi Ear can be used to forge item in material market during Easter Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Páscoa de 2024."
+          }
+        }
+      },
+      {
+        "index": 2288,
+        "id": "material_2101",
+        "fields": {
+          "name": {
+            "source": "Rokubi Knot",
+            "pt": "Nó de Rokubi"
+          },
+          "description": {
+            "source": "This Rokubi Knot can be used to forge item in material market during Easter Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Páscoa de 2024."
+          }
+        }
+      },
+      {
+        "index": 2289,
+        "id": "material_2102",
+        "fields": {
+          "name": {
+            "source": "Nanabi Cloth",
+            "pt": "Tecido de Nanabi"
+          },
+          "description": {
+            "source": "This Nanabi Cloth can be used to forge item in material market during Easter Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Páscoa de 2024."
+          }
+        }
+      },
+      {
+        "index": 2290,
+        "id": "material_2103",
+        "fields": {
+          "name": {
+            "source": "Hachibi Horn",
+            "pt": "Chifre de Hachibi"
+          },
+          "description": {
+            "source": "This Hachibi Horn can be used to forge item in material market during Easter Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Páscoa de 2024."
+          }
+        }
+      },
+      {
+        "index": 2291,
+        "id": "material_2104",
+        "fields": {
+          "name": {
+            "source": "Kyubi Tail",
+            "pt": "Cauda de Kyubi"
+          },
+          "description": {
+            "source": "This Kyubi Tail can be used to forge item in material market during Easter Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Páscoa de 2024."
+          }
+        }
+      },
+      {
+        "index": 2292,
+        "id": "material_2105",
+        "fields": {
+          "name": {
+            "source": "Evil Essence",
+            "pt": "Essência Maligna"
+          },
+          "description": {
+            "source": "This Evil Essence can be used to forge item in material market during Easter Event 2024.",
+            "pt": "Serve para forjar itens no Mercado de Materiais durante o evento de Páscoa de 2024."
+          }
+        }
+      },
+      {
+        "index": 2293,
+        "id": "material_2106",
+        "fields": {
+          "name": {
+            "source": "Beast Core",
+            "pt": "Núcleo de Besta"
+          },
+          "description": {
+            "source": "This Beast Core Coin can be used to Draw reward during Easter Event 2024.",
+            "pt": "Esta moeda do núcleo de besta pode ser usada para sortear recompensas durante o evento de Páscoa de 2024."
+          }
+        }
+      },
+      {
+        "index": 2294,
+        "id": "material_2107",
+        "fields": {
+          "name": {
+            "source": "2k Tip",
+            "pt": "Gorjeta de 2k"
+          },
+          "description": {
+            "source": "This 2k Tip can be used to Draw reward during Ambush at Delivery Event 2024.",
+            "pt": "Esta gorjeta de 2k pode ser usada para sortear recompensas durante o evento de Emboscada na Entrega de 2024."
+          }
+        }
+      },
+      {
+        "index": 2295,
+        "id": "material_2108",
+        "fields": {
+          "name": {
+            "source": "5k Tip",
+            "pt": "Gorjeta de 5k"
+          },
+          "description": {
+            "source": "This 5k Tip can be used to Draw reward during Ambush at Delivery Event 2024.",
+            "pt": "Esta gorjeta de 5k pode ser usada para sortear recompensas durante o evento de Emboscada na Entrega de 2024."
+          }
+        }
+      },
+      {
+        "index": 2296,
+        "id": "material_2109",
+        "fields": {
+          "name": {
+            "source": "10k Tip",
+            "pt": "Gorjeta de 10k"
+          },
+          "description": {
+            "source": "This 10k Tip can be used to Draw reward during Ambush at Delivery Event 2024.",
+            "pt": "Esta gorjeta de 10k pode ser usada para sortear recompensas durante o evento de Emboscada na Entrega de 2024."
+          }
+        }
+      },
+      {
+        "index": 2297,
+        "id": "material_2110",
+        "fields": {
+          "name": {
+            "source": "Justice Badge",
+            "pt": "Insígnia da Justiça"
+          },
+          "description": {
+            "source": "This Justice Badge can be used to exchange reward during Justice Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Justiça de 2024."
+          }
+        }
+      },
+      {
+        "index": 2298,
+        "id": "material_2111",
+        "fields": {
+          "name": {
+            "source": "Summer Bell Coin",
+            "pt": "Moeda do Sino de Verão"
+          },
+          "description": {
+            "source": "This Summer Bell Coin can be used to Draw reward during Summer Event 2024.",
+            "pt": "Serve para sortear recompensas durante o evento de Verão de 2024."
+          }
+        }
+      },
+      {
+        "index": 2299,
+        "id": "material_2112",
+        "fields": {
+          "name": {
+            "source": "Seahorse Horn",
+            "pt": "Chifre de Cavalo-marinho"
+          },
+          "description": {
+            "source": "This Seahorse Horn can be used to exchange reward during Summer Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Verão de 2024."
+          }
+        }
+      },
+      {
+        "index": 2300,
+        "id": "material_2113",
+        "fields": {
+          "name": {
+            "source": "Red Tentacle",
+            "pt": "Tentáculo Vermelho"
+          },
+          "description": {
+            "source": "This Red Tentacle can be used to exchange reward during Summer Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Verão de 2024."
+          }
+        }
+      },
+      {
+        "index": 2301,
+        "id": "material_2114",
+        "fields": {
+          "name": {
+            "source": "Shark Fin",
+            "pt": "Barbatana de Tubarão"
+          },
+          "description": {
+            "source": "This Shark Fin can be used to exchange reward during Summer Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Verão de 2024."
+          }
+        }
+      },
+      {
+        "index": 2302,
+        "id": "material_2115",
+        "fields": {
+          "name": {
+            "source": "Jellyfish",
+            "pt": "Água-viva"
+          },
+          "description": {
+            "source": "This Jellyfish can be used to exchange reward during Summer Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Verão de 2024."
+          }
+        }
+      },
+      {
+        "index": 2303,
+        "id": "material_2116",
+        "fields": {
+          "name": {
+            "source": "Ordered Takoyaki",
+            "pt": "Takoyaki Encomendado"
+          },
+          "description": {
+            "source": "This Ordered Takoyaki can be used to exchange reward during Summer Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Verão de 2024."
+          }
+        }
+      },
+      {
+        "index": 2304,
+        "id": "material_2117",
+        "fields": {
+          "name": {
+            "source": "Takoyaki Stove",
+            "pt": "Fogão de Takoyaki"
+          },
+          "description": {
+            "source": "This Takoyaki Stove can be used to exchange reward during Summer Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Verão de 2024."
+          }
+        }
+      },
+      {
+        "index": 2305,
+        "id": "material_2118",
+        "fields": {
+          "name": {
+            "source": "Takoyaki Tools",
+            "pt": "Utensílios de Takoyaki"
+          },
+          "description": {
+            "source": "This Takoyaki Tools can be used to exchange reward during Summer Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Verão de 2024."
+          }
+        }
+      },
+      {
+        "index": 2306,
+        "id": "material_2119",
+        "fields": {
+          "name": {
+            "source": "Scroll of Bell",
+            "pt": "Pergaminho do Sino"
+          },
+          "description": {
+            "source": "This Scroll of Bell can be used to exchange reward during Summer Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Verão de 2024."
+          }
+        }
+      },
+      {
+        "index": 2307,
+        "id": "material_2120",
+        "fields": {
+          "name": {
+            "source": "Kunai of Bell",
+            "pt": "Kunai do Sino"
+          },
+          "description": {
+            "source": "This Kunai of Bell can be used to exchange reward during Summer Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Verão de 2024."
+          }
+        }
+      },
+      {
+        "index": 2308,
+        "id": "material_2121",
+        "fields": {
+          "name": {
+            "source": "Valor Flower Coin",
+            "pt": "Moeda da Flor do Valor"
+          },
+          "description": {
+            "source": "This Valor Flower Coin can be used to Draw reward during Independence Event 2024.",
+            "pt": "Serve para sortear recompensas durante o evento de Independência de 2024."
+          }
+        }
+      },
+      {
+        "index": 2309,
+        "id": "material_2122",
+        "fields": {
+          "name": {
+            "source": "Evil Star Horn",
+            "pt": "Chifre da Estrela Maligna"
+          },
+          "description": {
+            "source": "This Evil Star Horn can be used to exchange reward during Independence Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Independência de 2024."
+          }
+        }
+      },
+      {
+        "index": 2310,
+        "id": "material_2123",
+        "fields": {
+          "name": {
+            "source": "Piece Armor Chainer",
+            "pt": "Fragmento de Armadura Chainer"
+          },
+          "description": {
+            "source": "This Piece Armor Chainer can be used to exchange reward during Independence Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Independência de 2024."
+          }
+        }
+      },
+      {
+        "index": 2311,
+        "id": "material_2124",
+        "fields": {
+          "name": {
+            "source": "Treant Branch",
+            "pt": "Galho de Treant"
+          },
+          "description": {
+            "source": "This Treant Branch can be used to exchange reward during Independence Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Independência de 2024."
+          }
+        }
+      },
+      {
+        "index": 2312,
+        "id": "material_2125",
+        "fields": {
+          "name": {
+            "source": "Bull Back Armor",
+            "pt": "Armadura Dorsal de Touro"
+          },
+          "description": {
+            "source": "This Bull Back Armor can be used to exchange reward during Independence Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Independência de 2024."
+          }
+        }
+      },
+      {
+        "index": 2313,
+        "id": "material_2126",
+        "fields": {
+          "name": {
+            "source": "Dryad Core",
+            "pt": "Núcleo de Dríade"
+          },
+          "description": {
+            "source": "This Dryad Core can be used to exchange reward during Independence Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Independência de 2024."
+          }
+        }
+      },
+      {
+        "index": 2314,
+        "id": "material_2127",
+        "fields": {
+          "name": {
+            "source": "Dark Garuda Helmet",
+            "pt": "Elmo Garuda Sombrio"
+          },
+          "description": {
+            "source": "This Dark Garuda Helmet can be used to exchange reward during Independence Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Independência de 2024."
+          }
+        }
+      },
+      {
+        "index": 2315,
+        "id": "material_2128",
+        "fields": {
+          "name": {
+            "source": "Atlantean Fan",
+            "pt": "Leque Atlante"
+          },
+          "description": {
+            "source": "This Atlantean Fan can be used to exchange reward during Settle the Grudge Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Acerto de Contas de 2024."
+          }
+        }
+      },
+      {
+        "index": 2316,
+        "id": "material_2129",
+        "fields": {
+          "name": {
+            "source": "Atlantean Trishula",
+            "pt": "Trishula Atlante"
+          },
+          "description": {
+            "source": "This Atlantean Trishula can be used to exchange reward during Settle the Grudge Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Acerto de Contas de 2024."
+          }
+        }
+      },
+      {
+        "index": 2317,
+        "id": "material_2130",
+        "fields": {
+          "name": {
+            "source": "Staff of Saint",
+            "pt": "Cajado do Santo"
+          },
+          "description": {
+            "source": "This Staff of Saint can be used to exchange reward during Settle the Grudge Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Acerto de Contas de 2024."
+          }
+        }
+      },
+      {
+        "index": 2318,
+        "id": "material_2131",
+        "fields": {
+          "name": {
+            "source": "Gem of the Sea",
+            "pt": "Gema do Mar"
+          },
+          "description": {
+            "source": "This Gem of the Sea can be used to exchange reward during Settle the Grudge Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Acerto de Contas de 2024."
+          }
+        }
+      },
+      {
+        "index": 2319,
+        "id": "material_2132",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Pin",
+            "pt": "Broche de Abóbora"
+          },
+          "description": {
+            "source": "This Pumpkin Pin can be used to Draw reward during Halloween Event 2024.",
+            "pt": "Serve para sortear recompensas durante o evento de Halloween de 2024."
+          }
+        }
+      },
+      {
+        "index": 2320,
+        "id": "material_2133",
+        "fields": {
+          "name": {
+            "source": "Blue Devil Eye",
+            "pt": "Olho Azul de Demônio"
+          },
+          "description": {
+            "source": "This Blue Devil Eye can be used to exchange reward during Halloween Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2024."
+          }
+        }
+      },
+      {
+        "index": 2321,
+        "id": "material_2134",
+        "fields": {
+          "name": {
+            "source": "Yellow Devil Eye",
+            "pt": "Olho Amarelo de Demônio"
+          },
+          "description": {
+            "source": "This Yellow Devil Eye can be used to exchange reward during Halloween Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2024."
+          }
+        }
+      },
+      {
+        "index": 2322,
+        "id": "material_2135",
+        "fields": {
+          "name": {
+            "source": "Black Devil Eye",
+            "pt": "Olho Preto de Demônio"
+          },
+          "description": {
+            "source": "This Black Devil Eye can be used to exchange reward during Halloween Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2024."
+          }
+        }
+      },
+      {
+        "index": 2323,
+        "id": "material_2136",
+        "fields": {
+          "name": {
+            "source": "Green Devil Eye",
+            "pt": "Olho Verde de Demônio"
+          },
+          "description": {
+            "source": "This Green Devil Eye can be used to exchange reward during Halloween Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2024."
+          }
+        }
+      },
+      {
+        "index": 2324,
+        "id": "material_2137",
+        "fields": {
+          "name": {
+            "source": "Red Devil Eye",
+            "pt": "Olho Vermelho de Demônio"
+          },
+          "description": {
+            "source": "This Red Devil Eye can be used to exchange reward during Halloween Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2024."
+          }
+        }
+      },
+      {
+        "index": 2325,
+        "id": "material_2138",
+        "fields": {
+          "name": {
+            "source": "Iron Screw",
+            "pt": "Parafuso de Ferro"
+          },
+          "description": {
+            "source": "This Iron Screw can be used to exchange reward during Halloween Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2024."
+          }
+        }
+      },
+      {
+        "index": 2326,
+        "id": "material_2139",
+        "fields": {
+          "name": {
+            "source": "Blue Energy Core",
+            "pt": "Núcleo de Energia Azul"
+          },
+          "description": {
+            "source": "This Blue Energy Core can be used to exchange reward during Halloween Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2024."
+          }
+        }
+      },
+      {
+        "index": 2327,
+        "id": "material_2140",
+        "fields": {
+          "name": {
+            "source": "Yellow Energy Core",
+            "pt": "Núcleo de Energia Amarelo"
+          },
+          "description": {
+            "source": "This Yellow Energy Core can be used to exchange reward during Halloween Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2024."
+          }
+        }
+      },
+      {
+        "index": 2328,
+        "id": "material_2141",
+        "fields": {
+          "name": {
+            "source": "Black Energy Core",
+            "pt": "Núcleo de Energia Preto"
+          },
+          "description": {
+            "source": "This Black Energy Core can be used to exchange reward during Halloween Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2024."
+          }
+        }
+      },
+      {
+        "index": 2329,
+        "id": "material_2142",
+        "fields": {
+          "name": {
+            "source": "Green Energy Core",
+            "pt": "Núcleo de Energia Verde"
+          },
+          "description": {
+            "source": "This Green Energy Core can be used to exchange reward during Halloween Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2024."
+          }
+        }
+      },
+      {
+        "index": 2330,
+        "id": "material_2143",
+        "fields": {
+          "name": {
+            "source": "Red Energy Core",
+            "pt": "Núcleo de Energia Vermelho"
+          },
+          "description": {
+            "source": "This Red Energy Core can be used to exchange reward during Halloween Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Halloween de 2024."
+          }
+        }
+      },
+      {
+        "index": 2331,
+        "id": "material_2144",
+        "fields": {
+          "name": {
+            "source": "King Antler",
+            "pt": "Galhada do Rei"
+          },
+          "description": {
+            "source": "This King Antler can be used to exchange reward during Thanksgiving Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Ação de Graças de 2024."
+          }
+        }
+      },
+      {
+        "index": 2332,
+        "id": "material_2145",
+        "fields": {
+          "name": {
+            "source": "Kappa Shell",
+            "pt": "Casco de Kappa"
+          },
+          "description": {
+            "source": "This Kappa Shell can be used to exchange reward during Thanksgiving Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Ação de Graças de 2024."
+          }
+        }
+      },
+      {
+        "index": 2333,
+        "id": "material_2146",
+        "fields": {
+          "name": {
+            "source": "Kappa Feet",
+            "pt": "Pés de Kappa"
+          },
+          "description": {
+            "source": "This Kappa Feet can be used to exchange reward during Thanksgiving Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Ação de Graças de 2024."
+          }
+        }
+      },
+      {
+        "index": 2334,
+        "id": "material_2147",
+        "fields": {
+          "name": {
+            "source": "Kappa Cloth",
+            "pt": "Tecido de Kappa"
+          },
+          "description": {
+            "source": "This Kappa Cloth can be used to exchange reward during Thanksgiving Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Ação de Graças de 2024."
+          }
+        }
+      },
+      {
+        "index": 2335,
+        "id": "material_2148",
+        "fields": {
+          "name": {
+            "source": "Dark Santa Coin",
+            "pt": "Moeda do Papai Noel Sombrio"
+          },
+          "description": {
+            "source": "This Dark Santa Coin can be used to Draw reward during Christmas Event 2024.",
+            "pt": "Serve para sortear recompensas durante o evento de Natal de 2024."
+          }
+        }
+      },
+      {
+        "index": 2336,
+        "id": "material_2149",
+        "fields": {
+          "name": {
+            "source": "Dark Santa Hat",
+            "pt": "Gorro do Papai Noel Sombrio"
+          },
+          "description": {
+            "source": "This Dark Santa Hat can be used to exchange reward during Christmas Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Natal de 2024."
+          }
+        }
+      },
+      {
+        "index": 2337,
+        "id": "material_2150",
+        "fields": {
+          "name": {
+            "source": "Piece of Pitch Black Scythe",
+            "pt": "Fragmento de Foice Negra como Breu"
+          },
+          "description": {
+            "source": "This Piece of Pitch Black Scythe can be used to exchange reward during Christmas Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Natal de 2024."
+          }
+        }
+      },
+      {
+        "index": 2338,
+        "id": "material_2151",
+        "fields": {
+          "name": {
+            "source": "Pitch Energy Core",
+            "pt": "Núcleo de Energia de Breu"
+          },
+          "description": {
+            "source": "This Pitch Energy Core can be used to exchange reward during Christmas Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Natal de 2024."
+          }
+        }
+      },
+      {
+        "index": 2339,
+        "id": "material_2152",
+        "fields": {
+          "name": {
+            "source": "Star of Intelligence",
+            "pt": "Estrela da Inteligência"
+          },
+          "description": {
+            "source": "This Star of Intelligence can be used to exchange reward during Christmas Event 2024.",
+            "pt": "Serve para trocar por recompensas durante o evento de Natal de 2024."
+          }
+        }
+      },
+      {
+        "index": 2340,
+        "id": "material_2153",
+        "fields": {
+          "name": {
+            "source": "Snake Essense",
+            "pt": "Essência de Serpente"
+          },
+          "description": {
+            "source": "This Snake Essense can be used to exchange reward during Chinese New Year Event 2025. (Obtained by capturing the enemy)",
+            "pt": "Serve para trocar por recompensas durante o evento de Ano-Novo Chinês de 2025. (Obtida ao capturar o inimigo)"
+          }
+        }
+      },
+      {
+        "index": 2341,
+        "id": "material_2154",
+        "fields": {
+          "name": {
+            "source": "Snake Reverse Scale",
+            "pt": "Escama Invertida de Serpente"
+          },
+          "description": {
+            "source": "This Snake Scale can be used to exchange reward during Chinese New Year Event 2025.",
+            "pt": "Esta escama de serpente pode ser usada para trocar por recompensas durante o evento de Ano-Novo Chinês de 2025."
+          }
+        }
+      },
+      {
+        "index": 2342,
+        "id": "material_2155",
+        "fields": {
+          "name": {
+            "source": "Snake Fang",
+            "pt": "Presa de Serpente"
+          },
+          "description": {
+            "source": "This Snake Fang can be used to exchange reward during Chinese New Year Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Ano-Novo Chinês de 2025."
+          }
+        }
+      },
+      {
+        "index": 2343,
+        "id": "material_2156",
+        "fields": {
+          "name": {
+            "source": "Snake Blood",
+            "pt": "Sangue de Serpente"
+          },
+          "description": {
+            "source": "This Snake Blood can be used to exchange reward during Chinese New Year Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Ano-Novo Chinês de 2025."
+          }
+        }
+      },
+      {
+        "index": 2344,
+        "id": "material_2157",
+        "fields": {
+          "name": {
+            "source": "Ace of Spade",
+            "pt": "Ás de Espadas"
+          },
+          "description": {
+            "source": "This Ace of Spade can be used to exchange reward during Valentine Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento do Dia dos Namorados de 2025."
+          }
+        }
+      },
+      {
+        "index": 2345,
+        "id": "material_2158",
+        "fields": {
+          "name": {
+            "source": "Ace of Heart",
+            "pt": "Ás de Copas"
+          },
+          "description": {
+            "source": "This Ace of Heart can be used to exchange reward during Valentine Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento do Dia dos Namorados de 2025."
+          }
+        }
+      },
+      {
+        "index": 2346,
+        "id": "material_2159",
+        "fields": {
+          "name": {
+            "source": "Ace of Club",
+            "pt": "Ás de Paus"
+          },
+          "description": {
+            "source": "This Ace of Club can be used to exchange reward during Valentine Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento do Dia dos Namorados de 2025."
+          }
+        }
+      },
+      {
+        "index": 2347,
+        "id": "material_2160",
+        "fields": {
+          "name": {
+            "source": "Ace of Diamond",
+            "pt": "Ás de Ouros"
+          },
+          "description": {
+            "source": "This Ace of Diamond can be used to exchange reward during Valentine Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento do Dia dos Namorados de 2025."
+          }
+        }
+      },
+      {
+        "index": 2348,
+        "id": "material_2161",
+        "fields": {
+          "name": {
+            "source": "Joker (Black)",
+            "pt": "Coringa (Preto)"
+          },
+          "description": {
+            "source": "This Joker (Black) can be used to exchange reward during Valentine Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento do Dia dos Namorados de 2025."
+          }
+        }
+      },
+      {
+        "index": 2349,
+        "id": "material_2162",
+        "fields": {
+          "name": {
+            "source": "Joker (Red)",
+            "pt": "Coringa (Vermelho)"
+          },
+          "description": {
+            "source": "This Joker (Red) can be used to exchange reward during Valentine Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento do Dia dos Namorados de 2025."
+          }
+        }
+      },
+      {
+        "index": 2350,
+        "id": "material_2163",
+        "fields": {
+          "name": {
+            "source": "Queen Badge",
+            "pt": "Insígnia da Rainha"
+          },
+          "description": {
+            "source": "This Queen Badge can be used to exchange reward during Valentine Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento do Dia dos Namorados de 2025."
+          }
+        }
+      },
+      {
+        "index": 2351,
+        "id": "material_2164",
+        "fields": {
+          "name": {
+            "source": "Valentine Coupon",
+            "pt": "Cupom do Dia dos Namorados"
+          },
+          "description": {
+            "source": "This Valentine Coupon can be used to Draw reward during Valentine Event 2025.",
+            "pt": "Serve para sortear recompensas durante o evento do Dia dos Namorados de 2025."
+          }
+        }
+      },
+      {
+        "index": 2352,
+        "id": "material_2165",
+        "fields": {
+          "name": {
+            "source": "Rainbow Scroll",
+            "pt": "Pergaminho Arco-íris"
+          },
+          "description": {
+            "source": "This Rainbow Scroll can be used to Draw reward during Anniversary Event 2025.",
+            "pt": "Serve para sortear recompensas durante o evento de Aniversário de 2025."
+          }
+        }
+      },
+      {
+        "index": 2353,
+        "id": "material_2166",
+        "fields": {
+          "description": {
+            "source": "This Ebisu can be used to exchange reward during Anniversary Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Aniversário de 2025."
+          }
+        }
+      },
+      {
+        "index": 2354,
+        "id": "material_2167",
+        "fields": {
+          "name": {
+            "source": "Beads",
+            "pt": "Contas"
+          },
+          "description": {
+            "source": "This Beads can be used to exchange reward during Anniversary Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Aniversário de 2025."
+          }
+        }
+      },
+      {
+        "index": 2355,
+        "id": "material_2168",
+        "fields": {
+          "name": {
+            "source": "God Fire",
+            "pt": "Fogo Divino"
+          },
+          "description": {
+            "source": "This God Fire can be used to exchange reward during Anniversary Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Aniversário de 2025."
+          }
+        }
+      },
+      {
+        "index": 2356,
+        "id": "material_2169",
+        "fields": {
+          "name": {
+            "source": "Paddy",
+            "pt": "Arroz em Casca"
+          },
+          "description": {
+            "source": "This Paddy can be used to exchange reward during Anniversary Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Aniversário de 2025."
+          }
+        }
+      },
+      {
+        "index": 2357,
+        "id": "material_2170",
+        "fields": {
+          "name": {
+            "source": "Fairy Ribbon",
+            "pt": "Faixa de Fada"
+          },
+          "description": {
+            "source": "This Fairy Ribbon can be used to exchange reward during Anniversary Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Aniversário de 2025."
+          }
+        }
+      },
+      {
+        "index": 2358,
+        "id": "material_2171",
+        "fields": {
+          "name": {
+            "source": "Book Scroll",
+            "pt": "Pergaminho de Livro"
+          },
+          "description": {
+            "source": "This Book Scroll can be used to exchange reward during Anniversary Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Aniversário de 2025."
+          }
+        }
+      },
+      {
+        "index": 2359,
+        "id": "material_2172",
+        "fields": {
+          "name": {
+            "source": "Calabash",
+            "pt": "Cabaça"
+          },
+          "description": {
+            "source": "This Calabash can be used to exchange reward during Anniversary Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Aniversário de 2025."
+          }
+        }
+      },
+      {
+        "index": 2360,
+        "id": "material_2173",
+        "fields": {
+          "description": {
+            "source": "This Taiko can be used to exchange reward during Anniversary Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Aniversário de 2025."
+          }
+        }
+      },
+      {
+        "index": 2361,
+        "id": "material_2174",
+        "fields": {
+          "name": {
+            "source": "Takoyaki Chopstick",
+            "pt": "Hashi de Takoyaki"
+          },
+          "description": {
+            "source": "This Takoyaki Chopstick can be used to exchange reward during Anniversary Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Aniversário de 2025."
+          }
+        }
+      },
+      {
+        "index": 2362,
+        "id": "material_2175",
+        "fields": {
+          "name": {
+            "source": "Scarf",
+            "pt": "Cachecol"
+          },
+          "description": {
+            "source": "This Scarf can be used to exchange reward during Anniversary Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Aniversário de 2025."
+          }
+        }
+      },
+      {
+        "index": 2363,
+        "id": "material_2176",
+        "fields": {
+          "description": {
+            "source": "This Takoyaki can be used to exchange reward during Anniversary Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Aniversário de 2025."
+          }
+        }
+      },
+      {
+        "index": 2364,
+        "id": "material_2177",
+        "fields": {
+          "name": {
+            "source": "Silver Ring",
+            "pt": "Anel de Prata"
+          },
+          "description": {
+            "source": "This Silver Ring can be used to exchange reward during Ramadhan Kareem Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento Ramadã Kareem de 2025."
+          }
+        }
+      },
+      {
+        "index": 2365,
+        "id": "material_2178",
+        "fields": {
+          "name": {
+            "source": "Ghost Fabric",
+            "pt": "Tecido Fantasma"
+          },
+          "description": {
+            "source": "This Ghost Fabric can be used to exchange reward during Ramadhan Kareem Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento Ramadã Kareem de 2025."
+          }
+        }
+      },
+      {
+        "index": 2366,
+        "id": "material_2179",
+        "fields": {
+          "name": {
+            "source": "Specter Horn",
+            "pt": "Chifre de Espectro"
+          },
+          "description": {
+            "source": "This Specter Horn can be used to exchange reward during Ramadhan Kareem Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento Ramadã Kareem de 2025."
+          }
+        }
+      },
+      {
+        "index": 2367,
+        "id": "material_2180",
+        "fields": {
+          "name": {
+            "source": "Heavenly Beast Soul",
+            "pt": "Alma de Besta Celestial"
+          },
+          "description": {
+            "source": "This Heavenly Beast Soul can be used to exchange reward during Easter Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Páscoa de 2025."
+          }
+        }
+      },
+      {
+        "index": 2368,
+        "id": "material_2181",
+        "fields": {
+          "name": {
+            "source": "Azure Dragon Fur",
+            "pt": "Pelagem de Dragão Azul"
+          },
+          "description": {
+            "source": "This Azure Dragon Fur can be used to exchange reward during Easter Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Páscoa de 2025."
+          }
+        }
+      },
+      {
+        "index": 2369,
+        "id": "material_2182",
+        "fields": {
+          "name": {
+            "source": "Black Turtle Shell",
+            "pt": "Casco de Tartaruga Negra"
+          },
+          "description": {
+            "source": "This Black Turtle Shell can be used to exchange reward during Easter Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Páscoa de 2025."
+          }
+        }
+      },
+      {
+        "index": 2370,
+        "id": "material_2183",
+        "fields": {
+          "name": {
+            "source": "White Tiger Crown",
+            "pt": "Coroa de Tigre Branco"
+          },
+          "description": {
+            "source": "This White Tiger Crown can be used to exchange reward during Easter Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Páscoa de 2025."
+          }
+        }
+      },
+      {
+        "index": 2371,
+        "id": "material_2184",
+        "fields": {
+          "name": {
+            "source": "Vermilion Bird Claw",
+            "pt": "Garra de Pássaro Vermelhão"
+          },
+          "description": {
+            "source": "This Vermilion Bird Claw can be used to exchange reward during Easter Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Páscoa de 2025."
+          }
+        }
+      },
+      {
+        "index": 2372,
+        "id": "material_2185",
+        "fields": {
+          "name": {
+            "source": "Kirin Horn",
+            "pt": "Chifre de Kirin"
+          },
+          "description": {
+            "source": "This Kirin Horn can be used to exchange reward during Easter Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Páscoa de 2025."
+          }
+        }
+      },
+      {
+        "index": 2373,
+        "id": "material_2186",
+        "fields": {
+          "name": {
+            "source": "Beast Coin",
+            "pt": "Moeda de Besta"
+          },
+          "description": {
+            "source": "This Beast Coin can be used to exchange reward during Easter Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento de Páscoa de 2025."
+          }
+        }
+      },
+      {
+        "index": 2374,
+        "id": "material_2187",
+        "fields": {
+          "name": {
+            "source": "Titan Shield Coin",
+            "pt": "Moeda do Escudo Titã"
+          },
+          "description": {
+            "source": "This Titan Shield Coin can be used to exchange reward during World Master Games Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento dos Jogos Mundiais de Mestres de 2025."
+          }
+        }
+      },
+      {
+        "index": 2375,
+        "id": "material_2188",
+        "fields": {
+          "name": {
+            "source": "Gorilla Coin",
+            "pt": "Moeda de Gorila"
+          },
+          "description": {
+            "source": "This Gorilla Coin can be used to exchange reward during World Master Games Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento dos Jogos Mundiais de Mestres de 2025."
+          }
+        }
+      },
+      {
+        "index": 2376,
+        "id": "material_2189",
+        "fields": {
+          "name": {
+            "source": "Leviathan Poin Coin",
+            "pt": "Moeda de Pontos de Leviatã"
+          },
+          "description": {
+            "source": "This Leviathan Poin Coin can be used to exchange reward during World Master Games Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento dos Jogos Mundiais de Mestres de 2025."
+          }
+        }
+      },
+      {
+        "index": 2377,
+        "id": "material_2190",
+        "fields": {
+          "name": {
+            "source": "Golden Ball Coin",
+            "pt": "Moeda de Bola Dourada"
+          },
+          "description": {
+            "source": "This Golden Ball Coin can be used to exchange reward during World Master Games Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento dos Jogos Mundiais de Mestres de 2025."
+          }
+        }
+      },
+      {
+        "index": 2378,
+        "id": "material_2191",
+        "fields": {
+          "name": {
+            "source": "Beast Soul",
+            "pt": "Alma de Besta"
+          },
+          "description": {
+            "source": "This Beast Soul can be used to exchange reward during World Master Games Event 2025.",
+            "pt": "Serve para trocar por recompensas durante o evento dos Jogos Mundiais de Mestres de 2025."
+          }
+        }
       }
     ],
     "pending": [
@@ -30018,7 +32628,8 @@
       "Batch 28: back_2174/2192 empty descriptions retained; shared percentages kept without expanding effects for back_2173/2175/2206/2208/2230/2263/2268; back_2167/2191/2292/2310 recovery frequency not specified; back_2186/2235 original wording interpreted as chance and duration, verify in game; back_2257/2271 HP owner not added; back_2258 SP retained; back_2261 fixed 200 burn retained; back_2280 Rewind glossary retained; back_2169 Fear=Medo provisional; back_2154/2167/2169/2179/2190/2241/2273/2292 and other ambiguous names provisional pending asset review; proper names and source spellings retained where applicable.",
       "Batch 29: completed back category. Shared value/scope wording preserved for back_2350/2351/2364/2375/6003/6018/6029/6032/6036/6038/6043/7000/7011; back_6004 agility percentage preserved; back_6005/8004/8010/8012/8026 recovery frequency unspecified; back_6005 purify not explicitly chance; back_2376 dodge owner unspecified; back_2385/6033/7006 HP owner unspecified; back_6030 fixed burn 300; back_6028 SP preserved; back_8015/8016 SS8 description labels preserved distinct from S8 names; back_8027 restriction applies to any skills, back_6007/8028 frozen damage reduction 80% retained; back_6047 Not Available translated. Mechbuser, Leak, Sembrani, Lembuswana, Syal, proper names retained; back_2337/2367/2378/6017/6043/7012 names provisional pending visual review.",
       "Batch 30: completed accessory category and item_01–34. Shared value scope preserved for accessory_2080/2098/2124/7003/7007; accessory_13 combustion not explicitly chance; accessory_29 restriction specifically ninjutsu; accessory_43 two separate HP recoveries; accessory_2004 malformed '4% turns' interpreted as per turn, verify; accessory_2109/2118 recovery frequency unspecified; accessory_2119 block wording retained; item_24 resource not explicitly specified after 800, not added; Wold, LOBAK, Warjan, Kupat, Giok, Wulmar and other proper names retained. Accessory_30/2005/2013/2056/2088/2090/2096/2101/2122 name or spelling provisional pending visual review.",
-      "Batch 31: completed remaining item category (item_35–58), followed by materials through material_941. SageMie, Foll, Gan, Kari Gumi, Sengyi and proper names retained; material_58 Valentine's name/Christmas description mismatch preserved; material_601/610 source paw terminology preserved; material_774 Five Dragon wording provisional; event and gacha UI labels, stamina=vigor, material market=Mercado de Materiais and Dragon Hunt=Caçada ao Dragão provisional pending client review. Item_53 literal % retained; original HP/CP/SP/MP and quantities preserved."
+      "Batch 31: completed remaining item category (item_35–58), followed by materials through material_941. SageMie, Foll, Gan, Kari Gumi, Sengyi and proper names retained; material_58 Valentine's name/Christmas description mismatch preserved; material_601/610 source paw terminology preserved; material_774 Five Dragon wording provisional; event and gacha UI labels, stamina=vigor, material market=Mercado de Materiais and Dragon Hunt=Caçada ao Dragão provisional pending client review. Item_53 literal % retained; original HP/CP/SP/MP and quantities preserved.",
+      "Batch 32: material_2001–2191, excluding absent IDs 2049/2050. Source mismatches material_2006/2007 Peci and Ramadhan description, material_2056 Ketupat, material_2106 Beast Core Coin and material_2154 Snake Scale preserved; unquantified energy in material_2055/2069/2075/2087 retained; material_2107–2109 2k/5k/10k retained. Proper terms Ketupat, Sarung, Peci, Angpao, Kupat, Tepok, Yeoui, Chainer, Salus, Kari Mori, Yosuzume, Garuda, Treant, Trishula, Kappa, Ebisu, Taiko, Kirin retained. Material_2092 Multiple of Love, 2123 Piece Armor Chainer, 2151 Pitch Energy Core, 2169 Paddy and 2189 Leviathan Poin Coin provisional pending visual review; event UI labels provisional. Obvious source spelling errors localized without changing mechanics."
     ]
   },
   "notes": [
