@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 485,
-    "changed_fields": 860,
-    "next_index": 485,
+    "reviewed_records": 515,
+    "changed_fields": 920,
+    "next_index": 515,
     "entries": [
       {
         "index": 0,
@@ -6364,6 +6364,426 @@
           "description": {
             "source": "Increases accuracy by 35% and max HP by 1400. Reduces damage taken by 20%.",
             "pt": "Aumenta a precisão em 35% e o HP máximo em 1400. Reduz o dano recebido em 20%."
+          }
+        }
+      },
+      {
+        "index": 485,
+        "id": "wpn_1126",
+        "fields": {
+          "name": {
+            "source": "Hachibi's Rumbling Staff",
+            "pt": "Cajado Retumbante de Hachibi"
+          },
+          "description": {
+            "source": "Increases accuracy and critical damage by 35% also increase critical chance by 25%.",
+            "pt": "Aumenta a precisão e o dano crítico em 35%, além de aumentar a chance de crítico em 25%."
+          }
+        }
+      },
+      {
+        "index": 486,
+        "id": "wpn_1127",
+        "fields": {
+          "name": {
+            "source": "Kyubi's Fan of Embers",
+            "pt": "Leque de Brasas de Kyubi"
+          },
+          "description": {
+            "source": "Increases accuracy by 35% and combustion chance by 25%. Burns 10% of the target's max HP on every successful weapon attack for 2 turns.",
+            "pt": "Aumenta a precisão em 35% e a chance de combustão em 25%. Queima 10% do HP máximo do alvo a cada ataque bem-sucedido com a arma por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 487,
+        "id": "wpn_1128",
+        "fields": {
+          "name": {
+            "source": "Jyubi's Scorching Sword",
+            "pt": "Espada Escaldante de Jyubi"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Recovers 15% of user's max HP when inflicted with debuffs. Burns target's HP by 700 for 2 turns on every successful weapon attack.",
+            "pt": "Aumenta a precisão em 40%. Recupera 15% do HP máximo do usuário ao sofrer efeitos negativos. Queima 700 do HP do alvo por 2 turnos a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 488,
+        "id": "wpn_980",
+        "fields": {
+          "name": {
+            "source": "Aries Battleaxe",
+            "pt": "Machado de Batalha de Áries"
+          },
+          "description": {
+            "source": "A weapon forged with magic that reacts to any malicious intent. Recovers 3% HP & CP when being under debuff status.",
+            "pt": "Uma arma forjada com magia que reage a qualquer intenção maliciosa. Recupera 3% do HP e do CP quando sob efeitos negativos."
+          }
+        }
+      },
+      {
+        "index": 489,
+        "id": "wpn_986",
+        "fields": {
+          "name": {
+            "source": "Taurus Sword",
+            "pt": "Espada de Touro"
+          },
+          "description": {
+            "source": "A spectral massive sword which can regenerate strength and suppress the target's combat ability. Increases accuracy by 10%. Restore 50 HP and weaken enemy upon each weapon attack - reduce 75 HP damage for 2 turns.",
+            "pt": "Uma espada espectral gigantesca que pode regenerar a força e suprimir a capacidade de combate do alvo. Aumenta a precisão em 10%. Recupera 50 HP e enfraquece o inimigo a cada ataque com a arma - reduz o dano ao HP em 75 por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 490,
+        "id": "wpn_991",
+        "fields": {
+          "name": {
+            "source": "Gemini Edge Staff",
+            "pt": "Cajado Laminado de Gêmeos"
+          },
+          "description": {
+            "source": "10% Chance of using Jutsu without CP and recovers HP after using a jutsu. (Amount: 5% of jutsu CP consumption)",
+            "pt": "Tem 10% de chance de usar um jutsu sem gastar CP e recupera HP após usar um jutsu. (Quantidade: 5% do consumo de CP do jutsu)"
+          }
+        }
+      },
+      {
+        "index": 491,
+        "id": "wpn_992",
+        "fields": {
+          "name": {
+            "source": "Cancer Swordaxe",
+            "pt": "Espada-Machado de Câncer"
+          },
+          "description": {
+            "source": "Adds 115 HP damage upon all attacks. Inflicts 'Bleeding' status on every successful weapon attack. (Increases damage taken by 5% for 2 turns)",
+            "pt": "Adiciona 115 de dano ao HP em todos os ataques. Inflige Sangramento a cada ataque bem-sucedido com a arma. (Aumenta o dano recebido em 5% por 2 turnos)"
+          }
+        }
+      },
+      {
+        "index": 492,
+        "id": "wpn_1014",
+        "fields": {
+          "name": {
+            "source": "Leo Maul",
+            "pt": "Malho de Leão"
+          },
+          "description": {
+            "source": "Increases attack damage by 6% and reduces damage taken by 9% until the end of next turn after using the weapon.",
+            "pt": "Aumenta o dano de ataque em 6% e reduz o dano recebido em 9% até o fim do próximo turno após usar a arma."
+          }
+        }
+      },
+      {
+        "index": 493,
+        "id": "wpn_1018",
+        "fields": {
+          "name": {
+            "source": "Virgo's Ascension Rod",
+            "pt": "Bastão da Ascensão de Virgem"
+          },
+          "description": {
+            "source": "Increases accuracy by 13% and recovers 50 HP every turn. Blinds enemies who attacks the user for 1 turn. (10% accuracy reduction)",
+            "pt": "Aumenta a precisão em 13% e recupera 50 HP a cada turno. Cega os inimigos que atacam o usuário por 1 turno. (Redução de precisão de 10%)"
+          }
+        }
+      },
+      {
+        "index": 494,
+        "id": "wpn_1034",
+        "fields": {
+          "name": {
+            "source": "Libra's Blade",
+            "pt": "Lâmina de Libra"
+          },
+          "description": {
+            "source": "Has 12% chances of using Jutsu without CP. Recovers 3% of user's max HP every turn. Reduce target 8% CP on every weapon attack.",
+            "pt": "Tem 12% de chance de usar um jutsu sem gastar CP. Recupera 3% do HP máximo do usuário a cada turno. Reduz 8% do CP do alvo a cada ataque com a arma."
+          }
+        }
+      },
+      {
+        "index": 495,
+        "id": "wpn_1035",
+        "fields": {
+          "name": {
+            "source": "Scorpion's Spear",
+            "pt": "Lança de Escorpião"
+          },
+          "description": {
+            "source": "Increases accuracy by 15%. Increase all attack damage by 4% until the end of next turn after using the weapon. Has 60% chance to poison target on every successful weapon attack - Reduce 2% HP for 2 turns.",
+            "pt": "Aumenta a precisão em 15%. Aumenta o dano de todos os ataques em 4% até o fim do próximo turno após usar a arma. Tem 60% de chance de envenenar o alvo a cada ataque bem-sucedido com a arma - reduz 2% do HP por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 496,
+        "id": "wpn_1036",
+        "fields": {
+          "name": {
+            "source": "Sagittarius Spear of Truth",
+            "pt": "Lança da Verdade de Sagitário"
+          },
+          "description": {
+            "source": "Increases accuracy by 15%. Increases max HP by 120. Increases attack damage by 25% in the next turn after successfully dodging an attack.",
+            "pt": "Aumenta a precisão em 15%. Aumenta o HP máximo em 120. Aumenta o dano de ataque em 25% no próximo turno após esquivar-se com sucesso de um ataque."
+          }
+        }
+      },
+      {
+        "index": 497,
+        "id": "wpn_1044",
+        "fields": {
+          "name": {
+            "source": "Capricorn Great Maul",
+            "pt": "Grande Malho de Capricórnio"
+          },
+          "description": {
+            "source": "Increases accuracy by 15%. Has 12% chance to block an attack when user's HP is less than 50%.",
+            "pt": "Aumenta a precisão em 15%. Tem 12% de chance de bloquear um ataque quando o HP do usuário está abaixo de 50%."
+          }
+        }
+      },
+      {
+        "index": 498,
+        "id": "wpn_1111",
+        "fields": {
+          "name": {
+            "source": "Taowu Blade",
+            "pt": "Lâmina de Taowu"
+          },
+          "description": {
+            "source": "A cursed blade that grants power and foresight but corrupts its wielder with rage and arrogance. Only the strong-willed can resist its curse.",
+            "pt": "Uma lâmina amaldiçoada que concede poder e presciência, mas corrompe seu portador com fúria e arrogância. Somente aqueles de vontade forte conseguem resistir à sua maldição."
+          }
+        }
+      },
+      {
+        "index": 499,
+        "id": "wpn_1112",
+        "fields": {
+          "name": {
+            "source": "Taotie Spear",
+            "pt": "Lança de Taotie"
+          },
+          "description": {
+            "source": "A fierce spear cursed with insatiable hunger. It grants great power but fills its wielder with endless greed.",
+            "pt": "Uma lança feroz amaldiçoada com uma fome insaciável. Concede grande poder, mas enche seu portador de ganância sem fim."
+          }
+        }
+      },
+      {
+        "index": 500,
+        "id": "wpn_1097",
+        "fields": {
+          "name": {
+            "source": "Subtle Ninja Blade",
+            "pt": "Lâmina Ninja Discreta"
+          },
+          "description": {
+            "source": "Increases accuracy by 27%. Recovers 7% of user's max CP every turn.",
+            "pt": "Aumenta a precisão em 27%. Recupera 7% do CP máximo do usuário a cada turno."
+          }
+        }
+      },
+      {
+        "index": 501,
+        "id": "wpn_1098",
+        "fields": {
+          "name": {
+            "source": "Carnival Nunchaku",
+            "pt": "Nunchaku de Carnaval"
+          },
+          "description": {
+            "source": "Increases XP reward by 5000 and gold reward by 3100. (Mission only)",
+            "pt": "Aumenta a recompensa de XP em 5000 e a recompensa de ouro em 3100. (Somente em missões)"
+          }
+        }
+      },
+      {
+        "index": 502,
+        "id": "wpn_1185",
+        "fields": {
+          "name": {
+            "source": "Sacred Etched Sword",
+            "pt": "Espada Sagrada Gravada"
+          },
+          "description": {
+            "source": "Increases accuracy by 25% and agility by 2. Blinds enemies who attacks the user for 2 turns. (12% accuracy reduction)",
+            "pt": "Aumenta a precisão em 25% e a agilidade em 2. Cega os inimigos que atacam o usuário por 2 turnos. (Redução de precisão de 12%)"
+          }
+        }
+      },
+      {
+        "index": 503,
+        "id": "wpn_1099",
+        "fields": {
+          "name": {
+            "source": "Samurai Dragon Fan",
+            "pt": "Leque do Dragão Samurai"
+          },
+          "description": {
+            "source": "Increases accuracy by 40%. Increases max HP by 650. Recovers 7% of user's max HP when inflicted by debuffs/negative status.",
+            "pt": "Aumenta a precisão em 40%. Aumenta o HP máximo em 650. Recupera 7% do HP máximo do usuário ao sofrer efeitos negativos."
+          }
+        }
+      },
+      {
+        "index": 504,
+        "id": "wpn_1285",
+        "fields": {
+          "name": {
+            "source": "Kirin Halberd",
+            "pt": "Alabarda de Kirin"
+          },
+          "description": {
+            "source": "Increase accuracy by 32%. Recovers 8% HP when being under debuff status. 25% chances of remove target's positive status effect with weapon attack.",
+            "pt": "Aumenta a precisão em 32%. Recupera 8% do HP quando sob efeitos negativos. Tem 25% de chance de remover um efeito positivo do alvo ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 505,
+        "id": "wpn_2001",
+        "fields": {
+          "name": {
+            "source": "Shark Trident",
+            "pt": "Tridente de Tubarão"
+          },
+          "description": {
+            "source": "Limited Shark Package. Regen HP & CP 5% per turn.",
+            "pt": "Pacote limitado de Tubarão. Regenera 5% do HP e do CP por turno."
+          }
+        }
+      },
+      {
+        "index": 506,
+        "id": "wpn_2005",
+        "fields": {
+          "name": {
+            "source": "Holy Sword",
+            "pt": "Espada Sagrada"
+          },
+          "description": {
+            "source": "Limited 2022 Ramadhan Event. Increase Accuracy by 10% and Inflict Bleeding by 10% for 1 turns.",
+            "pt": "Evento limitado de Ramadã de 2022. Aumenta a precisão em 10% e inflige Sangramento de 10% por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 507,
+        "id": "wpn_2006",
+        "fields": {
+          "name": {
+            "source": "Kentongan Bambu",
+            "pt": "Kentongan de Bambu"
+          },
+          "description": {
+            "source": "Limited 2022 Ramadhan Event. Increase Damage by 3% and Increase mission XP reward by 150.",
+            "pt": "Evento limitado de Ramadã de 2022. Aumenta o dano em 3% e a recompensa de XP das missões em 150."
+          }
+        }
+      },
+      {
+        "index": 508,
+        "id": "wpn_2007",
+        "fields": {
+          "name": {
+            "source": "Pigun Handcannon",
+            "pt": "Canhão de Mão de Pigun"
+          },
+          "description": {
+            "source": "Limited 2022 Pigun Pirate Packages. Recover CP by 10% and Reduce target 10% CP on every successful weapon attack.",
+            "pt": "Pacotes limitados de Pirata Pigun de 2022. Recupera 10% do CP e reduz 10% do CP do alvo a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 509,
+        "id": "wpn_2008",
+        "fields": {
+          "name": {
+            "source": "Vintage Suitcase",
+            "pt": "Mala Vintage"
+          },
+          "description": {
+            "source": "Limited 2022 Vintage Suit Special Package. Increase Gold Reward by 1000.",
+            "pt": "Pacote especial limitado de Traje Vintage de 2022. Aumenta a recompensa de ouro em 1000."
+          }
+        }
+      },
+      {
+        "index": 510,
+        "id": "wpn_2009",
+        "fields": {
+          "name": {
+            "source": "Ordinary Pirate Sword",
+            "pt": "Espada Pirata Comum"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Inflicts Bleeding by 5% when attacked with the weapon for 2 turns.",
+            "pt": "Evento limitado de Piratas de 2022. Inflige Sangramento de 5% por 2 turnos ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 511,
+        "id": "wpn_2010",
+        "fields": {
+          "name": {
+            "source": "Pirate Schimitar",
+            "pt": "Cimitarra Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Inflicts Bleeding by 10% when attacked with the weapon for 2 turns.",
+            "pt": "Evento limitado de Piratas de 2022. Inflige Sangramento de 10% por 2 turnos ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 512,
+        "id": "wpn_2011",
+        "fields": {
+          "name": {
+            "source": "Deep Sea Trident",
+            "pt": "Tridente das Profundezas"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. 50% chance to Freeze target for 1 turn when attacked with the weapon.",
+            "pt": "Evento limitado de Piratas de 2022. Tem 50% de chance de congelar o alvo por 1 turno ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 513,
+        "id": "wpn_2012",
+        "fields": {
+          "name": {
+            "source": "Rusty Dull Sword",
+            "pt": "Espada Cega Enferrujada"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Recover 100 HP every turn.",
+            "pt": "Evento limitado de Piratas de 2022. Recupera 100 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 514,
+        "id": "wpn_2013",
+        "fields": {
+          "name": {
+            "source": "Anchor",
+            "pt": "Âncora"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase accuracy by 15%. Recover 1% HP every turn.",
+            "pt": "Evento limitado de Piratas de 2022. Aumenta a precisão em 15%. Recupera 1% do HP a cada turno."
           }
         }
       }
