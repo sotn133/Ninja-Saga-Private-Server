@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 865,
-    "changed_fields": 1597,
-    "next_index": 865,
+    "reviewed_records": 915,
+    "changed_fields": 1697,
+    "next_index": 915,
     "entries": [
       {
         "index": 0,
@@ -11593,6 +11593,706 @@
             "pt": "Aumenta a precisão em 45%. Aumenta a chance de esquiva e o dano de todos os ataques em 25%."
           }
         }
+      },
+      {
+        "index": 865,
+        "id": "wpn_2365",
+        "fields": {
+          "name": {
+            "source": "Ominous Spear",
+            "pt": "Lança Sinistra"
+          },
+          "description": {
+            "source": "Increase accuracy by 40% and critical chance by 10%. Instantly kill the enemy upon successful weapon attack if the enemy current HP is under 8%.",
+            "pt": "Aumenta a precisão em 40% e a chance de crítico em 10%. Mata instantaneamente o inimigo após um ataque bem-sucedido com a arma se o HP atual dele estiver abaixo de 8%."
+          }
+        }
+      },
+      {
+        "index": 866,
+        "id": "wpn_2366",
+        "fields": {
+          "name": {
+            "source": "Aqua Ronin Katana",
+            "pt": "Katana do Ronin Aquático"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Recover 8% user max HP when purify. 10% chance to remove enemy positive status upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 40%. Recupera 8% do HP máximo do usuário ao purificar. Tem 10% de chance de remover um efeito de estado positivo do inimigo após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 867,
+        "id": "wpn_2367",
+        "fields": {
+          "name": {
+            "source": "Yin Blade",
+            "pt": "Lâmina Yin"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Increase all attack damage by 200. Burn 4% enemy max hp for 3 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 40%. Aumenta o dano de todos os ataques em 200. Queima 4% do HP máximo do inimigo por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 868,
+        "id": "wpn_2368",
+        "fields": {
+          "name": {
+            "source": "Yang Blade",
+            "pt": "Lâmina Yang"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Increase max hp by 20% but reduce self dodge chance by 10%",
+            "pt": "Aumenta a precisão em 40%. Aumenta o HP máximo em 20%, mas reduz a própria chance de esquiva em 10%."
+          }
+        }
+      },
+      {
+        "index": 869,
+        "id": "wpn_2369",
+        "fields": {
+          "name": {
+            "source": "Radiant Dragon Spear",
+            "pt": "Lança do Dragão Radiante"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Reduce 5% enemy max hp instantly upon successful weapon attack",
+            "pt": "Aumenta a precisão em 35%. Reduz instantaneamente o HP máximo do inimigo em 5% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 870,
+        "id": "wpn_2370",
+        "fields": {
+          "name": {
+            "source": "Cursed Pyre Sword",
+            "pt": "Espada da Pira Amaldiçoada"
+          },
+          "description": {
+            "source": "Increase accuracy by 38%. Reduce damage taken by 80 and increase reactive force chance by 5%",
+            "pt": "Aumenta a precisão em 38%. Reduz o dano recebido em 80 e aumenta a chance de força reativa em 5%."
+          }
+        }
+      },
+      {
+        "index": 871,
+        "id": "wpn_2371",
+        "fields": {
+          "name": {
+            "source": "Ancient Verdict Tomahawk",
+            "pt": "Tomahawk do Veredito Antigo"
+          },
+          "description": {
+            "source": "Increase accuracy by 55%. Increase purify chance by 10%",
+            "pt": "Aumenta a precisão em 55%. Aumenta a chance de purificação em 10%."
+          }
+        }
+      },
+      {
+        "index": 872,
+        "id": "wpn_2372",
+        "fields": {
+          "name": {
+            "source": "Zonaite Scythe",
+            "pt": "Foice de Zonaite"
+          },
+          "description": {
+            "source": "Increase accuracy by 38% and agility by 2 points. Has 10% chance to inflict 'Chaos' status for 2 turns on every successful weapon attack.",
+            "pt": "Aumenta a precisão em 38% e a agilidade em 2 pontos. Tem 10% de chance de infligir Caos por 2 turnos a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 873,
+        "id": "wpn_2373",
+        "fields": {
+          "name": {
+            "source": "Necromancer Staff",
+            "pt": "Cajado do Necromante"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Reduce damage taken and cp cost by 20%",
+            "pt": "Aumenta a precisão em 25%. Reduz o dano recebido e o custo de CP em 20%."
+          }
+        }
+      },
+      {
+        "index": 874,
+        "id": "wpn_2374",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Spike",
+            "pt": "Espinho de Abóbora"
+          },
+          "description": {
+            "source": "Reduce damage taken by 100.",
+            "pt": "Reduz o dano recebido em 100."
+          }
+        }
+      },
+      {
+        "index": 875,
+        "id": "wpn_2375",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Sword",
+            "pt": "Espada de Abóbora"
+          },
+          "description": {
+            "source": "Increase max HP and critical chance by 5%.",
+            "pt": "Aumenta o HP máximo e a chance de crítico em 5%."
+          }
+        }
+      },
+      {
+        "index": 876,
+        "id": "wpn_2376",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Shuriken",
+            "pt": "Shuriken de Abóbora"
+          },
+          "description": {
+            "source": "Increase user agility by 1 and increase all attack damage by 150.",
+            "pt": "Aumenta a agilidade do usuário em 1 e o dano de todos os ataques em 150."
+          }
+        }
+      },
+      {
+        "index": 877,
+        "id": "wpn_2377",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Spear",
+            "pt": "Lança de Abóbora"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Burn enemy max hp by 2% for 5 turns. Has 10% chance to remove enemy buff upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 40%. Queima 2% do HP máximo do inimigo por 5 turnos. Tem 10% de chance de remover um efeito positivo do inimigo após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 878,
+        "id": "wpn_2378",
+        "fields": {
+          "name": {
+            "source": "Dusk Knight Scythe",
+            "pt": "Foice do Cavaleiro do Crepúsculo"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Reduce incoming damage by 270. Instantly reduce enemy max hp by 5% after successful weapon attack.",
+            "pt": "Aumenta a precisão em 40%. Reduz o dano recebido em 270. Reduz instantaneamente o HP máximo do inimigo em 5% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 879,
+        "id": "wpn_2379",
+        "fields": {
+          "name": {
+            "source": "Dawn Knight Sword",
+            "pt": "Espada do Cavaleiro da Aurora"
+          },
+          "description": {
+            "source": "Increase accuracy by 40% and increase combustion chance by 15%. Burn enemy max hp by 4% for 3 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 40% e a chance de combustão em 15%. Queima 4% do HP máximo do inimigo por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 880,
+        "id": "wpn_2380",
+        "fields": {
+          "name": {
+            "source": "Venomfang Edge",
+            "pt": "Lâmina da Presa Venenosa"
+          },
+          "description": {
+            "source": "Increase Accuracy by 40%. Inflict poison to enemy by 6% for 2 turns after succesful weapon attack. Recover HP by 3% every turn.",
+            "pt": "Aumenta a precisão em 40%. Inflige Veneno de 6% ao inimigo por 2 turnos após um ataque bem-sucedido com a arma. Recupera 3% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 881,
+        "id": "wpn_2381",
+        "fields": {
+          "name": {
+            "source": "Pale Omen",
+            "pt": "Presságio Pálido"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Inflict darkness to enemy by 25% for 2 turns after succesful weapon attack.",
+            "pt": "Aumenta a precisão em 30%. Inflige Escuridão de 25% ao inimigo por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 882,
+        "id": "wpn_2382",
+        "fields": {
+          "name": {
+            "source": "Kabuki Veil",
+            "pt": "Véu Kabuki"
+          },
+          "description": {
+            "source": "Reduce damage taken by 100. Increase all attack damage by 100.",
+            "pt": "Reduz o dano recebido em 100. Aumenta o dano de todos os ataques em 100."
+          }
+        }
+      },
+      {
+        "index": 883,
+        "id": "wpn_2383",
+        "fields": {
+          "name": {
+            "source": "Abyssfang",
+            "pt": "Presa do Abismo"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Increase purify chance by 8%.",
+            "pt": "Aumenta a precisão em 35%. Aumenta a chance de purificação em 8%."
+          }
+        }
+      },
+      {
+        "index": 884,
+        "id": "wpn_2384",
+        "fields": {
+          "name": {
+            "source": "Mechbuser Sword",
+            "pt": "Espada Mechbuser"
+          },
+          "description": {
+            "source": "Increase accuracy by 45%. Reduce damage taken by 25%.",
+            "pt": "Aumenta a precisão em 45%. Reduz o dano recebido em 25%."
+          }
+        }
+      },
+      {
+        "index": 885,
+        "id": "wpn_2385",
+        "fields": {
+          "name": {
+            "source": "Orient Machete",
+            "pt": "Facão Oriental"
+          },
+          "description": {
+            "source": "Increase accuracy 40%. Recover HP by 8% every turns. Directly drain their current 1% CP on every successful weapon attack.",
+            "pt": "Aumenta a precisão em 40%. Recupera 8% do HP a cada turno. Drena diretamente 1% do CP atual do alvo a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 886,
+        "id": "wpn_2386",
+        "fields": {
+          "name": {
+            "source": "Solarblade of Radiance",
+            "pt": "Lâmina Solar do Esplendor"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Recover HP by 250 every turn and increase all attack damage by 250.",
+            "pt": "Aumenta a precisão em 40%. Recupera 250 HP a cada turno e aumenta o dano de todos os ataques em 250."
+          }
+        }
+      },
+      {
+        "index": 887,
+        "id": "wpn_2387",
+        "fields": {
+          "name": {
+            "source": "Leviathan Prototype",
+            "pt": "Protótipo Leviatã"
+          },
+          "description": {
+            "source": "Reduce damage taken by 100. Recover HP by 100 every turn.",
+            "pt": "Reduz o dano recebido em 100. Recupera 100 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 888,
+        "id": "wpn_2388",
+        "fields": {
+          "name": {
+            "source": "Staff of Oblivious",
+            "pt": "Cajado do Esquecimento"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Inflict Poison by 4% and darkness by 25% for 3 turns upon succesful weapon attack.",
+            "pt": "Aumenta a precisão em 25%. Inflige Veneno de 4% e Escuridão de 25% por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 889,
+        "id": "wpn_2389",
+        "fields": {
+          "name": {
+            "source": "Blade of Attunement",
+            "pt": "Lâmina da Sintonia"
+          },
+          "description": {
+            "source": "Increase accuracy by 45%.",
+            "pt": "Aumenta a precisão em 45%."
+          }
+        }
+      },
+      {
+        "index": 890,
+        "id": "wpn_2390",
+        "fields": {
+          "name": {
+            "source": "Nocturne's Bane",
+            "pt": "Ruína de Nocturne"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Instantly reduce 4% enemy max HP after successful weapon attack. Recover HP by 200 each turn. ",
+            "pt": "Aumenta a precisão em 35%. Reduz instantaneamente o HP máximo do inimigo em 4% após um ataque bem-sucedido com a arma. Recupera 200 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 891,
+        "id": "wpn_2391",
+        "fields": {
+          "name": {
+            "source": "Golden Tailbreaker",
+            "pt": "Quebra-Caudas Dourado"
+          },
+          "description": {
+            "source": "Increase accuracy by 40% and increase all attack damage by 250. Recover CP by 250 each turn.",
+            "pt": "Aumenta a precisão em 40% e o dano de todos os ataques em 250. Recupera 250 CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 892,
+        "id": "wpn_2392",
+        "fields": {
+          "name": {
+            "source": "Red Turkey Sword",
+            "pt": "Espada do Peru Vermelho"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Has 50% chance to inflict bloodfeed - recover HP after attack. (Amount: 100% of the attack damage) Additional 180 damage on all attacks.",
+            "pt": "Aumenta a precisão em 35%. Tem 50% de chance de infligir absorção de sangue, recuperando HP após atacar. (Quantidade: 100% do dano do ataque) Causa 180 de dano adicional em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 893,
+        "id": "wpn_2393",
+        "fields": {
+          "name": {
+            "source": "Corn Dagger",
+            "pt": "Adaga de Milho"
+          },
+          "description": {
+            "source": "Increase accuracy 25%. Increase attack damage by 8%.",
+            "pt": "Aumenta a precisão em 25%. Aumenta o dano de ataque em 8%."
+          }
+        }
+      },
+      {
+        "index": 894,
+        "id": "wpn_2394",
+        "fields": {
+          "name": {
+            "source": "Corn Spear",
+            "pt": "Lança de Milho"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Increase maximum HP by 560.",
+            "pt": "Aumenta a precisão em 30%. Aumenta o HP máximo em 560."
+          }
+        }
+      },
+      {
+        "index": 895,
+        "id": "wpn_2395",
+        "fields": {
+          "name": {
+            "source": "Butcher Knife",
+            "pt": "Faca de Açougueiro"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Increase all attack damage by 200.",
+            "pt": "Aumenta a precisão em 30%. Aumenta o dano de todos os ataques em 200."
+          }
+        }
+      },
+      {
+        "index": 896,
+        "id": "wpn_2396",
+        "fields": {
+          "name": {
+            "source": "Wooden Middle Age Rapier",
+            "pt": "Rapieira Medieval de Madeira"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Inflict 'Blind' 30% to enemy for 2 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Inflige Cegueira de 30% ao inimigo por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 897,
+        "id": "wpn_2397",
+        "fields": {
+          "name": {
+            "source": "Turkey Hammer",
+            "pt": "Martelo de Peru"
+          },
+          "description": {
+            "source": "Increase accuracy by 10%. Burn 2% max enemy HP for 4 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 10%. Queima 2% do HP máximo do inimigo por 4 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 898,
+        "id": "wpn_2398",
+        "fields": {
+          "name": {
+            "source": "Blood Sword",
+            "pt": "Espada de Sangue"
+          },
+          "description": {
+            "source": "Increase accuracy by 45%. Recover 8% HP after every successful weapon attack.",
+            "pt": "Aumenta a precisão em 45%. Recupera 8% do HP após cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 899,
+        "id": "wpn_2399",
+        "fields": {
+          "name": {
+            "source": "Ars Elemental Wand",
+            "pt": "Varinha Elemental Ars"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Take 25% of total damage by CP instead of HP. Increase all attack damage by 300",
+            "pt": "Aumenta a precisão em 40%. Recebe 25% do dano total no CP em vez do HP. Aumenta o dano de todos os ataques em 300."
+          }
+        }
+      },
+      {
+        "index": 900,
+        "id": "wpn_2400",
+        "fields": {
+          "name": {
+            "source": "Frost Katana",
+            "pt": "Katana de Geada"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Inflict 'Frostbite' by 5% for 3 turns after successful weapon attack. Increase dodge chance by 10%.",
+            "pt": "Aumenta a precisão em 35%. Inflige Queimadura de Frio de 5% por 3 turnos após um ataque bem-sucedido com a arma. Aumenta a chance de esquiva em 10%."
+          }
+        }
+      },
+      {
+        "index": 901,
+        "id": "wpn_2401",
+        "fields": {
+          "name": {
+            "source": "Frost Revenge",
+            "pt": "Vingança Glacial"
+          },
+          "description": {
+            "source": "Increase accuracy by 35% and increase attack damage by 280. Recover max HP and CP by 3% every turn.",
+            "pt": "Aumenta a precisão em 35% e o dano de ataque em 280. Recupera 3% do HP e do CP máximos a cada turno."
+          }
+        }
+      },
+      {
+        "index": 902,
+        "id": "wpn_2402",
+        "fields": {
+          "name": {
+            "source": "Sanguine Frozen Bow (Limited)",
+            "pt": "Arco Congelado Sanguíneo (Limitado)"
+          },
+          "description": {
+            "source": "Increase accuracy by 50%. Increase damage by 400 and reduce damage taken by 40%.",
+            "pt": "Aumenta a precisão em 50%. Aumenta o dano em 400 e reduz o dano recebido em 40%."
+          }
+        }
+      },
+      {
+        "index": 903,
+        "id": "wpn_2403",
+        "fields": {
+          "name": {
+            "source": "Christmas Lance Tree",
+            "pt": "Lança de Árvore de Natal"
+          },
+          "description": {
+            "source": "Increases accuracy by 20%. Increase purify chance by 8%.",
+            "pt": "Aumenta a precisão em 20%. Aumenta a chance de purificação em 8%."
+          }
+        }
+      },
+      {
+        "index": 904,
+        "id": "wpn_2404",
+        "fields": {
+          "name": {
+            "source": "Glacier Sword",
+            "pt": "Espada Glacial"
+          },
+          "description": {
+            "source": "Increases accuracy by 35%. Reduce damage taken by 300.",
+            "pt": "Aumenta a precisão em 35%. Reduz o dano recebido em 300."
+          }
+        }
+      },
+      {
+        "index": 905,
+        "id": "wpn_2405",
+        "fields": {
+          "name": {
+            "source": "Frost Greatsword",
+            "pt": "Espadão de Geada"
+          },
+          "description": {
+            "source": "Increases accuracy by 20%. Instant kill enemy upon weapon attack if the enemy HP is under 5%.",
+            "pt": "Aumenta a precisão em 20%. Mata instantaneamente o inimigo ao atacar com a arma se o HP dele estiver abaixo de 5%."
+          }
+        }
+      },
+      {
+        "index": 906,
+        "id": "wpn_2406",
+        "fields": {
+          "name": {
+            "source": "Snow Wolf Sword",
+            "pt": "Espada do Lobo das Neves"
+          },
+          "description": {
+            "source": "15% chance to remove enemy positive status upon successful weapon attack.",
+            "pt": "Tem 15% de chance de remover um efeito de estado positivo do inimigo após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 907,
+        "id": "wpn_2407",
+        "fields": {
+          "name": {
+            "source": "Christmas Frost Shuriken",
+            "pt": "Shuriken de Geada Natalina"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Recover 200 HP every turn.",
+            "pt": "Aumenta a precisão em 30%. Recupera 200 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 908,
+        "id": "wpn_2408",
+        "fields": {
+          "name": {
+            "source": "Crystal Frost Shuriken",
+            "pt": "Shuriken de Geada Cristalina"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Recover 200 CP every turn.",
+            "pt": "Aumenta a precisão em 30%. Recupera 200 CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 909,
+        "id": "wpn_4001",
+        "fields": {
+          "name": {
+            "source": "S0 Burning Maple Greatsword (Spirit)",
+            "pt": "S0 Espadão de Bordo Flamejante (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S0 Clan Reward. Increases accuracy by 20%. Inflict burn when attack with weapon - Reduce 3% HP for 1 turn.",
+            "pt": "Espírito da recompensa de clã S0. Aumenta a precisão em 20%. Inflige Queimadura ao atacar com a arma: reduz o HP em 3% por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 910,
+        "id": "wpn_4002",
+        "fields": {
+          "name": {
+            "source": "S1 Clan: Deadly Blue Sword (Spirit)",
+            "pt": "Clã S1: Espada Azul Mortal (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S1 Clan Reward: Increase Accuracy by 15% and increase damage by 10%.",
+            "pt": "Espírito da recompensa de clã S1: aumenta a precisão em 15% e o dano em 10%."
+          }
+        }
+      },
+      {
+        "index": 911,
+        "id": "wpn_4003",
+        "fields": {
+          "name": {
+            "source": "S2 Clan: Soul Katana Kusanagi (Spirit)",
+            "pt": "Clã S2: Katana Espiritual Kusanagi (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S2 Clan Reward: Increase Accuracy by 10% and Inflict bleeding when attack with weapon - 5% extra damage for 1 turn.",
+            "pt": "Espírito da recompensa de clã S2: aumenta a precisão em 10% e inflige Sangramento ao atacar com a arma: 5% de dano adicional por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 912,
+        "id": "wpn_4004",
+        "fields": {
+          "name": {
+            "source": "S3 Clan: Shuriken Kurosemi (Spirit)",
+            "pt": "Clã S3: Shuriken Kurosemi (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S3 Clan Reward: Increase Damage by 10% and Inflict Numb on target for 2 turns. (Reduce 8% Dodge chance)",
+            "pt": "Espírito da recompensa de clã S3: aumenta o dano em 10% e inflige Dormência ao alvo por 2 turnos. (Reduz a chance de esquiva em 8%)"
+          }
+        }
+      },
+      {
+        "index": 913,
+        "id": "wpn_4005",
+        "fields": {
+          "name": {
+            "source": "S4 Clan: Soul Katana Anakasumi (Spirit)",
+            "pt": "Clã S4: Katana Espiritual Anakasumi (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S4 Clan Reward: Increase Critical Damage by 10% and increase accuracy for 10%.",
+            "pt": "Espírito da recompensa de clã S4: aumenta o dano crítico em 10% e a precisão em 10%."
+          }
+        }
+      },
+      {
+        "index": 914,
+        "id": "wpn_4006",
+        "fields": {
+          "name": {
+            "source": "S5 Clan: Soul Katana Namigaeshi (Spirit)",
+            "pt": "Clã S5: Katana Espiritual Namigaeshi (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S5 Clan Reward: Take amount damage by CP instead of HP. (17% damage. Ratio 1CP = 2HP)",
+            "pt": "Espírito da recompensa de clã S5: recebe parte do dano no CP em vez do HP. (17% do dano. Proporção: 1 CP = 2 HP)"
+          }
+        }
       }
     ],
     "pending": [
@@ -11611,7 +12311,8 @@
       "Index 711: CP damage ratio preserved. Index 714: Restriction=Restrição, verify client. Index 721: Burn 180 has no percent in source. Index 723: Dragon Moderna name and empty description retained. Index 729: Lightning Trenches literal name; verify visual. Index 730: Oblozin retained.",
       "Index 748: Weaken=Enfraquecimento, verify client terminology. Index 754: source HP damage units retained; verify weakening mechanic. Index 755: additional damage duration retained. No unspecified attack triggers added.",
       "Indices 765–766: fixed HP burn values preserved. Index 783: recovery frequency unspecified. Index 786: Frostbite=Queimadura de Frio, verify client. Index 800: Slow=Lentidão. Index 801: HP owner unspecified. Index 805: Chesire spelling retained.",
-      "Index 818: Numb=Dormência, verify client. Index 827: removal target unspecified. Index 843: Severing Basket Blade literal provisional name. Index 848: Biden interpreted as Bident. Index 851: Burning fixed 250 preserved. Index 855: Darkness=Escuridão, verify client. Index 856: shared 25% scope ambiguous, retained. Index 858: removal quantity unspecified."
+      "Index 818: Numb=Dormência, verify client. Index 827: removal target unspecified. Index 843: Severing Basket Blade literal provisional name. Index 848: Biden interpreted as Bident. Index 851: Burning fixed 250 preserved. Index 855: Darkness=Escuridão, verify client. Index 856: shared 25% scope ambiguous, retained. Index 858: removal quantity unspecified.",
+      "Index 870: reactive force=força reativa, verify client. Index 877: burn trigger not specified separately in source. Index 884: Mechbuser retained. Index 888: Staff of Oblivious provisional name. Index 901: recovery interpreted as percentage of maximum HP/CP. Indices 909–914: clan season labels and Spirit designation preserved in translation."
     ]
   },
   "notes": [
