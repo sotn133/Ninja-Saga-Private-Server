@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 155,
-    "changed_fields": 238,
-    "next_index": 155,
+    "reviewed_records": 305,
+    "changed_fields": 519,
+    "next_index": 305,
     "entries": [
       {
         "index": 0,
@@ -1896,6 +1896,2030 @@
           "description": {
             "source": "Blind enemy who attack the weapon holder - Decrease accuracy by 8% (1 turn) (Premium user only)",
             "pt": "Cega o inimigo que atacar o portador da arma - Reduz a precisão em 8% (1 turno). (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 155,
+        "id": "wpn_121",
+        "fields": {
+          "name": {
+            "source": "Ginkotsu Saw",
+            "pt": "Serra de Ginkotsu"
+          },
+          "description": {
+            "source": "Ginkotsu saw is used as a resource to make other weapons. It is very sharp.",
+            "pt": "A serra de Ginkotsu é usada como material para fabricar outras armas. É muito afiada."
+          }
+        }
+      },
+      {
+        "index": 156,
+        "id": "wpn_123",
+        "fields": {
+          "name": {
+            "source": "Yanki Sickle",
+            "pt": "Foice de Yanki"
+          },
+          "description": {
+            "source": "Yanki always carries this sickle.",
+            "pt": "Yanki sempre carrega esta foice."
+          }
+        }
+      },
+      {
+        "index": 157,
+        "id": "wpn_152",
+        "fields": {
+          "name": {
+            "source": "Sessho Shuriken",
+            "pt": "Shuriken Sessho"
+          },
+          "description": {
+            "source": "A shuriken made from Gedo Sessho Seki.",
+            "pt": "Uma shuriken feita de Gedo Sessho Seki."
+          }
+        }
+      },
+      {
+        "index": 158,
+        "id": "wpn_120",
+        "fields": {
+          "name": {
+            "source": "Tengu Spear",
+            "pt": "Lança de Tengu"
+          },
+          "description": {
+            "source": "Kojima sealed Tengu'ss chakra into this spear.",
+            "pt": "Kojima selou o chakra de Tengu nesta lança."
+          }
+        }
+      },
+      {
+        "index": 159,
+        "id": "wpn_122",
+        "fields": {
+          "name": {
+            "source": "Tengu Umbrella",
+            "pt": "Guarda-chuva de Tengu"
+          },
+          "description": {
+            "source": "Kojima sealed Tengu's soul into this umbrella.",
+            "pt": "Kojima selou a alma de Tengu neste guarda-chuva."
+          }
+        }
+      },
+      {
+        "index": 160,
+        "id": "wpn_124",
+        "fields": {
+          "name": {
+            "source": "Byakko Sword",
+            "pt": "Espada de Byakko"
+          },
+          "description": {
+            "source": "Ninjas used Byakko's tail to make this sword. It contains lightning power.",
+            "pt": "Ninjas usaram a cauda de Byakko para fabricar esta espada. Ela contém o poder do relâmpago."
+          }
+        }
+      },
+      {
+        "index": 161,
+        "id": "wpn_368",
+        "fields": {
+          "name": {
+            "source": "Yamata Head Sword",
+            "pt": "Espada Cabeça de Yamata"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Inflict poison on weapon attack (3% for 2 turns)",
+            "pt": "Aumenta a precisão em 25%. Inflige veneno ao atacar com a arma (3% por 2 turnos)."
+          }
+        }
+      },
+      {
+        "index": 162,
+        "id": "wpn_293",
+        "fields": {
+          "description": {
+            "source": "Restore 15 CP when used to attack.",
+            "pt": "Restaura 15 CP ao ser usada para atacar."
+          }
+        }
+      },
+      {
+        "index": 163,
+        "id": "wpn_929",
+        "fields": {
+          "name": {
+            "source": "Tailed Beast Blade - Phoenix",
+            "pt": "Lâmina da Besta com Cauda - Fênix"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Increase attack damage by 300.",
+            "pt": "Aumenta a precisão em 25%. Aumenta o dano de ataque em 300."
+          }
+        }
+      },
+      {
+        "index": 164,
+        "id": "wpn_342",
+        "fields": {
+          "name": {
+            "source": "Harp",
+            "pt": "Harpa"
+          },
+          "description": {
+            "source": "Play some carols with the elegant harp. (Premium User only)",
+            "pt": "Toque algumas canções natalinas com esta harpa elegante. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 165,
+        "id": "wpn_345",
+        "fields": {
+          "name": {
+            "source": "Fairy Magic Wand",
+            "pt": "Varinha Mágica de Fada"
+          },
+          "description": {
+            "source": "Made out of Fairy Magical Power",
+            "pt": "Feita com o poder mágico das fadas."
+          }
+        }
+      },
+      {
+        "index": 166,
+        "id": "wpn_349",
+        "fields": {
+          "name": {
+            "source": "Giant Spoon",
+            "pt": "Colher Gigante"
+          },
+          "description": {
+            "source": "What if enemies attack you when you are having your Christmas meal? Fight them with your tablewares!",
+            "pt": "E se os inimigos atacarem durante sua ceia de Natal? Enfrente-os com seus talheres!"
+          }
+        }
+      },
+      {
+        "index": 167,
+        "id": "wpn_350",
+        "fields": {
+          "name": {
+            "source": "Giant Fork",
+            "pt": "Garfo Gigante"
+          },
+          "description": {
+            "source": "What if enemies attack you when you are having your Christmas meal? Fight them with your tablewares!",
+            "pt": "E se os inimigos atacarem durante sua ceia de Natal? Enfrente-os com seus talheres!"
+          }
+        }
+      },
+      {
+        "index": 168,
+        "id": "wpn_351",
+        "fields": {
+          "name": {
+            "source": "Giant Knife",
+            "pt": "Faca Gigante"
+          },
+          "description": {
+            "source": "What if enemies attack you when you are having your Christmas meal? Fight them with your tablewares!",
+            "pt": "E se os inimigos atacarem durante sua ceia de Natal? Enfrente-os com seus talheres!"
+          }
+        }
+      },
+      {
+        "index": 169,
+        "id": "wpn_354",
+        "fields": {
+          "name": {
+            "source": "Frozen Ninjato",
+            "pt": "Ninjato Congelado"
+          },
+          "description": {
+            "source": "A ninjato made of frozen ice. An intense amount of chakra prevents it from melting.",
+            "pt": "Um ninjato feito de gelo. Uma intensa quantidade de chakra impede que derreta."
+          }
+        }
+      },
+      {
+        "index": 170,
+        "id": "wpn_65",
+        "fields": {
+          "name": {
+            "source": "Candy Stick",
+            "pt": "Bengala Doce"
+          },
+          "description": {
+            "source": "A candy stick limited to the Christmas 2021 Event.",
+            "pt": "Uma bengala doce exclusiva do evento de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 171,
+        "id": "wpn_808",
+        "fields": {
+          "name": {
+            "source": "Nicolas Sword",
+            "pt": "Espada de Nicolas"
+          },
+          "description": {
+            "source": "Named after the worlds finest old man",
+            "pt": "Batizada em homenagem ao melhor velhinho do mundo."
+          }
+        }
+      },
+      {
+        "index": 172,
+        "id": "wpn_809",
+        "fields": {
+          "name": {
+            "source": "Icy Pike Sword",
+            "pt": "Espada Pique de Gelo"
+          },
+          "description": {
+            "source": "2021 Christmas Legendary Weapon",
+            "pt": "Arma lendária do Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 173,
+        "id": "wpn_810",
+        "fields": {
+          "name": {
+            "source": "Metallic Shuriken",
+            "pt": "Shuriken Metálica"
+          },
+          "description": {
+            "source": "2021 Christmas Event Weapon.",
+            "pt": "Arma do evento de Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 174,
+        "id": "wpn_811",
+        "fields": {
+          "name": {
+            "source": "Mystic Magnifying glass",
+            "pt": "Lupa Mística"
+          },
+          "description": {
+            "source": "2021 Christmas Legendary Weapon",
+            "pt": "Arma lendária do Natal de 2021."
+          }
+        }
+      },
+      {
+        "index": 175,
+        "id": "wpn_348",
+        "fields": {
+          "name": {
+            "source": "Candlestick",
+            "pt": "Castiçal"
+          },
+          "description": {
+            "source": "A three-branched golden candelabrum.",
+            "pt": "Um candelabro dourado de três braços."
+          }
+        }
+      },
+      {
+        "index": 176,
+        "id": "wpn_819",
+        "fields": {
+          "name": {
+            "source": "Crystal Frostbolt",
+            "pt": "Dardo de Gelo Cristalino"
+          },
+          "description": {
+            "source": "10% chance to freeze target 1 turn when attack with weapon. 'Frozen' target cannot move but damage taken is reduced by 80%",
+            "pt": "10% de chance de congelar o alvo por 1 turno ao atacar com a arma. O alvo 'Congelado' não pode se mover, mas o dano recebido é reduzido em 80%."
+          }
+        }
+      },
+      {
+        "index": 177,
+        "id": "wpn_343",
+        "fields": {
+          "name": {
+            "source": "Fairy Stick",
+            "pt": "Bastão de Fada"
+          },
+          "description": {
+            "source": "A frozen magical stick from the christmas fairy.",
+            "pt": "Um bastão mágico congelado da fada do Natal."
+          }
+        }
+      },
+      {
+        "index": 178,
+        "id": "wpn_344",
+        "fields": {
+          "name": {
+            "source": "Fairy Stick",
+            "pt": "Bastão de Fada"
+          },
+          "description": {
+            "source": "A crescent-shaped magical stick from the christmas fairy.",
+            "pt": "Um bastão mágico em forma de crescente da fada do Natal."
+          }
+        }
+      },
+      {
+        "index": 179,
+        "id": "wpn_346",
+        "fields": {
+          "name": {
+            "source": "Candlestick",
+            "pt": "Castiçal"
+          },
+          "description": {
+            "source": "A candelabrum that looks like a golden christmas tree.",
+            "pt": "Um candelabro que parece uma árvore de Natal dourada."
+          }
+        }
+      },
+      {
+        "index": 180,
+        "id": "wpn_347",
+        "fields": {
+          "name": {
+            "source": "Candlestick",
+            "pt": "Castiçal"
+          },
+          "description": {
+            "source": "A candelabrum that looks like a christmas candy stick.",
+            "pt": "Um candelabro que parece uma bengala doce de Natal."
+          }
+        }
+      },
+      {
+        "index": 181,
+        "id": "wpn_352",
+        "fields": {
+          "name": {
+            "source": "Frozen Kunai",
+            "pt": "Kunai Congelada"
+          },
+          "description": {
+            "source": "A kunai made of frozen ice. The intense amount of chakra has prevented it from melting.",
+            "pt": "Uma kunai feita de gelo. A intensa quantidade de chakra impediu que derretesse."
+          }
+        }
+      },
+      {
+        "index": 182,
+        "id": "wpn_353",
+        "fields": {
+          "name": {
+            "source": "Frozen Shuriken",
+            "pt": "Shuriken Congelada"
+          },
+          "description": {
+            "source": "A shuriken made of frozen ice. The intense amount of chakra has prevented it from melting.",
+            "pt": "Uma shuriken feita de gelo. A intensa quantidade de chakra impediu que derretesse."
+          }
+        }
+      },
+      {
+        "index": 183,
+        "id": "wpn_1030",
+        "fields": {
+          "name": {
+            "source": "Yukihashi Sword",
+            "pt": "Espada Yukihashi"
+          },
+          "description": {
+            "source": "Fabled sword known to exist during the 'Warring States Era'. Increases accuracy by 20%. Inflicts 'Bleeding' status on every successful weapon attack. (Additional 160 HP damage for 2 turns)",
+            "pt": "Espada lendária que existiu durante a 'Era dos Estados Combatentes'. Aumenta a precisão em 20%. Inflige o estado 'Sangramento' a cada ataque bem-sucedido com a arma. (160 de dano adicional ao HP por 2 turnos)"
+          }
+        }
+      },
+      {
+        "index": 184,
+        "id": "wpn_1033",
+        "fields": {
+          "name": {
+            "source": "Frost Rapier",
+            "pt": "Rapieira de Gelo"
+          },
+          "description": {
+            "source": "A magical weapon created with Unmelting Ice. It is said that its power rivals even the hardest steel. Increases accuracy by 20% and dodge rate by 3%. Has 15% chance to inflict 'Frostbite' to enemy by 5% for 2 turns.",
+            "pt": "Uma arma mágica criada com gelo que não derrete. Dizem que seu poder rivaliza até com o aço mais resistente. Aumenta a precisão em 20% e a taxa de esquiva em 3%. Tem 15% de chance de infligir 'Queimadura de Gelo' ao inimigo em 5% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 185,
+        "id": "wpn_911",
+        "fields": {
+          "name": {
+            "source": "Kokoro Kunai",
+            "pt": "Kunai Kokoro"
+          },
+          "description": {
+            "source": "Recover 20 HP at the start of every turn.",
+            "pt": "Recupera 20 HP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 186,
+        "id": "wpn_910",
+        "fields": {
+          "name": {
+            "source": "Claw of Heartbeat",
+            "pt": "Garra do Batimento Cardíaco"
+          },
+          "description": {
+            "source": "Recover 10 HP at the start of every turn.",
+            "pt": "Recupera 10 HP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 187,
+        "id": "wpn_912",
+        "fields": {
+          "name": {
+            "source": "Momoiro Blade",
+            "pt": "Lâmina Momoiro"
+          },
+          "description": {
+            "source": "Recover 30 HP at the start of every turn.",
+            "pt": "Recupera 30 HP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 188,
+        "id": "wpn_913",
+        "fields": {
+          "name": {
+            "source": "Ambitious Love",
+            "pt": "Amor Ambicioso"
+          },
+          "description": {
+            "source": "Recover 50 HP at the start of every turn.",
+            "pt": "Recupera 50 HP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 189,
+        "id": "wpn_112",
+        "fields": {
+          "name": {
+            "source": "Teddy Bear",
+            "pt": "Urso de Pelúcia"
+          },
+          "description": {
+            "source": "Teddy Bear (2022 Valentines Special)",
+            "pt": "Urso de pelúcia (Especial do Dia dos Namorados de 2022)"
+          }
+        }
+      },
+      {
+        "index": 190,
+        "id": "wpn_114",
+        "fields": {
+          "name": {
+            "source": "Chocolate Sword",
+            "pt": "Espada de Chocolate"
+          },
+          "description": {
+            "source": "Chocolate Sword (Festive Special)",
+            "pt": "Espada de chocolate (Especial festivo)"
+          }
+        }
+      },
+      {
+        "index": 191,
+        "id": "wpn_132",
+        "fields": {
+          "name": {
+            "source": "Flower Bouquet",
+            "pt": "Buquê de Flores"
+          },
+          "description": {
+            "source": "Flower Bouquet (2022 Valentines Special)",
+            "pt": "Buquê de flores (Especial do Dia dos Namorados de 2022)"
+          }
+        }
+      },
+      {
+        "index": 192,
+        "id": "wpn_133",
+        "fields": {
+          "name": {
+            "source": "Colorful Bouquet",
+            "pt": "Buquê Colorido"
+          },
+          "description": {
+            "source": "Dedicate this bouquet of flowers to your lover. (2022 Valentines Special)",
+            "pt": "Dedique este buquê de flores à pessoa amada. (Especial do Dia dos Namorados de 2022)"
+          }
+        }
+      },
+      {
+        "index": 193,
+        "id": "wpn_113",
+        "fields": {
+          "name": {
+            "source": "Bouquet of Roses",
+            "pt": "Buquê de Rosas"
+          },
+          "description": {
+            "source": "Bouquet of Roses (2022 Valentines Special)",
+            "pt": "Buquê de rosas (Especial do Dia dos Namorados de 2022)"
+          }
+        }
+      },
+      {
+        "index": 194,
+        "id": "wpn_813",
+        "fields": {
+          "name": {
+            "source": "laconic Bouquet",
+            "pt": "Buquê Lacônico"
+          },
+          "description": {
+            "source": "2022 Valentines Special",
+            "pt": "Especial do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 195,
+        "id": "wpn_814",
+        "fields": {
+          "name": {
+            "source": "Special Bouquet",
+            "pt": "Buquê Especial"
+          },
+          "description": {
+            "source": "2022 Valentines Special",
+            "pt": "Especial do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 196,
+        "id": "wpn_815",
+        "fields": {
+          "name": {
+            "source": "Fine Bouquet",
+            "pt": "Buquê Refinado"
+          },
+          "description": {
+            "source": "2022 Valentines Special",
+            "pt": "Especial do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 197,
+        "id": "wpn_816",
+        "fields": {
+          "name": {
+            "source": "Mystery Bouquet",
+            "pt": "Buquê Misterioso"
+          },
+          "description": {
+            "source": "2022 Valentines Special",
+            "pt": "Especial do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 198,
+        "id": "wpn_610",
+        "fields": {
+          "name": {
+            "source": "Fancy Rapier",
+            "pt": "Rapieira Elegante"
+          },
+          "description": {
+            "source": "2022 Valentines Special",
+            "pt": "Especial do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 199,
+        "id": "wpn_380",
+        "fields": {
+          "name": {
+            "source": "Hook Kunai",
+            "pt": "Kunai com Gancho"
+          },
+          "description": {
+            "source": "A Kunai with a small hook on the rear sides.",
+            "pt": "Uma kunai com um pequeno gancho nas laterais traseiras."
+          }
+        }
+      },
+      {
+        "index": 200,
+        "id": "wpn_909",
+        "fields": {
+          "name": {
+            "source": "Sword of Mirage",
+            "pt": "Espada da Miragem"
+          },
+          "description": {
+            "source": "Increase 25% accuracy (2022 Valentines Special)",
+            "pt": "Aumenta a precisão em 25% (Especial do Dia dos Namorados de 2022)"
+          }
+        }
+      },
+      {
+        "index": 201,
+        "id": "wpn_817",
+        "fields": {
+          "name": {
+            "source": "Cupid Bow",
+            "pt": "Arco do Cupido"
+          },
+          "description": {
+            "source": "Increase accuracy by 10% (Valentines Special)",
+            "pt": "Aumenta a precisão em 10% (Especial do Dia dos Namorados)"
+          }
+        }
+      },
+      {
+        "index": 202,
+        "id": "wpn_341",
+        "fields": {
+          "name": {
+            "source": "Sword Of Sealing",
+            "pt": "Espada do Selamento"
+          },
+          "description": {
+            "source": "Special sword with sealing powers. Increase accuracy by 15% and increase all attack damage by 10%.",
+            "pt": "Espada especial com poderes de selamento. Aumenta a precisão em 15% e o dano de todos os ataques em 10%."
+          }
+        }
+      },
+      {
+        "index": 203,
+        "id": "wpn_966",
+        "fields": {
+          "name": {
+            "source": "Demon Eater",
+            "pt": "Devorador de Demônios"
+          },
+          "description": {
+            "source": "Increase 15% accuracy. Restore 6% CP every turn",
+            "pt": "Aumenta a precisão em 15%. Restaura 6% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 204,
+        "id": "wpn_366",
+        "fields": {
+          "name": {
+            "source": "Black Rose",
+            "pt": "Rosa Negra"
+          },
+          "description": {
+            "source": "Limited for Valentines Event 2022",
+            "pt": "Exclusiva do evento do Dia dos Namorados de 2022."
+          }
+        }
+      },
+      {
+        "index": 205,
+        "id": "wpn_794",
+        "fields": {
+          "name": {
+            "source": "Chunin Nunchaku",
+            "pt": "Nunchaku Chunin"
+          },
+          "description": {
+            "source": "Awarded for passing the Tensai Chunin exams !",
+            "pt": "Concedido pela aprovação nos exames Tensai Chunin!"
+          }
+        }
+      },
+      {
+        "index": 206,
+        "id": "wpn_664",
+        "fields": {
+          "name": {
+            "source": "Fire Katana",
+            "pt": "Katana de Fogo"
+          },
+          "description": {
+            "source": "A katana forged using fire chakra.",
+            "pt": "Uma katana forjada com chakra de fogo."
+          }
+        }
+      },
+      {
+        "index": 207,
+        "id": "wpn_609",
+        "fields": {
+          "description": {
+            "source": "The modified Sai.",
+            "pt": "O sai modificado."
+          }
+        }
+      },
+      {
+        "index": 208,
+        "id": "wpn_119",
+        "fields": {
+          "name": {
+            "source": "Blood Drinker",
+            "pt": "Bebedor de Sangue"
+          },
+          "description": {
+            "source": "Restore 20 HP when used to attack.",
+            "pt": "Restaura 20 HP ao ser usada para atacar."
+          }
+        }
+      },
+      {
+        "index": 209,
+        "id": "wpn_179",
+        "fields": {
+          "name": {
+            "source": "Nidan Blood Drinker",
+            "pt": "Bebedor de Sangue Nidan"
+          },
+          "description": {
+            "source": "Restore 25 HP when used to attack.",
+            "pt": "Restaura 25 HP ao ser usada para atacar."
+          }
+        }
+      },
+      {
+        "index": 210,
+        "id": "wpn_164",
+        "fields": {
+          "name": {
+            "source": "Secret Genin Kunai",
+            "pt": "Kunai Secreta Genin"
+          },
+          "description": {
+            "source": "Increase mission XP reward by 50.",
+            "pt": "Aumenta a recompensa de XP das missões em 50."
+          }
+        }
+      },
+      {
+        "index": 211,
+        "id": "wpn_137",
+        "fields": {
+          "description": {
+            "source": "Increase critical chance by 3%.",
+            "pt": "Aumenta a chance de crítico em 3%."
+          }
+        }
+      },
+      {
+        "index": 212,
+        "id": "wpn_135",
+        "fields": {
+          "description": {
+            "source": "Restore 30 HP when used to attack. (Premium user only)",
+            "pt": "Restaura 30 HP ao ser usada para atacar. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 213,
+        "id": "wpn_294",
+        "fields": {
+          "description": {
+            "source": "50% chance to increase critical damage of that turn.",
+            "pt": "50% de chance de aumentar o dano crítico daquele turno."
+          }
+        }
+      },
+      {
+        "index": 214,
+        "id": "wpn_295",
+        "fields": {
+          "description": {
+            "source": "50% chance to increase 3% accuracy of that turn.",
+            "pt": "50% de chance de aumentar a precisão daquele turno em 3%."
+          }
+        }
+      },
+      {
+        "index": 215,
+        "id": "wpn_131",
+        "fields": {
+          "description": {
+            "source": "Restore 30 HP and CP when used to attack.",
+            "pt": "Restaura 30 HP e CP ao ser usada para atacar."
+          }
+        }
+      },
+      {
+        "index": 216,
+        "id": "wpn_125",
+        "fields": {
+          "name": {
+            "source": "Shadow Tooth",
+            "pt": "Dente das Sombras"
+          },
+          "description": {
+            "source": "Increase dodge chance by 5%.",
+            "pt": "Aumenta a chance de esquiva em 5%."
+          }
+        }
+      },
+      {
+        "index": 217,
+        "id": "wpn_181",
+        "fields": {
+          "name": {
+            "source": "Nindan Shadow Tooth",
+            "pt": "Dente das Sombras Nindan"
+          },
+          "description": {
+            "source": "Increase dodge chance by 4%; ignore 2% target's dodge.",
+            "pt": "Aumenta a chance de esquiva em 4%; ignora 2% da esquiva do alvo."
+          }
+        }
+      },
+      {
+        "index": 218,
+        "id": "wpn_296",
+        "fields": {
+          "description": {
+            "source": "50% chance to increase 3% critical rate of that turn.",
+            "pt": "50% de chance de aumentar a taxa de crítico daquele turno em 3%."
+          }
+        }
+      },
+      {
+        "index": 219,
+        "id": "wpn_140",
+        "fields": {
+          "name": {
+            "source": "Blue River",
+            "pt": "Rio Azul"
+          },
+          "description": {
+            "source": "Restore 20 CP when used to attack.",
+            "pt": "Restaura 20 CP ao ser usada para atacar."
+          }
+        }
+      },
+      {
+        "index": 220,
+        "id": "wpn_297",
+        "fields": {
+          "description": {
+            "source": "50% chance to increase 2% Damage of that turn.",
+            "pt": "50% de chance de aumentar o dano daquele turno em 2%."
+          }
+        }
+      },
+      {
+        "index": 221,
+        "id": "wpn_285",
+        "fields": {
+          "name": {
+            "source": "Ginkotsu Military Saw",
+            "pt": "Serra Militar de Ginkotsu"
+          },
+          "description": {
+            "source": "20% chance to inflict bloodfeed - recover HP after successful weapon attack. (Amount: 50% of the attack damage)",
+            "pt": "20% de chance de infligir absorção de sangue - recupera HP após um ataque bem-sucedido com a arma. (Quantidade: 50% do dano do ataque)"
+          }
+        }
+      },
+      {
+        "index": 222,
+        "id": "wpn_301",
+        "fields": {
+          "name": {
+            "source": "Spiral Dagger",
+            "pt": "Adaga Espiral"
+          },
+          "description": {
+            "source": "Increase mission XP reward by 30.",
+            "pt": "Aumenta a recompensa de XP das missões em 30."
+          }
+        }
+      },
+      {
+        "index": 223,
+        "id": "wpn_302",
+        "fields": {
+          "name": {
+            "source": "Spiral Sword",
+            "pt": "Espada Espiral"
+          },
+          "description": {
+            "source": "Increase mission xp reward by 60 when equipped.",
+            "pt": "Aumenta a recompensa de XP das missões em 60 quando equipada."
+          }
+        }
+      },
+      {
+        "index": 224,
+        "id": "wpn_303",
+        "fields": {
+          "name": {
+            "source": "Ginzo Spiral Dagger",
+            "pt": "Adaga Espiral Ginzo"
+          },
+          "description": {
+            "source": "Increase mission XP reward by 120.",
+            "pt": "Aumenta a recompensa de XP das missões em 120."
+          }
+        }
+      },
+      {
+        "index": 225,
+        "id": "wpn_136",
+        "fields": {
+          "name": {
+            "source": "Hazy Kotetsu",
+            "pt": "Kotetsu Nebulosa"
+          },
+          "description": {
+            "source": "Restore 40 HP and CP when used to attack.",
+            "pt": "Restaura 40 HP e CP ao ser usada para atacar."
+          }
+        }
+      },
+      {
+        "index": 226,
+        "id": "wpn_139",
+        "fields": {
+          "description": {
+            "source": "60% Chance to inflict bleeding when attack with weapon - Increase 10% damage taken for 1 turn. (Premium user only).",
+            "pt": "60% de chance de infligir sangramento ao atacar com a arma - Aumenta o dano recebido em 10% por 1 turno. (Apenas usuários premium)."
+          }
+        }
+      },
+      {
+        "index": 227,
+        "id": "wpn_304",
+        "fields": {
+          "name": {
+            "source": "Kinzu Spiral Dagger",
+            "pt": "Adaga Espiral Kinzu"
+          },
+          "description": {
+            "source": "Increase mission Gold reward by 400.",
+            "pt": "Aumenta a recompensa de ouro das missões em 400."
+          }
+        }
+      },
+      {
+        "index": 228,
+        "id": "wpn_305",
+        "fields": {
+          "name": {
+            "source": "Kuroiso Spiral Dagger",
+            "pt": "Adaga Espiral Kuroiso"
+          },
+          "description": {
+            "source": "Increase mission XP reward by 60 and mission Gold reward by 200.",
+            "pt": "Aumenta a recompensa de XP das missões em 60 e a recompensa de ouro em 200."
+          }
+        }
+      },
+      {
+        "index": 229,
+        "id": "wpn_138",
+        "fields": {
+          "name": {
+            "source": "Sea Bronze",
+            "pt": "Bronze do Mar"
+          },
+          "description": {
+            "source": "Increase purify chance every turn by 5%. (Premium user only).",
+            "pt": "Aumenta a chance de purificação em 5% a cada turno. (Apenas usuários premium)."
+          }
+        }
+      },
+      {
+        "index": 230,
+        "id": "wpn_141",
+        "fields": {
+          "name": {
+            "source": "Snake Soul",
+            "pt": "Alma da Serpente"
+          },
+          "description": {
+            "source": "25% Chance to inflict poison when attack with weapon - Reduce 2% HP for 1 turn.",
+            "pt": "25% de chance de infligir veneno ao atacar com a arma - Reduz 2% do HP por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 231,
+        "id": "wpn_143",
+        "fields": {
+          "name": {
+            "source": "Violet Lightning",
+            "pt": "Relâmpago Violeta"
+          },
+          "description": {
+            "source": "Increase critical chance by 2%.",
+            "pt": "Aumenta a chance de crítico em 2%."
+          }
+        }
+      },
+      {
+        "index": 232,
+        "id": "wpn_126",
+        "fields": {
+          "name": {
+            "source": "Golem Guard",
+            "pt": "Guarda do Golem"
+          },
+          "description": {
+            "source": "5% Damage Reduction",
+            "pt": "5% de redução de dano."
+          }
+        }
+      },
+      {
+        "index": 233,
+        "id": "wpn_134",
+        "fields": {
+          "name": {
+            "source": "Dazzle Windmill",
+            "pt": "Moinho Ofuscante"
+          },
+          "description": {
+            "source": "70% Chance inflict blind when attack with weapon - extra 5% dodge rate during target's attack for 1 turn. (Premium user only)",
+            "pt": "70% de chance de infligir cegueira ao atacar com a arma - 5% de taxa de esquiva adicional durante o ataque do alvo por 1 turno. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 234,
+        "id": "wpn_298",
+        "fields": {
+          "name": {
+            "source": "Wave Break",
+            "pt": "Quebra-Ondas"
+          },
+          "description": {
+            "source": "50% chance inflict hamstring - Reduce 5% Critical Damage for 1 turn.",
+            "pt": "50% de chance de infligir lesão nos tendões - Reduz o dano crítico em 5% por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 235,
+        "id": "wpn_142",
+        "fields": {
+          "name": {
+            "source": "Mountain Haze",
+            "pt": "Névoa da Montanha"
+          },
+          "description": {
+            "source": "Increase all attack damage by +2%.",
+            "pt": "Aumenta o dano de todos os ataques em +2%."
+          }
+        }
+      },
+      {
+        "index": 236,
+        "id": "wpn_127",
+        "fields": {
+          "name": {
+            "source": "Soul Watcher",
+            "pt": "Vigia das Almas"
+          },
+          "description": {
+            "source": "Restore 30 CP when used to attack.",
+            "pt": "Restaura 30 CP ao ser usada para atacar."
+          }
+        }
+      },
+      {
+        "index": 237,
+        "id": "wpn_144",
+        "fields": {
+          "name": {
+            "source": "Wind Walker",
+            "pt": "Andarilho do Vento"
+          },
+          "description": {
+            "source": "Increase dodge chance by +6%.",
+            "pt": "Aumenta a chance de esquiva em +6%."
+          }
+        }
+      },
+      {
+        "index": 238,
+        "id": "wpn_611",
+        "fields": {
+          "name": {
+            "source": "Arbiter",
+            "pt": "Árbitro"
+          },
+          "description": {
+            "source": "65% chance inflict bleeding when attack with weapon. (+5% damage for 2 turn)",
+            "pt": "65% de chance de infligir sangramento ao atacar com a arma. (+5% de dano por 2 turnos)"
+          }
+        }
+      },
+      {
+        "index": 239,
+        "id": "wpn_307",
+        "fields": {
+          "name": {
+            "source": "Benzaiten Spiral Sword",
+            "pt": "Espada Espiral Benzaiten"
+          },
+          "description": {
+            "source": "Increase mission Gold reward by 600.",
+            "pt": "Aumenta a recompensa de ouro das missões em 600."
+          }
+        }
+      },
+      {
+        "index": 240,
+        "id": "wpn_287",
+        "fields": {
+          "name": {
+            "source": "Burning Yanki Sickle",
+            "pt": "Foice Flamejante de Yanki"
+          },
+          "description": {
+            "source": "60% Chance to inflict Burning when attack with weapon - Reduce 1% HP for 3 turns.",
+            "pt": "60% de chance de infligir queimadura ao atacar com a arma - Reduz 1% do HP por 3 turnos."
+          }
+        }
+      },
+      {
+        "index": 241,
+        "id": "wpn_276",
+        "fields": {
+          "name": {
+            "source": "Apes Banana",
+            "pt": "Banana dos Macacos"
+          },
+          "description": {
+            "source": "Banana smash!?",
+            "pt": "Esmagamento de banana!?"
+          }
+        }
+      },
+      {
+        "index": 242,
+        "id": "wpn_330",
+        "fields": {
+          "name": {
+            "source": "Battle Turtle Kunai",
+            "pt": "Kunai da Tartaruga de Batalha"
+          },
+          "description": {
+            "source": "Made from the shell of Battle Turtle, the kunai is sharp and stiff.",
+            "pt": "Feita do casco da Tartaruga de Batalha, esta kunai é afiada e rígida."
+          }
+        }
+      },
+      {
+        "index": 243,
+        "id": "wpn_774",
+        "fields": {
+          "name": {
+            "source": "Ichiryu Dagger",
+            "pt": "Adaga Ichiryu"
+          },
+          "description": {
+            "source": "Increase critical damage by 8%",
+            "pt": "Aumenta o dano crítico em 8%."
+          }
+        }
+      },
+      {
+        "index": 244,
+        "id": "wpn_786",
+        "fields": {
+          "description": {
+            "source": "Tachi of Soul General, with a lot of bitter souls attached to it.",
+            "pt": "Tachi do General das Almas, com muitas almas amarguradas ligadas a ela."
+          }
+        }
+      },
+      {
+        "index": 245,
+        "id": "wpn_145",
+        "fields": {
+          "description": {
+            "source": "Increase all attack damage by 5%.",
+            "pt": "Aumenta o dano de todos os ataques em 5%."
+          }
+        }
+      },
+      {
+        "index": 246,
+        "id": "wpn_306",
+        "fields": {
+          "name": {
+            "source": "Kugo Spiral Sword",
+            "pt": "Espada Espiral Kugo"
+          },
+          "description": {
+            "source": "Increase mission XP reward by 240.",
+            "pt": "Aumenta a recompensa de XP das missões em 240."
+          }
+        }
+      },
+      {
+        "index": 247,
+        "id": "wpn_299",
+        "fields": {
+          "description": {
+            "source": "Restore 75 HP and 75 CP when used to attack.",
+            "pt": "Restaura 75 HP e 75 CP ao ser usada para atacar."
+          }
+        }
+      },
+      {
+        "index": 248,
+        "id": "wpn_146",
+        "fields": {
+          "name": {
+            "source": "Soul Resonance",
+            "pt": "Ressonância da Alma"
+          },
+          "description": {
+            "source": "Recover 10 HP at the start of every turn. (Premium user only)",
+            "pt": "Recupera 10 HP no início de cada turno. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 249,
+        "id": "wpn_128",
+        "fields": {
+          "name": {
+            "source": "Wheel Monk",
+            "pt": "Monge da Roda"
+          },
+          "description": {
+            "source": "Increase critical damage by 10%. (*Not critical chance)",
+            "pt": "Aumenta o dano crítico em 10%. (*Não a chance de crítico)"
+          }
+        }
+      },
+      {
+        "index": 250,
+        "id": "wpn_308",
+        "fields": {
+          "name": {
+            "source": "Yotsuya Spiral Sword",
+            "pt": "Espada Espiral Yotsuya"
+          },
+          "description": {
+            "source": "65% Chance to inflict bleeding when attack with weapon - Increase 5% damage taken for 2 turns.",
+            "pt": "65% de chance de infligir sangramento ao atacar com a arma - Aumenta o dano recebido em 5% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 251,
+        "id": "wpn_291",
+        "fields": {
+          "name": {
+            "source": "Blue Scorpion",
+            "pt": "Escorpião Azul"
+          },
+          "description": {
+            "source": "Ignore 3% target's dodge.",
+            "pt": "Ignora 3% da esquiva do alvo."
+          }
+        }
+      },
+      {
+        "index": 252,
+        "id": "wpn_130",
+        "fields": {
+          "name": {
+            "source": "Dark Moryo",
+            "pt": "Moryo Sombrio"
+          },
+          "description": {
+            "source": "Reduce target CP by 30 when used to attack.",
+            "pt": "Reduz o CP do alvo em 30 ao ser usada para atacar."
+          }
+        }
+      },
+      {
+        "index": 253,
+        "id": "wpn_289",
+        "fields": {
+          "name": {
+            "source": "Dark Gedo Shuriken",
+            "pt": "Shuriken Gedo Sombria"
+          },
+          "description": {
+            "source": "Recover CP after HP reduction. (Amount: 40% of HP reduction)",
+            "pt": "Recupera CP após a redução de HP. (Quantidade: 40% da redução de HP)"
+          }
+        }
+      },
+      {
+        "index": 254,
+        "id": "wpn_148",
+        "fields": {
+          "name": {
+            "source": "Disciple of Blood",
+            "pt": "Discípulo do Sangue"
+          },
+          "description": {
+            "source": "Restore 20 HP when used to attack.",
+            "pt": "Restaura 20 HP ao ser usada para atacar."
+          }
+        }
+      },
+      {
+        "index": 255,
+        "id": "wpn_129",
+        "fields": {
+          "name": {
+            "source": "Gekko Blade",
+            "pt": "Lâmina Gekko"
+          },
+          "description": {
+            "source": "50% Chance to inflict inertia when attack with weapon - Reduce 10% Dodge Chance for 1 turn.",
+            "pt": "50% de chance de infligir inércia ao atacar com a arma - Reduz a chance de esquiva em 10% por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 256,
+        "id": "wpn_284",
+        "fields": {
+          "name": {
+            "source": "Great Tengu Spear",
+            "pt": "Grande Lança de Tengu"
+          },
+          "description": {
+            "source": "Recover HP & CP by 4% when using buff.",
+            "pt": "Recupera HP e CP em 4% ao usar um efeito benéfico."
+          }
+        }
+      },
+      {
+        "index": 257,
+        "id": "wpn_286",
+        "fields": {
+          "name": {
+            "source": "Great Tengu Umbrella",
+            "pt": "Grande Guarda-chuva de Tengu"
+          },
+          "description": {
+            "source": "Recover HP & CP by 3% when being put on a debuff.",
+            "pt": "Recupera HP e CP em 3% ao receber um efeito negativo."
+          }
+        }
+      },
+      {
+        "index": 258,
+        "id": "wpn_998",
+        "fields": {
+          "name": {
+            "source": "Spear Matsukaze",
+            "pt": "Lança Matsukaze"
+          },
+          "description": {
+            "source": "Opening Packages Limited. Increase 15% accuracy and burn the target 3% after weapon attack.",
+            "pt": "Exclusiva dos pacotes de lançamento. Aumenta a precisão em 15% e queima o alvo em 3% após atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 259,
+        "id": "wpn_905",
+        "fields": {
+          "name": {
+            "source": "Blade Minokoken",
+            "pt": "Lâmina Minokoken"
+          },
+          "description": {
+            "source": "Opening Packages Limited. Increase 30% accuracy and Reduce Damage Taken by 25%.",
+            "pt": "Exclusiva dos pacotes de lançamento. Aumenta a precisão em 30% e reduz o dano recebido em 25%."
+          }
+        }
+      },
+      {
+        "index": 260,
+        "id": "wpn_970",
+        "fields": {
+          "name": {
+            "source": "Ninja War Fan",
+            "pt": "Leque de Guerra Ninja"
+          },
+          "description": {
+            "source": "Increase 35% Accuracy but reduce Critical Chance by 5% .",
+            "pt": "Aumenta a precisão em 35%, mas reduz a chance de crítico em 5%."
+          }
+        }
+      },
+      {
+        "index": 261,
+        "id": "wpn_922",
+        "fields": {
+          "name": {
+            "source": "Tailed Beast Blade - Kitsune",
+            "pt": "Lâmina da Besta com Cauda - Kitsune"
+          },
+          "description": {
+            "source": "An extremely rare ninja blade that is forged with chakra of Kyubi. Increase 30% accuracy when equipped. 100% to inflict burn effect when attack with the weapon. (Burn - Reduce 2% HP for 1 turn but can be resisted and dodged.)",
+            "pt": "Uma lâmina ninja extremamente rara, forjada com o chakra de Kyubi. Aumenta a precisão em 30% quando equipada. 100% de chance de infligir queimadura ao atacar com a arma. (Queimadura - Reduz 2% do HP por 1 turno, mas pode ser resistida e esquivada.)"
+          }
+        }
+      },
+      {
+        "index": 262,
+        "id": "wpn_967",
+        "fields": {
+          "name": {
+            "source": "Bloodvein Sword",
+            "pt": "Espada Veia de Sangue"
+          },
+          "description": {
+            "source": "Increase 10% accuracy. 10% Chance of using Jutsu without CP and 8% Chance to restrict target when attack with weapon (cannot use skill for 1 turn).",
+            "pt": "Aumenta a precisão em 10%. 10% de chance de usar jutsu sem CP e 8% de chance de restringir o alvo ao atacar com a arma (não pode usar habilidades por 1 turno)."
+          }
+        }
+      },
+      {
+        "index": 263,
+        "id": "wpn_864",
+        "fields": {
+          "name": {
+            "source": "Lava Broadsword",
+            "pt": "Espada Larga de Lava"
+          },
+          "description": {
+            "source": "30% chance to burn enemy for 2% (4 turns) upon each weapon attack.",
+            "pt": "30% de chance de queimar o inimigo em 2% (4 turnos) a cada ataque com a arma."
+          }
+        }
+      },
+      {
+        "index": 264,
+        "id": "wpn_863",
+        "fields": {
+          "name": {
+            "source": "Flaming Steel Zanto",
+            "pt": "Zanto de Aço Flamejante"
+          },
+          "description": {
+            "source": "Made with hot lava and strong steel for extra sharpness. 50% chance to reduce enemy's 1% HP upon each weapon attack.",
+            "pt": "Feita com lava quente e aço resistente para maior poder de corte. 50% de chance de reduzir 1% do HP do inimigo a cada ataque com a arma."
+          }
+        }
+      },
+      {
+        "index": 265,
+        "id": "wpn_978",
+        "fields": {
+          "name": {
+            "source": "Sakura Blood Sickle",
+            "pt": "Foice Sakura de Sangue"
+          },
+          "description": {
+            "source": "Increase accuracy by 15%. Increase all attack damage by 4% and reduce damage taken by 4% until the end of next turn after using the weapon.",
+            "pt": "Aumenta a precisão em 15%. Aumenta o dano de todos os ataques em 4% e reduz o dano recebido em 4% até o fim do próximo turno após usar a arma."
+          }
+        }
+      },
+      {
+        "index": 266,
+        "id": "wpn_976",
+        "fields": {
+          "name": {
+            "source": "Sakura Katana",
+            "pt": "Katana Sakura"
+          },
+          "description": {
+            "source": "Increase 5% accuracy. Increase all attack damage by 5%.",
+            "pt": "Aumenta a precisão em 5%. Aumenta o dano de todos os ataques em 5%."
+          }
+        }
+      },
+      {
+        "index": 267,
+        "id": "wpn_977",
+        "fields": {
+          "name": {
+            "source": "Blue Sakura Storm",
+            "pt": "Tempestade Sakura Azul"
+          },
+          "description": {
+            "source": "Each time successful attack by weapon will reduce Genjutsu cooldown 1 turn.",
+            "pt": "Cada ataque bem-sucedido com a arma reduz o tempo de recarga de Genjutsu em 1 turno."
+          }
+        }
+      },
+      {
+        "index": 268,
+        "id": "wpn_917",
+        "fields": {
+          "name": {
+            "source": "Vampire Claw",
+            "pt": "Garra de Vampiro"
+          },
+          "description": {
+            "source": "Recover 40 HP when used to attack.",
+            "pt": "Recupera 40 HP ao ser usada para atacar."
+          }
+        }
+      },
+      {
+        "index": 269,
+        "id": "wpn_916",
+        "fields": {
+          "name": {
+            "source": "Gentetsu Kunai",
+            "pt": "Kunai Gentetsu"
+          },
+          "description": {
+            "source": "Inflict poison when attack with weapon reducing 1% HP for 1 turn.",
+            "pt": "Inflige veneno ao atacar com a arma, reduzindo 1% do HP por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 270,
+        "id": "wpn_865",
+        "fields": {
+          "name": {
+            "source": "Sakura Shuriken",
+            "pt": "Shuriken Sakura"
+          },
+          "description": {
+            "source": "Inflict poison when attack with weapon reducing 1% HP for 1 turn.",
+            "pt": "Inflige veneno ao atacar com a arma, reduzindo 1% do HP por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 271,
+        "id": "wpn_654",
+        "fields": {
+          "description": {
+            "source": "Increase Accuracy by 15% and Recover HP by 2%.",
+            "pt": "Aumenta a precisão em 15% e recupera HP em 2%."
+          }
+        }
+      },
+      {
+        "index": 272,
+        "id": "wpn_1058",
+        "fields": {
+          "name": {
+            "source": "Hopping Windmill",
+            "pt": "Moinho Saltitante"
+          },
+          "description": {
+            "source": "Increase Xp reward by 110 and gold reward by 550.",
+            "pt": "Aumenta a recompensa de XP em 110 e a de ouro em 550."
+          }
+        }
+      },
+      {
+        "index": 273,
+        "id": "wpn_1075",
+        "fields": {
+          "name": {
+            "source": "Hopping Windmill II",
+            "pt": "Moinho Saltitante II"
+          },
+          "description": {
+            "source": "Increase Xp reward by 150 and gold reward by 650.",
+            "pt": "Aumenta a recompensa de XP em 150 e a de ouro em 650."
+          }
+        }
+      },
+      {
+        "index": 274,
+        "id": "wpn_1059",
+        "fields": {
+          "description": {
+            "source": "Increase Accuracy by 20% and dodge rate by 3% and weaken enemy by 80 for 3 turns upon each weapon attack",
+            "pt": "Aumenta a precisão em 20% e a taxa de esquiva em 3%, e enfraquece o inimigo em 80 por 3 turnos a cada ataque com a arma."
+          }
+        }
+      },
+      {
+        "index": 275,
+        "id": "wpn_1076",
+        "fields": {
+          "description": {
+            "source": "Increase Accuracy by 22% and dodge rate by 3% and weaken enemy by 90 for 3 turns upon each weapon attack",
+            "pt": "Aumenta a precisão em 22% e a taxa de esquiva em 3%, e enfraquece o inimigo em 90 por 3 turnos a cada ataque com a arma."
+          }
+        }
+      },
+      {
+        "index": 276,
+        "id": "wpn_1090",
+        "fields": {
+          "name": {
+            "source": "Silver Snake Sword",
+            "pt": "Espada da Serpente de Prata"
+          },
+          "description": {
+            "source": "Increases accuracy by 12%. Additional 75 HP damage upon all attack.",
+            "pt": "Aumenta a precisão em 12%. Causa 75 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 277,
+        "id": "wpn_1093",
+        "fields": {
+          "name": {
+            "source": "Yin Yang Amulet",
+            "pt": "Amuleto Yin Yang"
+          },
+          "description": {
+            "source": "Increases accuracy by 15%. Has 15% chance to 'Restrict' target on successful weapon attack.",
+            "pt": "Aumenta a precisão em 15%. Tem 15% de chance de 'Restringir' o alvo após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 278,
+        "id": "wpn_1096",
+        "fields": {
+          "name": {
+            "source": "Scarlet Cross Spear",
+            "pt": "Lança da Cruz Escarlate"
+          },
+          "description": {
+            "source": "Increases accuracy by 15%. Recovers 7% of user's max HP every turn.",
+            "pt": "Aumenta a precisão em 15%. Recupera 7% do HP máximo do usuário a cada turno."
+          }
+        }
+      },
+      {
+        "index": 279,
+        "id": "wpn_792",
+        "fields": {
+          "description": {
+            "source": "A weapon that defines grandeur! (Easter 2022 Limited Edition)",
+            "pt": "Uma arma que define a grandiosidade! (Edição limitada da Páscoa de 2022)"
+          }
+        }
+      },
+      {
+        "index": 280,
+        "id": "wpn_790",
+        "fields": {
+          "name": {
+            "source": "Easter Boxing Glove",
+            "pt": "Luva de Boxe de Páscoa"
+          },
+          "description": {
+            "source": "Powerful punch!",
+            "pt": "Soco poderoso!"
+          }
+        }
+      },
+      {
+        "index": 281,
+        "id": "wpn_791",
+        "fields": {
+          "name": {
+            "source": "Easter Starry Boxing Glove",
+            "pt": "Luva de Boxe Estrelada de Páscoa"
+          },
+          "description": {
+            "source": "Smash your target!",
+            "pt": "Esmague seu alvo!"
+          }
+        }
+      },
+      {
+        "index": 282,
+        "id": "wpn_796",
+        "fields": {
+          "name": {
+            "source": "Zanto: Golden Light",
+            "pt": "Zanto: Luz Dourada"
+          },
+          "description": {
+            "source": "30% chance to inflict blind to enemy for 2 turns (10% blind)",
+            "pt": "30% de chance de infligir cegueira ao inimigo por 2 turnos (10% de cegueira)."
+          }
+        }
+      },
+      {
+        "index": 283,
+        "id": "wpn_797",
+        "fields": {
+          "name": {
+            "source": "Zanto: Red Fire",
+            "pt": "Zanto: Fogo Vermelho"
+          },
+          "description": {
+            "source": "30% chance to inflict burning to enemy for 1 turn (2% burning)",
+            "pt": "30% de chance de infligir queimadura ao inimigo por 1 turno (2% de queimadura)."
+          }
+        }
+      },
+      {
+        "index": 284,
+        "id": "wpn_798",
+        "fields": {
+          "name": {
+            "source": "Zanto: Blue Forst",
+            "pt": "Zanto: Gelo Azul"
+          },
+          "description": {
+            "source": "25% chance to inflict frozen to enemy for 1 turn",
+            "pt": "25% de chance de congelar o inimigo por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 285,
+        "id": "wpn_805",
+        "fields": {
+          "name": {
+            "source": "Freeze Grain Great Sword",
+            "pt": "Espadão de Grãos de Gelo"
+          },
+          "description": {
+            "source": "Made of out the coldest minerals that come from far north.",
+            "pt": "Feito dos minerais mais frios provenientes do extremo norte."
+          }
+        }
+      },
+      {
+        "index": 286,
+        "id": "wpn_397",
+        "fields": {
+          "name": {
+            "source": "Sheep Head Sickle",
+            "pt": "Foice Cabeça de Ovelha"
+          }
+        }
+      },
+      {
+        "index": 287,
+        "id": "wpn_489",
+        "fields": {
+          "name": {
+            "source": "Living Corpse Broadsword",
+            "pt": "Espada Larga do Cadáver Vivo"
+          }
+        }
+      },
+      {
+        "index": 288,
+        "id": "wpn_935",
+        "fields": {
+          "name": {
+            "source": "Red Devil Sickle",
+            "pt": "Foice do Demônio Vermelho"
+          },
+          "description": {
+            "source": "Inflict poison when attack with weapon reducing 3% HP for 1 turns.",
+            "pt": "Inflige veneno ao atacar com a arma, reduzindo 3% do HP por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 289,
+        "id": "wpn_1025",
+        "fields": {
+          "name": {
+            "source": "Black Bat Wand",
+            "pt": "Varinha do Morcego Negro"
+          },
+          "description": {
+            "source": "Increase 5% accuracy. Take 10% damage by CP instead of HP (Ratio: 1CP = 2HP)",
+            "pt": "Aumenta a precisão em 5%. Recebe 10% do dano em CP em vez de HP (Proporção: 1CP = 2HP)."
+          }
+        }
+      },
+      {
+        "index": 290,
+        "id": "wpn_1026",
+        "fields": {
+          "name": {
+            "source": "Devil Bat Axe",
+            "pt": "Machado do Morcego Demoníaco"
+          },
+          "description": {
+            "source": "Has 80% Chance to inflict bleeding when attack with weapon - Increase 15% damage taken for 2 turns. Kill enemies instantly when their HP are less than 5%.",
+            "pt": "Tem 80% de chance de infligir sangramento ao atacar com a arma - Aumenta o dano recebido em 15% por 2 turnos. Elimina inimigos instantaneamente quando seu HP está abaixo de 5%."
+          }
+        }
+      },
+      {
+        "index": 291,
+        "id": "wpn_801",
+        "fields": {
+          "name": {
+            "source": "Vampire Sword",
+            "pt": "Espada de Vampiro"
+          },
+          "description": {
+            "source": "Has 40% Chance to inflict bloodfeed when attack with weapon - recover HP after successful weapon attack. (Amount: 15% of the attack damage)",
+            "pt": "Tem 40% de chance de infligir absorção de sangue ao atacar com a arma - recupera HP após um ataque bem-sucedido com a arma. (Quantidade: 15% do dano do ataque)"
+          }
+        }
+      },
+      {
+        "index": 292,
+        "id": "wpn_919",
+        "fields": {
+          "name": {
+            "source": "Iron Blade Zantetsu",
+            "pt": "Lâmina de Ferro Zantetsu"
+          },
+          "description": {
+            "source": "inflict bleeding when attack with weapon - Increase 5% damage taken for 2 turn.",
+            "pt": "Inflige sangramento ao atacar com a arma - Aumenta o dano recebido em 5% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 293,
+        "id": "wpn_972",
+        "fields": {
+          "name": {
+            "source": "Easter Egg Toothed Club",
+            "pt": "Clava Dentada de Ovo de Páscoa"
+          },
+          "description": {
+            "source": "Increase 15% accuracy. Recovers 150 user HP. inflict bleeding 3% when attack with weapon 2 turn.",
+            "pt": "Aumenta a precisão em 15%. Recupera 150 HP do usuário. Inflige sangramento de 3% ao atacar com a arma por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 294,
+        "id": "wpn_973",
+        "fields": {
+          "name": {
+            "source": "Rapa Nui Hammer",
+            "pt": "Martelo Rapa Nui"
+          },
+          "description": {
+            "source": "Increase 10% accuracy. Reduce damage taken by 4%. Increase purify by 2%.",
+            "pt": "Aumenta a precisão em 10%. Reduz o dano recebido em 4%. Aumenta a purificação em 2%."
+          }
+        }
+      },
+      {
+        "index": 295,
+        "id": "wpn_974",
+        "fields": {
+          "name": {
+            "source": "Carrot Saw",
+            "pt": "Serra de Cenoura"
+          },
+          "description": {
+            "source": "Increase Accuracy 10%. Increase 4% critical chance. Increase all attack damage by 4%.",
+            "pt": "Aumenta a precisão em 10%. Aumenta a chance de crítico em 4%. Aumenta o dano de todos os ataques em 4%."
+          }
+        }
+      },
+      {
+        "index": 296,
+        "id": "wpn_1562",
+        "fields": {
+          "name": {
+            "source": "Rabbit Festival Kunai",
+            "pt": "Kunai do Festival do Coelho"
+          },
+          "description": {
+            "source": "Increases accuracy by 20%. Recovers 2% of user’s max HP. Burns 2% of target's max HP on successful weapon attack for 2 turns.",
+            "pt": "Aumenta a precisão em 20%. Recupera 2% do HP máximo do usuário. Queima 2% do HP máximo do alvo após um ataque bem-sucedido com a arma por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 297,
+        "id": "wpn_1070",
+        "fields": {
+          "name": {
+            "source": "Carrot Sword",
+            "pt": "Espada de Cenoura"
+          },
+          "description": {
+            "source": "Increases 20% accuracy. Poisons the target by 2% for 1 turn.",
+            "pt": "Aumenta a precisão em 20%. Envenena o alvo em 2% por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 298,
+        "id": "wpn_1071",
+        "fields": {
+          "name": {
+            "source": "Carrot Trident",
+            "pt": "Tridente de Cenoura"
+          },
+          "description": {
+            "source": "Increases 25% accuracy. Increase maximum HP by 400. Increase maximum CP by 500.",
+            "pt": "Aumenta a precisão em 25%. Aumenta o HP máximo em 400. Aumenta o CP máximo em 500."
+          }
+        }
+      },
+      {
+        "index": 299,
+        "id": "wpn_1250",
+        "fields": {
+          "name": {
+            "source": "Bloody Tachi",
+            "pt": "Tachi Sangrenta"
+          },
+          "description": {
+            "source": "Increase accuracy by 30% and all attack damage by 8%. Inflict bloodfeed - recover HP after successful weapon attack. (Amount: 15% of the attack damage)",
+            "pt": "Aumenta a precisão em 30% e o dano de todos os ataques em 8%. Inflige absorção de sangue - recupera HP após um ataque bem-sucedido com a arma. (Quantidade: 15% do dano do ataque)"
+          }
+        }
+      },
+      {
+        "index": 300,
+        "id": "wpn_1100",
+        "fields": {
+          "name": {
+            "source": "Infinite Shinai",
+            "pt": "Shinai Infinito"
+          },
+          "description": {
+            "source": "Increases accuracy by 10% and dodge rate by 8%.",
+            "pt": "Aumenta a precisão em 10% e a taxa de esquiva em 8%."
+          }
+        }
+      },
+      {
+        "index": 301,
+        "id": "wpn_1101",
+        "fields": {
+          "name": {
+            "source": "Revival Blade",
+            "pt": "Lâmina do Renascimento"
+          },
+          "description": {
+            "source": "Increases accuracy by 10%. Recovers 2% of user’s max HP every turn. Reduces damage taken by 6%.",
+            "pt": "Aumenta a precisão em 10%. Recupera 2% do HP máximo do usuário a cada turno. Reduz o dano recebido em 6%."
+          }
+        }
+      },
+      {
+        "index": 302,
+        "id": "wpn_1102",
+        "fields": {
+          "name": {
+            "source": "Skeletal Blade",
+            "pt": "Lâmina Esquelética"
+          },
+          "description": {
+            "source": "Increases accuracy by 10%. Recovers 8% CP when being under debuff status.",
+            "pt": "Aumenta a precisão em 10%. Recupera 8% do CP quando sob um efeito negativo."
+          }
+        }
+      },
+      {
+        "index": 303,
+        "id": "wpn_1104",
+        "fields": {
+          "name": {
+            "source": "Golden Blade",
+            "pt": "Lâmina Dourada"
+          },
+          "description": {
+            "source": "Increases accuracy by 5% and critical chance by 10%.",
+            "pt": "Aumenta a precisão em 5% e a chance de crítico em 10%."
+          }
+        }
+      },
+      {
+        "index": 304,
+        "id": "wpn_1105",
+        "fields": {
+          "name": {
+            "source": "Silver Blade",
+            "pt": "Lâmina de Prata"
+          },
+          "description": {
+            "source": "Increases accuracy by 4% and critical chance by 7%.",
+            "pt": "Aumenta a precisão em 4% e a chance de crítico em 7%."
           }
         }
       }
