@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 2598,
-    "changed_fields": 5013,
-    "next_index": 2598,
+    "reviewed_records": 2896,
+    "changed_fields": 5605,
+    "next_index": 2896,
     "entries": [
       {
         "index": 0,
@@ -35654,6 +35654,4162 @@
             "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
           }
         }
+      },
+      {
+        "index": 2598,
+        "id": "set_150_0",
+        "fields": {
+          "name": {
+            "source": "Chunin Costume Male",
+            "pt": "Traje Masculino de Chunin"
+          },
+          "description": {
+            "source": "Awarded for passing the chunin exams !",
+            "pt": "Concedido por passar nos exames chunin!"
+          }
+        }
+      },
+      {
+        "index": 2599,
+        "id": "set_150_1",
+        "fields": {
+          "name": {
+            "source": "Chunin Costume Female",
+            "pt": "Traje Feminino de Chunin"
+          },
+          "description": {
+            "source": "Awarded for passing the chunin exams !",
+            "pt": "Concedido por passar nos exames chunin!"
+          }
+        }
+      },
+      {
+        "index": 2600,
+        "id": "set_151_0",
+        "fields": {
+          "name": {
+            "source": "Purple Haze Armor",
+            "pt": "Armadura da Névoa Roxa"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2601,
+        "id": "set_151_1",
+        "fields": {
+          "name": {
+            "source": "Purple Haze Armor",
+            "pt": "Armadura da Névoa Roxa"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2602,
+        "id": "set_152_0",
+        "fields": {
+          "name": {
+            "source": "Cupid Cloth",
+            "pt": "Vestimenta de Cupido"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2603,
+        "id": "set_152_1",
+        "fields": {
+          "name": {
+            "source": "Cupid Cloth",
+            "pt": "Vestimenta de Cupido"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2604,
+        "id": "set_153_0",
+        "fields": {
+          "name": {
+            "source": "Dark Flame Outfit",
+            "pt": "Traje das Chamas Sombrias"
+          },
+          "description": {
+            "source": "Limited Draw Reward Valentines 2022",
+            "pt": "Recompensa Limitada do Sorteio do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2605,
+        "id": "set_153_1",
+        "fields": {
+          "name": {
+            "source": "Dark Flame Outfit",
+            "pt": "Traje das Chamas Sombrias"
+          },
+          "description": {
+            "source": "Limited Draw Reward Valentines 2022",
+            "pt": "Recompensa Limitada do Sorteio do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2606,
+        "id": "set_154_0",
+        "fields": {
+          "name": {
+            "source": "Sage Soul",
+            "pt": "Alma de Sábio"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Package",
+            "pt": "Pacote Limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2607,
+        "id": "set_154_1",
+        "fields": {
+          "name": {
+            "source": "Sage Soul",
+            "pt": "Alma de Sábio"
+          },
+          "description": {
+            "source": "Limited Valentines 2022 Package",
+            "pt": "Pacote Limitado do Dia dos Namorados de 2022"
+          }
+        }
+      },
+      {
+        "index": 2608,
+        "id": "set_168_0",
+        "fields": {
+          "name": {
+            "source": "Traditional Black Kimono",
+            "pt": "Kimono Tradicional Preto"
+          },
+          "description": {
+            "source": "Limited For Hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2609,
+        "id": "set_168_1",
+        "fields": {
+          "name": {
+            "source": "Traditional Black Kimono",
+            "pt": "Kimono Tradicional Preto"
+          },
+          "description": {
+            "source": "Limited For Hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2610,
+        "id": "set_173_0",
+        "fields": {
+          "name": {
+            "source": "Hanami Limited Kimono",
+            "pt": "Kimono Limitado de Hanami"
+          },
+          "description": {
+            "source": "Limited For Hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2611,
+        "id": "set_173_1",
+        "fields": {
+          "name": {
+            "source": "Hanami Limited Kimono",
+            "pt": "Kimono Limitado de Hanami"
+          },
+          "description": {
+            "source": "Limited For Hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2612,
+        "id": "set_175_0",
+        "fields": {
+          "name": {
+            "source": "Hanami Limited Kimono",
+            "pt": "Kimono Limitado de Hanami"
+          },
+          "description": {
+            "source": "Limited For Hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2613,
+        "id": "set_175_1",
+        "fields": {
+          "name": {
+            "source": "Hanami Limited Kimono",
+            "pt": "Kimono Limitado de Hanami"
+          },
+          "description": {
+            "source": "Limited For Hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2614,
+        "id": "set_184_0",
+        "fields": {
+          "name": {
+            "source": "Evil Halloween Limited Set",
+            "pt": "Conjunto Maligno Limitado de Halloween"
+          },
+          "description": {
+            "source": "Limited For Halloween Event 2022",
+            "pt": "Exclusivo do Evento de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2615,
+        "id": "set_184_1",
+        "fields": {
+          "name": {
+            "source": "Evil Halloween Limited Set",
+            "pt": "Conjunto Maligno Limitado de Halloween"
+          },
+          "description": {
+            "source": "Limited For Halloween Event 2022",
+            "pt": "Exclusivo do Evento de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2616,
+        "id": "set_185_0",
+        "fields": {
+          "name": {
+            "source": "Werewolf Halloween Limited Set",
+            "pt": "Conjunto Limitado de Lobisomem de Halloween"
+          },
+          "description": {
+            "source": "Limited For Halloween Event 2022",
+            "pt": "Exclusivo do Evento de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2617,
+        "id": "set_185_1",
+        "fields": {
+          "name": {
+            "source": "Werewolf Halloween Limited Set",
+            "pt": "Conjunto Limitado de Lobisomem de Halloween"
+          },
+          "description": {
+            "source": "Limited For Halloween Event 2022",
+            "pt": "Exclusivo do Evento de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2618,
+        "id": "set_798_0",
+        "fields": {
+          "name": {
+            "source": "Red Devil Suit Limited Set",
+            "pt": "Conjunto Limitado de Diabo Vermelho"
+          },
+          "description": {
+            "source": "Limited For Halloween Event 2022",
+            "pt": "Exclusivo do Evento de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2619,
+        "id": "set_798_1",
+        "fields": {
+          "name": {
+            "source": "Red Devil Suit Limited Set",
+            "pt": "Conjunto Limitado de Diabo Vermelho"
+          },
+          "description": {
+            "source": "Limited For Halloween Event 2022",
+            "pt": "Exclusivo do Evento de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2620,
+        "id": "set_1058_0",
+        "fields": {
+          "name": {
+            "source": "Jester Halloween Limited Set",
+            "pt": "Conjunto Limitado de Bobo da Corte de Halloween"
+          },
+          "description": {
+            "source": "Limited For Halloween Event 2022",
+            "pt": "Exclusivo do Evento de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2621,
+        "id": "set_1058_1",
+        "fields": {
+          "name": {
+            "source": "Jester Halloween Limited Set",
+            "pt": "Conjunto Limitado de Bobo da Corte de Halloween"
+          },
+          "description": {
+            "source": "Limited For Halloween Event 2022",
+            "pt": "Exclusivo do Evento de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2622,
+        "id": "set_1059_0",
+        "fields": {
+          "name": {
+            "source": "Harlequin Halloween Limited Set",
+            "pt": "Conjunto Limitado de Arlequim de Halloween"
+          },
+          "description": {
+            "source": "Limited For Halloween Event 2022",
+            "pt": "Exclusivo do Evento de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2623,
+        "id": "set_1059_1",
+        "fields": {
+          "name": {
+            "source": "Harlequin Halloween Limited Set",
+            "pt": "Conjunto Limitado de Arlequim de Halloween"
+          },
+          "description": {
+            "source": "Limited For Halloween Event 2022",
+            "pt": "Exclusivo do Evento de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2624,
+        "id": "set_1060_0",
+        "fields": {
+          "name": {
+            "source": "Phantom Arbiter’s Halloween Limited Set",
+            "pt": "Conjunto Limitado de Halloween do Árbitro Fantasma"
+          },
+          "description": {
+            "source": "Limited For Halloween Event 2022",
+            "pt": "Exclusivo do Evento de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2625,
+        "id": "set_1060_1",
+        "fields": {
+          "name": {
+            "source": "Phantom Arbiter’s Halloween Limited Set",
+            "pt": "Conjunto Limitado de Halloween do Árbitro Fantasma"
+          },
+          "description": {
+            "source": "Limited For Halloween Event 2022",
+            "pt": "Exclusivo do Evento de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2626,
+        "id": "set_272_0",
+        "fields": {
+          "name": {
+            "source": "Claret Advance Training Wear",
+            "pt": "Roupa de Treino Avançada Bordô"
+          }
+        }
+      },
+      {
+        "index": 2627,
+        "id": "set_272_1",
+        "fields": {
+          "name": {
+            "source": "Claret Advance Training Wear",
+            "pt": "Roupa de Treino Avançada Bordô"
+          }
+        }
+      },
+      {
+        "index": 2628,
+        "id": "set_1003_0",
+        "fields": {
+          "name": {
+            "source": "Opening Kimono Outfit",
+            "pt": "Traje de Kimono de Abertura"
+          },
+          "description": {
+            "source": "Limited Opening Packages 2022",
+            "pt": "Pacotes Limitados de Abertura de 2022"
+          }
+        }
+      },
+      {
+        "index": 2629,
+        "id": "set_1003_1",
+        "fields": {
+          "name": {
+            "source": "Opening Kimono Outfit",
+            "pt": "Traje de Kimono de Abertura"
+          },
+          "description": {
+            "source": "Limited Opening Packages 2022",
+            "pt": "Pacotes Limitados de Abertura de 2022"
+          }
+        }
+      },
+      {
+        "index": 2630,
+        "id": "set_941_0",
+        "fields": {
+          "name": {
+            "source": "Aka-Tsuki Robe",
+            "pt": "Túnica Aka-Tsuki"
+          },
+          "description": {
+            "source": "Limited Opening Packages 2022",
+            "pt": "Pacotes Limitados de Abertura de 2022"
+          }
+        }
+      },
+      {
+        "index": 2631,
+        "id": "set_941_1",
+        "fields": {
+          "name": {
+            "source": "Aka-Tsuki Robe",
+            "pt": "Túnica Aka-Tsuki"
+          },
+          "description": {
+            "source": "Limited Opening Packages 2022",
+            "pt": "Pacotes Limitados de Abertura de 2022"
+          }
+        }
+      },
+      {
+        "index": 2632,
+        "id": "set_169_0",
+        "fields": {
+          "name": {
+            "source": "Light Blue Print Kimono",
+            "pt": "Kimono de Estampa Azul-clara"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2633,
+        "id": "set_169_1",
+        "fields": {
+          "name": {
+            "source": "Light Blue Print Kimono",
+            "pt": "Kimono de Estampa Azul-clara"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2634,
+        "id": "set_170_0",
+        "fields": {
+          "name": {
+            "source": "Blue Cloud Print Kimono",
+            "pt": "Kimono com Estampa de Nuvens Azuis"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2635,
+        "id": "set_170_1",
+        "fields": {
+          "name": {
+            "source": "Blue Cloud Print Kimono",
+            "pt": "Kimono com Estampa de Nuvens Azuis"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2636,
+        "id": "set_171_0",
+        "fields": {
+          "name": {
+            "source": "Black Cloud Print Kimono",
+            "pt": "Kimono com Estampa de Nuvens Pretas"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2637,
+        "id": "set_171_1",
+        "fields": {
+          "name": {
+            "source": "Black Cloud Print Kimono",
+            "pt": "Kimono com Estampa de Nuvens Pretas"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2638,
+        "id": "set_162_0",
+        "fields": {
+          "name": {
+            "source": "Hanami Print Pink Kimono",
+            "pt": "Kimono Rosa com Estampa Hanami"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2639,
+        "id": "set_162_1",
+        "fields": {
+          "name": {
+            "source": "Hanami Print Pink Kimono",
+            "pt": "Kimono Rosa com Estampa Hanami"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2640,
+        "id": "set_163_0",
+        "fields": {
+          "name": {
+            "source": "Pink Karuta",
+            "pt": "Karuta Rosa"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2641,
+        "id": "set_163_1",
+        "fields": {
+          "name": {
+            "source": "Pink Karuta",
+            "pt": "Karuta Rosa"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2642,
+        "id": "set_172_0",
+        "fields": {
+          "name": {
+            "source": "Hunter Ninja Armor",
+            "pt": "Armadura de Ninja Caçador"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2643,
+        "id": "set_172_1",
+        "fields": {
+          "name": {
+            "source": "Hunter Ninja Armor",
+            "pt": "Armadura de Ninja Caçador"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2644,
+        "id": "set_159_0",
+        "fields": {
+          "name": {
+            "source": "Brown Kimono",
+            "pt": "Kimono Marrom"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2645,
+        "id": "set_159_1",
+        "fields": {
+          "name": {
+            "source": "Brown Kimono",
+            "pt": "Kimono Marrom"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2646,
+        "id": "set_174_0",
+        "fields": {
+          "name": {
+            "source": "Hanami Limited Kimono",
+            "pt": "Kimono Limitado de Hanami"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2647,
+        "id": "set_174_1",
+        "fields": {
+          "name": {
+            "source": "Hanami Limited Kimono",
+            "pt": "Kimono Limitado de Hanami"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2648,
+        "id": "set_158_0",
+        "fields": {
+          "name": {
+            "source": "Green Kunai Print Yukata",
+            "pt": "Yukata Verde com Estampa de Kunai"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2649,
+        "id": "set_158_1",
+        "fields": {
+          "name": {
+            "source": "Green Kunai Print Yukata",
+            "pt": "Yukata Verde com Estampa de Kunai"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2650,
+        "id": "set_157_0",
+        "fields": {
+          "name": {
+            "source": "Tiger Print Yukata",
+            "pt": "Yukata com Estampa de Tigre"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2651,
+        "id": "set_157_1",
+        "fields": {
+          "name": {
+            "source": "Tiger Print Yukata",
+            "pt": "Yukata com Estampa de Tigre"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2652,
+        "id": "set_167_0",
+        "fields": {
+          "name": {
+            "source": "Traditional Red Kimono",
+            "pt": "Kimono Tradicional Vermelho"
+          },
+          "description": {
+            "source": "Limited For Hanami Festival",
+            "pt": "Exclusivo do Festival Hanami"
+          }
+        }
+      },
+      {
+        "index": 2653,
+        "id": "set_167_1",
+        "fields": {
+          "name": {
+            "source": "Traditional Red Kimono",
+            "pt": "Kimono Tradicional Vermelho"
+          },
+          "description": {
+            "source": "Limited For Hanami Festival",
+            "pt": "Exclusivo do Festival Hanami"
+          }
+        }
+      },
+      {
+        "index": 2654,
+        "id": "set_161_0",
+        "fields": {
+          "name": {
+            "source": "Hanami Spring Outfit",
+            "pt": "Traje de Primavera Hanami"
+          },
+          "description": {
+            "source": "Limited For Hanami Festival",
+            "pt": "Exclusivo do Festival Hanami"
+          }
+        }
+      },
+      {
+        "index": 2655,
+        "id": "set_161_1",
+        "fields": {
+          "name": {
+            "source": "Hanami Spring Outfit",
+            "pt": "Traje de Primavera Hanami"
+          },
+          "description": {
+            "source": "Limited For Hanami Festival",
+            "pt": "Exclusivo do Festival Hanami"
+          }
+        }
+      },
+      {
+        "index": 2656,
+        "id": "set_165_0",
+        "fields": {
+          "name": {
+            "source": "Vagrant Ninja Outfit",
+            "pt": "Traje de Ninja Errante"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2657,
+        "id": "set_165_1",
+        "fields": {
+          "name": {
+            "source": "Vagrant Ninja Outfit",
+            "pt": "Traje de Ninja Errante"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2658,
+        "id": "set_160_0",
+        "fields": {
+          "name": {
+            "source": "Tactical Shinobi Overalls",
+            "pt": "Macacão Tático Shinobi"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2659,
+        "id": "set_160_1",
+        "fields": {
+          "name": {
+            "source": "Tactical Shinobi Overalls",
+            "pt": "Macacão Tático Shinobi"
+          },
+          "description": {
+            "source": "Limited For hanami Festival 2022",
+            "pt": "Exclusivo do Festival Hanami de 2022"
+          }
+        }
+      },
+      {
+        "index": 2660,
+        "id": "set_156_0",
+        "fields": {
+          "name": {
+            "source": "Wavy Kung Fu Jinbei With Geta",
+            "pt": "Jinbei Ondulado de Kung Fu com Geta"
+          },
+          "description": {
+            "source": "Limited For Hanami Festival",
+            "pt": "Exclusivo do Festival Hanami"
+          }
+        }
+      },
+      {
+        "index": 2661,
+        "id": "set_156_1",
+        "fields": {
+          "name": {
+            "source": "Wavy Kung Fu Jinbei With Geta",
+            "pt": "Jinbei Ondulado de Kung Fu com Geta"
+          },
+          "description": {
+            "source": "Limited For Hanami Festival",
+            "pt": "Exclusivo do Festival Hanami"
+          }
+        }
+      },
+      {
+        "index": 2662,
+        "id": "set_84_0",
+        "fields": {
+          "name": {
+            "source": "Easter Classic Suit",
+            "pt": "Traje Clássico de Páscoa"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2663,
+        "id": "set_84_1",
+        "fields": {
+          "name": {
+            "source": "Easter Classic Suit",
+            "pt": "Traje Clássico de Páscoa"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2664,
+        "id": "set_416_0",
+        "fields": {
+          "name": {
+            "source": "Olive Green Advance Training Wear",
+            "pt": "Roupa de Treino Avançada Verde-oliva"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2665,
+        "id": "set_416_1",
+        "fields": {
+          "name": {
+            "source": "Olive Green Advance Training Wear",
+            "pt": "Roupa de Treino Avançada Verde-oliva"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2666,
+        "id": "set_417_0",
+        "fields": {
+          "name": {
+            "source": "Khaki Advance Training Wear",
+            "pt": "Roupa de Treino Avançada Cáqui"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2667,
+        "id": "set_417_1",
+        "fields": {
+          "name": {
+            "source": "Khaki Advance Training Wear",
+            "pt": "Roupa de Treino Avançada Cáqui"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2668,
+        "id": "set_418_0",
+        "fields": {
+          "name": {
+            "source": "Pastel Blue Advance Training Wear",
+            "pt": "Roupa de Treino Avançada Azul-pastel"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2669,
+        "id": "set_418_1",
+        "fields": {
+          "name": {
+            "source": "Pastel Blue Advance Training Wear",
+            "pt": "Roupa de Treino Avançada Azul-pastel"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2670,
+        "id": "set_419_0",
+        "fields": {
+          "name": {
+            "source": "Pistachio Advance Training Wear",
+            "pt": "Roupa de Treino Avançada Verde-pistache"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2671,
+        "id": "set_419_1",
+        "fields": {
+          "name": {
+            "source": "Pistachio Advance Training Wear",
+            "pt": "Roupa de Treino Avançada Verde-pistache"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2672,
+        "id": "set_456_0",
+        "fields": {
+          "name": {
+            "source": "Shadow Battlefield Action Suit",
+            "pt": "Traje de Ação das Sombras do Campo de Batalha"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2673,
+        "id": "set_456_1",
+        "fields": {
+          "name": {
+            "source": "Shadow Battlefield Action Suit",
+            "pt": "Traje de Ação das Sombras do Campo de Batalha"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2674,
+        "id": "set_457_0",
+        "fields": {
+          "name": {
+            "source": "Dark Red Battlefield Action Suit",
+            "pt": "Traje de Ação Vermelho-escuro do Campo de Batalha"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2675,
+        "id": "set_457_1",
+        "fields": {
+          "name": {
+            "source": "Dark Red Battlefield Action Suit",
+            "pt": "Traje de Ação Vermelho-escuro do Campo de Batalha"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2676,
+        "id": "set_458_0",
+        "fields": {
+          "name": {
+            "source": "Khaki Battlefield Action Suit",
+            "pt": "Traje de Ação Cáqui do Campo de Batalha"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2677,
+        "id": "set_458_1",
+        "fields": {
+          "name": {
+            "source": "Khaki Battlefield Action Suit",
+            "pt": "Traje de Ação Cáqui do Campo de Batalha"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2678,
+        "id": "set_459_0",
+        "fields": {
+          "name": {
+            "source": "Dark Green Battlefield Action Suit",
+            "pt": "Traje de Ação Verde-escuro do Campo de Batalha"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2679,
+        "id": "set_459_1",
+        "fields": {
+          "name": {
+            "source": "Dark Green Battlefield Action Suit",
+            "pt": "Traje de Ação Verde-escuro do Campo de Batalha"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2680,
+        "id": "set_526_0",
+        "fields": {
+          "name": {
+            "source": "Gray Samurai Wear",
+            "pt": "Traje Cinza de Samurai"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2681,
+        "id": "set_526_1",
+        "fields": {
+          "name": {
+            "source": "Gray Samurai Wear",
+            "pt": "Traje Cinza de Samurai"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2682,
+        "id": "set_527_0",
+        "fields": {
+          "name": {
+            "source": "Azure Samurai Wear",
+            "pt": "Traje Azul-celeste de Samurai"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2683,
+        "id": "set_527_1",
+        "fields": {
+          "name": {
+            "source": "Azure Samurai Wear",
+            "pt": "Traje Azul-celeste de Samurai"
+          },
+          "description": {
+            "source": "Fighter 2022 Limited Edition",
+            "pt": "Edição Limitada do Evento de Lutadores de 2022"
+          }
+        }
+      },
+      {
+        "index": 2684,
+        "id": "set_563_0",
+        "fields": {
+          "name": {
+            "source": "Classic Oxford Attire",
+            "pt": "Traje Clássico Oxford"
+          },
+          "description": {
+            "source": "Easter Event Limited Edition",
+            "pt": "Edição Limitada do Evento de Páscoa"
+          }
+        }
+      },
+      {
+        "index": 2685,
+        "id": "set_563_1",
+        "fields": {
+          "name": {
+            "source": "Classic Oxford Attire",
+            "pt": "Traje Clássico Oxford"
+          },
+          "description": {
+            "source": "Easter Event Limited Edition",
+            "pt": "Edição Limitada do Evento de Páscoa"
+          }
+        }
+      },
+      {
+        "index": 2686,
+        "id": "set_564_0",
+        "fields": {
+          "name": {
+            "source": "Royal Poet Attire",
+            "pt": "Traje de Poeta Real"
+          },
+          "description": {
+            "source": "Easter Event Limited Edition",
+            "pt": "Edição Limitada do Evento de Páscoa"
+          }
+        }
+      },
+      {
+        "index": 2687,
+        "id": "set_564_1",
+        "fields": {
+          "name": {
+            "source": "Royal Poet Attire",
+            "pt": "Traje de Poeta Real"
+          },
+          "description": {
+            "source": "Easter Event Limited Edition",
+            "pt": "Edição Limitada do Evento de Páscoa"
+          }
+        }
+      },
+      {
+        "index": 2688,
+        "id": "set_565_0",
+        "fields": {
+          "name": {
+            "source": "Funny Bunny Wear",
+            "pt": "Traje de Coelho Divertido"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2689,
+        "id": "set_565_1",
+        "fields": {
+          "name": {
+            "source": "Funny Bunny Wear",
+            "pt": "Traje de Coelho Divertido"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2690,
+        "id": "set_566_0",
+        "fields": {
+          "name": {
+            "source": "Charming Bunny Wear",
+            "pt": "Traje de Coelho Charmoso"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2691,
+        "id": "set_566_1",
+        "fields": {
+          "name": {
+            "source": "Charming Bunny Wear",
+            "pt": "Traje de Coelho Charmoso"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2692,
+        "id": "set_567_0",
+        "fields": {
+          "name": {
+            "source": "Cotton Tailed Training Suit",
+            "pt": "Traje de Treino com Cauda de Algodão"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2693,
+        "id": "set_567_1",
+        "fields": {
+          "name": {
+            "source": "Cotton Tailed Training Suit",
+            "pt": "Traje de Treino com Cauda de Algodão"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2694,
+        "id": "set_568_0",
+        "fields": {
+          "name": {
+            "source": "Cotton Tailed Action Suit",
+            "pt": "Traje de Ação com Cauda de Algodão"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2695,
+        "id": "set_568_1",
+        "fields": {
+          "name": {
+            "source": "Cotton Tailed Action Suit",
+            "pt": "Traje de Ação com Cauda de Algodão"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2696,
+        "id": "set_569_0",
+        "fields": {
+          "name": {
+            "source": "Egg Hunter Outfit",
+            "pt": "Traje de Caçador de Ovos"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2697,
+        "id": "set_569_1",
+        "fields": {
+          "name": {
+            "source": "Egg Hunter Outfit",
+            "pt": "Traje de Caçador de Ovos"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2698,
+        "id": "set_583_0",
+        "fields": {
+          "name": {
+            "source": "Intelligence Class Action Suit",
+            "pt": "Traje de Ação da Classe de Inteligência"
+          },
+          "description": {
+            "source": "Intelligence Class Action Suit",
+            "pt": "Traje de Ação da Classe de Inteligência"
+          }
+        }
+      },
+      {
+        "index": 2699,
+        "id": "set_583_1",
+        "fields": {
+          "name": {
+            "source": "Intelligence Class Action Suit",
+            "pt": "Traje de Ação da Classe de Inteligência"
+          },
+          "description": {
+            "source": "Intelligence Class Action Suit",
+            "pt": "Traje de Ação da Classe de Inteligência"
+          }
+        }
+      },
+      {
+        "index": 2700,
+        "id": "set_584_0",
+        "fields": {
+          "name": {
+            "source": "Surprise Attack Class Action Suit",
+            "pt": "Traje de Ação da Classe de Ataque Surpresa"
+          },
+          "description": {
+            "source": "Surprise Attack Class Action Suit",
+            "pt": "Traje de Ação da Classe de Ataque Surpresa"
+          }
+        }
+      },
+      {
+        "index": 2701,
+        "id": "set_584_1",
+        "fields": {
+          "name": {
+            "source": "Surprise Attack Class Action Suit",
+            "pt": "Traje de Ação da Classe de Ataque Surpresa"
+          },
+          "description": {
+            "source": "Surprise Attack Class Action Suit",
+            "pt": "Traje de Ação da Classe de Ataque Surpresa"
+          }
+        }
+      },
+      {
+        "index": 2702,
+        "id": "set_585_0",
+        "fields": {
+          "name": {
+            "source": "Sensor Class Action Suit",
+            "pt": "Traje de Ação da Classe Sensorial"
+          },
+          "description": {
+            "source": "Sensor Class Action Suit",
+            "pt": "Traje de Ação da Classe Sensorial"
+          }
+        }
+      },
+      {
+        "index": 2703,
+        "id": "set_585_1",
+        "fields": {
+          "name": {
+            "source": "Sensor Class Action Suit",
+            "pt": "Traje de Ação da Classe Sensorial"
+          },
+          "description": {
+            "source": "Sensor Class Action Suit",
+            "pt": "Traje de Ação da Classe Sensorial"
+          }
+        }
+      },
+      {
+        "index": 2704,
+        "id": "set_586_0",
+        "fields": {
+          "name": {
+            "source": "Heavy Attack Class Action Suit",
+            "pt": "Traje de Ação da Classe de Ataque Pesado"
+          },
+          "description": {
+            "source": "Heavy Attack Class Action Suit",
+            "pt": "Traje de Ação da Classe de Ataque Pesado"
+          }
+        }
+      },
+      {
+        "index": 2705,
+        "id": "set_586_1",
+        "fields": {
+          "name": {
+            "source": "Heavy Attack Class Action Suit",
+            "pt": "Traje de Ação da Classe de Ataque Pesado"
+          },
+          "description": {
+            "source": "Heavy Attack Class Action Suit",
+            "pt": "Traje de Ação da Classe de Ataque Pesado"
+          }
+        }
+      },
+      {
+        "index": 2706,
+        "id": "set_587_0",
+        "fields": {
+          "name": {
+            "source": "Medical Class Action Suit",
+            "pt": "Traje de Ação da Classe Médica"
+          },
+          "description": {
+            "source": "Medical Class Action Suit",
+            "pt": "Traje de Ação da Classe Médica"
+          }
+        }
+      },
+      {
+        "index": 2707,
+        "id": "set_587_1",
+        "fields": {
+          "name": {
+            "source": "Medical Class Action Suit",
+            "pt": "Traje de Ação da Classe Médica"
+          },
+          "description": {
+            "source": "Medical Class Action Suit",
+            "pt": "Traje de Ação da Classe Médica"
+          }
+        }
+      },
+      {
+        "index": 2708,
+        "id": "set_588_0",
+        "fields": {
+          "name": {
+            "source": "Tensai Special Jounin Suit",
+            "pt": "Traje de Jounin Especial Tensai"
+          },
+          "description": {
+            "source": "Tensai Special Jounin Suit",
+            "pt": "Traje de Jounin Especial Tensai"
+          }
+        }
+      },
+      {
+        "index": 2709,
+        "id": "set_588_1",
+        "fields": {
+          "name": {
+            "source": "Tensai Special Jounin Suit",
+            "pt": "Traje de Jounin Especial Tensai"
+          },
+          "description": {
+            "source": "Tensai Special Jounin Suit",
+            "pt": "Traje de Jounin Especial Tensai"
+          }
+        }
+      },
+      {
+        "index": 2710,
+        "id": "set_593_0",
+        "fields": {
+          "name": {
+            "source": "Traditional Happi Coat",
+            "pt": "Casaco Happi Tradicional"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2711,
+        "id": "set_593_1",
+        "fields": {
+          "name": {
+            "source": "Traditional Happi Coat",
+            "pt": "Casaco Happi Tradicional"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2712,
+        "id": "set_594_0",
+        "fields": {
+          "name": {
+            "source": "Traditional Performance Coat",
+            "pt": "Casaco Tradicional de Apresentação"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2713,
+        "id": "set_594_1",
+        "fields": {
+          "name": {
+            "source": "Traditional Performance Coat",
+            "pt": "Casaco Tradicional de Apresentação"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2714,
+        "id": "set_595_0",
+        "fields": {
+          "name": {
+            "source": "Traditional Matsuri Yukata",
+            "pt": "Yukata Matsuri Tradicional"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2715,
+        "id": "set_595_1",
+        "fields": {
+          "name": {
+            "source": "Traditional Matsuri Yukata",
+            "pt": "Yukata Matsuri Tradicional"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2716,
+        "id": "set_605_0",
+        "fields": {
+          "name": {
+            "source": "White Combat Suit",
+            "pt": "Traje Branco de Combate"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2717,
+        "id": "set_605_1",
+        "fields": {
+          "name": {
+            "source": "White Combat Suit",
+            "pt": "Traje Branco de Combate"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2718,
+        "id": "set_613_0",
+        "fields": {
+          "name": {
+            "source": "Bousou Turkey Suit",
+            "pt": "Traje de Peru Bousou"
+          },
+          "description": {
+            "source": "Special set for someone who has good friends!",
+            "pt": "Conjunto especial para quem tem bons amigos!"
+          }
+        }
+      },
+      {
+        "index": 2719,
+        "id": "set_613_1",
+        "fields": {
+          "name": {
+            "source": "Bousou Turkey Suit",
+            "pt": "Traje de Peru Bousou"
+          },
+          "description": {
+            "source": "Special set for someone who has good friends!",
+            "pt": "Conjunto especial para quem tem bons amigos!"
+          }
+        }
+      },
+      {
+        "index": 2720,
+        "id": "set_614_0",
+        "fields": {
+          "name": {
+            "source": "Turkey Hunter Suit",
+            "pt": "Traje de Caçador de Perus"
+          },
+          "description": {
+            "source": "Special set for someone who has good friends!",
+            "pt": "Conjunto especial para quem tem bons amigos!"
+          }
+        }
+      },
+      {
+        "index": 2721,
+        "id": "set_614_1",
+        "fields": {
+          "name": {
+            "source": "Turkey Hunter Suit",
+            "pt": "Traje de Caçador de Perus"
+          },
+          "description": {
+            "source": "Special set for someone who has good friends!",
+            "pt": "Conjunto especial para quem tem bons amigos!"
+          }
+        }
+      },
+      {
+        "index": 2722,
+        "id": "set_615_0",
+        "fields": {
+          "name": {
+            "source": "Turkey Chef Uniform",
+            "pt": "Uniforme de Chef de Peru"
+          },
+          "description": {
+            "source": "Special set for someone who has good friends!",
+            "pt": "Conjunto especial para quem tem bons amigos!"
+          }
+        }
+      },
+      {
+        "index": 2723,
+        "id": "set_615_1",
+        "fields": {
+          "name": {
+            "source": "Turkey Chef Uniform",
+            "pt": "Uniforme de Chef de Peru"
+          },
+          "description": {
+            "source": "Special set for someone who has good friends!",
+            "pt": "Conjunto especial para quem tem bons amigos!"
+          }
+        }
+      },
+      {
+        "index": 2724,
+        "id": "set_852_0",
+        "fields": {
+          "name": {
+            "source": "Rapa Nui Tunic",
+            "pt": "Túnica Rapa Nui"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2725,
+        "id": "set_852_1",
+        "fields": {
+          "name": {
+            "source": "Rapa Nui Tunic",
+            "pt": "Túnica Rapa Nui"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2726,
+        "id": "set_1030_0",
+        "fields": {
+          "name": {
+            "source": "Traditional Matsuri Yukata I",
+            "pt": "Yukata Matsuri Tradicional I"
+          },
+          "description": {
+            "source": "Limited Summer Popsicle 2022",
+            "pt": "Exclusivo do Picolé de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2727,
+        "id": "set_1030_1",
+        "fields": {
+          "name": {
+            "source": "Traditional Matsuri Yukata I",
+            "pt": "Yukata Matsuri Tradicional I"
+          },
+          "description": {
+            "source": "Limited Summer Popsicle 2022",
+            "pt": "Exclusivo do Picolé de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2728,
+        "id": "set_1047_0",
+        "fields": {
+          "name": {
+            "source": "Traditional Matsuri Yukata II",
+            "pt": "Yukata Matsuri Tradicional II"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2729,
+        "id": "set_1047_1",
+        "fields": {
+          "name": {
+            "source": "Traditional Matsuri Yukata II",
+            "pt": "Yukata Matsuri Tradicional II"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2730,
+        "id": "set_1051_0",
+        "fields": {
+          "name": {
+            "source": "Debonair Casual Attire",
+            "pt": "Traje Casual Elegante"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2731,
+        "id": "set_1051_1",
+        "fields": {
+          "name": {
+            "source": "Debonair Casual Attire",
+            "pt": "Traje Casual Elegante"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2732,
+        "id": "set_1052_0",
+        "fields": {
+          "name": {
+            "source": "Steel Lion Set",
+            "pt": "Conjunto do Leão de Aço"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2733,
+        "id": "set_1052_1",
+        "fields": {
+          "name": {
+            "source": "Steel Lion Set",
+            "pt": "Conjunto do Leão de Aço"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2734,
+        "id": "set_747_0",
+        "fields": {
+          "name": {
+            "source": "Crimson Bunny Suit",
+            "pt": "Traje de Coelho Carmesim"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2735,
+        "id": "set_747_1",
+        "fields": {
+          "name": {
+            "source": "Crimson Bunny Suit",
+            "pt": "Traje de Coelho Carmesim"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2736,
+        "id": "set_786_0",
+        "fields": {
+          "name": {
+            "source": "Nightstalkers Suit",
+            "pt": "Traje de Predadores Noturnos"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2737,
+        "id": "set_786_1",
+        "fields": {
+          "name": {
+            "source": "Nightstalkers Suit",
+            "pt": "Traje de Predadores Noturnos"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2738,
+        "id": "set_745_0",
+        "fields": {
+          "name": {
+            "source": "Ninja Special Operation Armor Lv1",
+            "pt": "Armadura Ninja de Operações Especiais Nv. 1"
+          },
+          "description": {
+            "source": "Ninja Special Operation Armor Lv1",
+            "pt": "Armadura Ninja de Operações Especiais Nv. 1"
+          }
+        }
+      },
+      {
+        "index": 2739,
+        "id": "set_745_1",
+        "fields": {
+          "name": {
+            "source": "Ninja Special Operation Armor Lv1",
+            "pt": "Armadura Ninja de Operações Especiais Nv. 1"
+          },
+          "description": {
+            "source": "Ninja Special Operation Armor Lv1",
+            "pt": "Armadura Ninja de Operações Especiais Nv. 1"
+          }
+        }
+      },
+      {
+        "index": 2740,
+        "id": "set_746_0",
+        "fields": {
+          "name": {
+            "source": "Pinky Suit",
+            "pt": "Traje Rosado"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2741,
+        "id": "set_746_1",
+        "fields": {
+          "name": {
+            "source": "Pinky Suit",
+            "pt": "Traje Rosado"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2742,
+        "id": "set_1206_0",
+        "fields": {
+          "name": {
+            "source": "Colorful Clown Suit",
+            "pt": "Traje de Palhaço Colorido"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2743,
+        "id": "set_1206_1",
+        "fields": {
+          "name": {
+            "source": "Colorful Clown Suit",
+            "pt": "Traje de Palhaço Colorido"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2744,
+        "id": "set_1248_0",
+        "fields": {
+          "name": {
+            "source": "Summer Stylish Suit",
+            "pt": "Traje Estiloso de Verão"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2745,
+        "id": "set_1248_1",
+        "fields": {
+          "name": {
+            "source": "Summer Stylish Suit",
+            "pt": "Traje Estiloso de Verão"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2746,
+        "id": "set_1005_0",
+        "fields": {
+          "name": {
+            "source": "Explorers Set",
+            "pt": "Conjunto de Exploradores"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2747,
+        "id": "set_1005_1",
+        "fields": {
+          "name": {
+            "source": "Explorers Set",
+            "pt": "Conjunto de Exploradores"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2748,
+        "id": "set_1006_0",
+        "fields": {
+          "name": {
+            "source": "Aboriginal Set",
+            "pt": "Conjunto Aborígene"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2749,
+        "id": "set_1006_1",
+        "fields": {
+          "name": {
+            "source": "Aboriginal Set",
+            "pt": "Conjunto Aborígene"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2750,
+        "id": "set_1007_0",
+        "fields": {
+          "name": {
+            "source": "Rock Armor",
+            "pt": "Armadura de Rocha"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2751,
+        "id": "set_1007_1",
+        "fields": {
+          "name": {
+            "source": "Rock Armor",
+            "pt": "Armadura de Rocha"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2752,
+        "id": "set_1095_0",
+        "fields": {
+          "name": {
+            "source": "Sacred White Suit",
+            "pt": "Traje Branco Sagrado"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2753,
+        "id": "set_1095_1",
+        "fields": {
+          "name": {
+            "source": "Sacred White Suit",
+            "pt": "Traje Branco Sagrado"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2754,
+        "id": "set_1107_0",
+        "fields": {
+          "name": {
+            "source": "Sky Knight Suit",
+            "pt": "Traje de Cavaleiro do Céu"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2755,
+        "id": "set_1107_1",
+        "fields": {
+          "name": {
+            "source": "Sky Knight Suit",
+            "pt": "Traje de Cavaleiro do Céu"
+          },
+          "description": {
+            "source": "Easter 2022 Limited Edition",
+            "pt": "Edição Limitada de Páscoa de 2022"
+          }
+        }
+      },
+      {
+        "index": 2756,
+        "id": "set_1140_0",
+        "fields": {
+          "name": {
+            "source": "Black Majesty",
+            "pt": "Majestade Negra"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2757,
+        "id": "set_1140_1",
+        "fields": {
+          "name": {
+            "source": "Black Majesty",
+            "pt": "Majestade Negra"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2758,
+        "id": "set_1141_0",
+        "fields": {
+          "name": {
+            "source": "Magatama Guardian",
+            "pt": "Guardião de Magatama"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2759,
+        "id": "set_1141_1",
+        "fields": {
+          "name": {
+            "source": "Magatama Guardian",
+            "pt": "Guardião de Magatama"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2760,
+        "id": "set_1142_0",
+        "fields": {
+          "name": {
+            "source": "Sakura Silk",
+            "pt": "Seda Sakura"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2761,
+        "id": "set_1142_1",
+        "fields": {
+          "name": {
+            "source": "Sakura Silk",
+            "pt": "Seda Sakura"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2762,
+        "id": "set_1148_0",
+        "fields": {
+          "name": {
+            "source": "Scarecrow Cloak",
+            "pt": "Manto de Espantalho"
+          },
+          "description": {
+            "source": "Halloween 2022 Scarecrow Limited Clothing",
+            "pt": "Vestimenta Limitada de Espantalho de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2763,
+        "id": "set_1148_1",
+        "fields": {
+          "name": {
+            "source": "Scarecrow Cloak",
+            "pt": "Manto de Espantalho"
+          },
+          "description": {
+            "source": "Halloween 2022 Scarecrow Limited Clothing",
+            "pt": "Vestimenta Limitada de Espantalho de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2764,
+        "id": "set_1153_0",
+        "fields": {
+          "name": {
+            "source": "Haunted Pumpkin Armor",
+            "pt": "Armadura de Abóbora Assombrada"
+          },
+          "description": {
+            "source": "Halloween 2022 Limited Clothing",
+            "pt": "Vestimenta Limitada de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2765,
+        "id": "set_1153_1",
+        "fields": {
+          "name": {
+            "source": "Haunted Pumpkin Armor",
+            "pt": "Armadura de Abóbora Assombrada"
+          },
+          "description": {
+            "source": "Halloween 2022 Limited Clothing",
+            "pt": "Vestimenta Limitada de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2766,
+        "id": "set_1154_0",
+        "fields": {
+          "name": {
+            "source": "Ninja Reaper Clothing",
+            "pt": "Traje de Ninja Ceifador"
+          },
+          "description": {
+            "source": "Halloween 2022 Limited Clothing",
+            "pt": "Vestimenta Limitada de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2767,
+        "id": "set_1154_1",
+        "fields": {
+          "name": {
+            "source": "Ninja Reaper Clothing",
+            "pt": "Traje de Ninja Ceifador"
+          },
+          "description": {
+            "source": "Halloween 2022 Limited Clothing",
+            "pt": "Vestimenta Limitada de Halloween de 2022"
+          }
+        }
+      },
+      {
+        "index": 2768,
+        "id": "set_648_0",
+        "fields": {
+          "name": {
+            "source": "Senior Kari Suit",
+            "pt": "Traje Kari Sênior"
+          },
+          "description": {
+            "source": "Friendship Set Edition",
+            "pt": "Edição do Conjunto da Amizade"
+          }
+        }
+      },
+      {
+        "index": 2769,
+        "id": "set_648_1",
+        "fields": {
+          "name": {
+            "source": "Senior Kari Suit",
+            "pt": "Traje Kari Sênior"
+          },
+          "description": {
+            "source": "Friendship Set Edition",
+            "pt": "Edição do Conjunto da Amizade"
+          }
+        }
+      },
+      {
+        "index": 2770,
+        "id": "set_659_0",
+        "fields": {
+          "name": {
+            "source": "Nocturnal Vagrant Suit",
+            "pt": "Traje de Errante Noturno"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2771,
+        "id": "set_659_1",
+        "fields": {
+          "name": {
+            "source": "Nocturnal Vagrant Suit",
+            "pt": "Traje de Errante Noturno"
+          },
+          "description": {
+            "source": "Summer 2022 Limited Edition",
+            "pt": "Edição Limitada de Verão de 2022"
+          }
+        }
+      },
+      {
+        "index": 2772,
+        "id": "set_685_0",
+        "fields": {
+          "name": {
+            "source": "Legendary Kyubi Suit",
+            "pt": "Traje Lendário de Kyubi"
+          },
+          "description": {
+            "source": "Spending Reward Limited Edition",
+            "pt": "Edição Limitada de Recompensa por Gastos"
+          }
+        }
+      },
+      {
+        "index": 2773,
+        "id": "set_685_1",
+        "fields": {
+          "name": {
+            "source": "Legendary Kyubi Suit",
+            "pt": "Traje Lendário de Kyubi"
+          },
+          "description": {
+            "source": "Spending Reward Limited Edition",
+            "pt": "Edição Limitada de Recompensa por Gastos"
+          }
+        }
+      },
+      {
+        "index": 2774,
+        "id": "set_1093_0",
+        "fields": {
+          "name": {
+            "source": "Masquerade Suit",
+            "pt": "Traje de Baile de Máscaras"
+          },
+          "description": {
+            "source": "Friendship Set Edition",
+            "pt": "Edição do Conjunto da Amizade"
+          }
+        }
+      },
+      {
+        "index": 2775,
+        "id": "set_1093_1",
+        "fields": {
+          "name": {
+            "source": "Masquerade Suit",
+            "pt": "Traje de Baile de Máscaras"
+          },
+          "description": {
+            "source": "Friendship Set Edition",
+            "pt": "Edição do Conjunto da Amizade"
+          }
+        }
+      },
+      {
+        "index": 2776,
+        "id": "set_1267_0",
+        "fields": {
+          "name": {
+            "source": "Yamabushi Tengu Suit",
+            "pt": "Traje de Yamabushi Tengu"
+          },
+          "description": {
+            "source": "Limited Thanksgiving 2022",
+            "pt": "Exclusivo da Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2777,
+        "id": "set_1267_1",
+        "fields": {
+          "name": {
+            "source": "Yamabushi Tengu Suit",
+            "pt": "Traje de Yamabushi Tengu"
+          },
+          "description": {
+            "source": "Limited Thanksgiving 2022",
+            "pt": "Exclusivo da Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2778,
+        "id": "set_83_0",
+        "fields": {
+          "name": {
+            "source": "Officer Suit",
+            "pt": "Traje de Oficial"
+          }
+        }
+      },
+      {
+        "index": 2779,
+        "id": "set_83_1",
+        "fields": {
+          "name": {
+            "source": "Officer Suit",
+            "pt": "Traje de Oficial"
+          }
+        }
+      },
+      {
+        "index": 2780,
+        "id": "set_804_0",
+        "fields": {
+          "name": {
+            "source": "Native Indian Leather Clothing",
+            "pt": "Vestimenta Indígena Americana de Couro"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2781,
+        "id": "set_804_1",
+        "fields": {
+          "name": {
+            "source": "Native Indian Leather Clothing",
+            "pt": "Vestimenta Indígena Americana de Couro"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2782,
+        "id": "set_805_0",
+        "fields": {
+          "name": {
+            "source": "Native Indian Clothing",
+            "pt": "Vestimenta Indígena Americana"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2783,
+        "id": "set_805_1",
+        "fields": {
+          "name": {
+            "source": "Native Indian Clothing",
+            "pt": "Vestimenta Indígena Americana"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2784,
+        "id": "set_806_0",
+        "fields": {
+          "name": {
+            "source": "Pilgrim Clothing",
+            "pt": "Vestimenta de Peregrino"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2785,
+        "id": "set_806_1",
+        "fields": {
+          "name": {
+            "source": "Pilgrim Clothing",
+            "pt": "Vestimenta de Peregrino"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2786,
+        "id": "set_978_0",
+        "fields": {
+          "name": {
+            "source": "American Football Set (Red)",
+            "pt": "Conjunto de Futebol Americano (Vermelho)"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2787,
+        "id": "set_978_1",
+        "fields": {
+          "name": {
+            "source": "American Football Set (Red)",
+            "pt": "Conjunto de Futebol Americano (Vermelho)"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2788,
+        "id": "set_979_0",
+        "fields": {
+          "name": {
+            "source": "American Football Set (Blue)",
+            "pt": "Conjunto de Futebol Americano (Azul)"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2789,
+        "id": "set_979_1",
+        "fields": {
+          "name": {
+            "source": "American Football Set (Blue)",
+            "pt": "Conjunto de Futebol Americano (Azul)"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2790,
+        "id": "set_1070_0",
+        "fields": {
+          "name": {
+            "source": "Inquisitor Suit",
+            "pt": "Traje de Inquisidor"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2791,
+        "id": "set_1070_1",
+        "fields": {
+          "name": {
+            "source": "Inquisitor Suit",
+            "pt": "Traje de Inquisidor"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2792,
+        "id": "set_1071_0",
+        "fields": {
+          "name": {
+            "source": "Lucky Turkey Suit",
+            "pt": "Traje de Peru da Sorte"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2793,
+        "id": "set_1071_1",
+        "fields": {
+          "name": {
+            "source": "Lucky Turkey Suit",
+            "pt": "Traje de Peru da Sorte"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2794,
+        "id": "set_1072_0",
+        "fields": {
+          "name": {
+            "source": "Sharpshooter Suit",
+            "pt": "Traje de Atirador de Elite"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2795,
+        "id": "set_1072_1",
+        "fields": {
+          "name": {
+            "source": "Sharpshooter Suit",
+            "pt": "Traje de Atirador de Elite"
+          },
+          "description": {
+            "source": "Thanksgiving 2022 Limited Edition",
+            "pt": "Edição Limitada de Ação de Graças de 2022"
+          }
+        }
+      },
+      {
+        "index": 2796,
+        "id": "set_620_0",
+        "fields": {
+          "name": {
+            "source": "Classic Xmas Suit",
+            "pt": "Traje Clássico de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Clothing",
+            "pt": "Vestimenta Limitada de Natal de 2022"
+          }
+        }
+      },
+      {
+        "index": 2797,
+        "id": "set_620_1",
+        "fields": {
+          "name": {
+            "source": "Classic Xmas Skirt",
+            "pt": "Saia Clássica de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Clothing",
+            "pt": "Vestimenta Limitada de Natal de 2022"
+          }
+        }
+      },
+      {
+        "index": 2798,
+        "id": "set_982_0",
+        "fields": {
+          "name": {
+            "source": "Noble Christmas Outfit",
+            "pt": "Traje Nobre de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Clothing",
+            "pt": "Vestimenta Limitada de Natal de 2022"
+          }
+        }
+      },
+      {
+        "index": 2799,
+        "id": "set_982_1",
+        "fields": {
+          "name": {
+            "source": "Noble Christmas Outfit",
+            "pt": "Traje Nobre de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas 2022 Clothing",
+            "pt": "Vestimenta Limitada de Natal de 2022"
+          }
+        }
+      },
+      {
+        "index": 2800,
+        "id": "set_339_0",
+        "fields": {
+          "name": {
+            "source": "Black Tie Attire",
+            "pt": "Traje Black Tie"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2801,
+        "id": "set_339_1",
+        "fields": {
+          "name": {
+            "source": "Black Tie Attire",
+            "pt": "Traje Black Tie"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2802,
+        "id": "set_995_0",
+        "fields": {
+          "name": {
+            "source": "Supple Tunic of Nobility",
+            "pt": "Túnica Flexível da Nobreza"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2803,
+        "id": "set_995_1",
+        "fields": {
+          "name": {
+            "source": "Supple Tunic of Nobility",
+            "pt": "Túnica Flexível da Nobreza"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2804,
+        "id": "set_996_0",
+        "fields": {
+          "name": {
+            "source": "Elegant Tunic of Nobility",
+            "pt": "Túnica Elegante da Nobreza"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2805,
+        "id": "set_996_1",
+        "fields": {
+          "name": {
+            "source": "Elegant Tunic of Nobility",
+            "pt": "Túnica Elegante da Nobreza"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto Limitado do Evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 2806,
+        "id": "set_682_0",
+        "fields": {
+          "name": {
+            "source": "Shinobi World Arena Suit",
+            "pt": "Traje da Arena Mundial Shinobi"
+          },
+          "description": {
+            "source": "Limited Anniversaty Event Set",
+            "pt": "Conjunto Limitado do Evento de Aniversário"
+          }
+        }
+      },
+      {
+        "index": 2807,
+        "id": "set_682_1",
+        "fields": {
+          "name": {
+            "source": "Shinobi World Arena Suit",
+            "pt": "Traje da Arena Mundial Shinobi"
+          },
+          "description": {
+            "source": "Limited Anniversaty Event Set",
+            "pt": "Conjunto Limitado do Evento de Aniversário"
+          }
+        }
+      },
+      {
+        "index": 2808,
+        "id": "set_683_0",
+        "fields": {
+          "name": {
+            "source": "Shinobi Arena Winner Ninja Armor",
+            "pt": "Armadura Ninja do Vencedor da Arena Shinobi"
+          },
+          "description": {
+            "source": "Limited Anniversaty Event Set",
+            "pt": "Conjunto Limitado do Evento de Aniversário"
+          }
+        }
+      },
+      {
+        "index": 2809,
+        "id": "set_683_1",
+        "fields": {
+          "name": {
+            "source": "Shinobi Arena Winner Ninja Armor",
+            "pt": "Armadura Ninja do Vencedor da Arena Shinobi"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Set",
+            "pt": "Conjunto Limitado do Evento de Aniversário"
+          }
+        }
+      },
+      {
+        "index": 2810,
+        "id": "set_769_0",
+        "fields": {
+          "name": {
+            "source": "Tail Hunter Suit",
+            "pt": "Traje de Caçador de Caudas"
+          },
+          "description": {
+            "source": "Tail Hunter Set",
+            "pt": "Conjunto de Caçador de Caudas"
+          }
+        }
+      },
+      {
+        "index": 2811,
+        "id": "set_769_1",
+        "fields": {
+          "name": {
+            "source": "Tail Hunter Suit",
+            "pt": "Traje de Caçador de Caudas"
+          },
+          "description": {
+            "source": "Tail Hunter Set",
+            "pt": "Conjunto de Caçador de Caudas"
+          }
+        }
+      },
+      {
+        "index": 2812,
+        "id": "set_1180_0",
+        "fields": {
+          "name": {
+            "source": "Traditional Ninja Suit",
+            "pt": "Traje Ninja Tradicional"
+          },
+          "description": {
+            "source": "Traditional Ninja Suit",
+            "pt": "Traje Ninja Tradicional"
+          }
+        }
+      },
+      {
+        "index": 2813,
+        "id": "set_1180_1",
+        "fields": {
+          "name": {
+            "source": "Traditional Ninja Suit",
+            "pt": "Traje Ninja Tradicional"
+          },
+          "description": {
+            "source": "Traditional Ninja Suit",
+            "pt": "Traje Ninja Tradicional"
+          }
+        }
+      },
+      {
+        "index": 2814,
+        "id": "set_1181_0",
+        "fields": {
+          "name": {
+            "source": "Fighting Ninja Suit",
+            "pt": "Traje de Ninja Combatente"
+          },
+          "description": {
+            "source": "Fighting Ninja Suit",
+            "pt": "Traje de Ninja Combatente"
+          }
+        }
+      },
+      {
+        "index": 2815,
+        "id": "set_1181_1",
+        "fields": {
+          "name": {
+            "source": "Fighting Ninja Suit",
+            "pt": "Traje de Ninja Combatente"
+          },
+          "description": {
+            "source": "Fighting Ninja Suit",
+            "pt": "Traje de Ninja Combatente"
+          }
+        }
+      },
+      {
+        "index": 2816,
+        "id": "set_1183_0",
+        "fields": {
+          "name": {
+            "source": "Mech Ninja Suit",
+            "pt": "Traje de Ninja Mecânico"
+          },
+          "description": {
+            "source": "Mech Ninja Suit",
+            "pt": "Traje de Ninja Mecânico"
+          }
+        }
+      },
+      {
+        "index": 2817,
+        "id": "set_1183_1",
+        "fields": {
+          "name": {
+            "source": "Mech Ninja Suit",
+            "pt": "Traje de Ninja Mecânico"
+          },
+          "description": {
+            "source": "Mech Ninja Suit",
+            "pt": "Traje de Ninja Mecânico"
+          }
+        }
+      },
+      {
+        "index": 2818,
+        "id": "set_942_0",
+        "fields": {
+          "name": {
+            "source": "Senior Ninja Tutor Suit",
+            "pt": "Traje de Tutor Ninja Sênior"
+          },
+          "description": {
+            "source": "Senior Ninja Tutor Suit",
+            "pt": "Traje de Tutor Ninja Sênior"
+          }
+        }
+      },
+      {
+        "index": 2819,
+        "id": "set_942_1",
+        "fields": {
+          "name": {
+            "source": "Senior Ninja Tutor Suit",
+            "pt": "Traje de Tutor Ninja Sênior"
+          },
+          "description": {
+            "source": "Senior Ninja Tutor Suit",
+            "pt": "Traje de Tutor Ninja Sênior"
+          }
+        }
+      },
+      {
+        "index": 2820,
+        "id": "set_1171_0",
+        "fields": {
+          "name": {
+            "source": "Special Curse Ninja Suit",
+            "pt": "Traje Ninja da Maldição Especial"
+          },
+          "description": {
+            "source": "Special Curse Ninja Suit",
+            "pt": "Traje Ninja da Maldição Especial"
+          }
+        }
+      },
+      {
+        "index": 2821,
+        "id": "set_1171_1",
+        "fields": {
+          "name": {
+            "source": "Special Curse Ninja Suit",
+            "pt": "Traje Ninja da Maldição Especial"
+          },
+          "description": {
+            "source": "Special Curse Ninja Suit",
+            "pt": "Traje Ninja da Maldição Especial"
+          }
+        }
+      },
+      {
+        "index": 2822,
+        "id": "set_1155_0",
+        "fields": {
+          "name": {
+            "source": "Chakra Ancestor Suit",
+            "pt": "Traje do Ancestral do Chakra"
+          },
+          "description": {
+            "source": "Chakra Ancestor Suit",
+            "pt": "Traje do Ancestral do Chakra"
+          }
+        }
+      },
+      {
+        "index": 2823,
+        "id": "set_1155_1",
+        "fields": {
+          "name": {
+            "source": "Chakra Ancestor Suit",
+            "pt": "Traje do Ancestral do Chakra"
+          },
+          "description": {
+            "source": "Chakra Ancestor Suit",
+            "pt": "Traje do Ancestral do Chakra"
+          }
+        }
+      },
+      {
+        "index": 2824,
+        "id": "set_1242_0",
+        "fields": {
+          "name": {
+            "source": "Fire Ninja Elite Set",
+            "pt": "Conjunto de Ninja de Elite do Fogo"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Set",
+            "pt": "Conjunto Limitado do 2º Aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 2825,
+        "id": "set_1242_1",
+        "fields": {
+          "name": {
+            "source": "Fire Ninja Elite Set",
+            "pt": "Conjunto de Ninja de Elite do Fogo"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Set",
+            "pt": "Conjunto Limitado do 2º Aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 2826,
+        "id": "set_1243_0",
+        "fields": {
+          "name": {
+            "source": "Water Ninja Elite Set",
+            "pt": "Conjunto de Ninja de Elite da Água"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Set",
+            "pt": "Conjunto Limitado do 2º Aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 2827,
+        "id": "set_1243_1",
+        "fields": {
+          "name": {
+            "source": "Water Ninja Elite Set",
+            "pt": "Conjunto de Ninja de Elite da Água"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Set",
+            "pt": "Conjunto Limitado do 2º Aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 2828,
+        "id": "set_1244_0",
+        "fields": {
+          "name": {
+            "source": "Wind Ninja Elite Set",
+            "pt": "Conjunto de Ninja de Elite do Vento"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Set",
+            "pt": "Conjunto Limitado do 2º Aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 2829,
+        "id": "set_1244_1",
+        "fields": {
+          "name": {
+            "source": "Wind Ninja Elite Set",
+            "pt": "Conjunto de Ninja de Elite do Vento"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Set",
+            "pt": "Conjunto Limitado do 2º Aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 2830,
+        "id": "set_1245_0",
+        "fields": {
+          "name": {
+            "source": "Lightning Ninja Elite Set",
+            "pt": "Conjunto de Ninja de Elite do Relâmpago"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Set",
+            "pt": "Conjunto Limitado do 2º Aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 2831,
+        "id": "set_1245_1",
+        "fields": {
+          "name": {
+            "source": "Lightning Ninja Elite Set",
+            "pt": "Conjunto de Ninja de Elite do Relâmpago"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Set",
+            "pt": "Conjunto Limitado do 2º Aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 2832,
+        "id": "set_1246_0",
+        "fields": {
+          "name": {
+            "source": "Earth Ninja Elite Set",
+            "pt": "Conjunto de Ninja de Elite da Terra"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Set",
+            "pt": "Conjunto Limitado do 2º Aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 2833,
+        "id": "set_1246_1",
+        "fields": {
+          "name": {
+            "source": "Earth Ninja Elite Set",
+            "pt": "Conjunto de Ninja de Elite da Terra"
+          },
+          "description": {
+            "source": "Limited Ninja Sage 2nd Anniversary Set",
+            "pt": "Conjunto Limitado do 2º Aniversário de Ninja Sage"
+          }
+        }
+      },
+      {
+        "index": 2834,
+        "id": "set_1255_0",
+        "fields": {
+          "name": {
+            "source": "Night Tengu Suit",
+            "pt": "Traje de Tengu Noturno"
+          },
+          "description": {
+            "source": "Limited Night Tengu Custome Package Set",
+            "pt": "Conjunto Limitado do Pacote de Traje de Tengu Noturno"
+          }
+        }
+      },
+      {
+        "index": 2835,
+        "id": "set_1255_1",
+        "fields": {
+          "name": {
+            "source": "Night Tengu Suit",
+            "pt": "Traje de Tengu Noturno"
+          },
+          "description": {
+            "source": "Limited Night Tengu Custome Package Set",
+            "pt": "Conjunto Limitado do Pacote de Traje de Tengu Noturno"
+          }
+        }
+      },
+      {
+        "index": 2836,
+        "id": "set_1256_0",
+        "fields": {
+          "name": {
+            "source": "High Tech Suit",
+            "pt": "Traje de Alta Tecnologia"
+          },
+          "description": {
+            "source": "Limited High Tech Custome Package Set",
+            "pt": "Conjunto Limitado do Pacote de Traje de Alta Tecnologia"
+          }
+        }
+      },
+      {
+        "index": 2837,
+        "id": "set_1256_1",
+        "fields": {
+          "name": {
+            "source": "High Tech Suit",
+            "pt": "Traje de Alta Tecnologia"
+          },
+          "description": {
+            "source": "Limited High Tech Custome Package Set",
+            "pt": "Conjunto Limitado do Pacote de Traje de Alta Tecnologia"
+          }
+        }
+      },
+      {
+        "index": 2838,
+        "id": "set_1257_0",
+        "fields": {
+          "name": {
+            "source": "Conjurer Suit",
+            "pt": "Traje de Conjurador"
+          },
+          "description": {
+            "source": "Limited Conjurer Custome Package Set",
+            "pt": "Conjunto Limitado do Pacote de Traje de Conjurador"
+          }
+        }
+      },
+      {
+        "index": 2839,
+        "id": "set_1257_1",
+        "fields": {
+          "name": {
+            "source": "Conjurer Suit",
+            "pt": "Traje de Conjurador"
+          },
+          "description": {
+            "source": "Limited Conjurer Custome Package Set",
+            "pt": "Conjunto Limitado do Pacote de Traje de Conjurador"
+          }
+        }
+      },
+      {
+        "index": 2840,
+        "id": "set_1258_0",
+        "fields": {
+          "name": {
+            "source": "Saint Knight Suit",
+            "pt": "Traje de Cavaleiro Santo"
+          },
+          "description": {
+            "source": "Limited Saint Knight Custome Package Set",
+            "pt": "Conjunto Limitado do Pacote de Traje de Cavaleiro Santo"
+          }
+        }
+      },
+      {
+        "index": 2841,
+        "id": "set_1258_1",
+        "fields": {
+          "name": {
+            "source": "Saint Knight Suit",
+            "pt": "Traje de Cavaleiro Santo"
+          },
+          "description": {
+            "source": "Limited Saint Knight Custome Package Set",
+            "pt": "Conjunto Limitado do Pacote de Traje de Cavaleiro Santo"
+          }
+        }
+      },
+      {
+        "index": 2842,
+        "id": "set_1259_0",
+        "fields": {
+          "name": {
+            "source": "Magic Emissary Suit",
+            "pt": "Traje de Emissário Mágico"
+          },
+          "description": {
+            "source": "Limited Magic Emissary Custome Package Set",
+            "pt": "Conjunto Limitado do Pacote de Traje de Emissário Mágico"
+          }
+        }
+      },
+      {
+        "index": 2843,
+        "id": "set_1259_1",
+        "fields": {
+          "name": {
+            "source": "Magic Emissary Suit",
+            "pt": "Traje de Emissário Mágico"
+          },
+          "description": {
+            "source": "Limited Magic Emissary Custome Package Set",
+            "pt": "Conjunto Limitado do Pacote de Traje de Emissário Mágico"
+          }
+        }
+      },
+      {
+        "index": 2844,
+        "id": "set_1260_0",
+        "fields": {
+          "name": {
+            "source": "Cyborg Suit",
+            "pt": "Traje de Ciborgue"
+          },
+          "description": {
+            "source": "Limited Cyborg Custome Package Set",
+            "pt": "Conjunto Limitado do Pacote de Traje de Ciborgue"
+          }
+        }
+      },
+      {
+        "index": 2845,
+        "id": "set_1260_1",
+        "fields": {
+          "name": {
+            "source": "Cyborg Suit",
+            "pt": "Traje de Ciborgue"
+          },
+          "description": {
+            "source": "Limited Cyborg Custome Package Set",
+            "pt": "Conjunto Limitado do Pacote de Traje de Ciborgue"
+          }
+        }
+      },
+      {
+        "index": 2846,
+        "id": "set_1268_0",
+        "fields": {
+          "name": {
+            "source": "Fadli Costume",
+            "pt": "Traje de Fadli"
+          },
+          "description": {
+            "source": "Set exclusively just for Fadli Serenity.",
+            "pt": "Conjunto exclusivo para Fadli Serenity."
+          }
+        }
+      },
+      {
+        "index": 2847,
+        "id": "set_1268_1",
+        "fields": {
+          "name": {
+            "source": "Fadli Costume",
+            "pt": "Traje de Fadli"
+          },
+          "description": {
+            "source": "Set exclusively just for Fadli Serenity.",
+            "pt": "Conjunto exclusivo para Fadli Serenity."
+          }
+        }
+      },
+      {
+        "index": 2848,
+        "id": "set_1350_0",
+        "fields": {
+          "name": {
+            "source": "Deka Costume",
+            "pt": "Traje de Deka"
+          },
+          "description": {
+            "source": "Set exclusively just for Dekasaurus.",
+            "pt": "Conjunto exclusivo para Dekasaurus."
+          }
+        }
+      },
+      {
+        "index": 2849,
+        "id": "set_1350_1",
+        "fields": {
+          "name": {
+            "source": "Deka Costume",
+            "pt": "Traje de Deka"
+          },
+          "description": {
+            "source": "Set exclusively just for Dekasaurus.",
+            "pt": "Conjunto exclusivo para Dekasaurus."
+          }
+        }
+      },
+      {
+        "index": 2850,
+        "id": "set_1247_0",
+        "fields": {
+          "name": {
+            "source": "Ninjutsu Master Suit",
+            "pt": "Traje de Mestre de Ninjutsu"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto Limitado do Evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 2851,
+        "id": "set_1247_1",
+        "fields": {
+          "name": {
+            "source": "Ninjutsu Master Suit",
+            "pt": "Traje de Mestre de Ninjutsu"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto Limitado do Evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 2852,
+        "id": "set_1110_0",
+        "fields": {
+          "name": {
+            "source": "Zenk Monk Suit",
+            "pt": "Traje de Monge Zenk"
+          },
+          "description": {
+            "source": "Zenk Monk Suit",
+            "pt": "Traje de Monge Zenk"
+          }
+        }
+      },
+      {
+        "index": 2853,
+        "id": "set_1110_1",
+        "fields": {
+          "name": {
+            "source": "Zenk Monk Suit",
+            "pt": "Traje de Monge Zenk"
+          },
+          "description": {
+            "source": "Zenk Monk Suit",
+            "pt": "Traje de Monge Zenk"
+          }
+        }
+      },
+      {
+        "index": 2854,
+        "id": "set_1111_0",
+        "fields": {
+          "name": {
+            "source": "Martial Monk Suit",
+            "pt": "Traje de Monge Marcial"
+          },
+          "description": {
+            "source": "Martial Monk Suit",
+            "pt": "Traje de Monge Marcial"
+          }
+        }
+      },
+      {
+        "index": 2855,
+        "id": "set_1111_1",
+        "fields": {
+          "name": {
+            "source": "Martial Monk Suit",
+            "pt": "Traje de Monge Marcial"
+          },
+          "description": {
+            "source": "Martial Monk Suit",
+            "pt": "Traje de Monge Marcial"
+          }
+        }
+      },
+      {
+        "index": 2856,
+        "id": "set_444_0",
+        "fields": {
+          "name": {
+            "source": "Dark Red Jounin Action Suit",
+            "pt": "Traje de Ação de Jounin Vermelho-escuro"
+          },
+          "description": {
+            "source": "Dark Red Jounin Action Suit",
+            "pt": "Traje de Ação de Jounin Vermelho-escuro"
+          }
+        }
+      },
+      {
+        "index": 2857,
+        "id": "set_444_1",
+        "fields": {
+          "name": {
+            "source": "Dark Red Jounin Action Suit",
+            "pt": "Traje de Ação de Jounin Vermelho-escuro"
+          },
+          "description": {
+            "source": "Dark Red Jounin Action Suit",
+            "pt": "Traje de Ação de Jounin Vermelho-escuro"
+          }
+        }
+      },
+      {
+        "index": 2858,
+        "id": "set_195_0",
+        "fields": {
+          "name": {
+            "source": "Casual Suit",
+            "pt": "Traje Casual"
+          },
+          "description": {
+            "source": "Casual Suit",
+            "pt": "Traje Casual"
+          }
+        }
+      },
+      {
+        "index": 2859,
+        "id": "set_195_1",
+        "fields": {
+          "name": {
+            "source": "Casual Suit",
+            "pt": "Traje Casual"
+          },
+          "description": {
+            "source": "Casual Suit",
+            "pt": "Traje Casual"
+          }
+        }
+      },
+      {
+        "index": 2860,
+        "id": "set_344_0",
+        "fields": {
+          "name": {
+            "source": "Orange Track Suit",
+            "pt": "Agasalho Esportivo Laranja"
+          },
+          "description": {
+            "source": "Orange Track Suit",
+            "pt": "Agasalho Esportivo Laranja"
+          }
+        }
+      },
+      {
+        "index": 2861,
+        "id": "set_344_1",
+        "fields": {
+          "name": {
+            "source": "Orange Track Suit",
+            "pt": "Agasalho Esportivo Laranja"
+          },
+          "description": {
+            "source": "Orange Track Suit",
+            "pt": "Agasalho Esportivo Laranja"
+          }
+        }
+      },
+      {
+        "index": 2862,
+        "id": "set_345_0",
+        "fields": {
+          "name": {
+            "source": "Bright Green Track Suit",
+            "pt": "Agasalho Esportivo Verde-vivo"
+          },
+          "description": {
+            "source": "Bright Green Track Suit",
+            "pt": "Agasalho Esportivo Verde-vivo"
+          }
+        }
+      },
+      {
+        "index": 2863,
+        "id": "set_345_1",
+        "fields": {
+          "name": {
+            "source": "Bright Green Track Suit",
+            "pt": "Agasalho Esportivo Verde-vivo"
+          },
+          "description": {
+            "source": "Bright Green Track Suit",
+            "pt": "Agasalho Esportivo Verde-vivo"
+          }
+        }
+      },
+      {
+        "index": 2864,
+        "id": "set_346_0",
+        "fields": {
+          "name": {
+            "source": "Trendy Track Suit",
+            "pt": "Agasalho Esportivo Moderno"
+          },
+          "description": {
+            "source": "Trendy Track Suit",
+            "pt": "Agasalho Esportivo Moderno"
+          }
+        }
+      },
+      {
+        "index": 2865,
+        "id": "set_346_1",
+        "fields": {
+          "name": {
+            "source": "Trendy Track Suit",
+            "pt": "Agasalho Esportivo Moderno"
+          },
+          "description": {
+            "source": "Trendy Track Suit",
+            "pt": "Agasalho Esportivo Moderno"
+          }
+        }
+      },
+      {
+        "index": 2866,
+        "id": "set_347_0",
+        "fields": {
+          "name": {
+            "source": "Ocean Blue Track Suit",
+            "pt": "Agasalho Esportivo Azul-oceano"
+          },
+          "description": {
+            "source": "Ocean Blue Track Suit",
+            "pt": "Agasalho Esportivo Azul-oceano"
+          }
+        }
+      },
+      {
+        "index": 2867,
+        "id": "set_347_1",
+        "fields": {
+          "name": {
+            "source": "Ocean Blue Track Suit",
+            "pt": "Agasalho Esportivo Azul-oceano"
+          },
+          "description": {
+            "source": "Ocean Blue Track Suit",
+            "pt": "Agasalho Esportivo Azul-oceano"
+          }
+        }
+      },
+      {
+        "index": 2868,
+        "id": "set_176_0",
+        "fields": {
+          "name": {
+            "source": "Shinoryu Battle Suit",
+            "pt": "Traje de Combate Shinoryu"
+          },
+          "description": {
+            "source": "Shinoryu Battle Suit",
+            "pt": "Traje de Combate Shinoryu"
+          }
+        }
+      },
+      {
+        "index": 2869,
+        "id": "set_176_1",
+        "fields": {
+          "name": {
+            "source": "Shinoryu Battle Suit",
+            "pt": "Traje de Combate Shinoryu"
+          },
+          "description": {
+            "source": "Shinoryu Battle Suit",
+            "pt": "Traje de Combate Shinoryu"
+          }
+        }
+      },
+      {
+        "index": 2870,
+        "id": "set_224_0",
+        "fields": {
+          "name": {
+            "source": "2011 Battle Suit",
+            "pt": "Traje de Combate de 2011"
+          },
+          "description": {
+            "source": "2011 Battle Suit",
+            "pt": "Traje de Combate de 2011"
+          }
+        }
+      },
+      {
+        "index": 2871,
+        "id": "set_224_1",
+        "fields": {
+          "name": {
+            "source": "2011 Battle Suit",
+            "pt": "Traje de Combate de 2011"
+          },
+          "description": {
+            "source": "2011 Battle Suit",
+            "pt": "Traje de Combate de 2011"
+          }
+        }
+      },
+      {
+        "index": 2872,
+        "id": "set_380_0",
+        "fields": {
+          "name": {
+            "source": "Red & White Oriental Silk",
+            "pt": "Seda Oriental Vermelha e Branca"
+          },
+          "description": {
+            "source": "Red & White Oriental Silk",
+            "pt": "Seda Oriental Vermelha e Branca"
+          }
+        }
+      },
+      {
+        "index": 2873,
+        "id": "set_380_1",
+        "fields": {
+          "name": {
+            "source": "Red & White Oriental Silk",
+            "pt": "Seda Oriental Vermelha e Branca"
+          },
+          "description": {
+            "source": "Red & White Oriental Silk",
+            "pt": "Seda Oriental Vermelha e Branca"
+          }
+        }
+      },
+      {
+        "index": 2874,
+        "id": "set_381_0",
+        "fields": {
+          "name": {
+            "source": "B & W Oriental Silk",
+            "pt": "Seda Oriental Preta e Branca"
+          },
+          "description": {
+            "source": "B & W Oriental Silk",
+            "pt": "Seda Oriental Preta e Branca"
+          }
+        }
+      },
+      {
+        "index": 2875,
+        "id": "set_381_1",
+        "fields": {
+          "name": {
+            "source": "B & W Oriental Silk",
+            "pt": "Seda Oriental Preta e Branca"
+          },
+          "description": {
+            "source": "B & W Oriental Silk",
+            "pt": "Seda Oriental Preta e Branca"
+          }
+        }
+      },
+      {
+        "index": 2876,
+        "id": "set_382_0",
+        "fields": {
+          "name": {
+            "source": "Green Oriental Silk",
+            "pt": "Seda Oriental Verde"
+          },
+          "description": {
+            "source": "Green Oriental Silk",
+            "pt": "Seda Oriental Verde"
+          }
+        }
+      },
+      {
+        "index": 2877,
+        "id": "set_382_1",
+        "fields": {
+          "name": {
+            "source": "Green Oriental Silk",
+            "pt": "Seda Oriental Verde"
+          },
+          "description": {
+            "source": "Green Oriental Silk",
+            "pt": "Seda Oriental Verde"
+          }
+        }
+      },
+      {
+        "index": 2878,
+        "id": "set_383_0",
+        "fields": {
+          "name": {
+            "source": "Claret Oriental Silk",
+            "pt": "Seda Oriental Bordô"
+          },
+          "description": {
+            "source": "Claret Oriental Silk",
+            "pt": "Seda Oriental Bordô"
+          }
+        }
+      },
+      {
+        "index": 2879,
+        "id": "set_383_1",
+        "fields": {
+          "name": {
+            "source": "Claret Oriental Silk",
+            "pt": "Seda Oriental Bordô"
+          },
+          "description": {
+            "source": "Claret Oriental Silk",
+            "pt": "Seda Oriental Bordô"
+          }
+        }
+      },
+      {
+        "index": 2880,
+        "id": "set_408_0",
+        "fields": {
+          "name": {
+            "source": "The Green Coat of Sufferings",
+            "pt": "Casaco Verde dos Sofrimentos"
+          },
+          "description": {
+            "source": "The Green Coat of Sufferings",
+            "pt": "Casaco Verde dos Sofrimentos"
+          }
+        }
+      },
+      {
+        "index": 2881,
+        "id": "set_408_1",
+        "fields": {
+          "name": {
+            "source": "The Green Coat of Sufferings",
+            "pt": "Casaco Verde dos Sofrimentos"
+          },
+          "description": {
+            "source": "The Green Coat of Sufferings",
+            "pt": "Casaco Verde dos Sofrimentos"
+          }
+        }
+      },
+      {
+        "index": 2882,
+        "id": "set_409_0",
+        "fields": {
+          "name": {
+            "source": "The Yellow Coat of Sufferings",
+            "pt": "Casaco Amarelo dos Sofrimentos"
+          },
+          "description": {
+            "source": "The Yellow Coat of Sufferings",
+            "pt": "Casaco Amarelo dos Sofrimentos"
+          }
+        }
+      },
+      {
+        "index": 2883,
+        "id": "set_409_1",
+        "fields": {
+          "name": {
+            "source": "The Yellow Coat of Sufferings",
+            "pt": "Casaco Amarelo dos Sofrimentos"
+          },
+          "description": {
+            "source": "The Yellow Coat of Sufferings",
+            "pt": "Casaco Amarelo dos Sofrimentos"
+          }
+        }
+      },
+      {
+        "index": 2884,
+        "id": "set_410_0",
+        "fields": {
+          "name": {
+            "source": "The Red Coat of Sufferings",
+            "pt": "Casaco Vermelho dos Sofrimentos"
+          },
+          "description": {
+            "source": "The Red Coat of Sufferings",
+            "pt": "Casaco Vermelho dos Sofrimentos"
+          }
+        }
+      },
+      {
+        "index": 2885,
+        "id": "set_410_1",
+        "fields": {
+          "name": {
+            "source": "The Red Coat of Sufferings",
+            "pt": "Casaco Vermelho dos Sofrimentos"
+          },
+          "description": {
+            "source": "The Red Coat of Sufferings",
+            "pt": "Casaco Vermelho dos Sofrimentos"
+          }
+        }
+      },
+      {
+        "index": 2886,
+        "id": "set_411_0",
+        "fields": {
+          "name": {
+            "source": "The Brown Coat of Sufferings",
+            "pt": "Casaco Marrom dos Sofrimentos"
+          },
+          "description": {
+            "source": "The Brown Coat of Sufferings",
+            "pt": "Casaco Marrom dos Sofrimentos"
+          }
+        }
+      },
+      {
+        "index": 2887,
+        "id": "set_411_1",
+        "fields": {
+          "name": {
+            "source": "The Brown Coat of Sufferings",
+            "pt": "Casaco Marrom dos Sofrimentos"
+          },
+          "description": {
+            "source": "The Brown Coat of Sufferings",
+            "pt": "Casaco Marrom dos Sofrimentos"
+          }
+        }
+      },
+      {
+        "index": 2888,
+        "id": "set_476_0",
+        "fields": {
+          "name": {
+            "source": "Red Gear with Scraf and Armor",
+            "pt": "Equipamento Vermelho com Cachecol e Armadura"
+          },
+          "description": {
+            "source": "Red Gear with Scraf and Armor",
+            "pt": "Equipamento Vermelho com Cachecol e Armadura"
+          }
+        }
+      },
+      {
+        "index": 2889,
+        "id": "set_476_1",
+        "fields": {
+          "name": {
+            "source": "Red Gear with Scraf and Armor",
+            "pt": "Equipamento Vermelho com Cachecol e Armadura"
+          },
+          "description": {
+            "source": "Red Gear with Scraf and Armor",
+            "pt": "Equipamento Vermelho com Cachecol e Armadura"
+          }
+        }
+      },
+      {
+        "index": 2890,
+        "id": "set_477_0",
+        "fields": {
+          "name": {
+            "source": "Navi Blue Gear with Scraf and Armor",
+            "pt": "Equipamento Azul-marinho com Cachecol e Armadura"
+          },
+          "description": {
+            "source": "Navi Blue Gear with Scraf and Armor",
+            "pt": "Equipamento Azul-marinho com Cachecol e Armadura"
+          }
+        }
+      },
+      {
+        "index": 2891,
+        "id": "set_477_1",
+        "fields": {
+          "name": {
+            "source": "Navi Blue Gear with Scraf and Armor",
+            "pt": "Equipamento Azul-marinho com Cachecol e Armadura"
+          },
+          "description": {
+            "source": "Navi Blue Gear with Scraf and Armor",
+            "pt": "Equipamento Azul-marinho com Cachecol e Armadura"
+          }
+        }
+      },
+      {
+        "index": 2892,
+        "id": "set_478_0",
+        "fields": {
+          "name": {
+            "source": "Sapphire Gear with Scraf and Armor",
+            "pt": "Equipamento Azul-safira com Cachecol e Armadura"
+          },
+          "description": {
+            "source": "Sapphire Gear with Scraf and Armor",
+            "pt": "Equipamento Azul-safira com Cachecol e Armadura"
+          }
+        }
+      },
+      {
+        "index": 2893,
+        "id": "set_478_1",
+        "fields": {
+          "name": {
+            "source": "Sapphire Gear with Scraf and Armor",
+            "pt": "Equipamento Azul-safira com Cachecol e Armadura"
+          },
+          "description": {
+            "source": "Sapphire Gear with Scraf and Armor",
+            "pt": "Equipamento Azul-safira com Cachecol e Armadura"
+          }
+        }
+      },
+      {
+        "index": 2894,
+        "id": "set_479_0",
+        "fields": {
+          "name": {
+            "source": "Brown Gear with Scraf and Armor",
+            "pt": "Equipamento Marrom com Cachecol e Armadura"
+          },
+          "description": {
+            "source": "Brown Gear with Scraf and Armor",
+            "pt": "Equipamento Marrom com Cachecol e Armadura"
+          }
+        }
+      },
+      {
+        "index": 2895,
+        "id": "set_479_1",
+        "fields": {
+          "name": {
+            "source": "Brown Gear with Scraf and Armor",
+            "pt": "Equipamento Marrom com Cachecol e Armadura"
+          },
+          "description": {
+            "source": "Brown Gear with Scraf and Armor",
+            "pt": "Equipamento Marrom com Cachecol e Armadura"
+          }
+        }
       }
     ],
     "pending": [
@@ -35687,7 +39843,8 @@
       "Batch 30: completed accessory category and item_01–34. Shared value scope preserved for accessory_2080/2098/2124/7003/7007; accessory_13 combustion not explicitly chance; accessory_29 restriction specifically ninjutsu; accessory_43 two separate HP recoveries; accessory_2004 malformed '4% turns' interpreted as per turn, verify; accessory_2109/2118 recovery frequency unspecified; accessory_2119 block wording retained; item_24 resource not explicitly specified after 800, not added; Wold, LOBAK, Warjan, Kupat, Giok, Wulmar and other proper names retained. Accessory_30/2005/2013/2056/2088/2090/2096/2101/2122 name or spelling provisional pending visual review.",
       "Batch 31: completed remaining item category (item_35–58), followed by materials through material_941. SageMie, Foll, Gan, Kari Gumi, Sengyi and proper names retained; material_58 Valentine's name/Christmas description mismatch preserved; material_601/610 source paw terminology preserved; material_774 Five Dragon wording provisional; event and gacha UI labels, stamina=vigor, material market=Mercado de Materiais and Dragon Hunt=Caçada ao Dragão provisional pending client review. Item_53 literal % retained; original HP/CP/SP/MP and quantities preserved.",
       "Batch 32: material_2001–2191, excluding absent IDs 2049/2050. Source mismatches material_2006/2007 Peci and Ramadhan description, material_2056 Ketupat, material_2106 Beast Core Coin and material_2154 Snake Scale preserved; unquantified energy in material_2055/2069/2075/2087 retained; material_2107–2109 2k/5k/10k retained. Proper terms Ketupat, Sarung, Peci, Angpao, Kupat, Tepok, Yeoui, Chainer, Salus, Kari Mori, Yosuzume, Garuda, Treant, Trishula, Kappa, Ebisu, Taiko, Kirin retained. Material_2092 Multiple of Love, 2123 Piece Armor Chainer, 2151 Pitch Energy Core, 2169 Paddy and 2189 Leviathan Poin Coin provisional pending visual review; event UI labels provisional. Obvious source spelling errors localized without changing mechanics.",
-      "Batch 33: completed material and essential categories, then set_01_0 through set_149_1 (inclusive). Preserved material event years, Draw vs exchange, essential TP quantities and Jounin restriction, skill levels 1-80 and one school, bundle contents, 1 of 3 consumables, premium restriction, original Christmas year mismatches and repeated set names. Material_2192 Moth Feather, 2229 Frost Bound Spirit Seal, 2223 Cranberry Core, set_19_1 Muraski Print, set_05_1 Sanin spelling and ambiguous clothing names provisional pending asset review. Gan, Fukubukuro, Kaiju, Kyunoki, proper names retained. Event names and bundle labels provisional until in-game verification."
+      "Batch 33: completed material and essential categories, then set_01_0 through set_149_1 (inclusive). Preserved material event years, Draw vs exchange, essential TP quantities and Jounin restriction, skill levels 1-80 and one school, bundle contents, 1 of 3 consumables, premium restriction, original Christmas year mismatches and repeated set names. Material_2192 Moth Feather, 2229 Frost Bound Spirit Seal, 2223 Cranberry Core, set_19_1 Muraski Print, set_05_1 Sanin spelling and ambiguous clothing names provisional pending asset review. Gan, Fukubukuro, Kaiju, Kyunoki, proper names retained. Event names and bundle labels provisional until in-game verification.",
+      "Batch 34: set_150_0 through set_479_1 in library order. 298 clothing records; empty descriptions of set_272 and set_83 variants retained; duplicate names and original event year or lack of year preserved; Chunin exam, spending reward, friendship, Fadli Serenity and Dekasaurus exclusivity preserved. Roman numerals I/II, Lv1 and Ninja Sage 2nd Anniversary retained. Aka-Tsuki, Karuta, Tensai, Bousou, Rapa Nui, Kari, Kyubi, Yamabushi, Zenk and Shinoryu retained. Opening Packages, Summer Popsicle, Wavy Kung Fu Jinbei, Supple Tunic of Nobility, Phantom Arbiter and other ambiguous asset names provisional until visual verification."
     ]
   },
   "notes": [
