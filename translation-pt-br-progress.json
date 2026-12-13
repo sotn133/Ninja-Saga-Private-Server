@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 125,
-    "changed_fields": 198,
-    "next_index": 125,
+    "reviewed_records": 155,
+    "changed_fields": 238,
+    "next_index": 155,
     "entries": [
       {
         "index": 0,
@@ -1556,6 +1556,346 @@
           "name": {
             "source": "Sixth Star Shuriken",
             "pt": "Shuriken da Sexta Estrela"
+          }
+        }
+      },
+      {
+        "index": 125,
+        "id": "wpn_106",
+        "fields": {
+          "name": {
+            "source": "Steel Blade",
+            "pt": "Lâmina de Aço"
+          }
+        }
+      },
+      {
+        "index": 126,
+        "id": "wpn_76",
+        "fields": {
+          "name": {
+            "source": "Dark Dragon Katana",
+            "pt": "Katana do Dragão Sombrio"
+          },
+          "description": {
+            "source": "A sword used by the masters of dragon art taijutsu.  (Premium user only)",
+            "pt": "Uma espada usada pelos mestres do taijutsu da arte do dragão. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 127,
+        "id": "wpn_205",
+        "fields": {
+          "name": {
+            "source": "Bloodfang Knife",
+            "pt": "Faca Presa de Sangue"
+          }
+        }
+      },
+      {
+        "index": 128,
+        "id": "wpn_591",
+        "fields": {
+          "name": {
+            "source": "Crystal Broadsword",
+            "pt": "Espada Larga de Cristal"
+          }
+        }
+      },
+      {
+        "index": 129,
+        "id": "wpn_572",
+        "fields": {
+          "name": {
+            "source": "Evil Pirates Shuriken",
+            "pt": "Shuriken dos Piratas Malignos"
+          }
+        }
+      },
+      {
+        "index": 130,
+        "id": "wpn_266",
+        "fields": {
+          "name": {
+            "source": "Chrome Hook Knife",
+            "pt": "Faca de Gancho de Cromo"
+          }
+        }
+      },
+      {
+        "index": 131,
+        "id": "wpn_172",
+        "fields": {
+          "name": {
+            "source": "Devil Thorn Sai",
+            "pt": "Sai Espinho Demoníaco"
+          },
+          "description": {
+            "source": "A sai with devil shaped tips.",
+            "pt": "Um sai com pontas em formato de demônio."
+          }
+        }
+      },
+      {
+        "index": 132,
+        "id": "wpn_502",
+        "fields": {
+          "name": {
+            "source": "Rail Chaos Broadsword",
+            "pt": "Espada Larga Trilho do Caos"
+          }
+        }
+      },
+      {
+        "index": 133,
+        "id": "wpn_495",
+        "fields": {
+          "name": {
+            "source": "Bandit Wavy Knife",
+            "pt": "Faca Ondulada do Bandido"
+          }
+        }
+      },
+      {
+        "index": 134,
+        "id": "wpn_590",
+        "fields": {
+          "name": {
+            "source": "Akidan Katana",
+            "pt": "Katana Akidan"
+          }
+        }
+      },
+      {
+        "index": 135,
+        "id": "wpn_426",
+        "fields": {
+          "name": {
+            "source": "Ishigaki Katana",
+            "pt": "Katana Ishigaki"
+          }
+        }
+      },
+      {
+        "index": 136,
+        "id": "wpn_425",
+        "fields": {
+          "name": {
+            "source": "Kura Katana",
+            "pt": "Katana Kura"
+          }
+        }
+      },
+      {
+        "index": 137,
+        "id": "wpn_155",
+        "fields": {
+          "name": {
+            "source": "Practice Naginata",
+            "pt": "Naginata de Treinamento"
+          },
+          "description": {
+            "source": "A pole weapon that was traditionally used by the samurai class.",
+            "pt": "Uma arma de haste tradicionalmente usada pela classe dos samurais."
+          }
+        }
+      },
+      {
+        "index": 138,
+        "id": "wpn_379",
+        "fields": {
+          "name": {
+            "source": "Red Copper Katana",
+            "pt": "Katana de Cobre Vermelho"
+          }
+        }
+      },
+      {
+        "index": 139,
+        "id": "wpn_70",
+        "fields": {
+          "name": {
+            "source": "Viper Tusk Sword",
+            "pt": "Espada Presa de Víbora"
+          },
+          "description": {
+            "source": "A giant sword which has a viper fangs on its edge.  (Premium user only)",
+            "pt": "Uma espada gigante com presas de víbora em sua lâmina. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 140,
+        "id": "wpn_10",
+        "fields": {
+          "name": {
+            "source": "Decapitating Sword",
+            "pt": "Espada Decapitadora"
+          },
+          "description": {
+            "source": "A sword with a wide one-sided blade  (Premium user only)",
+            "pt": "Uma espada com lâmina larga de um só gume. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 141,
+        "id": "wpn_292",
+        "fields": {
+          "name": {
+            "source": "Akasaka Sai",
+            "pt": "Sai Akasaka"
+          },
+          "description": {
+            "source": "Reduce damage taken by 20%.",
+            "pt": "Reduz o dano recebido em 20%."
+          }
+        }
+      },
+      {
+        "index": 142,
+        "id": "wpn_288",
+        "fields": {
+          "name": {
+            "source": "Angry Tiger Sword",
+            "pt": "Espada do Tigre Furioso"
+          },
+          "description": {
+            "source": "Increase critical chance by 5%, and all attack damage by 8%.",
+            "pt": "Aumenta a chance de crítico em 5% e o dano de todos os ataques em 8%."
+          }
+        }
+      },
+      {
+        "index": 143,
+        "id": "wpn_150",
+        "fields": {
+          "name": {
+            "source": "Crazy Wolf",
+            "pt": "Lobo Louco"
+          },
+          "description": {
+            "source": "Increase reactive force chance every turn by 5%. (Premium user only)",
+            "pt": "Aumenta a chance de força reativa em 5% a cada turno. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 144,
+        "id": "wpn_612",
+        "fields": {
+          "name": {
+            "source": "Nidan Arbiter",
+            "pt": "Árbitro Nidan"
+          },
+          "description": {
+            "source": "75% Chance to inflict bleeding when attack with weapon - Increase 5% damage taken for 2 turns.",
+            "pt": "75% de chance de infligir sangramento ao atacar com a arma - Aumenta o dano recebido em 5% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 145,
+        "id": "wpn_151",
+        "fields": {
+          "description": {
+            "source": "Recover HP after using a jutsu (Amount: 5% of jutsu CP consumption). (Premium user only)",
+            "pt": "Recupera HP após usar um jutsu (Quantidade: 5% do CP consumido pelo jutsu). (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 146,
+        "id": "wpn_336",
+        "fields": {
+          "description": {
+            "source": "10% chance to increase 20% critical rate when being attacked (1 turn) (Premium user only)",
+            "pt": "10% de chance de aumentar a taxa de crítico em 20% ao receber um ataque (1 turno). (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 147,
+        "id": "wpn_339",
+        "fields": {
+          "description": {
+            "source": "10% chance to activate protection (reduce 15% damage taken, 1 turn) at the start of every turn. (Premium user only)",
+            "pt": "10% de chance de ativar proteção (reduz o dano recebido em 15%, 1 turno) no início de cada turno. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 148,
+        "id": "wpn_333",
+        "fields": {
+          "description": {
+            "source": "35% chance to inflict burning when attack with weapon - Reduce 2% HP for 2 turns (Premium user only)",
+            "pt": "35% de chance de infligir queimadura ao atacar com a arma - Reduz 2% do HP por 2 turnos. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 149,
+        "id": "wpn_332",
+        "fields": {
+          "description": {
+            "source": "Kill target instantly when target HP is less than 5%. (Premium user only)",
+            "pt": "Elimina o alvo instantaneamente quando o HP dele está abaixo de 5%. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 150,
+        "id": "wpn_335",
+        "fields": {
+          "description": {
+            "source": "Recover 8% CP every turn if current CP is less than 50% (Premium user only)",
+            "pt": "Recupera 8% do CP a cada turno se o CP atual estiver abaixo de 50%. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 151,
+        "id": "wpn_338",
+        "fields": {
+          "description": {
+            "source": "12% chance to restrict target when attack with weapon (cannot use skill for 1 turn) (Premium user only)",
+            "pt": "12% de chance de restringir o alvo ao atacar com a arma (não pode usar habilidades por 1 turno). (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 152,
+        "id": "wpn_337",
+        "fields": {
+          "description": {
+            "source": "Increase purify chance by 5%. Recover 3% HP when purify. (Premium user only)",
+            "pt": "Aumenta a chance de purificação em 5%. Recupera 3% do HP ao purificar. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 153,
+        "id": "wpn_290",
+        "fields": {
+          "name": {
+            "source": "Smelly Banana",
+            "pt": "Banana Fedida"
+          },
+          "description": {
+            "source": "40% chance to recover 2% HP every turn.",
+            "pt": "40% de chance de recuperar 2% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 154,
+        "id": "wpn_334",
+        "fields": {
+          "description": {
+            "source": "Blind enemy who attack the weapon holder - Decrease accuracy by 8% (1 turn) (Premium user only)",
+            "pt": "Cega o inimigo que atacar o portador da arma - Reduz a precisão em 8% (1 turno). (Apenas usuários premium)"
           }
         }
       }
