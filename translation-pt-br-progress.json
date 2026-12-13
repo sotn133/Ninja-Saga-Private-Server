@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 455,
-    "changed_fields": 808,
-    "next_index": 455,
+    "reviewed_records": 485,
+    "changed_fields": 860,
+    "next_index": 485,
     "entries": [
       {
         "index": 0,
@@ -5978,6 +5978,394 @@
             "pt": "Aumenta a precisão em 20%. Reduz o dano recebido ao HP em 200. Enfraquece o inimigo após um ataque bem-sucedido com a arma - reduz o dano ao HP em 300 por 1 turno."
           }
         }
+      },
+      {
+        "index": 455,
+        "id": "wpn_1487",
+        "fields": {
+          "name": {
+            "source": "Shin Fire Demon Katana",
+            "pt": "Katana Shin do Demônio de Fogo"
+          },
+          "description": {
+            "source": "Increase accuracy by 33%. Reduce target 6% HP on every weapon attack. Directly drain their current 1% HP on every successful weapon attack.",
+            "pt": "Aumenta a precisão em 33%. Reduz 6% do HP do alvo a cada ataque com a arma. Drena diretamente 1% do HP atual do alvo a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 456,
+        "id": "wpn_1488",
+        "fields": {
+          "name": {
+            "source": "Shin Tsunami Sword",
+            "pt": "Espada Shin do Tsunami"
+          },
+          "description": {
+            "source": "Increase accuracy by 33%. Recover HP by 7% every turn. Directly drain their current 1% CP on every successful weapon attack.",
+            "pt": "Aumenta a precisão em 33%. Recupera 7% do HP a cada turno. Drena diretamente 1% do CP atual do alvo a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 457,
+        "id": "wpn_1489",
+        "fields": {
+          "name": {
+            "source": "Shin Whirlwind Shuriken",
+            "pt": "Shuriken Shin do Redemoinho"
+          },
+          "description": {
+            "source": "Increase accuracy by 33% and agility by 1. Inflicts 'Bleeding' and 'Weaken' status on every successful weapon attack. (Increases damage taken by 30% for 2 turns) (Reduce 30% damage for 2 turns.)",
+            "pt": "Aumenta a precisão em 33% e a agilidade em 1. Inflige os efeitos de Sangramento e Enfraquecimento a cada ataque bem-sucedido com a arma. (Aumenta o dano recebido em 30% por 2 turnos) (Reduz o dano em 30% por 2 turnos.)"
+          }
+        }
+      },
+      {
+        "index": 458,
+        "id": "wpn_1490",
+        "fields": {
+          "name": {
+            "source": "Shin Black Thunder Axe",
+            "pt": "Machado Shin do Trovão Negro"
+          },
+          "description": {
+            "source": "Increase accuracy by 33%. When each turn start with HP less than 25%, increase critical rate 45% for 1 turn. Each critical time has 35% chance stun target for 1 turn.",
+            "pt": "Aumenta a precisão em 33%. Ao iniciar um turno com HP abaixo de 25%, aumenta a taxa de crítico em 45% por 1 turno. Cada acerto crítico tem 35% de chance de atordoar o alvo por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 459,
+        "id": "wpn_1491",
+        "fields": {
+          "name": {
+            "source": "Shin Rock Hill Cudgel",
+            "pt": "Clava Shin da Colina Rochosa"
+          },
+          "description": {
+            "source": "Increases accuracy by 33%. Reduce 220 HP damage taken. Weaken enemy upon each weapon attack - reduce 300 HP damage for 1 turn. Then, increase 300 damage on all attacks for 1 turn.",
+            "pt": "Aumenta a precisão em 33%. Reduz o dano recebido ao HP em 220. Enfraquece o inimigo a cada ataque com a arma - reduz o dano ao HP em 300 por 1 turno. Em seguida, aumenta o dano de todos os ataques em 300 por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 460,
+        "id": "wpn_1498",
+        "fields": {
+          "name": {
+            "source": "Night Tengu Blade",
+            "pt": "Lâmina do Tengu Noturno"
+          },
+          "description": {
+            "source": "Increases accuracy by 38%. Has 12% Chance to restrict target when attack with weapon. (Cannot use skill for 1 turn) Burns 4% of target's max HP on successful weapon attack for 2 turns.",
+            "pt": "Aumenta a precisão em 38%. Tem 12% de chance de restringir o alvo ao atacar com a arma. (Não pode usar habilidades por 1 turno) Queima 4% do HP máximo do alvo após um ataque bem-sucedido com a arma por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 461,
+        "id": "wpn_1499",
+        "fields": {
+          "name": {
+            "source": "High Tech Sword",
+            "pt": "Espada de Alta Tecnologia"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Increase maximum HP by 1000. Reduce damage taken by 15%.",
+            "pt": "Aumenta a precisão em 30%. Aumenta o HP máximo em 1000. Reduz o dano recebido em 15%."
+          }
+        }
+      },
+      {
+        "index": 462,
+        "id": "wpn_1500",
+        "fields": {
+          "name": {
+            "source": "Conjurer Spoon",
+            "pt": "Colher do Conjurador"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Inflict poison when attack with weapon reducing 3% HP for 2 turns. Kill enemies instantly when their HP are less than 10%.",
+            "pt": "Aumenta a precisão em 25%. Inflige veneno ao atacar com a arma, reduzindo 3% do HP por 2 turnos. Elimina instantaneamente os inimigos quando seu HP está abaixo de 10%."
+          }
+        }
+      },
+      {
+        "index": 463,
+        "id": "wpn_1501",
+        "fields": {
+          "name": {
+            "source": "Saint Knight Tachi",
+            "pt": "Tachi do Cavaleiro Sagrado"
+          },
+          "description": {
+            "source": "Increases accuracy by 20%. Has 100% chance to inflict bloodfeed - recover HP after attack. (Amount: 10% of the attack damage)",
+            "pt": "Aumenta a precisão em 20%. Tem 100% de chance de infligir absorção de sangue - recupera HP após o ataque. (Quantidade: 10% do dano do ataque)"
+          }
+        }
+      },
+      {
+        "index": 464,
+        "id": "wpn_1502",
+        "fields": {
+          "name": {
+            "source": "Magic Emissary Sword",
+            "pt": "Espada do Emissário Mágico"
+          },
+          "description": {
+            "source": "Increases accuracy by 15%. Reduces 15% of the target's max CP on every successful weapon attack.",
+            "pt": "Aumenta a precisão em 15%. Reduz 15% do CP máximo do alvo a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 465,
+        "id": "wpn_1503",
+        "fields": {
+          "name": {
+            "source": "Cyborg Sword",
+            "pt": "Espada Ciborgue"
+          },
+          "description": {
+            "source": "Increases accuracy by 10%. Restore 100 HP when attack with weapon.",
+            "pt": "Aumenta a precisão em 10%. Recupera 100 HP ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 466,
+        "id": "wpn_1485",
+        "fields": {
+          "name": {
+            "source": "Gold Dragon Pipe",
+            "pt": "Cachimbo do Dragão Dourado"
+          },
+          "description": {
+            "source": "Increase 25% accuracy. Inflict burning when attack with weapon - Reduce 3% HP for 2 turns.",
+            "pt": "Aumenta a precisão em 25%. Inflige queimadura ao atacar com a arma - reduz 3% do HP por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 467,
+        "id": "wpn_1685",
+        "fields": {
+          "name": {
+            "source": "Deka Weapon",
+            "pt": "Arma Deka"
+          },
+          "description": {
+            "source": "Weapon exclusively just for Dekasaurus.",
+            "pt": "Arma exclusiva de Dekasaurus."
+          }
+        }
+      },
+      {
+        "index": 468,
+        "id": "wpn_628",
+        "fields": {
+          "name": {
+            "source": "Wide Surface Shuriken",
+            "pt": "Shuriken de Superfície Larga"
+          }
+        }
+      },
+      {
+        "index": 469,
+        "id": "wpn_629",
+        "fields": {
+          "name": {
+            "source": "Wavy Snake Shuriken",
+            "pt": "Shuriken da Serpente Ondulada"
+          }
+        }
+      },
+      {
+        "index": 470,
+        "id": "wpn_630",
+        "fields": {
+          "name": {
+            "source": "Cusp Shuriken",
+            "pt": "Shuriken Pontiaguda"
+          }
+        }
+      },
+      {
+        "index": 471,
+        "id": "wpn_631",
+        "fields": {
+          "name": {
+            "source": "Helix Angle Shuriken",
+            "pt": "Shuriken de Ângulo Helicoidal"
+          }
+        }
+      },
+      {
+        "index": 472,
+        "id": "wpn_632",
+        "fields": {
+          "name": {
+            "source": "Undercut Shuriken",
+            "pt": "Shuriken com Recorte Inferior"
+          }
+        }
+      },
+      {
+        "index": 473,
+        "id": "wpn_642",
+        "fields": {
+          "name": {
+            "source": "Curse Ceremony Shuriken",
+            "pt": "Shuriken da Cerimônia da Maldição"
+          }
+        }
+      },
+      {
+        "index": 474,
+        "id": "wpn_653",
+        "fields": {
+          "name": {
+            "source": "Stardust Katana",
+            "pt": "Katana de Poeira Estelar"
+          }
+        }
+      },
+      {
+        "index": 475,
+        "id": "wpn_799",
+        "fields": {
+          "name": {
+            "source": "Brindle Swatooth Naginata",
+            "pt": "Naginata Serrilhada Tigrada"
+          },
+          "description": {
+            "source": "Make target bleed for 2 turns after successful weapon attack. (8% extra damage)",
+            "pt": "Faz o alvo sangrar por 2 turnos após um ataque bem-sucedido com a arma. (8% de dano adicional)"
+          }
+        }
+      },
+      {
+        "index": 476,
+        "id": "wpn_416",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 40% and increase purify chance by 10%.",
+            "pt": "Aumenta a precisão em 40% e a chance de purificação em 10%."
+          }
+        }
+      },
+      {
+        "index": 477,
+        "id": "wpn_644",
+        "fields": {
+          "name": {
+            "source": "Red Hook Blade Shuriken",
+            "pt": "Shuriken de Lâmina Vermelha com Gancho"
+          },
+          "description": {
+            "source": "Increase accuracy by 40% and increase purify chance by 10%.",
+            "pt": "Aumenta a precisão em 40% e a chance de purificação em 10%."
+          }
+        }
+      },
+      {
+        "index": 478,
+        "id": "wpn_1119",
+        "fields": {
+          "name": {
+            "source": "Ichibi's Celestial Scepter",
+            "pt": "Cetro Celestial de Ichibi"
+          },
+          "description": {
+            "source": "Increases accuracy by 40%. Target receives additional 25% damage for 2 turns and restores 300 HP on every successful weapon attack.",
+            "pt": "Aumenta a precisão em 40%. O alvo recebe 25% de dano adicional por 2 turnos e recupera 300 HP a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 479,
+        "id": "wpn_1120",
+        "fields": {
+          "name": {
+            "source": "Nibi's Claymore of Darkness",
+            "pt": "Claymore das Trevas de Nibi"
+          },
+          "description": {
+            "source": "Increases accuracy by 40%. Blinds enemies who attacks the user for 2 turns. (20% accuracy reduction). Reduces all skill cooldown by 1 turn on every successful weapon attack. (Excluding talent and senjutsu skills)",
+            "pt": "Aumenta a precisão em 40%. Cega os inimigos que atacam o usuário por 2 turnos. (Redução de precisão de 20%). Reduz o tempo de recarga de todas as habilidades em 1 turno a cada ataque bem-sucedido com a arma. (Exceto habilidades de talento e senjutsu)"
+          }
+        }
+      },
+      {
+        "index": 480,
+        "id": "wpn_1121",
+        "fields": {
+          "name": {
+            "source": "Sanbi's Wave Breaker",
+            "pt": "Quebra-Ondas de Sanbi"
+          },
+          "description": {
+            "source": "Increases accuracy by 35%. Recovers 45% of the CP cost after using a 'Jutsu' as HP. Absorbs 30% of the incoming damage in exchange for the user's CP. (Ratio: 1CP = 2HP)",
+            "pt": "Aumenta a precisão em 35%. Recupera 45% do custo de CP em HP após usar um jutsu. Absorve 30% do dano recebido em troca do CP do usuário. (Proporção: 1CP = 2HP)"
+          }
+        }
+      },
+      {
+        "index": 481,
+        "id": "wpn_1122",
+        "fields": {
+          "name": {
+            "source": "Yobi's Raptor Spear",
+            "pt": "Lança da Ave de Rapina de Yobi"
+          },
+          "description": {
+            "source": "Increases accuracy by 35% and recover HP by 7% every turn. Reduces 18% of the target's max CP on every successful weapon attack.",
+            "pt": "Aumenta a precisão em 35% e recupera 7% do HP a cada turno. Reduz 18% do CP máximo do alvo a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 482,
+        "id": "wpn_1123",
+        "fields": {
+          "name": {
+            "source": "Gobi's Elemental Sword",
+            "pt": "Espada Elemental de Gobi"
+          },
+          "description": {
+            "source": "Increases accuracy by 35% and attack damage by 14%. Iinflicts 'Blind' status for 1 turns on every successful weapon attack. (30% accuracy reduction)",
+            "pt": "Aumenta a precisão em 35% e o dano de ataque em 14%. Inflige Cegueira por 1 turno a cada ataque bem-sucedido com a arma. (Redução de precisão de 30%)"
+          }
+        }
+      },
+      {
+        "index": 483,
+        "id": "wpn_1124",
+        "fields": {
+          "name": {
+            "source": "Rokubi's Rapid Slicer",
+            "pt": "Lâmina Veloz de Rokubi"
+          },
+          "description": {
+            "source": "Increases accuracy by 35%, agility by 1 and dodge rate by 9%.",
+            "pt": "Aumenta a precisão em 35%, a agilidade em 1 e a taxa de esquiva em 9%."
+          }
+        }
+      },
+      {
+        "index": 484,
+        "id": "wpn_1125",
+        "fields": {
+          "name": {
+            "source": "Nanabi's Earth Cleaver",
+            "pt": "Cutelo da Terra de Nanabi"
+          },
+          "description": {
+            "source": "Increases accuracy by 35% and max HP by 1400. Reduces damage taken by 20%.",
+            "pt": "Aumenta a precisão em 35% e o HP máximo em 1400. Reduz o dano recebido em 20%."
+          }
+        }
       }
     ],
     "pending": [
@@ -5985,7 +6373,8 @@
       "public/game_data/56 distinct version not selected yet",
       "compressed library.bin files not regenerated; client display not tested",
       "verify all name comparisons in server/client before release",
-      "wpn_562 Test and wpn_1765 Dev's Weapon names retained pending internal-item review."
+      "wpn_562 Test and wpn_1765 Dev's Weapon names retained pending internal-item review.",
+      "wpn_1119: original ambiguo atribui recuperacao de HP ao alvo; mantido para revisao no jogo."
     ]
   },
   "notes": [
