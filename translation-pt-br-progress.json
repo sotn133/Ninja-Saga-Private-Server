@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 545,
-    "changed_fields": 979,
-    "next_index": 545,
+    "reviewed_records": 585,
+    "changed_fields": 1056,
+    "next_index": 585,
     "entries": [
       {
         "index": 0,
@@ -7202,6 +7202,554 @@
             "pt": "Evento limitado de Independência de 2022. Regenera 19 HP e 45 CP."
           }
         }
+      },
+      {
+        "index": 545,
+        "id": "wpn_2044",
+        "fields": {
+          "name": {
+            "source": "Advanced Hammer of Justice",
+            "pt": "Martelo da Justiça Avançado"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase Critical Chance 8% & Increase Purify Chance 4%",
+            "pt": "Evento limitado de Independência de 2022. Aumenta a chance de crítico em 8% e a chance de purificação em 4%."
+          }
+        }
+      },
+      {
+        "index": 546,
+        "id": "wpn_2045",
+        "fields": {
+          "name": {
+            "source": "Advanced Independance Gloves ",
+            "pt": "Luvas da Independência Avançadas"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase Accuracy 7% & Regen 3% cp every turns.",
+            "pt": "Evento limitado de Independência de 2022. Aumenta a precisão em 7% e regenera 3% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 547,
+        "id": "wpn_2046",
+        "fields": {
+          "name": {
+            "source": "Hammer of Justice",
+            "pt": "Martelo da Justiça"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase Critical Chance 5% & Purify Chance 3%.",
+            "pt": "Evento limitado de Independência de 2022. Aumenta a chance de crítico em 5% e a chance de purificação em 3%."
+          }
+        }
+      },
+      {
+        "index": 548,
+        "id": "wpn_2047",
+        "fields": {
+          "name": {
+            "source": "Independence Windmill",
+            "pt": "Cata-vento da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase max HP by 2% & max CP 2%",
+            "pt": "Evento limitado de Independência de 2022. Aumenta o HP máximo em 2% e o CP máximo em 2%."
+          }
+        }
+      },
+      {
+        "index": 549,
+        "id": "wpn_2048",
+        "fields": {
+          "name": {
+            "source": "Ancient Keris",
+            "pt": "Keris Antigo"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase accuracy by 10%. Recover 3% HP when receive Debuff.",
+            "pt": "Evento limitado de Independência de 2022. Aumenta a precisão em 10%. Recupera 3% do HP ao sofrer um efeito negativo."
+          }
+        }
+      },
+      {
+        "index": 550,
+        "id": "wpn_2049",
+        "fields": {
+          "name": {
+            "source": "Black Fang",
+            "pt": "Presa Negra"
+          },
+          "description": {
+            "source": "Limited 2022 Afterlife Package. Increase accuracy by 15%. Inflict Bleeding by 30% for 2 turns after successful weapon attack",
+            "pt": "Pacote limitado do Além de 2022. Aumenta a precisão em 15%. Inflige Sangramento de 30% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 551,
+        "id": "wpn_2050",
+        "fields": {
+          "name": {
+            "source": "Sakura Blade",
+            "pt": "Lâmina Sakura"
+          },
+          "description": {
+            "source": "Limited 2022 Afterlife Package. Increase accuracy by 20%. Inflict Slow by 30% for 2 turns after successful weapon attack",
+            "pt": "Pacote limitado do Além de 2022. Aumenta a precisão em 20%. Inflige Lentidão de 30% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 552,
+        "id": "wpn_2051",
+        "fields": {
+          "name": {
+            "source": "Nebula Sword",
+            "pt": "Espada da Nebulosa"
+          },
+          "description": {
+            "source": "This sword in one slash will make you hypnotized, and become powerless. Increase accuracy by 15% and 20% chance to inflict sleep to enemy for 1 turn after successful weapon attack. Designed By Muhammad Tamam.",
+            "pt": "Com um único golpe, esta espada hipnotiza você e o deixa impotente. Aumenta a precisão em 15% e tem 20% de chance de infligir Sono ao inimigo por 1 turno após um ataque bem-sucedido com a arma. Criada por Muhammad Tamam."
+          }
+        }
+      },
+      {
+        "index": 553,
+        "id": "wpn_2052",
+        "fields": {
+          "description": {
+            "source": "A pair of Legendary Items that's been lost since Ancient war when the Oni Attacks the world. Increase accuracy by 12% as well as reduce opponent CP by 8% for 1 turn after successful weapon attack. Designed By Dwiky Zakaria.",
+            "pt": "Um par de itens lendários perdidos desde a guerra antiga, quando os oni atacaram o mundo. Aumenta a precisão em 12% e reduz o CP do oponente em 8% por 1 turno após um ataque bem-sucedido com a arma. Criada por Dwiky Zakaria."
+          }
+        }
+      },
+      {
+        "index": 554,
+        "id": "wpn_2053",
+        "fields": {
+          "name": {
+            "source": "Legendary King Darkness",
+            "pt": "Rei Lendário das Trevas"
+          },
+          "description": {
+            "source": "One of legendary sword in the universe. Increase accuracy by 10% and Burn enemy by 3% for 1 turn after successful weapon attack. Designed By Kadek Jefry Aw.",
+            "pt": "Uma das espadas lendárias do universo. Aumenta a precisão em 10% e inflige queimadura de 3% ao inimigo por 1 turno após um ataque bem-sucedido com a arma. Criada por Kadek Jefry Aw."
+          }
+        }
+      },
+      {
+        "index": 555,
+        "id": "wpn_2054",
+        "fields": {
+          "description": {
+            "source": "A weapon that's been discovered after explored old ruins on the far north with some unknown techlonogy. 10% Chance to Inflict bloodfeed after successful weapon attack (Restore 20% Health ; Ratio from base weapon damage). Designed By Bima Hendratama.",
+            "pt": "Uma arma com tecnologia desconhecida, descoberta durante a exploração de antigas ruínas no extremo norte. Tem 10% de chance de infligir absorção de sangue após um ataque bem-sucedido com a arma (recupera 20% de vida; proporção baseada no dano base da arma). Criada por Bima Hendratama."
+          }
+        }
+      },
+      {
+        "index": 556,
+        "id": "wpn_2055",
+        "fields": {
+          "name": {
+            "source": "Plague: Mugen Dragon Sword",
+            "pt": "Praga: Espada do Dragão Mugen"
+          },
+          "description": {
+            "source": "A sword that once Disarter Dragon has protected. 10% Chance To inflict 'Plague' on hit (Reduce enemy HP and CP by 3%). Designed By Tobiaz Caesar.",
+            "pt": "Uma espada outrora protegida pelo dragão Disarter. Tem 10% de chance de infligir Praga ao acertar (reduz o HP e o CP do inimigo em 3%). Criada por Tobiaz Caesar."
+          }
+        }
+      },
+      {
+        "index": 557,
+        "id": "wpn_2056",
+        "fields": {
+          "name": {
+            "source": "Legendary Sword Whip",
+            "pt": "Espada-Chicote Lendária"
+          },
+          "description": {
+            "source": "A sword that can be using as Whip the enemies away. Inflict 'Bleeding' on hit (Increase attack damage by 5% for 1 turns). Designed By Dragonoid.",
+            "pt": "Uma espada que pode ser usada como chicote para afastar os inimigos. Inflige Sangramento ao acertar (aumenta o dano de ataque em 5% por 1 turno). Criada por Dragonoid."
+          }
+        }
+      },
+      {
+        "index": 558,
+        "id": "wpn_2057",
+        "fields": {
+          "name": {
+            "source": "Burning Tribal Weapon",
+            "pt": "Arma Tribal Flamejante"
+          },
+          "description": {
+            "source": "A sword from old Tribal Clan. Burns 2% HP when attack with weapon. Designed By Ndrain.",
+            "pt": "Uma espada de um antigo clã tribal. Queima 2% do HP ao atacar com a arma. Criada por Ndrain."
+          }
+        }
+      },
+      {
+        "index": 559,
+        "id": "wpn_2058",
+        "fields": {
+          "name": {
+            "source": "Red Royal Blade",
+            "pt": "Lâmina Real Vermelha"
+          },
+          "description": {
+            "source": "A Exclusive sword that Red Royal Blood Clan Using. Increase Accuracy by 10% and Inflict Bleeding ( Increase Attack Damage by 12% ) By 2 turns. Designed By Khaliq.",
+            "pt": "Uma espada exclusiva usada pelo Clã do Sangue Real Vermelho. Aumenta a precisão em 10% e inflige Sangramento (aumenta o dano de ataque em 12%) por 2 turnos. Criada por Khaliq."
+          }
+        }
+      },
+      {
+        "index": 560,
+        "id": "wpn_2059",
+        "fields": {
+          "name": {
+            "source": "Scarlet Series Code : Saber",
+            "pt": "Série Escarlate Código: Sabre"
+          },
+          "description": {
+            "source": "A Pair of Weapon That successfuly Forged with Scarlet Gealm by Future Weaponsmith. Increase Accuracy by 10% and Increase Critical Chance by 8%. Designed By Raihan Syahwan.",
+            "pt": "Um par de armas forjado com sucesso com Scarlet Gealm por um armeiro do futuro. Aumenta a precisão em 10% e a chance de crítico em 8%. Criada por Raihan Syahwan."
+          }
+        }
+      },
+      {
+        "index": 561,
+        "id": "wpn_2060",
+        "fields": {
+          "name": {
+            "source": "Fearless Demon Sword",
+            "pt": "Espada do Demônio Destemido"
+          },
+          "description": {
+            "source": "A Manifested Core From Demon Lord that successfuly Defeated by First Hokage. Increase Dodge Chance by 5% and Inflict Bleeding ( Increase Attack Damage by 10% ) By 2 turns. Designed By Ahlan Crootz.",
+            "pt": "Um núcleo materializado do Lorde Demônio derrotado pelo Primeiro Hokage. Aumenta a chance de esquiva em 5% e inflige Sangramento (aumenta o dano de ataque em 10%) por 2 turnos. Criada por Ahlan Crootz."
+          }
+        }
+      },
+      {
+        "index": 562,
+        "id": "wpn_2061",
+        "fields": {
+          "name": {
+            "source": "Summer Duffle Bag",
+            "pt": "Bolsa de Viagem de Verão"
+          },
+          "description": {
+            "source": "Feels the Summer Youth! Restore HP and CP by 3% every turn. Designed By Muh. Sukma Rofiul Ikhsan.",
+            "pt": "Sinta a juventude do verão! Recupera 3% do HP e do CP a cada turno. Criada por Muh. Sukma Rofiul Ikhsan."
+          }
+        }
+      },
+      {
+        "index": 563,
+        "id": "wpn_2062",
+        "fields": {
+          "name": {
+            "source": "Chaotic Katana",
+            "pt": "Katana Caótica"
+          },
+          "description": {
+            "source": "A Katana From Ancient Clan. It Sealed with Demonic energy and make User Hallucinate if don't have sheer will. Increase Accuracy by 10% and 8% chance to 'Restriction' for 1 turn. Designed By Muh. Sukma Rofiul Ikhsan.",
+            "pt": "Uma katana de um clã antigo. Está selada com energia demoníaca e provoca alucinações no usuário que não possui força de vontade. Aumenta a precisão em 10% e tem 8% de chance de infligir Restrição por 1 turno. Criada por Muh. Sukma Rofiul Ikhsan."
+          }
+        }
+      },
+      {
+        "index": 564,
+        "id": "wpn_2063",
+        "fields": {
+          "name": {
+            "source": "Black Curse",
+            "pt": "Maldição Negra"
+          },
+          "description": {
+            "source": "A sword with dense curse in it. Increase Accuracy by 10% and Inflict Dark Curse by 10% when attack with weapon for 2 turns.",
+            "pt": "Uma espada que contém uma intensa maldição. Aumenta a precisão em 10% e inflige Maldição Sombria de 10% por 2 turnos ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 565,
+        "id": "wpn_2064",
+        "fields": {
+          "name": {
+            "source": "Shiroyuki Sword I",
+            "pt": "Espada Shiroyuki I"
+          },
+          "description": {
+            "source": "A sword with white ice in it. Increase Accuracy by 10%. Inflict 'Frostbite' by 2% when attack with weapon for 2 turns",
+            "pt": "Uma espada que contém gelo branco. Aumenta a precisão em 10%. Inflige Queimadura de Gelo de 2% por 2 turnos ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 566,
+        "id": "wpn_2065",
+        "fields": {
+          "name": {
+            "source": "Shiroyuki Sword II",
+            "pt": "Espada Shiroyuki II"
+          },
+          "description": {
+            "source": "A sword with pure white ice in it. Increase Accuracy by 20% and inflict 'Frostbite' by 4% when attack with weapon for 2 turns. 50% chance to inflict 'Slow' by 20% for 2 turns. (Frostbite: Reduce HP for enemy)",
+            "pt": "Uma espada que contém gelo branco puro. Aumenta a precisão em 20% e inflige Queimadura de Gelo de 4% por 2 turnos ao atacar com a arma. Tem 50% de chance de infligir Lentidão de 20% por 2 turnos. (Queimadura de Gelo: reduz o HP do inimigo)"
+          }
+        }
+      },
+      {
+        "index": 567,
+        "id": "wpn_2066",
+        "fields": {
+          "name": {
+            "source": "Golden Lance",
+            "pt": "Lança Dourada"
+          },
+          "description": {
+            "source": "Increase Accuracy by 15% and 25% chance to double enemy cp consumption after successful weapon attack for 3 turns.",
+            "pt": "Aumenta a precisão em 15% e tem 25% de chance de dobrar o consumo de CP do inimigo por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 568,
+        "id": "wpn_2067",
+        "fields": {
+          "name": {
+            "source": "Thunderblood Dagger",
+            "pt": "Adaga Sangue de Trovão"
+          },
+          "description": {
+            "source": "Increase Accuracy by 10% and Reduce Target CP 10% upon weapon attack",
+            "pt": "Aumenta a precisão em 10% e reduz o CP do alvo em 10% ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 569,
+        "id": "wpn_2068",
+        "fields": {
+          "name": {
+            "source": "Spirit Weapon : Ressatsui",
+            "pt": "Arma Espiritual: Ressatsui"
+          },
+          "description": {
+            "source": "Increase Accuracy by 10% and Inflict Darkness by 20% for 2 turns. (Darkness : Reduce Dodge and Accuracy for Enemy)",
+            "pt": "Aumenta a precisão em 10% e inflige Escuridão de 20% por 2 turnos. (Escuridão: reduz a esquiva e a precisão do inimigo)"
+          }
+        }
+      },
+      {
+        "index": 570,
+        "id": "wpn_2069",
+        "fields": {
+          "name": {
+            "source": "Advanced Spirit Weapon : Re-satsui",
+            "pt": "Arma Espiritual Avançada: Re-satsui"
+          },
+          "description": {
+            "source": "Increase Accuracy by 15% and Inflict Darkness by 30% for 3 turns. ( Darkness : Reduce Dodge and Accuracy for Enemy)",
+            "pt": "Aumenta a precisão em 15% e inflige Escuridão de 30% por 3 turnos. (Escuridão: reduz a esquiva e a precisão do inimigo)"
+          }
+        }
+      },
+      {
+        "index": 571,
+        "id": "wpn_2070",
+        "fields": {
+          "name": {
+            "source": "Spirit Weapon : Kinukami",
+            "pt": "Arma Espiritual: Kinukami"
+          },
+          "description": {
+            "source": "Upon Weapon Attack Reduce Enemy Max HP By 3%",
+            "pt": "Ao atacar com a arma, reduz o HP máximo do inimigo em 3%."
+          }
+        }
+      },
+      {
+        "index": 572,
+        "id": "wpn_2071",
+        "fields": {
+          "name": {
+            "source": "Advanced Spirit Weapon : Re-Kinukami",
+            "pt": "Arma Espiritual Avançada: Re-Kinukami"
+          },
+          "description": {
+            "source": "Increase Accuracy by 10%. Upon Weapon Attack Reduce Enemy Max HP By 4%",
+            "pt": "Aumenta a precisão em 10%. Ao atacar com a arma, reduz o HP máximo do inimigo em 4%."
+          }
+        }
+      },
+      {
+        "index": 573,
+        "id": "wpn_2072",
+        "fields": {
+          "name": {
+            "source": "Spirit Weapon : Sunshina",
+            "pt": "Arma Espiritual: Sunshina"
+          },
+          "description": {
+            "source": "Increase Accuracy by 12% and has 10% chance to inflict 'Rewind' (Reduce skill cooldown by 1 turn)",
+            "pt": "Aumenta a precisão em 12% e tem 10% de chance de infligir Retrocesso (reduz o tempo de recarga das habilidades em 1 turno)."
+          }
+        }
+      },
+      {
+        "index": 574,
+        "id": "wpn_2073",
+        "fields": {
+          "name": {
+            "source": "Advanced Spirit Weapon : Re-Sunshina",
+            "pt": "Arma Espiritual Avançada: Re-Sunshina"
+          },
+          "description": {
+            "source": "Increase Accuracy by 15% and has 15% chance to inflict 'Rewind' (Reduce skill cooldown by 1 turn)",
+            "pt": "Aumenta a precisão em 15% e tem 15% de chance de infligir Retrocesso (reduz o tempo de recarga das habilidades em 1 turno)."
+          }
+        }
+      },
+      {
+        "index": 575,
+        "id": "wpn_2074",
+        "fields": {
+          "name": {
+            "source": "Thunderblood Scrimmage",
+            "pt": "Escaramuça Sangue de Trovão"
+          },
+          "description": {
+            "source": "This weapon hold Great Power without Any Effects",
+            "pt": "Esta arma possui grande poder, sem nenhum efeito."
+          }
+        }
+      },
+      {
+        "index": 576,
+        "id": "wpn_2075",
+        "fields": {
+          "name": {
+            "source": "Thundergod Staff",
+            "pt": "Cajado do Deus do Trovão"
+          },
+          "description": {
+            "source": "Increase Accuracy 10% and critical chance by 15%",
+            "pt": "Aumenta a precisão em 10% e a chance de crítico em 15%."
+          }
+        }
+      },
+      {
+        "index": 577,
+        "id": "wpn_2076",
+        "fields": {
+          "name": {
+            "source": "Referee Stick",
+            "pt": "Bastão do Árbitro"
+          },
+          "description": {
+            "source": "Increase Accuracy 10% and Instant kill Enemy when Target HP Reaches 6%",
+            "pt": "Aumenta a precisão em 10% e elimina instantaneamente o inimigo quando o HP do alvo chega a 6%."
+          }
+        }
+      },
+      {
+        "index": 578,
+        "id": "wpn_2077",
+        "fields": {
+          "name": {
+            "source": "Pricess Void Lance",
+            "pt": "Lança do Vazio da Princesa"
+          },
+          "description": {
+            "source": "Increase accuracy 15%. Inflict Bloodfeed 80% on successful weapon attack for 1 turn (Based on weapon damage). Designed By Serestia",
+            "pt": "Aumenta a precisão em 15%. Inflige absorção de sangue de 80% por 1 turno após um ataque bem-sucedido com a arma (com base no dano da arma). Criada por Serestia."
+          }
+        }
+      },
+      {
+        "index": 579,
+        "id": "wpn_2078",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy 10%. Inflict additional 200 damage on all attacks. Designed By Dandi Gunandi",
+            "pt": "Aumenta a precisão em 10%. Inflige 200 de dano adicional em todos os ataques. Criada por Dandi Gunandi."
+          }
+        }
+      },
+      {
+        "index": 580,
+        "id": "wpn_2079",
+        "fields": {
+          "name": {
+            "source": "Goak of Poison Sword",
+            "pt": "Espada Venenosa de Goak"
+          },
+          "description": {
+            "source": "Increase accuracy 15% and inflict Poison 2% for 3 turns. Designed By Adam Rama Danu",
+            "pt": "Aumenta a precisão em 15% e inflige Veneno de 2% por 3 turnos. Criada por Adam Rama Danu."
+          }
+        }
+      },
+      {
+        "index": 581,
+        "id": "wpn_2080",
+        "fields": {
+          "name": {
+            "source": "Eye of Reaper Scythe",
+            "pt": "Foice Olho do Ceifador"
+          },
+          "description": {
+            "source": "Increase accuracy 12%. 30% chance inflict target cannot use weapon attack (Dismantle) for 2 turns. Designed By Luceus",
+            "pt": "Aumenta a precisão em 12%. Tem 30% de chance de impedir o alvo de atacar com a arma (Desarmamento) por 2 turnos. Criada por Luceus."
+          }
+        }
+      },
+      {
+        "index": 582,
+        "id": "wpn_2081",
+        "fields": {
+          "name": {
+            "source": "Black Necrosword",
+            "pt": "Necroespada Negra"
+          },
+          "description": {
+            "source": "Increase accuracy 15% and Instant kill when HP enemy less than 5%. Designed By Febri",
+            "pt": "Aumenta a precisão em 15% e elimina instantaneamente o inimigo quando seu HP está abaixo de 5%. Criada por Febri."
+          }
+        }
+      },
+      {
+        "index": 583,
+        "id": "wpn_2082",
+        "fields": {
+          "name": {
+            "source": "Cursed Silver Wolf Sword",
+            "pt": "Espada Amaldiçoada do Lobo Prateado"
+          },
+          "description": {
+            "source": "Increase accuracy 20% and Poison target by 5% for 3 turns.",
+            "pt": "Aumenta a precisão em 20% e envenena o alvo em 5% por 3 turnos."
+          }
+        }
+      },
+      {
+        "index": 584,
+        "id": "wpn_2083",
+        "fields": {
+          "name": {
+            "source": "Fire Cracker Dagger",
+            "pt": "Adaga de Bombinha"
+          },
+          "description": {
+            "source": "Special Weapon for New Year",
+            "pt": "Arma especial de Ano-Novo."
+          }
+        }
       }
     ],
     "pending": [
@@ -7211,7 +7759,8 @@
       "verify all name comparisons in server/client before release",
       "wpn_562 Test and wpn_1765 Dev's Weapon names retained pending internal-item review.",
       "wpn_1119: original ambiguo atribui recuperacao de HP ao alvo; mantido para revisao no jogo.",
-      "Index 521: Deflate Sword Origin has unclear original name; provisional literal translation. Index 544: Baton of Freedom regeneration frequency unspecified in original; not added."
+      "Index 521: Deflate Sword Origin has unclear original name; provisional literal translation. Index 544: Baton of Freedom regeneration frequency unspecified in original; not added.",
+      "Indices 556, 560, 575, 578: unclear original terms Disarter, Scarlet Gealm, Thunderblood Scrimmage and Pricess; provisional translations, review with assets."
     ]
   },
   "notes": [
