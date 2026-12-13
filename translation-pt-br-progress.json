@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 3096,
-    "changed_fields": 6003,
-    "next_index": 3096,
+    "reviewed_records": 3396,
+    "changed_fields": 6603,
+    "next_index": 3396,
     "entries": [
       {
         "index": 0,
@@ -42602,6 +42602,4206 @@
             "pt": "Edição limitada da Copa do Mundo de 2022"
           }
         }
+      },
+      {
+        "index": 3096,
+        "id": "set_2086_0",
+        "fields": {
+          "name": {
+            "source": "Switzerland Jersey",
+            "pt": "Camisa da Suíça"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3097,
+        "id": "set_2086_1",
+        "fields": {
+          "name": {
+            "source": "Switzerland Jersey",
+            "pt": "Camisa da Suíça"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3098,
+        "id": "set_2087_0",
+        "fields": {
+          "name": {
+            "source": "Tunisia Jersey",
+            "pt": "Camisa da Tunísia"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3099,
+        "id": "set_2087_1",
+        "fields": {
+          "name": {
+            "source": "Tunisia Jersey",
+            "pt": "Camisa da Tunísia"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3100,
+        "id": "set_2088_0",
+        "fields": {
+          "name": {
+            "source": "Uruguay Jersey",
+            "pt": "Camisa do Uruguai"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3101,
+        "id": "set_2088_1",
+        "fields": {
+          "name": {
+            "source": "Uruguay Jersey",
+            "pt": "Camisa do Uruguai"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3102,
+        "id": "set_2089_0",
+        "fields": {
+          "name": {
+            "source": "USA Jersey",
+            "pt": "Camisa dos Estados Unidos"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3103,
+        "id": "set_2089_1",
+        "fields": {
+          "name": {
+            "source": "USA Jersey",
+            "pt": "Camisa dos Estados Unidos"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3104,
+        "id": "set_2090_0",
+        "fields": {
+          "name": {
+            "source": "Wales Jersey",
+            "pt": "Camisa do País de Gales"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3105,
+        "id": "set_2090_1",
+        "fields": {
+          "name": {
+            "source": "Wales Jersey",
+            "pt": "Camisa do País de Gales"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3106,
+        "id": "set_2093_0",
+        "fields": {
+          "name": {
+            "source": "Blue Soccer Champion Sets",
+            "pt": "Conjuntos Azuis de Campeão de Futebol"
+          },
+          "description": {
+            "source": "Limited 2022 Soccer Fever Event",
+            "pt": "Evento limitado de Febre do Futebol de 2022"
+          }
+        }
+      },
+      {
+        "index": 3107,
+        "id": "set_2093_1",
+        "fields": {
+          "name": {
+            "source": "Blue Soccer Champion Sets",
+            "pt": "Conjuntos Azuis de Campeão de Futebol"
+          },
+          "description": {
+            "source": "Limited 2022 Soccer Fever Event",
+            "pt": "Evento limitado de Febre do Futebol de 2022"
+          }
+        }
+      },
+      {
+        "index": 3108,
+        "id": "set_2094_0",
+        "fields": {
+          "name": {
+            "source": "Grand Silver Wolf Sets",
+            "pt": "Conjuntos do Grande Lobo Prateado"
+          },
+          "description": {
+            "source": "Limited 2023 New Year Spending Event",
+            "pt": "Evento limitado de Gastos de Ano Novo de 2023"
+          }
+        }
+      },
+      {
+        "index": 3109,
+        "id": "set_2094_1",
+        "fields": {
+          "name": {
+            "source": "Grand Silver Wolf Sets",
+            "pt": "Conjuntos do Grande Lobo Prateado"
+          },
+          "description": {
+            "source": "Limited 2023 New Year Spending Event",
+            "pt": "Evento limitado de Gastos de Ano Novo de 2023"
+          }
+        }
+      },
+      {
+        "index": 3110,
+        "id": "set_2095_0",
+        "fields": {
+          "name": {
+            "source": "New Year 2023 Sets",
+            "pt": "Conjuntos de Ano Novo de 2023"
+          },
+          "description": {
+            "source": "Limited 2023 New Year Event",
+            "pt": "Evento limitado de Ano Novo de 2023"
+          }
+        }
+      },
+      {
+        "index": 3111,
+        "id": "set_2095_1",
+        "fields": {
+          "name": {
+            "source": "New Year 2023 Sets",
+            "pt": "Conjuntos de Ano Novo de 2023"
+          },
+          "description": {
+            "source": "Limited 2023 New Year Event",
+            "pt": "Evento limitado de Ano Novo de 2023"
+          }
+        }
+      },
+      {
+        "index": 3112,
+        "id": "set_2096_0",
+        "fields": {
+          "name": {
+            "source": "New Year 2023 Special Sets",
+            "pt": "Conjuntos Especiais de Ano Novo de 2023"
+          },
+          "description": {
+            "source": "Limited 2023 New Year Event",
+            "pt": "Evento limitado de Ano Novo de 2023"
+          }
+        }
+      },
+      {
+        "index": 3113,
+        "id": "set_2096_1",
+        "fields": {
+          "name": {
+            "source": "New Year 2023 Special Sets",
+            "pt": "Conjuntos Especiais de Ano Novo de 2023"
+          },
+          "description": {
+            "source": "Limited 2023 New Year Event",
+            "pt": "Evento limitado de Ano Novo de 2023"
+          }
+        }
+      },
+      {
+        "index": 3114,
+        "id": "set_2097_0",
+        "fields": {
+          "name": {
+            "source": "Champion Jersey Sets",
+            "pt": "Conjuntos de Camisa de Campeão"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3115,
+        "id": "set_2097_1",
+        "fields": {
+          "name": {
+            "source": "Champion Jersey Sets",
+            "pt": "Conjuntos de Camisa de Campeão"
+          },
+          "description": {
+            "source": "2022 World Cup Limited Edition",
+            "pt": "Edição limitada da Copa do Mundo de 2022"
+          }
+        }
+      },
+      {
+        "index": 3116,
+        "id": "set_2098_0",
+        "fields": {
+          "name": {
+            "source": "The Lost Fighter Sets",
+            "pt": "Conjuntos do Lutador Perdido"
+          },
+          "description": {
+            "source": "Limited God of Fighter Package",
+            "pt": "Pacote limitado do Deus dos Lutadores"
+          }
+        }
+      },
+      {
+        "index": 3117,
+        "id": "set_2098_1",
+        "fields": {
+          "name": {
+            "source": "The Lost Fighter Sets",
+            "pt": "Conjuntos do Lutador Perdido"
+          },
+          "description": {
+            "source": "Limited God of Fighter Package",
+            "pt": "Pacote limitado do Deus dos Lutadores"
+          }
+        }
+      },
+      {
+        "index": 3118,
+        "id": "set_2099_0",
+        "fields": {
+          "name": {
+            "source": "Black Code Wedding Attire",
+            "pt": "Traje de Casamento Black Code"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 3119,
+        "id": "set_2099_1",
+        "fields": {
+          "name": {
+            "source": "Black Code Wedding Attire",
+            "pt": "Traje de Casamento Black Code"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 3120,
+        "id": "set_2100_0",
+        "fields": {
+          "name": {
+            "source": "Pink Armor Costume",
+            "pt": "Fantasia de Armadura Rosa"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 3121,
+        "id": "set_2100_1",
+        "fields": {
+          "name": {
+            "source": "Pink Armor Costume",
+            "pt": "Fantasia de Armadura Rosa"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 3122,
+        "id": "set_2101_0",
+        "fields": {
+          "name": {
+            "source": "Special Wedding Suit",
+            "pt": "Traje Especial de Casamento"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 3123,
+        "id": "set_2101_1",
+        "fields": {
+          "name": {
+            "source": "Special Wedding Dress",
+            "pt": "Vestido Especial de Casamento"
+          },
+          "description": {
+            "source": "Limited Valentines Event Set",
+            "pt": "Conjunto limitado do evento do Dia dos Namorados"
+          }
+        }
+      },
+      {
+        "index": 3124,
+        "id": "set_2102_0",
+        "fields": {
+          "name": {
+            "source": "Special Traditional Happi Coat",
+            "pt": "Casaco Happi Tradicional Especial"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Set",
+            "pt": "Conjunto limitado do evento de Aniversário"
+          }
+        }
+      },
+      {
+        "index": 3125,
+        "id": "set_2102_1",
+        "fields": {
+          "name": {
+            "source": "Special Traditional Happi Coat",
+            "pt": "Casaco Happi Tradicional Especial"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Set",
+            "pt": "Conjunto limitado do evento de Aniversário"
+          }
+        }
+      },
+      {
+        "index": 3126,
+        "id": "set_2103_0",
+        "fields": {
+          "name": {
+            "source": "Black Robe Festival",
+            "pt": "Manto Preto de Festival"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Set",
+            "pt": "Conjunto limitado do evento de Aniversário"
+          }
+        }
+      },
+      {
+        "index": 3127,
+        "id": "set_2103_1",
+        "fields": {
+          "name": {
+            "source": "Blue Kimono Festival",
+            "pt": "Quimono Azul de Festival"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Set",
+            "pt": "Conjunto limitado do evento de Aniversário"
+          }
+        }
+      },
+      {
+        "index": 3128,
+        "id": "set_2104_0",
+        "fields": {
+          "name": {
+            "source": "Blue Robe Festival",
+            "pt": "Manto Azul de Festival"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Set",
+            "pt": "Conjunto limitado do evento de Aniversário"
+          }
+        }
+      },
+      {
+        "index": 3129,
+        "id": "set_2104_1",
+        "fields": {
+          "name": {
+            "source": "Red Kimono Festival",
+            "pt": "Quimono Vermelho de Festival"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Set",
+            "pt": "Conjunto limitado do evento de Aniversário"
+          }
+        }
+      },
+      {
+        "index": 3130,
+        "id": "set_2105_0",
+        "fields": {
+          "name": {
+            "source": "Sakura Robe Festival",
+            "pt": "Manto Sakura de Festival"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Set",
+            "pt": "Conjunto limitado do evento de Aniversário"
+          }
+        }
+      },
+      {
+        "index": 3131,
+        "id": "set_2105_1",
+        "fields": {
+          "name": {
+            "source": "Sakura Kimono Festival",
+            "pt": "Quimono Sakura de Festival"
+          },
+          "description": {
+            "source": "Limited Anniversary Event Set",
+            "pt": "Conjunto limitado do evento de Aniversário"
+          }
+        }
+      },
+      {
+        "index": 3132,
+        "id": "set_2106_0",
+        "fields": {
+          "name": {
+            "source": "Golden Robe",
+            "pt": "Manto Dourado"
+          },
+          "description": {
+            "source": "Limited Spending Anniversary Event Set",
+            "pt": "Conjunto limitado do evento de Gastos de Aniversário"
+          }
+        }
+      },
+      {
+        "index": 3133,
+        "id": "set_2106_1",
+        "fields": {
+          "name": {
+            "source": "Golden Robe",
+            "pt": "Manto Dourado"
+          },
+          "description": {
+            "source": "Limited Spending Anniversary Event Set",
+            "pt": "Conjunto limitado do evento de Gastos de Aniversário"
+          }
+        }
+      },
+      {
+        "index": 3134,
+        "id": "set_2107_0",
+        "fields": {
+          "name": {
+            "source": "Dark-Art Sorcerer School Uniform",
+            "pt": "Uniforme Escolar do Feiticeiro das Artes Sombrias"
+          },
+          "description": {
+            "source": "Limited 2023 Dark-Art Sorcerer Package Set",
+            "pt": "Conjunto limitado do pacote Feiticeiro das Artes Sombrias de 2023"
+          }
+        }
+      },
+      {
+        "index": 3135,
+        "id": "set_2107_1",
+        "fields": {
+          "name": {
+            "source": "Dark-Art Sorcerer School Uniform",
+            "pt": "Uniforme Escolar do Feiticeiro das Artes Sombrias"
+          },
+          "description": {
+            "source": "Limited 2023 Dark-Art Sorcerer Package Set",
+            "pt": "Conjunto limitado do pacote Feiticeiro das Artes Sombrias de 2023"
+          }
+        }
+      },
+      {
+        "index": 3136,
+        "id": "set_2108_0",
+        "fields": {
+          "name": {
+            "source": "Prayer Set",
+            "pt": "Conjunto de Oração"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Event Set",
+            "pt": "Conjunto limitado do evento de Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 3137,
+        "id": "set_2108_1",
+        "fields": {
+          "name": {
+            "source": "Prayer Set",
+            "pt": "Conjunto de Oração"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Event Set",
+            "pt": "Conjunto limitado do evento de Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 3138,
+        "id": "set_2109_0",
+        "fields": {
+          "name": {
+            "source": "Green Jade Armor",
+            "pt": "Armadura de Jade Verde"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Event Set",
+            "pt": "Conjunto limitado do evento de Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 3139,
+        "id": "set_2109_1",
+        "fields": {
+          "name": {
+            "source": "Green Jade Armor",
+            "pt": "Armadura de Jade Verde"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Event Set",
+            "pt": "Conjunto limitado do evento de Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 3140,
+        "id": "set_2110_0",
+        "fields": {
+          "name": {
+            "source": "White Angel Set",
+            "pt": "Conjunto de Anjo Branco"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Event Set",
+            "pt": "Conjunto limitado do evento de Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 3141,
+        "id": "set_2110_1",
+        "fields": {
+          "name": {
+            "source": "White Angel Set",
+            "pt": "Conjunto de Anjo Branco"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Event Set",
+            "pt": "Conjunto limitado do evento de Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 3142,
+        "id": "set_2111_0",
+        "fields": {
+          "name": {
+            "source": "Gamis Set",
+            "pt": "Conjunto Gamis"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Package Set",
+            "pt": "Conjunto limitado do pacote de Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 3143,
+        "id": "set_2111_1",
+        "fields": {
+          "name": {
+            "source": "Abaya Set",
+            "pt": "Conjunto Abaya"
+          },
+          "description": {
+            "source": "Limited 2023 Ramadhan Package Set",
+            "pt": "Conjunto limitado do pacote de Ramadã de 2023"
+          }
+        }
+      },
+      {
+        "index": 3144,
+        "id": "set_2112_0",
+        "fields": {
+          "name": {
+            "source": "Fluffy Rabbit Set",
+            "pt": "Conjunto de Coelho Felpudo"
+          },
+          "description": {
+            "source": "Limited 2023 Easter Event Set",
+            "pt": "Conjunto limitado do evento de Páscoa de 2023"
+          }
+        }
+      },
+      {
+        "index": 3145,
+        "id": "set_2112_1",
+        "fields": {
+          "name": {
+            "source": "Fluffy Rabbit Set",
+            "pt": "Conjunto de Coelho Felpudo"
+          },
+          "description": {
+            "source": "Limited 2023 Easter Event Set",
+            "pt": "Conjunto limitado do evento de Páscoa de 2023"
+          }
+        }
+      },
+      {
+        "index": 3146,
+        "id": "set_2113_0",
+        "fields": {
+          "name": {
+            "source": "Furious Rabbit Set",
+            "pt": "Conjunto de Coelho Furioso"
+          },
+          "description": {
+            "source": "Limited 2023 Easter Event Set",
+            "pt": "Conjunto limitado do evento de Páscoa de 2023"
+          }
+        }
+      },
+      {
+        "index": 3147,
+        "id": "set_2113_1",
+        "fields": {
+          "name": {
+            "source": "Furious Rabbit Set",
+            "pt": "Conjunto de Coelho Furioso"
+          },
+          "description": {
+            "source": "Limited 2023 Easter Event Set",
+            "pt": "Conjunto limitado do evento de Páscoa de 2023"
+          }
+        }
+      },
+      {
+        "index": 3148,
+        "id": "set_2114_0",
+        "fields": {
+          "name": {
+            "source": "Easter Rabbit Set",
+            "pt": "Conjunto de Coelho da Páscoa"
+          },
+          "description": {
+            "source": "Limited 2023 Easter Event Set",
+            "pt": "Conjunto limitado do evento de Páscoa de 2023"
+          }
+        }
+      },
+      {
+        "index": 3149,
+        "id": "set_2114_1",
+        "fields": {
+          "name": {
+            "source": "Easter Rabbit Set",
+            "pt": "Conjunto de Coelho da Páscoa"
+          },
+          "description": {
+            "source": "Limited 2023 Easter Event Set",
+            "pt": "Conjunto limitado do evento de Páscoa de 2023"
+          }
+        }
+      },
+      {
+        "index": 3150,
+        "id": "set_2115_0",
+        "fields": {
+          "name": {
+            "source": "Sakura Fighter Set",
+            "pt": "Conjunto de Lutador Sakura"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Cloth Package Set",
+            "pt": "Conjunto limitado do pacote de Roupas do Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 3151,
+        "id": "set_2115_1",
+        "fields": {
+          "name": {
+            "source": "Sakura Fighter Set",
+            "pt": "Conjunto de Lutador Sakura"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Cloth Package Set",
+            "pt": "Conjunto limitado do pacote de Roupas do Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 3152,
+        "id": "set_2116_0",
+        "fields": {
+          "name": {
+            "source": "Sakura Battle Rabbit Set",
+            "pt": "Conjunto de Coelho de Batalha Sakura"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Cloth Package Set",
+            "pt": "Conjunto limitado do pacote de Roupas do Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 3153,
+        "id": "set_2116_1",
+        "fields": {
+          "name": {
+            "source": "Sakura Battle Rabbit Set",
+            "pt": "Conjunto de Coelho de Batalha Sakura"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Cloth Package Set",
+            "pt": "Conjunto limitado do pacote de Roupas do Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 3154,
+        "id": "set_2117_0",
+        "fields": {
+          "name": {
+            "source": "Classic Tournament Set",
+            "pt": "Conjunto Clássico de Torneio"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Event Set",
+            "pt": "Conjunto limitado do evento Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 3155,
+        "id": "set_2117_1",
+        "fields": {
+          "name": {
+            "source": "Classic Tournament Set",
+            "pt": "Conjunto Clássico de Torneio"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Event Set",
+            "pt": "Conjunto limitado do evento Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 3156,
+        "id": "set_2118_0",
+        "fields": {
+          "name": {
+            "source": "Classic Fighter Set",
+            "pt": "Conjunto Clássico de Lutador"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Event Set",
+            "pt": "Conjunto limitado do evento Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 3157,
+        "id": "set_2118_1",
+        "fields": {
+          "name": {
+            "source": "Classic Fighter Set",
+            "pt": "Conjunto Clássico de Lutador"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Event Set",
+            "pt": "Conjunto limitado do evento Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 3158,
+        "id": "set_2119_0",
+        "fields": {
+          "name": {
+            "source": "Sakura White Kimono Set",
+            "pt": "Conjunto de Quimono Branco Sakura"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Event Set",
+            "pt": "Conjunto limitado do evento Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 3159,
+        "id": "set_2119_1",
+        "fields": {
+          "name": {
+            "source": "Sakura White Kimono Set",
+            "pt": "Conjunto de Quimono Branco Sakura"
+          },
+          "description": {
+            "source": "Limited Sakura Tournament Event Set",
+            "pt": "Conjunto limitado do evento Torneio Sakura"
+          }
+        }
+      },
+      {
+        "index": 3160,
+        "id": "set_2120_0",
+        "fields": {
+          "name": {
+            "source": "Night Rose Set",
+            "pt": "Conjunto Rosa Noturna"
+          },
+          "description": {
+            "source": "Limited Salus Package Set",
+            "pt": "Conjunto limitado do pacote Salus"
+          }
+        }
+      },
+      {
+        "index": 3161,
+        "id": "set_2120_1",
+        "fields": {
+          "name": {
+            "source": "Night Rose Set",
+            "pt": "Conjunto Rosa Noturna"
+          },
+          "description": {
+            "source": "Limited Salus Package Set",
+            "pt": "Conjunto limitado do pacote Salus"
+          }
+        }
+      },
+      {
+        "index": 3162,
+        "id": "set_2121_0",
+        "fields": {
+          "name": {
+            "source": "Blue Stripe Swimsuit",
+            "pt": "Traje de Banho com Listras Azuis"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3163,
+        "id": "set_2121_1",
+        "fields": {
+          "name": {
+            "source": "Blue Magatama Swimsuit",
+            "pt": "Traje de Banho Azul Magatama"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3164,
+        "id": "set_2122_0",
+        "fields": {
+          "name": {
+            "source": "Black Jeans Swimsuit",
+            "pt": "Traje de Banho de Jeans Preto"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3165,
+        "id": "set_2122_1",
+        "fields": {
+          "name": {
+            "source": "Black Girlish Swimsuit",
+            "pt": "Traje de Banho Feminino Preto"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3166,
+        "id": "set_2123_0",
+        "fields": {
+          "name": {
+            "source": "Stylish Swimsuit",
+            "pt": "Traje de Banho Estiloso"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3167,
+        "id": "set_2123_1",
+        "fields": {
+          "name": {
+            "source": "Stylish Swimsuit",
+            "pt": "Traje de Banho Estiloso"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3168,
+        "id": "set_2124_0",
+        "fields": {
+          "name": {
+            "source": "Blue Summer Festival Set (Topless)",
+            "pt": "Conjunto Azul de Festival de Verão (sem camisa)"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3169,
+        "id": "set_2124_1",
+        "fields": {
+          "name": {
+            "source": "Transparent Robe (Orange Bikini)",
+            "pt": "Manto Transparente (biquíni laranja)"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3170,
+        "id": "set_2125_0",
+        "fields": {
+          "name": {
+            "source": "White Summer Festival Set",
+            "pt": "Conjunto Branco de Festival de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3171,
+        "id": "set_2125_1",
+        "fields": {
+          "name": {
+            "source": "Transparent Robe (Two-Color Bikini)",
+            "pt": "Manto Transparente (biquíni de duas cores)"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3172,
+        "id": "set_2126_0",
+        "fields": {
+          "name": {
+            "source": "Blue Summer Festival Set (No Sleeve)",
+            "pt": "Conjunto Azul de Festival de Verão (sem mangas)"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3173,
+        "id": "set_2126_1",
+        "fields": {
+          "name": {
+            "source": "Red and White Stripe Bikini",
+            "pt": "Biquíni Listrado Vermelho e Branco"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3174,
+        "id": "set_2127_0",
+        "fields": {
+          "name": {
+            "source": "Orange Jacket with Black Pants",
+            "pt": "Jaqueta Laranja com Calça Preta"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3175,
+        "id": "set_2127_1",
+        "fields": {
+          "name": {
+            "source": "Red and White Stripe Bikini (With Robe)",
+            "pt": "Biquíni Listrado Vermelho e Branco (com manto)"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3176,
+        "id": "set_2128_0",
+        "fields": {
+          "name": {
+            "source": "Blue Summer Festival Set (Short Sleeve)",
+            "pt": "Conjunto Azul de Festival de Verão (mangas curtas)"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3177,
+        "id": "set_2128_1",
+        "fields": {
+          "name": {
+            "source": "Red and White Stripe Bikini (With Gloves)",
+            "pt": "Biquíni Listrado Vermelho e Branco (com luvas)"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3178,
+        "id": "set_2129_0",
+        "fields": {
+          "name": {
+            "source": "Monster Assasin Set",
+            "pt": "Conjunto de Assassino de Monstros"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3179,
+        "id": "set_2129_1",
+        "fields": {
+          "name": {
+            "source": "Monster Assasin Set",
+            "pt": "Conjunto de Assassino de Monstros"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3180,
+        "id": "set_2130_0",
+        "fields": {
+          "name": {
+            "source": "Monster Ruler Set",
+            "pt": "Conjunto do Soberano dos Monstros"
+          },
+          "description": {
+            "source": "Limited Storm Package Set.",
+            "pt": "Conjunto limitado do pacote Tempestade."
+          }
+        }
+      },
+      {
+        "index": 3181,
+        "id": "set_2130_1",
+        "fields": {
+          "name": {
+            "source": "Monster Ruler Set",
+            "pt": "Conjunto do Soberano dos Monstros"
+          },
+          "description": {
+            "source": "Limited Storm Package Set.",
+            "pt": "Conjunto limitado do pacote Tempestade."
+          }
+        }
+      },
+      {
+        "index": 3182,
+        "id": "set_2131_0",
+        "fields": {
+          "name": {
+            "source": "Red Knight Armor Set",
+            "pt": "Conjunto de Armadura do Cavaleiro Vermelho"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3183,
+        "id": "set_2131_1",
+        "fields": {
+          "name": {
+            "source": "Red Knight Armor Set",
+            "pt": "Conjunto de Armadura do Cavaleiro Vermelho"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3184,
+        "id": "set_2132_0",
+        "fields": {
+          "name": {
+            "source": "Wandering Hero Set",
+            "pt": "Conjunto do Herói Errante"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3185,
+        "id": "set_2132_1",
+        "fields": {
+          "name": {
+            "source": "Wandering Hero Set",
+            "pt": "Conjunto do Herói Errante"
+          },
+          "description": {
+            "source": "Limited Summer Federation Event.",
+            "pt": "Evento limitado da Federação de Verão."
+          }
+        }
+      },
+      {
+        "index": 3186,
+        "id": "set_2133_0",
+        "fields": {
+          "name": {
+            "source": "Iron Warrior Set",
+            "pt": "Conjunto do Guerreiro de Ferro"
+          },
+          "description": {
+            "source": "Limited Garuda Spending Set.",
+            "pt": "Conjunto limitado de Gastos Garuda."
+          }
+        }
+      },
+      {
+        "index": 3187,
+        "id": "set_2133_1",
+        "fields": {
+          "name": {
+            "source": "Iron Warrior Set",
+            "pt": "Conjunto do Guerreiro de Ferro"
+          },
+          "description": {
+            "source": "Limited Garuda Spending Set.",
+            "pt": "Conjunto limitado de Gastos Garuda."
+          }
+        }
+      },
+      {
+        "index": 3188,
+        "id": "set_2134_0",
+        "fields": {
+          "name": {
+            "source": "Participant Race Set",
+            "pt": "Conjunto de Participante de Corrida"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3189,
+        "id": "set_2134_1",
+        "fields": {
+          "name": {
+            "source": "Participant Race Set",
+            "pt": "Conjunto de Participante de Corrida"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3190,
+        "id": "set_2135_0",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3191,
+        "id": "set_2135_1",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3192,
+        "id": "set_2136_0",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3193,
+        "id": "set_2136_1",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3194,
+        "id": "set_2137_0",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3195,
+        "id": "set_2137_1",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3196,
+        "id": "set_2138_0",
+        "fields": {
+          "name": {
+            "source": "Ancient Garuda Set",
+            "pt": "Conjunto Garuda Ancestral"
+          },
+          "description": {
+            "source": "Limited Ancient Garuda Spending Set.",
+            "pt": "Conjunto limitado de Gastos Garuda Ancestral."
+          }
+        }
+      },
+      {
+        "index": 3197,
+        "id": "set_2138_1",
+        "fields": {
+          "name": {
+            "source": "Ancient Garuda Set",
+            "pt": "Conjunto Garuda Ancestral"
+          },
+          "description": {
+            "source": "Limited Ancient Garuda Spending Set.",
+            "pt": "Conjunto limitado de Gastos Garuda Ancestral."
+          }
+        }
+      },
+      {
+        "index": 3198,
+        "id": "set_2139_0",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3199,
+        "id": "set_2139_1",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3200,
+        "id": "set_2140_0",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3201,
+        "id": "set_2140_1",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3202,
+        "id": "set_2141_0",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3203,
+        "id": "set_2141_1",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3204,
+        "id": "set_2142_0",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3205,
+        "id": "set_2142_1",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3206,
+        "id": "set_2143_0",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3207,
+        "id": "set_2143_1",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3208,
+        "id": "set_2144_0",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3209,
+        "id": "set_2144_1",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3210,
+        "id": "set_2145_0",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3211,
+        "id": "set_2145_1",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3212,
+        "id": "set_2146_0",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3213,
+        "id": "set_2146_1",
+        "fields": {
+          "name": {
+            "source": "Independence Cloth Set",
+            "pt": "Conjunto de Roupas da Independência"
+          },
+          "description": {
+            "source": "Limited Garuda Event Set.",
+            "pt": "Conjunto limitado do evento Garuda."
+          }
+        }
+      },
+      {
+        "index": 3214,
+        "id": "set_2147_0",
+        "fields": {
+          "name": {
+            "source": "Corps Set",
+            "pt": "Conjunto da Tropa"
+          },
+          "description": {
+            "source": "Limited Giant Slayer Package Set.",
+            "pt": "Conjunto limitado do pacote Matador de Gigantes."
+          }
+        }
+      },
+      {
+        "index": 3215,
+        "id": "set_2147_1",
+        "fields": {
+          "name": {
+            "source": "Corps Set",
+            "pt": "Conjunto da Tropa"
+          },
+          "description": {
+            "source": "Limited Giant Slayer Package Set.",
+            "pt": "Conjunto limitado do pacote Matador de Gigantes."
+          }
+        }
+      },
+      {
+        "index": 3216,
+        "id": "set_2148_0",
+        "fields": {
+          "name": {
+            "source": "Count of Dracula Set",
+            "pt": "Conjunto do Conde Drácula"
+          },
+          "description": {
+            "source": "Limited Halloween 2023 Set.",
+            "pt": "Conjunto limitado de Halloween de 2023."
+          }
+        }
+      },
+      {
+        "index": 3217,
+        "id": "set_2148_1",
+        "fields": {
+          "name": {
+            "source": "Count of Dracula Set",
+            "pt": "Conjunto do Conde Drácula"
+          },
+          "description": {
+            "source": "Limited Halloween 2023 Set.",
+            "pt": "Conjunto limitado de Halloween de 2023."
+          }
+        }
+      },
+      {
+        "index": 3218,
+        "id": "set_2149_0",
+        "fields": {
+          "name": {
+            "source": "Monster Pigsy Set",
+            "pt": "Conjunto do Monstro Pigsy"
+          },
+          "description": {
+            "source": "Limited Halloween 2023 Set.",
+            "pt": "Conjunto limitado de Halloween de 2023."
+          }
+        }
+      },
+      {
+        "index": 3219,
+        "id": "set_2149_1",
+        "fields": {
+          "name": {
+            "source": "Monster Pigsy Set",
+            "pt": "Conjunto do Monstro Pigsy"
+          },
+          "description": {
+            "source": "Limited Halloween 2023 Set.",
+            "pt": "Conjunto limitado de Halloween de 2023."
+          }
+        }
+      },
+      {
+        "index": 3220,
+        "id": "set_2150_0",
+        "fields": {
+          "name": {
+            "source": "Black Angel Set",
+            "pt": "Conjunto de Anjo Negro"
+          },
+          "description": {
+            "source": "Limited Halloween 2023 Set.",
+            "pt": "Conjunto limitado de Halloween de 2023."
+          }
+        }
+      },
+      {
+        "index": 3221,
+        "id": "set_2150_1",
+        "fields": {
+          "name": {
+            "source": "Black Angel Set",
+            "pt": "Conjunto de Anjo Negro"
+          },
+          "description": {
+            "source": "Limited Halloween 2023 Set.",
+            "pt": "Conjunto limitado de Halloween de 2023."
+          }
+        }
+      },
+      {
+        "index": 3222,
+        "id": "set_2151_0",
+        "fields": {
+          "name": {
+            "source": "Leatherface Set",
+            "pt": "Conjunto Leatherface"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3223,
+        "id": "set_2151_1",
+        "fields": {
+          "name": {
+            "source": "Leatherface Set",
+            "pt": "Conjunto Leatherface"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3224,
+        "id": "set_2152_0",
+        "fields": {
+          "name": {
+            "source": "Serial Killer Set",
+            "pt": "Conjunto de Assassino em Série"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3225,
+        "id": "set_2152_1",
+        "fields": {
+          "name": {
+            "source": "Serial Killer Set",
+            "pt": "Conjunto de Assassino em Série"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3226,
+        "id": "set_2153_0",
+        "fields": {
+          "name": {
+            "source": "Armored Mummy Set",
+            "pt": "Conjunto de Múmia Blindada"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3227,
+        "id": "set_2153_1",
+        "fields": {
+          "name": {
+            "source": "Armored Mummy Set",
+            "pt": "Conjunto de Múmia Blindada"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3228,
+        "id": "set_2154_0",
+        "fields": {
+          "name": {
+            "source": "Wolf Monster Set",
+            "pt": "Conjunto de Monstro Lobo"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3229,
+        "id": "set_2154_1",
+        "fields": {
+          "name": {
+            "source": "Wolf Monster Set",
+            "pt": "Conjunto de Monstro Lobo"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3230,
+        "id": "set_2155_0",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Suit Set",
+            "pt": "Conjunto de Traje de Abóbora"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3231,
+        "id": "set_2155_1",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Suit Set",
+            "pt": "Conjunto de Traje de Abóbora"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3232,
+        "id": "set_2156_0",
+        "fields": {
+          "name": {
+            "source": "Vampire Set",
+            "pt": "Conjunto de Vampiro"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3233,
+        "id": "set_2156_1",
+        "fields": {
+          "name": {
+            "source": "Vampire Set",
+            "pt": "Conjunto de Vampiro"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3234,
+        "id": "set_2157_0",
+        "fields": {
+          "name": {
+            "source": "Witch Set",
+            "pt": "Conjunto de Bruxa"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3235,
+        "id": "set_2157_1",
+        "fields": {
+          "name": {
+            "source": "Witch Set",
+            "pt": "Conjunto de Bruxa"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3236,
+        "id": "set_2158_0",
+        "fields": {
+          "name": {
+            "source": "Zombie Samurai Set",
+            "pt": "Conjunto de Samurai Zumbi"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3237,
+        "id": "set_2158_1",
+        "fields": {
+          "name": {
+            "source": "Zombie Samurai Set",
+            "pt": "Conjunto de Samurai Zumbi"
+          },
+          "description": {
+            "source": "Limited Halloween Event Set.",
+            "pt": "Conjunto limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 3238,
+        "id": "set_2159_0",
+        "fields": {
+          "name": {
+            "source": "Sealed Beast Set",
+            "pt": "Conjunto da Fera Selada"
+          },
+          "description": {
+            "source": "Limited Aetheric Package Set.",
+            "pt": "Conjunto limitado do pacote Etéreo."
+          }
+        }
+      },
+      {
+        "index": 3239,
+        "id": "set_2159_1",
+        "fields": {
+          "name": {
+            "source": "Sealed Beast Set",
+            "pt": "Conjunto da Fera Selada"
+          },
+          "description": {
+            "source": "Limited Aetheric Package Set.",
+            "pt": "Conjunto limitado do pacote Etéreo."
+          }
+        }
+      },
+      {
+        "index": 3240,
+        "id": "set_2160_0",
+        "fields": {
+          "name": {
+            "source": "Special Forces Set",
+            "pt": "Conjunto de Forças Especiais"
+          },
+          "description": {
+            "source": "Limited Zombie Slayer Package Set.",
+            "pt": "Conjunto limitado do pacote Matador de Zumbis."
+          }
+        }
+      },
+      {
+        "index": 3241,
+        "id": "set_2160_1",
+        "fields": {
+          "name": {
+            "source": "Mercenary Set",
+            "pt": "Conjunto de Mercenário"
+          },
+          "description": {
+            "source": "Limited Zombie Slayer Package Set.",
+            "pt": "Conjunto limitado do pacote Matador de Zumbis."
+          }
+        }
+      },
+      {
+        "index": 3242,
+        "id": "set_2161_0",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Harvest Set",
+            "pt": "Conjunto da Colheita de Abóboras"
+          },
+          "description": {
+            "source": "Limited Thanksgiving 2023 Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças de 2023."
+          }
+        }
+      },
+      {
+        "index": 3243,
+        "id": "set_2161_1",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Harvest Set",
+            "pt": "Conjunto da Colheita de Abóboras"
+          },
+          "description": {
+            "source": "Limited Thanksgiving 2023 Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças de 2023."
+          }
+        }
+      },
+      {
+        "index": 3244,
+        "id": "set_2162_0",
+        "fields": {
+          "name": {
+            "source": "Pilgrim Set",
+            "pt": "Conjunto de Peregrino"
+          },
+          "description": {
+            "source": "Limited Thanksgiving 2023 Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças de 2023."
+          }
+        }
+      },
+      {
+        "index": 3245,
+        "id": "set_2162_1",
+        "fields": {
+          "name": {
+            "source": "Pilgrim Set",
+            "pt": "Conjunto de Peregrino"
+          },
+          "description": {
+            "source": "Limited Thanksgiving 2023 Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças de 2023."
+          }
+        }
+      },
+      {
+        "index": 3246,
+        "id": "set_2163_0",
+        "fields": {
+          "name": {
+            "source": "Special Thanksgiving Cloth",
+            "pt": "Roupa Especial de Ação de Graças"
+          },
+          "description": {
+            "source": "Limited Thanksgiving 2023 Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças de 2023."
+          }
+        }
+      },
+      {
+        "index": 3247,
+        "id": "set_2163_1",
+        "fields": {
+          "name": {
+            "source": "Special Thanksgiving Cloth",
+            "pt": "Roupa Especial de Ação de Graças"
+          },
+          "description": {
+            "source": "Limited Thanksgiving 2023 Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças de 2023."
+          }
+        }
+      },
+      {
+        "index": 3248,
+        "id": "set_2164_0",
+        "fields": {
+          "name": {
+            "source": "Maple Autumn Cloth",
+            "pt": "Roupa de Outono de Bordo"
+          },
+          "description": {
+            "source": "Limited Thanksgiving 2023 Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças de 2023."
+          }
+        }
+      },
+      {
+        "index": 3249,
+        "id": "set_2164_1",
+        "fields": {
+          "name": {
+            "source": "Maple Autumn Cloth",
+            "pt": "Roupa de Outono de Bordo"
+          },
+          "description": {
+            "source": "Limited Thanksgiving 2023 Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças de 2023."
+          }
+        }
+      },
+      {
+        "index": 3250,
+        "id": "set_2165_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Party Cloth",
+            "pt": "Roupa de Festa de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3251,
+        "id": "set_2165_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Party Cloth",
+            "pt": "Roupa de Festa de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3252,
+        "id": "set_2166_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Party II Cloth",
+            "pt": "Roupa de Festa de Natal II"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3253,
+        "id": "set_2166_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Party II Cloth",
+            "pt": "Roupa de Festa de Natal II"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3254,
+        "id": "set_2167_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Concert Cloth",
+            "pt": "Roupa de Concerto de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3255,
+        "id": "set_2167_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Concert Cloth",
+            "pt": "Roupa de Concerto de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3256,
+        "id": "set_2168_0",
+        "fields": {
+          "name": {
+            "source": "Fishing Cloth",
+            "pt": "Roupa de Pesca"
+          },
+          "description": {
+            "source": "Limited New Year Package Set.",
+            "pt": "Conjunto limitado do pacote de Ano Novo."
+          }
+        }
+      },
+      {
+        "index": 3257,
+        "id": "set_2168_1",
+        "fields": {
+          "name": {
+            "source": "Fishing Cloth",
+            "pt": "Roupa de Pesca"
+          },
+          "description": {
+            "source": "Limited New Year Package Set.",
+            "pt": "Conjunto limitado do pacote de Ano Novo."
+          }
+        }
+      },
+      {
+        "index": 3258,
+        "id": "set_2169_0",
+        "fields": {
+          "name": {
+            "source": "Frozen Cold Set",
+            "pt": "Conjunto de Frio Congelante"
+          },
+          "description": {
+            "source": "Limited New Year Package Set.",
+            "pt": "Conjunto limitado do pacote de Ano Novo."
+          }
+        }
+      },
+      {
+        "index": 3259,
+        "id": "set_2169_1",
+        "fields": {
+          "name": {
+            "source": "Frozen Cold Set",
+            "pt": "Conjunto de Frio Congelante"
+          },
+          "description": {
+            "source": "Limited New Year Package Set.",
+            "pt": "Conjunto limitado do pacote de Ano Novo."
+          }
+        }
+      },
+      {
+        "index": 3260,
+        "id": "set_2170_0",
+        "fields": {
+          "name": {
+            "source": "Yellow Christmas Costume",
+            "pt": "Fantasia Amarela de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3261,
+        "id": "set_2170_1",
+        "fields": {
+          "name": {
+            "source": "Yellow Christmas Costume",
+            "pt": "Fantasia Amarela de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3262,
+        "id": "set_2171_0",
+        "fields": {
+          "name": {
+            "source": "Red Christmas Costume",
+            "pt": "Fantasia Vermelha de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3263,
+        "id": "set_2171_1",
+        "fields": {
+          "name": {
+            "source": "Red Christmas Costume",
+            "pt": "Fantasia Vermelha de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3264,
+        "id": "set_2172_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Sleeveless Costume",
+            "pt": "Fantasia de Natal sem Mangas"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3265,
+        "id": "set_2172_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Sleeveless Costume",
+            "pt": "Fantasia de Natal sem Mangas"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3266,
+        "id": "set_2173_0",
+        "fields": {
+          "name": {
+            "source": "Light Blue Christmas Costume",
+            "pt": "Fantasia Azul-clara de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3267,
+        "id": "set_2173_1",
+        "fields": {
+          "name": {
+            "source": "Light Blue Christmas Costume",
+            "pt": "Fantasia Azul-clara de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3268,
+        "id": "set_2174_0",
+        "fields": {
+          "name": {
+            "source": "Yellow Ribbon Christmas Costume",
+            "pt": "Fantasia de Natal com Laço Amarelo"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3269,
+        "id": "set_2174_1",
+        "fields": {
+          "name": {
+            "source": "Yellow Ribbon Christmas Costume",
+            "pt": "Fantasia de Natal com Laço Amarelo"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3270,
+        "id": "set_2175_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Tribe Costume",
+            "pt": "Fantasia Tribal de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3271,
+        "id": "set_2175_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Tribe Costume",
+            "pt": "Fantasia Tribal de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3272,
+        "id": "set_2176_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Armor Costume",
+            "pt": "Fantasia de Armadura de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3273,
+        "id": "set_2176_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Armor Costume",
+            "pt": "Fantasia de Armadura de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3274,
+        "id": "set_2177_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Armor II Costume",
+            "pt": "Fantasia de Armadura de Natal II"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3275,
+        "id": "set_2177_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Armor II Costume",
+            "pt": "Fantasia de Armadura de Natal II"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3276,
+        "id": "set_2178_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Assasin Costume",
+            "pt": "Fantasia de Assassino de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3277,
+        "id": "set_2178_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Assasin Costume",
+            "pt": "Fantasia de Assassino de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3278,
+        "id": "set_2179_0",
+        "fields": {
+          "name": {
+            "source": "Shadow Assasin Squad Costume",
+            "pt": "Fantasia do Esquadrão de Assassinos das Sombras"
+          },
+          "description": {
+            "source": "Limited Welcome Mission Set.",
+            "pt": "Conjunto limitado da Missão de Boas-vindas."
+          }
+        }
+      },
+      {
+        "index": 3279,
+        "id": "set_2179_1",
+        "fields": {
+          "name": {
+            "source": "Shadow Assasin Squad Costume",
+            "pt": "Fantasia do Esquadrão de Assassinos das Sombras"
+          },
+          "description": {
+            "source": "Limited Welcome Mission Set.",
+            "pt": "Conjunto limitado da Missão de Boas-vindas."
+          }
+        }
+      },
+      {
+        "index": 3280,
+        "id": "set_2180_0",
+        "fields": {
+          "name": {
+            "source": "Dark Art Costume",
+            "pt": "Fantasia das Artes Sombrias"
+          },
+          "description": {
+            "source": "Limited 'Dark Art Sorcerer' Package Set.",
+            "pt": "Conjunto limitado do pacote 'Feiticeiro das Artes Sombrias'."
+          }
+        }
+      },
+      {
+        "index": 3281,
+        "id": "set_2180_1",
+        "fields": {
+          "name": {
+            "source": "Dark Art Costume",
+            "pt": "Fantasia das Artes Sombrias"
+          },
+          "description": {
+            "source": "Limited 'Dark Art Sorcerer' Package Set.",
+            "pt": "Conjunto limitado do pacote 'Feiticeiro das Artes Sombrias'."
+          }
+        }
+      },
+      {
+        "index": 3282,
+        "id": "set_2181_0",
+        "fields": {
+          "name": {
+            "source": "Cursed Sorcerer Costume",
+            "pt": "Fantasia do Feiticeiro Amaldiçoado"
+          },
+          "description": {
+            "source": "Limited 'Dark Art Sorcerer' Package Set.",
+            "pt": "Conjunto limitado do pacote 'Feiticeiro das Artes Sombrias'."
+          }
+        }
+      },
+      {
+        "index": 3283,
+        "id": "set_2181_1",
+        "fields": {
+          "name": {
+            "source": "Cursed Sorcerer Costume",
+            "pt": "Fantasia do Feiticeiro Amaldiçoado"
+          },
+          "description": {
+            "source": "Limited 'Dark Art Sorcerer' Package Set.",
+            "pt": "Conjunto limitado do pacote 'Feiticeiro das Artes Sombrias'."
+          }
+        }
+      },
+      {
+        "index": 3284,
+        "id": "set_2182_0",
+        "fields": {
+          "name": {
+            "source": "Valentine Adventurer Costume",
+            "pt": "Fantasia de Aventureiro do Dia dos Namorados"
+          },
+          "description": {
+            "source": "Limited Valentine Event Set.",
+            "pt": "Conjunto limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 3285,
+        "id": "set_2182_1",
+        "fields": {
+          "name": {
+            "source": "Valentine Adventurer Costume",
+            "pt": "Fantasia de Aventureiro do Dia dos Namorados"
+          },
+          "description": {
+            "source": "Limited Valentine Event Set.",
+            "pt": "Conjunto limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 3286,
+        "id": "set_2183_0",
+        "fields": {
+          "name": {
+            "source": "Valentine Custom Party",
+            "pt": "Traje de Festa do Dia dos Namorados"
+          },
+          "description": {
+            "source": "Limited Valentine Event Set.",
+            "pt": "Conjunto limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 3287,
+        "id": "set_2183_1",
+        "fields": {
+          "name": {
+            "source": "Valentine Custom Party",
+            "pt": "Traje de Festa do Dia dos Namorados"
+          },
+          "description": {
+            "source": "Limited Valentine Event Set.",
+            "pt": "Conjunto limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 3288,
+        "id": "set_2184_0",
+        "fields": {
+          "name": {
+            "source": "Valentine Chocolate Attire",
+            "pt": "Traje de Chocolate do Dia dos Namorados"
+          },
+          "description": {
+            "source": "Limited Valentine Event Set.",
+            "pt": "Conjunto limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 3289,
+        "id": "set_2184_1",
+        "fields": {
+          "name": {
+            "source": "Valentine Chocolate Attire",
+            "pt": "Traje de Chocolate do Dia dos Namorados"
+          },
+          "description": {
+            "source": "Limited Valentine Event Set.",
+            "pt": "Conjunto limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 3290,
+        "id": "set_2185_0",
+        "fields": {
+          "name": {
+            "source": "Barbarian Warrior Costume",
+            "pt": "Fantasia de Guerreiro Bárbaro"
+          },
+          "description": {
+            "source": "Limited Spending 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de Gastos do 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3291,
+        "id": "set_2185_1",
+        "fields": {
+          "name": {
+            "source": "Barbarian Warrior Costume",
+            "pt": "Fantasia de Guerreiro Bárbaro"
+          },
+          "description": {
+            "source": "Limited Spending 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de Gastos do 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3292,
+        "id": "set_2186_0",
+        "fields": {
+          "name": {
+            "source": "Blue Justice Costume",
+            "pt": "Fantasia da Justiça Azul"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3293,
+        "id": "set_2186_1",
+        "fields": {
+          "name": {
+            "source": "Blue Justice Costume",
+            "pt": "Fantasia da Justiça Azul"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3294,
+        "id": "set_2187_0",
+        "fields": {
+          "name": {
+            "source": "Talisman Costume",
+            "pt": "Fantasia de Talismã"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3295,
+        "id": "set_2187_1",
+        "fields": {
+          "name": {
+            "source": "Talisman Costume",
+            "pt": "Fantasia de Talismã"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3296,
+        "id": "set_2188_0",
+        "fields": {
+          "name": {
+            "source": "Demonic Ninja Costume",
+            "pt": "Fantasia de Ninja Demoníaco"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3297,
+        "id": "set_2188_1",
+        "fields": {
+          "name": {
+            "source": "Demonic Ninja Costume",
+            "pt": "Fantasia de Ninja Demoníaco"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3298,
+        "id": "set_2189_0",
+        "fields": {
+          "name": {
+            "source": "Golden Ninja Costume",
+            "pt": "Fantasia de Ninja Dourado"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3299,
+        "id": "set_2189_1",
+        "fields": {
+          "name": {
+            "source": "Golden Ninja Costume",
+            "pt": "Fantasia de Ninja Dourado"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3300,
+        "id": "set_2190_0",
+        "fields": {
+          "name": {
+            "source": "Isotakeru Costume",
+            "pt": "Fantasia Isotakeru"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3301,
+        "id": "set_2190_1",
+        "fields": {
+          "name": {
+            "source": "Isotakeru Costume",
+            "pt": "Fantasia Isotakeru"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3302,
+        "id": "set_2191_0",
+        "fields": {
+          "name": {
+            "source": "War Armor Suit",
+            "pt": "Traje de Armadura de Guerra"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3303,
+        "id": "set_2191_1",
+        "fields": {
+          "name": {
+            "source": "War Armor Suit",
+            "pt": "Traje de Armadura de Guerra"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3304,
+        "id": "set_2192_0",
+        "fields": {
+          "name": {
+            "source": "Red Armor Costume",
+            "pt": "Fantasia de Armadura Vermelha"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3305,
+        "id": "set_2192_1",
+        "fields": {
+          "name": {
+            "source": "Red Armor Costume",
+            "pt": "Fantasia de Armadura Vermelha"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3306,
+        "id": "set_2193_0",
+        "fields": {
+          "name": {
+            "source": "Taiyou Costume",
+            "pt": "Fantasia Taiyou"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3307,
+        "id": "set_2193_1",
+        "fields": {
+          "name": {
+            "source": "Taiyou Costume",
+            "pt": "Fantasia Taiyou"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3308,
+        "id": "set_2194_0",
+        "fields": {
+          "name": {
+            "source": "Yellow Power Suit",
+            "pt": "Traje de Poder Amarelo"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3309,
+        "id": "set_2194_1",
+        "fields": {
+          "name": {
+            "source": "Yellow Power Suit",
+            "pt": "Traje de Poder Amarelo"
+          },
+          "description": {
+            "source": "Limited 2nd Anniversary Event Set.",
+            "pt": "Conjunto limitado do evento de 2º aniversário."
+          }
+        }
+      },
+      {
+        "index": 3310,
+        "id": "set_2195_0",
+        "fields": {
+          "name": {
+            "source": "Yellow Koko Cloth",
+            "pt": "Camisa Koko Amarela"
+          },
+          "description": {
+            "source": "Limited Ramadhan Event Set.",
+            "pt": "Conjunto limitado do evento de Ramadã."
+          }
+        }
+      },
+      {
+        "index": 3311,
+        "id": "set_2195_1",
+        "fields": {
+          "name": {
+            "source": "Yellow Gamis Cloth",
+            "pt": "Vestido Gamis Amarelo"
+          },
+          "description": {
+            "source": "Limited Ramadhan Event Set.",
+            "pt": "Conjunto limitado do evento de Ramadã."
+          }
+        }
+      },
+      {
+        "index": 3312,
+        "id": "set_2196_0",
+        "fields": {
+          "name": {
+            "source": "White Koko Cloth",
+            "pt": "Camisa Koko Branca"
+          },
+          "description": {
+            "source": "Limited Ramadhan Event Set.",
+            "pt": "Conjunto limitado do evento de Ramadã."
+          }
+        }
+      },
+      {
+        "index": 3313,
+        "id": "set_2196_1",
+        "fields": {
+          "name": {
+            "source": "White Gamis Cloth",
+            "pt": "Vestido Gamis Branco"
+          },
+          "description": {
+            "source": "Limited Ramadhan Event Set.",
+            "pt": "Conjunto limitado do evento de Ramadã."
+          }
+        }
+      },
+      {
+        "index": 3314,
+        "id": "set_2197_0",
+        "fields": {
+          "name": {
+            "source": "Special Ramadhan 1 Set",
+            "pt": "Conjunto Especial de Ramadã 1"
+          },
+          "description": {
+            "source": "Limited Ramadhan Event Set.",
+            "pt": "Conjunto limitado do evento de Ramadã."
+          }
+        }
+      },
+      {
+        "index": 3315,
+        "id": "set_2197_1",
+        "fields": {
+          "name": {
+            "source": "Special Ramadhan 1 Set",
+            "pt": "Conjunto Especial de Ramadã 1"
+          },
+          "description": {
+            "source": "Limited Ramadhan Event Set.",
+            "pt": "Conjunto limitado do evento de Ramadã."
+          }
+        }
+      },
+      {
+        "index": 3316,
+        "id": "set_2198_0",
+        "fields": {
+          "name": {
+            "source": "Special Ramadhan 2 Set",
+            "pt": "Conjunto Especial de Ramadã 2"
+          },
+          "description": {
+            "source": "Limited Ramadhan Event Set.",
+            "pt": "Conjunto limitado do evento de Ramadã."
+          }
+        }
+      },
+      {
+        "index": 3317,
+        "id": "set_2198_1",
+        "fields": {
+          "name": {
+            "source": "Special Ramadhan 2 Set",
+            "pt": "Conjunto Especial de Ramadã 2"
+          },
+          "description": {
+            "source": "Limited Ramadhan Event Set.",
+            "pt": "Conjunto limitado do evento de Ramadã."
+          }
+        }
+      },
+      {
+        "index": 3318,
+        "id": "set_2199_0",
+        "fields": {
+          "name": {
+            "source": "Special Ramadhan 3 Set",
+            "pt": "Conjunto Especial de Ramadã 3"
+          },
+          "description": {
+            "source": "Limited Ramadhan Event Set.",
+            "pt": "Conjunto limitado do evento de Ramadã."
+          }
+        }
+      },
+      {
+        "index": 3319,
+        "id": "set_2199_1",
+        "fields": {
+          "name": {
+            "source": "Special Ramadhan 3 Set",
+            "pt": "Conjunto Especial de Ramadã 3"
+          },
+          "description": {
+            "source": "Limited Ramadhan Event Set.",
+            "pt": "Conjunto limitado do evento de Ramadã."
+          }
+        }
+      },
+      {
+        "index": 3320,
+        "id": "set_2200_0",
+        "fields": {
+          "name": {
+            "source": "Special Eid Celebration Set",
+            "pt": "Conjunto Especial de Celebração do Eid"
+          },
+          "description": {
+            "source": "Limited Ramadhan Event Set.",
+            "pt": "Conjunto limitado do evento de Ramadã."
+          }
+        }
+      },
+      {
+        "index": 3321,
+        "id": "set_2200_1",
+        "fields": {
+          "name": {
+            "source": "Special Eid Celebration Set",
+            "pt": "Conjunto Especial de Celebração do Eid"
+          },
+          "description": {
+            "source": "Limited Ramadhan Event Set.",
+            "pt": "Conjunto limitado do evento de Ramadã."
+          }
+        }
+      },
+      {
+        "index": 3322,
+        "id": "set_2201_0",
+        "fields": {
+          "name": {
+            "source": "Golden Petal",
+            "pt": "Pétala Dourada"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3323,
+        "id": "set_2201_1",
+        "fields": {
+          "name": {
+            "source": "Golden Petal",
+            "pt": "Pétala Dourada"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3324,
+        "id": "set_2202_0",
+        "fields": {
+          "name": {
+            "source": "Fierce Fighter Suit",
+            "pt": "Traje de Lutador Feroz"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3325,
+        "id": "set_2202_1",
+        "fields": {
+          "name": {
+            "source": "Fierce Fighter Suit",
+            "pt": "Traje de Lutador Feroz"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3326,
+        "id": "set_2203_0",
+        "fields": {
+          "name": {
+            "source": "Kimono Gobi Essence",
+            "pt": "Quimono da Essência de Gobi"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3327,
+        "id": "set_2203_1",
+        "fields": {
+          "name": {
+            "source": "Kimono Gobi Essence",
+            "pt": "Quimono da Essência de Gobi"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3328,
+        "id": "set_2204_0",
+        "fields": {
+          "name": {
+            "source": "Kimono Rokubi Essence",
+            "pt": "Quimono da Essência de Rokubi"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3329,
+        "id": "set_2204_1",
+        "fields": {
+          "name": {
+            "source": "Kimono Rokubi Essence",
+            "pt": "Quimono da Essência de Rokubi"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3330,
+        "id": "set_2205_0",
+        "fields": {
+          "name": {
+            "source": "Kimono Nanabi Essence",
+            "pt": "Quimono da Essência de Nanabi"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3331,
+        "id": "set_2205_1",
+        "fields": {
+          "name": {
+            "source": "Kimono Nanabi Essence",
+            "pt": "Quimono da Essência de Nanabi"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3332,
+        "id": "set_2206_0",
+        "fields": {
+          "name": {
+            "source": "Kimono Hachibi Essence",
+            "pt": "Quimono da Essência de Hachibi"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3333,
+        "id": "set_2206_1",
+        "fields": {
+          "name": {
+            "source": "Kimono Hachibi Essence",
+            "pt": "Quimono da Essência de Hachibi"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3334,
+        "id": "set_2207_0",
+        "fields": {
+          "name": {
+            "source": "Kimono Kyubi Essence",
+            "pt": "Quimono da Essência de Kyubi"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3335,
+        "id": "set_2207_1",
+        "fields": {
+          "name": {
+            "source": "Kimono Kyubi Essence",
+            "pt": "Quimono da Essência de Kyubi"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3336,
+        "id": "set_2208_0",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3337,
+        "id": "set_2208_1",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3338,
+        "id": "set_2209_0",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3339,
+        "id": "set_2209_1",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3340,
+        "id": "set_2210_0",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3341,
+        "id": "set_2210_1",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3342,
+        "id": "set_2211_0",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3343,
+        "id": "set_2211_1",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3344,
+        "id": "set_2212_0",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3345,
+        "id": "set_2212_1",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3346,
+        "id": "set_2213_0",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3347,
+        "id": "set_2213_1",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3348,
+        "id": "set_2214_0",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3349,
+        "id": "set_2214_1",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3350,
+        "id": "set_2215_0",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3351,
+        "id": "set_2215_1",
+        "fields": {
+          "name": {
+            "source": "Special Easter Set",
+            "pt": "Conjunto Especial de Páscoa"
+          },
+          "description": {
+            "source": "Limited Easter Event Set.",
+            "pt": "Conjunto limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 3352,
+        "id": "set_2216_0",
+        "fields": {
+          "name": {
+            "source": "Royal Robe",
+            "pt": "Manto Real"
+          },
+          "description": {
+            "source": "Limited Royal Magister Package Set.",
+            "pt": "Conjunto limitado do pacote Magister Real."
+          }
+        }
+      },
+      {
+        "index": 3353,
+        "id": "set_2216_1",
+        "fields": {
+          "name": {
+            "source": "Royal Robe",
+            "pt": "Manto Real"
+          },
+          "description": {
+            "source": "Limited Royal Magister Package Set.",
+            "pt": "Conjunto limitado do pacote Magister Real."
+          }
+        }
+      },
+      {
+        "index": 3354,
+        "id": "set_2217_0",
+        "fields": {
+          "name": {
+            "source": "Sagejek Jacket",
+            "pt": "Jaqueta Sagejek"
+          },
+          "description": {
+            "source": "Limited Ambush at Delivery Event Set.",
+            "pt": "Conjunto limitado do evento Emboscada na Entrega."
+          }
+        }
+      },
+      {
+        "index": 3355,
+        "id": "set_2217_1",
+        "fields": {
+          "name": {
+            "source": "Sagejek Jacket",
+            "pt": "Jaqueta Sagejek"
+          },
+          "description": {
+            "source": "Limited Ambush at Delivery Event Set.",
+            "pt": "Conjunto limitado do evento Emboscada na Entrega."
+          }
+        }
+      },
+      {
+        "index": 3356,
+        "id": "set_2218_0",
+        "fields": {
+          "name": {
+            "source": "Ancient Dragon Tribe Costume",
+            "pt": "Fantasia da Tribo do Dragão Ancestral"
+          },
+          "description": {
+            "source": "Limited Monster Hunter Event Set.",
+            "pt": "Conjunto limitado do evento Caçador de Monstros."
+          }
+        }
+      },
+      {
+        "index": 3357,
+        "id": "set_2218_1",
+        "fields": {
+          "name": {
+            "source": "Ancient Dragon Tribe Costume",
+            "pt": "Fantasia da Tribo do Dragão Ancestral"
+          },
+          "description": {
+            "source": "Limited Monster Hunter Event Set.",
+            "pt": "Conjunto limitado do evento Caçador de Monstros."
+          }
+        }
+      },
+      {
+        "index": 3358,
+        "id": "set_2219_0",
+        "fields": {
+          "name": {
+            "source": "Venomous Hunter Costume",
+            "pt": "Fantasia do Caçador Venenoso"
+          },
+          "description": {
+            "source": "Limited Monster Hunter Event Set.",
+            "pt": "Conjunto limitado do evento Caçador de Monstros."
+          }
+        }
+      },
+      {
+        "index": 3359,
+        "id": "set_2219_1",
+        "fields": {
+          "name": {
+            "source": "Venomous Hunter Costume",
+            "pt": "Fantasia do Caçador Venenoso"
+          },
+          "description": {
+            "source": "Limited Monster Hunter Event Set.",
+            "pt": "Conjunto limitado do evento Caçador de Monstros."
+          }
+        }
+      },
+      {
+        "index": 3360,
+        "id": "set_2220_0",
+        "fields": {
+          "name": {
+            "source": "Nightingale Armor",
+            "pt": "Armadura do Rouxinol"
+          },
+          "description": {
+            "source": "Nightingale Set from Exotic Package.",
+            "pt": "Conjunto Rouxinol do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 3361,
+        "id": "set_2220_1",
+        "fields": {
+          "name": {
+            "source": "Nightingale Armor",
+            "pt": "Armadura do Rouxinol"
+          },
+          "description": {
+            "source": "Nightingale Set from Exotic Package.",
+            "pt": "Conjunto Rouxinol do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 3362,
+        "id": "set_2221_0",
+        "fields": {
+          "name": {
+            "source": "Monolith Guardian Costume",
+            "pt": "Fantasia do Guardião do Monólito"
+          },
+          "description": {
+            "source": "Monolith Set from Exotic Package.",
+            "pt": "Conjunto Monólito do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 3363,
+        "id": "set_2221_1",
+        "fields": {
+          "name": {
+            "source": "Monolith Guardian Costume",
+            "pt": "Fantasia do Guardião do Monólito"
+          },
+          "description": {
+            "source": "Monolith Set from Exotic Package.",
+            "pt": "Conjunto Monólito do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 3364,
+        "id": "set_2222_0",
+        "fields": {
+          "name": {
+            "source": "Firebeast Guardian Costume",
+            "pt": "Fantasia do Guardião da Fera de Fogo"
+          },
+          "description": {
+            "source": "Firebeast Set from Exotic Package.",
+            "pt": "Conjunto Fera de Fogo do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 3365,
+        "id": "set_2222_1",
+        "fields": {
+          "name": {
+            "source": "Firebeast Guardian Costume",
+            "pt": "Fantasia do Guardião da Fera de Fogo"
+          },
+          "description": {
+            "source": "Firebeast Set from Exotic Package.",
+            "pt": "Conjunto Fera de Fogo do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 3366,
+        "id": "set_2223_0",
+        "fields": {
+          "name": {
+            "source": "Party Night Set",
+            "pt": "Conjunto de Festa Noturna"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3367,
+        "id": "set_2223_1",
+        "fields": {
+          "name": {
+            "source": "Party Night Set",
+            "pt": "Conjunto de Festa Noturna"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3368,
+        "id": "set_2224_0",
+        "fields": {
+          "name": {
+            "source": "Summer Shark Set",
+            "pt": "Conjunto de Tubarão de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3369,
+        "id": "set_2224_1",
+        "fields": {
+          "name": {
+            "source": "Summer Shark Set",
+            "pt": "Conjunto de Tubarão de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3370,
+        "id": "set_2225_0",
+        "fields": {
+          "name": {
+            "source": "Summer Light Set",
+            "pt": "Conjunto Luz de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3371,
+        "id": "set_2225_1",
+        "fields": {
+          "name": {
+            "source": "Summer Light Set",
+            "pt": "Conjunto Luz de Verão"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3372,
+        "id": "set_2226_0",
+        "fields": {
+          "name": {
+            "source": "Blue Tentacle Knight Vest 1 Set",
+            "pt": "Conjunto de Colete do Cavaleiro de Tentáculos Azuis 1"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3373,
+        "id": "set_2226_1",
+        "fields": {
+          "name": {
+            "source": "Blue Tentacle Knight Vest 1 Set",
+            "pt": "Conjunto de Colete do Cavaleiro de Tentáculos Azuis 1"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3374,
+        "id": "set_2227_0",
+        "fields": {
+          "name": {
+            "source": "Blue Tentacle Knight Vest 2 Set",
+            "pt": "Conjunto de Colete do Cavaleiro de Tentáculos Azuis 2"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3375,
+        "id": "set_2227_1",
+        "fields": {
+          "name": {
+            "source": "Blue Tentacle Knight Vest 2 Set",
+            "pt": "Conjunto de Colete do Cavaleiro de Tentáculos Azuis 2"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3376,
+        "id": "set_2228_0",
+        "fields": {
+          "name": {
+            "source": "Blue Claw Knight Armor 1 Set",
+            "pt": "Conjunto de Armadura do Cavaleiro de Garras Azuis 1"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3377,
+        "id": "set_2228_1",
+        "fields": {
+          "name": {
+            "source": "Blue Claw Knight Armor 1 Set",
+            "pt": "Conjunto de Armadura do Cavaleiro de Garras Azuis 1"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3378,
+        "id": "set_2229_0",
+        "fields": {
+          "name": {
+            "source": "Blue Claw Knight Armor 2 Set",
+            "pt": "Conjunto de Armadura do Cavaleiro de Garras Azuis 2"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3379,
+        "id": "set_2229_1",
+        "fields": {
+          "name": {
+            "source": "Blue Claw Knight Armor 2 Set",
+            "pt": "Conjunto de Armadura do Cavaleiro de Garras Azuis 2"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3380,
+        "id": "set_2230_0",
+        "fields": {
+          "name": {
+            "source": "Blue Shark Costume",
+            "pt": "Fantasia de Tubarão Azul"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3381,
+        "id": "set_2230_1",
+        "fields": {
+          "name": {
+            "source": "Blue Shark Costume",
+            "pt": "Fantasia de Tubarão Azul"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3382,
+        "id": "set_2231_0",
+        "fields": {
+          "name": {
+            "source": "Summer Night Dress 1",
+            "pt": "Vestido de Noite de Verão 1"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3383,
+        "id": "set_2231_1",
+        "fields": {
+          "name": {
+            "source": "Summer Night Dress 1",
+            "pt": "Vestido de Noite de Verão 1"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3384,
+        "id": "set_2232_0",
+        "fields": {
+          "name": {
+            "source": "Summer Night Dress 2",
+            "pt": "Vestido de Noite de Verão 2"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3385,
+        "id": "set_2232_1",
+        "fields": {
+          "name": {
+            "source": "Summer Night Dress 2",
+            "pt": "Vestido de Noite de Verão 2"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3386,
+        "id": "set_2233_0",
+        "fields": {
+          "name": {
+            "source": "Summer Night Dress 3",
+            "pt": "Vestido de Noite de Verão 3"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3387,
+        "id": "set_2233_1",
+        "fields": {
+          "name": {
+            "source": "Summer Night Dress 3",
+            "pt": "Vestido de Noite de Verão 3"
+          },
+          "description": {
+            "source": "Limited Summer Event Set",
+            "pt": "Conjunto limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 3388,
+        "id": "set_2234_0",
+        "fields": {
+          "name": {
+            "source": "Hanyaoni Costume",
+            "pt": "Fantasia Hanyaoni"
+          },
+          "description": {
+            "source": "Hanyaoni Set from Exotic Package",
+            "pt": "Conjunto Hanyaoni do Pacote Exótico"
+          }
+        }
+      },
+      {
+        "index": 3389,
+        "id": "set_2234_1",
+        "fields": {
+          "name": {
+            "source": "Hanyaoni Costume",
+            "pt": "Fantasia Hanyaoni"
+          },
+          "description": {
+            "source": "Hanyaoni Set from Exotic Package",
+            "pt": "Conjunto Hanyaoni do Pacote Exótico"
+          }
+        }
+      },
+      {
+        "index": 3390,
+        "id": "set_2235_0",
+        "fields": {
+          "name": {
+            "source": "Nen Mastery Set",
+            "pt": "Conjunto de Maestria de Nen"
+          },
+          "description": {
+            "source": "Limited Nen Mastery Package Set.",
+            "pt": "Conjunto limitado do pacote Maestria de Nen."
+          }
+        }
+      },
+      {
+        "index": 3391,
+        "id": "set_2235_1",
+        "fields": {
+          "name": {
+            "source": "Nen Mastery Set",
+            "pt": "Conjunto de Maestria de Nen"
+          },
+          "description": {
+            "source": "Limited Nen Mastery Package Set.",
+            "pt": "Conjunto limitado do pacote Maestria de Nen."
+          }
+        }
+      },
+      {
+        "index": 3392,
+        "id": "set_2236_0",
+        "fields": {
+          "name": {
+            "source": "Dark Garuda Set",
+            "pt": "Conjunto Garuda Sombrio"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Set.",
+            "pt": "Conjunto limitado do evento do Dia da Independência."
+          }
+        }
+      },
+      {
+        "index": 3393,
+        "id": "set_2236_1",
+        "fields": {
+          "name": {
+            "source": "Dark Garuda Set",
+            "pt": "Conjunto Garuda Sombrio"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Set.",
+            "pt": "Conjunto limitado do evento do Dia da Independência."
+          }
+        }
+      },
+      {
+        "index": 3394,
+        "id": "set_2237_0",
+        "fields": {
+          "name": {
+            "source": "Golden Warrior Set",
+            "pt": "Conjunto do Guerreiro Dourado"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Set.",
+            "pt": "Conjunto limitado do evento do Dia da Independência."
+          }
+        }
+      },
+      {
+        "index": 3395,
+        "id": "set_2237_1",
+        "fields": {
+          "name": {
+            "source": "Golden Warrior Set",
+            "pt": "Conjunto do Guerreiro Dourado"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Set.",
+            "pt": "Conjunto limitado do evento do Dia da Independência."
+          }
+        }
       }
     ],
     "pending": [
@@ -42637,7 +46837,8 @@
       "Batch 32: material_2001–2191, excluding absent IDs 2049/2050. Source mismatches material_2006/2007 Peci and Ramadhan description, material_2056 Ketupat, material_2106 Beast Core Coin and material_2154 Snake Scale preserved; unquantified energy in material_2055/2069/2075/2087 retained; material_2107–2109 2k/5k/10k retained. Proper terms Ketupat, Sarung, Peci, Angpao, Kupat, Tepok, Yeoui, Chainer, Salus, Kari Mori, Yosuzume, Garuda, Treant, Trishula, Kappa, Ebisu, Taiko, Kirin retained. Material_2092 Multiple of Love, 2123 Piece Armor Chainer, 2151 Pitch Energy Core, 2169 Paddy and 2189 Leviathan Poin Coin provisional pending visual review; event UI labels provisional. Obvious source spelling errors localized without changing mechanics.",
       "Batch 33: completed material and essential categories, then set_01_0 through set_149_1 (inclusive). Preserved material event years, Draw vs exchange, essential TP quantities and Jounin restriction, skill levels 1-80 and one school, bundle contents, 1 of 3 consumables, premium restriction, original Christmas year mismatches and repeated set names. Material_2192 Moth Feather, 2229 Frost Bound Spirit Seal, 2223 Cranberry Core, set_19_1 Muraski Print, set_05_1 Sanin spelling and ambiguous clothing names provisional pending asset review. Gan, Fukubukuro, Kaiju, Kyunoki, proper names retained. Event names and bundle labels provisional until in-game verification.",
       "Batch 34: set_150_0 through set_479_1 in library order. 298 clothing records; empty descriptions of set_272 and set_83 variants retained; duplicate names and original event year or lack of year preserved; Chunin exam, spending reward, friendship, Fadli Serenity and Dekasaurus exclusivity preserved. Roman numerals I/II, Lv1 and Ninja Sage 2nd Anniversary retained. Aka-Tsuki, Karuta, Tensai, Bousou, Rapa Nui, Kari, Kyubi, Yamabushi, Zenk and Shinoryu retained. Opening Packages, Summer Popsicle, Wavy Kung Fu Jinbei, Supple Tunic of Nobility, Phantom Arbiter and other ambiguous asset names provisional until visual verification.",
-      "Batch 35: set_839_0 through set_2085_1 in library order. Preserved constellation collection, event years, squadron ordinals, variant colors, Koko/Gamis, Kyonoki/Kyunoki mismatch, Pigun, Garuda, Dayak, Paskibra/Paskibraka, TBD and blank descriptions. Ambiguous Twister and pirate envoy names provisional pending visual review."
+      "Batch 35: set_839_0 through set_2085_1 in library order. Preserved constellation collection, event years, squadron ordinals, variant colors, Koko/Gamis, Kyonoki/Kyunoki mismatch, Pigun, Garuda, Dayak, Paskibra/Paskibraka, TBD and blank descriptions. Ambiguous Twister and pirate envoy names provisional pending visual review.",
+      "Batch 36: set_2086_0 through set_2237_1 in library order. Repeated Independence Cloth and Special Easter Set names preserved; years, ordinals, clothing variants and proper terms Koko, Gamis, Abaya, Magatama, Sakura, Pigsy, Leatherface, Isotakeru, Taiyou, Eid, Gobi, Rokubi, Nanabi, Hachibi, Kyubi, Sagejek, Hanyaoni and Nen retained. Black Code, Participant Race, Valentine Custom Party, Summer Light and other ambiguous clothing or event names provisional pending visual review."
     ]
   },
   "notes": [
