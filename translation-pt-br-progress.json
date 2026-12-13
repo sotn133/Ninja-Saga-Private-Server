@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 705,
-    "changed_fields": 1282,
-    "next_index": 705,
+    "reviewed_records": 735,
+    "changed_fields": 1340,
+    "next_index": 735,
     "entries": [
       {
         "index": 0,
@@ -9374,6 +9374,417 @@
             "pt": "Aumenta a precisão em 33%. Recupera 5% do HP a cada turno e reduz o dano recebido em 280."
           }
         }
+      },
+      {
+        "index": 705,
+        "id": "wpn_2205",
+        "fields": {
+          "name": {
+            "source": "Choco Long Sword",
+            "pt": "Espada Longa de Chocolate"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Reduce instanly 2% of enemy HP for every successful weapon attack.",
+            "pt": "Aumenta a precisão em 25%. Reduz instantaneamente 2% do HP do inimigo a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 706,
+        "id": "wpn_2206",
+        "fields": {
+          "name": {
+            "source": "Fierce Choco Bone Sword",
+            "pt": "Espada Feroz de Osso de Chocolate"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Recover HP by 150 HP after successful weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Recupera 150 HP após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 707,
+        "id": "wpn_2207",
+        "fields": {
+          "name": {
+            "source": "Brave Valentine Sword",
+            "pt": "Espada Valente dos Namorados"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Reduce enemy HP by 1% upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 25%. Reduz o HP do inimigo em 1% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 708,
+        "id": "wpn_2208",
+        "fields": {
+          "name": {
+            "source": "Arcana Love Cane",
+            "pt": "Bengala Arcana do Amor"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Recover HP by 150 every turn. Recover HP by 6% if current HP less than 40%.",
+            "pt": "Aumenta a precisão em 30%. Recupera 150 HP a cada turno. Recupera 6% do HP se o HP atual for inferior a 40%."
+          }
+        }
+      },
+      {
+        "index": 709,
+        "id": "wpn_2209",
+        "fields": {
+          "name": {
+            "source": "Artifact No. 75",
+            "pt": "Artefato Nº 75"
+          },
+          "description": {
+            "source": "Increase accuracy by 45%. Inflict 'Burn' by 10% for 4 turns after successful weapon attack. Kill enemies instanly when their HP are less than 15%",
+            "pt": "Aumenta a precisão em 45%. Inflige Queimadura de 10% por 4 turnos após um ataque bem-sucedido com a arma. Mata instantaneamente os inimigos com HP inferior a 15%."
+          }
+        }
+      },
+      {
+        "index": 710,
+        "id": "wpn_2210",
+        "fields": {
+          "name": {
+            "source": "Great Barbarian Axe",
+            "pt": "Grande Machado Bárbaro"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Reduce damage taken by 12% and has 10% chance to rebound all damage.",
+            "pt": "Aumenta a precisão em 40%. Reduz o dano recebido em 12% e tem 10% de chance de refletir todo o dano."
+          }
+        }
+      },
+      {
+        "index": 711,
+        "id": "wpn_2211",
+        "fields": {
+          "name": {
+            "source": "Blue Wing Ice Sword",
+            "pt": "Espada de Gelo da Asa Azul"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Recover CP by 3% every turn also take amount damage by CP instead of HP. (10% damage. Ratio 1CP = 2HP)",
+            "pt": "Aumenta a precisão em 35%. Recupera 3% do CP a cada turno e absorve parte do dano com CP em vez de HP. (10% do dano. Proporção: 1 CP = 2 HP)"
+          }
+        }
+      },
+      {
+        "index": 712,
+        "id": "wpn_2212",
+        "fields": {
+          "name": {
+            "source": "Elemental Crystal Staff",
+            "pt": "Cajado de Cristal Elemental"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Also increase critical chance by 10%.",
+            "pt": "Aumenta a precisão em 20%. Também aumenta a chance de crítico em 10%."
+          }
+        }
+      },
+      {
+        "index": 713,
+        "id": "wpn_2213",
+        "fields": {
+          "name": {
+            "source": "Demonic Shuriken",
+            "pt": "Shuriken Demoníaca"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Inflict enemy with 'Bleeding' after successfull weapon attack for 2 turns. (40% Extra Damage)",
+            "pt": "Aumenta a precisão em 35%. Inflige Sangramento ao inimigo por 2 turnos após um ataque bem-sucedido com a arma. (40% de dano adicional)"
+          }
+        }
+      },
+      {
+        "index": 714,
+        "id": "wpn_2214",
+        "fields": {
+          "name": {
+            "source": "Golden Kusarigama",
+            "pt": "Kusarigama Dourada"
+          },
+          "description": {
+            "source": "Increase accuracy by 38%. Has 20% chance to inflict 'Restriction' to enemy for 3 turns.",
+            "pt": "Aumenta a precisão em 38%. Tem 20% de chance de infligir Restrição ao inimigo por 3 turnos."
+          }
+        }
+      },
+      {
+        "index": 715,
+        "id": "wpn_2215",
+        "fields": {
+          "name": {
+            "source": "Isotakeru Fire Spear",
+            "pt": "Lança de Fogo de Isotakeru"
+          },
+          "description": {
+            "source": "Increase max HP & CP by 500.",
+            "pt": "Aumenta o HP e o CP máximos em 500."
+          }
+        }
+      },
+      {
+        "index": 716,
+        "id": "wpn_2216",
+        "fields": {
+          "name": {
+            "source": "Sacrifice Keris",
+            "pt": "Keris do Sacrifício"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Increase damage dealt and purify chance by 10%.",
+            "pt": "Aumenta a precisão em 30%. Aumenta o dano causado e a chance de purificação em 10%."
+          }
+        }
+      },
+      {
+        "index": 717,
+        "id": "wpn_2217",
+        "fields": {
+          "name": {
+            "source": "Green Ancient Sai",
+            "pt": "Sai Antigo Verde"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Recover HP by 150 every turn and reduce enemy HP by 3% for 4 turns.",
+            "pt": "Aumenta a precisão em 30%. Recupera 150 HP a cada turno e reduz o HP do inimigo em 3% por 4 turnos."
+          }
+        }
+      },
+      {
+        "index": 718,
+        "id": "wpn_2218",
+        "fields": {
+          "name": {
+            "source": "Star Moon Blade",
+            "pt": "Lâmina da Estrela e da Lua"
+          },
+          "description": {
+            "source": "Increase accuracy by 15%. Reduce damage taken by 150 also increase purify chance by 3%.",
+            "pt": "Aumenta a precisão em 15%. Reduz o dano recebido em 150 e aumenta a chance de purificação em 3%."
+          }
+        }
+      },
+      {
+        "index": 719,
+        "id": "wpn_2219",
+        "fields": {
+          "name": {
+            "source": "Advanced Star Moon Blade",
+            "pt": "Lâmina Avançada da Estrela e da Lua"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Reduce damage taken by 250 also increase purify chance by 5%.",
+            "pt": "Aumenta a precisão em 25%. Reduz o dano recebido em 250 e aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 720,
+        "id": "wpn_2220",
+        "fields": {
+          "name": {
+            "source": "Kupat Bundle",
+            "pt": "Feixe de Kupat"
+          },
+          "description": {
+            "source": "Increase accuracy by 7% and recover HP & CP by 75 every turn.",
+            "pt": "Aumenta a precisão em 7% e recupera 75 HP e CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 721,
+        "id": "wpn_2221",
+        "fields": {
+          "name": {
+            "source": "Golden Cleave Sword",
+            "pt": "Espada Cortante Dourada"
+          },
+          "description": {
+            "source": "Increase accuracy by 25% and increase combustion chance by 5%. Inflict enemy with Burn by 180 for 3 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 25% e a chance de combustão em 5%. Inflige Queimadura de 180 ao inimigo por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 722,
+        "id": "wpn_2222",
+        "fields": {
+          "name": {
+            "source": "Fire Claw Blade",
+            "pt": "Lâmina da Garra de Fogo"
+          },
+          "description": {
+            "source": "Increase all attack damage by 450",
+            "pt": "Aumenta o dano de todos os ataques em 450."
+          }
+        }
+      },
+      {
+        "index": 723,
+        "id": "wpn_2223",
+        "fields": {}
+      },
+      {
+        "index": 724,
+        "id": "wpn_2224",
+        "fields": {
+          "name": {
+            "source": "Burning Wood Spirit Sword",
+            "pt": "Espada do Espírito da Madeira Flamejante"
+          },
+          "description": {
+            "source": "Increase accuracy by 38%. Inflict Burning by 8% for 3 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 38%. Inflige Queimadura de 8% por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 725,
+        "id": "wpn_2225",
+        "fields": {
+          "name": {
+            "source": "Gold Blade",
+            "pt": "Lâmina de Ouro"
+          },
+          "description": {
+            "source": "Increase accuracy by 37%. 15% chance to remove all positive status from target after successfull weapon attack.",
+            "pt": "Aumenta a precisão em 37%. Tem 15% de chance de remover todos os efeitos de estado positivos do alvo após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 726,
+        "id": "wpn_2226",
+        "fields": {
+          "name": {
+            "source": "Water Shackle",
+            "pt": "Grilhão de Água"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Recover HP and CP by 3% every turn.",
+            "pt": "Aumenta a precisão em 30%. Recupera 3% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 727,
+        "id": "wpn_2227",
+        "fields": {
+          "name": {
+            "source": "Windstorm Truncheon",
+            "pt": "Cassetete da Tempestade de Vento"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Increase dodge chance by 5%.",
+            "pt": "Aumenta a precisão em 35%. Aumenta a chance de esquiva em 5%."
+          }
+        }
+      },
+      {
+        "index": 728,
+        "id": "wpn_2228",
+        "fields": {
+          "name": {
+            "source": "Earth Dweller",
+            "pt": "Habitante da Terra"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Reduce damage taken by 12%",
+            "pt": "Aumenta a precisão em 30%. Reduz o dano recebido em 12%."
+          }
+        }
+      },
+      {
+        "index": 729,
+        "id": "wpn_2229",
+        "fields": {
+          "name": {
+            "source": "Lightning Trenches",
+            "pt": "Trincheiras de Relâmpago"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Inflict Blind by 15% for 1 turn after successful weapon attack.",
+            "pt": "Aumenta a precisão em 30%. Inflige Cegueira de 15% por 1 turno após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 730,
+        "id": "wpn_2230",
+        "fields": {
+          "name": {
+            "source": "Fire Oblozin",
+            "pt": "Oblozin de Fogo"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Inflict Burning by 6% for 2 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 30%. Inflige Queimadura de 6% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 731,
+        "id": "wpn_2231",
+        "fields": {
+          "name": {
+            "source": "Wind Gust Fan",
+            "pt": "Leque da Rajada de Vento"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Recover 300 HP every turn.",
+            "pt": "Aumenta a precisão em 30%. Recupera 300 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 732,
+        "id": "wpn_2232",
+        "fields": {
+          "name": {
+            "source": "Blaze Blade",
+            "pt": "Lâmina das Chamas"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Increase all attack damage by 220.",
+            "pt": "Aumenta a precisão em 25%. Aumenta o dano de todos os ataques em 220."
+          }
+        }
+      },
+      {
+        "index": 733,
+        "id": "wpn_2233",
+        "fields": {
+          "name": {
+            "source": "Thunder Axe",
+            "pt": "Machado do Trovão"
+          },
+          "description": {
+            "source": "Increase accuracy by 28%. 15% chance to Stun enemy for 2 turns",
+            "pt": "Aumenta a precisão em 28%. Tem 15% de chance de atordoar o inimigo por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 734,
+        "id": "wpn_2234",
+        "fields": {
+          "name": {
+            "source": "Water Staff",
+            "pt": "Cajado de Água"
+          },
+          "description": {
+            "source": "Increase accuracy by 32%. Increase purify chance by 7%.",
+            "pt": "Aumenta a precisão em 32%. Aumenta a chance de purificação em 7%."
+          }
+        }
       }
     ],
     "pending": [
@@ -9388,7 +9799,8 @@
       "Index 587: Blaze translated as Chamas to distinguish from Burn. Index 614: duration wording '500 HP 3 turn' interpreted as duration, verify in game. Index 618: HP recovery frequency unspecified, retained.",
       "Index 632: Dismantle translated as Desmantelamento provisionally; verify effect terminology in client.",
       "Indices 646, 668: bloodfeed amount and removal target unspecified in source; preserved. Indices 649, 659, 674: Distract=Distração, Demonic Curse=Maldição Demoníaca, Hemorrhage=Hemorragia (distinct from Bleeding=Sangramento); verify in client.",
-      "Index 682: Internal Injury=Lesão Interna; duration scope ambiguous. Index 683: source description '.' retained. Index 684: Infection=Infecção, verify in client. Indices 690–691: regeneration frequency unspecified, not added. Index 702: exclusive Fadli Weapon name retained."
+      "Index 682: Internal Injury=Lesão Interna; duration scope ambiguous. Index 683: source description '.' retained. Index 684: Infection=Infecção, verify in client. Indices 690–691: regeneration frequency unspecified, not added. Index 702: exclusive Fadli Weapon name retained.",
+      "Index 711: CP damage ratio preserved. Index 714: Restriction=Restrição, verify client. Index 721: Burn 180 has no percent in source. Index 723: Dragon Moderna name and empty description retained. Index 729: Lightning Trenches literal name; verify visual. Index 730: Oblozin retained."
     ]
   },
   "notes": [
