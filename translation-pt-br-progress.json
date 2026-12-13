@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 1265,
-    "changed_fields": 2391,
-    "next_index": 1265,
+    "reviewed_records": 1365,
+    "changed_fields": 2584,
+    "next_index": 1365,
     "entries": [
       {
         "index": 0,
@@ -17169,6 +17169,1378 @@
             "pt": "Aumenta a precisão em 2%. Causa 40 de dano adicional ao HP em todos os ataques."
           }
         }
+      },
+      {
+        "index": 1265,
+        "id": "back_320",
+        "fields": {
+          "name": {
+            "source": "Three Ring Magatama",
+            "pt": "Magatama de Três Anéis"
+          },
+          "description": {
+            "source": "Increase 3% accuracy. Additional 80 HP damage upon all attack.",
+            "pt": "Aumenta a precisão em 3%. Causa 80 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 1266,
+        "id": "back_321",
+        "fields": {
+          "name": {
+            "source": "Yawata Magatama",
+            "pt": "Magatama Yawata"
+          },
+          "description": {
+            "source": "Increase 4% accuracy. Additional 140 HP damage upon all attack.",
+            "pt": "Aumenta a precisão em 4%. Causa 140 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 1267,
+        "id": "back_322",
+        "fields": {
+          "description": {
+            "source": "Increase 5% accuracy. Additional 180 HP damage upon all attack.",
+            "pt": "Aumenta a precisão em 5%. Causa 180 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 1268,
+        "id": "back_836",
+        "fields": {
+          "name": {
+            "source": "Shadow Umbrella",
+            "pt": "Guarda-Chuva das Sombras"
+          },
+          "description": {
+            "source": "Reduce damage taken by 80",
+            "pt": "Reduz o dano recebido em 80."
+          }
+        }
+      },
+      {
+        "index": 1269,
+        "id": "back_363",
+        "fields": {
+          "name": {
+            "source": "Hanami Fan",
+            "pt": "Leque Hanami"
+          },
+          "description": {
+            "source": "Reduce damage taken by 50.",
+            "pt": "Reduz o dano recebido em 50."
+          }
+        }
+      },
+      {
+        "index": 1270,
+        "id": "back_419",
+        "fields": {
+          "name": {
+            "source": "Sakura Lucky Cat",
+            "pt": "Gato da Sorte de Sakura"
+          },
+          "description": {
+            "source": "Increase all attack damage 50.",
+            "pt": "Aumenta o dano de todos os ataques em 50."
+          }
+        }
+      },
+      {
+        "index": 1271,
+        "id": "back_154",
+        "fields": {
+          "name": {
+            "source": "Sakura Rain Battle",
+            "pt": "Batalha da Chuva de Sakura"
+          },
+          "description": {
+            "source": "Ignore enemy dodge rate by 8%",
+            "pt": "Ignora 8% da chance de esquiva do inimigo."
+          }
+        }
+      },
+      {
+        "index": 1272,
+        "id": "back_34",
+        "fields": {
+          "name": {
+            "source": "Scroll: Guren",
+            "pt": "Pergaminho: Guren"
+          },
+          "description": {
+            "source": "Increase max HP by 200",
+            "pt": "Aumenta o HP máximo em 200."
+          }
+        }
+      },
+      {
+        "index": 1273,
+        "id": "back_35",
+        "fields": {
+          "name": {
+            "source": "Scroll: Tenku",
+            "pt": "Pergaminho: Tenku"
+          },
+          "description": {
+            "source": "Reduce damage taken by 150",
+            "pt": "Reduz o dano recebido em 150."
+          }
+        }
+      },
+      {
+        "index": 1274,
+        "id": "back_36",
+        "fields": {
+          "name": {
+            "source": "Scroll: Rikugo",
+            "pt": "Pergaminho: Rikugo"
+          },
+          "description": {
+            "source": "Increase purify chance 5%",
+            "pt": "Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1275,
+        "id": "back_37",
+        "fields": {
+          "name": {
+            "source": "Scroll: Kochin",
+            "pt": "Pergaminho: Kochin"
+          },
+          "description": {
+            "source": "Regen 4% HP & CP every turn.",
+            "pt": "Recupera 4% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1276,
+        "id": "back_38",
+        "fields": {
+          "name": {
+            "source": "Scroll: Taiin",
+            "pt": "Pergaminho: Taiin"
+          },
+          "description": {
+            "source": "Increase attack damage by 10% also reducing incoming attack damage by 200",
+            "pt": "Aumenta o dano dos ataques em 10% e reduz o dano recebido de ataques em 200."
+          }
+        }
+      },
+      {
+        "index": 1277,
+        "id": "back_315",
+        "fields": {
+          "name": {
+            "source": "Seal Nightmare Wing",
+            "pt": "Asa do Pesadelo Selado"
+          },
+          "description": {
+            "source": "Ignore 4% target's dodge.",
+            "pt": "Ignora 4% da esquiva do alvo."
+          }
+        }
+      },
+      {
+        "index": 1278,
+        "id": "back_430",
+        "fields": {
+          "name": {
+            "source": "Light of Eternal",
+            "pt": "Luz da Eternidade"
+          },
+          "description": {
+            "source": "Increase Max.HP 3%. Recover 3% SP at the start of every turn.",
+            "pt": "Aumenta o HP máximo em 3%. Recupera 3% do SP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 1279,
+        "id": "back_605",
+        "fields": {
+          "name": {
+            "source": "Chakra Ancestor Flame",
+            "pt": "Chama do Ancestral do Chakra"
+          },
+          "description": {
+            "source": "Reduce damage taken by 175. Has 5% chance to convert damage taken to HP positively.",
+            "pt": "Reduz o dano recebido em 175. Tem 5% de chance de converter o dano recebido em recuperação de HP."
+          }
+        }
+      },
+      {
+        "index": 1280,
+        "id": "back_427",
+        "fields": {
+          "name": {
+            "source": "Patriot Aegis",
+            "pt": "Égide do Patriota"
+          },
+          "description": {
+            "source": "A mythical shield that can block even the most vicious attacks. Increases max HP by 3%. Has a 60% chance to recover 5% of maximum HP and reduces damage taken by 75.",
+            "pt": "Um escudo mítico capaz de bloquear até os ataques mais violentos. Aumenta o HP máximo em 3%. Tem 60% de chance de recuperar 5% do HP máximo e reduz o dano recebido em 75."
+          }
+        }
+      },
+      {
+        "index": 1281,
+        "id": "back_25",
+        "fields": {
+          "name": {
+            "source": "Folding Paper Fan",
+            "pt": "Leque Dobrável de Papel"
+          },
+          "description": {
+            "source": "Reduce damage taken by 100.",
+            "pt": "Reduz o dano recebido em 100."
+          }
+        }
+      },
+      {
+        "index": 1282,
+        "id": "back_33",
+        "fields": {
+          "description": {
+            "source": "Reduce damage taken by 125.",
+            "pt": "Reduz o dano recebido em 125."
+          }
+        }
+      },
+      {
+        "index": 1283,
+        "id": "back_32",
+        "fields": {
+          "name": {
+            "source": "Chakra Message Stick",
+            "pt": "Bastão de Mensagens de Chakra"
+          },
+          "description": {
+            "source": "Reduce damage taken by 150.",
+            "pt": "Reduz o dano recebido em 150."
+          }
+        }
+      },
+      {
+        "index": 1284,
+        "id": "back_31",
+        "fields": {
+          "name": {
+            "source": "Drum: Ako",
+            "pt": "Tambor: Ako"
+          },
+          "description": {
+            "source": "Reduce damage taken by 150 and recover HP by 100 every turn.",
+            "pt": "Reduz o dano recebido em 150 e recupera 100 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1285,
+        "id": "back_26",
+        "fields": {
+          "name": {
+            "source": "Thorn Hammer",
+            "pt": "Martelo de Espinhos"
+          },
+          "description": {
+            "source": "Reduce damage taken by 150 and recover HP by 150 every turn.",
+            "pt": "Reduz o dano recebido em 150 e recupera 150 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1286,
+        "id": "back_27",
+        "fields": {
+          "name": {
+            "source": "Curved Spear",
+            "pt": "Lança Curvada"
+          },
+          "description": {
+            "source": "Increase all attack damage by 10% and recover HP by 150 every turn.",
+            "pt": "Aumenta o dano de todos os ataques em 10% e recupera 150 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1287,
+        "id": "back_151",
+        "fields": {
+          "name": {
+            "source": "Steel Frame Tail",
+            "pt": "Cauda de Estrutura de Aço"
+          },
+          "description": {
+            "source": "Increase all attack damage by 10% and recover HP by 170 every turn.",
+            "pt": "Aumenta o dano de todos os ataques em 10% e recupera 170 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1288,
+        "id": "back_28",
+        "fields": {
+          "name": {
+            "source": "Dragon Crucifix Spear",
+            "pt": "Lança Crucifixo do Dragão"
+          },
+          "description": {
+            "source": "Increase all attack damage by 10% and recover HP by 200 every turn.",
+            "pt": "Aumenta o dano de todos os ataques em 10% e recupera 200 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1289,
+        "id": "back_574",
+        "fields": {
+          "name": {
+            "source": "Fadli Backitem",
+            "pt": "Acessório de Costas de Fadli"
+          },
+          "description": {
+            "source": "Backitem exclusively just for Fadli Serenity.",
+            "pt": "Acessório de costas exclusivo de Fadli Serenity."
+          }
+        }
+      },
+      {
+        "index": 1290,
+        "id": "back_674",
+        "fields": {
+          "name": {
+            "source": "Crystal Flame",
+            "pt": "Chama de Cristal"
+          },
+          "description": {
+            "source": "Increase damage by 7%.",
+            "pt": "Aumenta o dano em 7%."
+          }
+        }
+      },
+      {
+        "index": 1291,
+        "id": "back_675",
+        "fields": {
+          "name": {
+            "source": "Spray Ring",
+            "pt": "Anel de Spray"
+          },
+          "description": {
+            "source": "Increase 5% purify chance.",
+            "pt": "Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1292,
+        "id": "back_676",
+        "fields": {
+          "name": {
+            "source": "Whirl Breath",
+            "pt": "Sopro do Redemoinho"
+          },
+          "description": {
+            "source": "Increase dodge rate by 5%.",
+            "pt": "Aumenta a chance de esquiva em 5%."
+          }
+        }
+      },
+      {
+        "index": 1293,
+        "id": "back_677",
+        "fields": {
+          "name": {
+            "source": "Lightning Feather",
+            "pt": "Pena de Relâmpago"
+          },
+          "description": {
+            "source": "Increase 6% critical rate.",
+            "pt": "Aumenta a chance de crítico em 6%."
+          }
+        }
+      },
+      {
+        "index": 1294,
+        "id": "back_678",
+        "fields": {
+          "name": {
+            "source": "Golem Slate",
+            "pt": "Placa de Golem"
+          },
+          "description": {
+            "source": "Increase max HP by 8%",
+            "pt": "Aumenta o HP máximo em 8%."
+          }
+        }
+      },
+      {
+        "index": 1295,
+        "id": "back_684",
+        "fields": {
+          "name": {
+            "source": "Night Tengu Wing",
+            "pt": "Asa do Tengu Noturno"
+          },
+          "description": {
+            "source": "Increase dodge rate by 6% and agility by 1.",
+            "pt": "Aumenta a chance de esquiva em 6% e a agilidade em 1."
+          }
+        }
+      },
+      {
+        "index": 1296,
+        "id": "back_685",
+        "fields": {
+          "name": {
+            "source": "High Tech Scroll",
+            "pt": "Pergaminho de Alta Tecnologia"
+          },
+          "description": {
+            "source": "Recover 200 HP and 25 CP at the start of every turn.",
+            "pt": "Recupera 200 HP e 25 CP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 1297,
+        "id": "back_686",
+        "fields": {
+          "name": {
+            "source": "Conjurer Fire",
+            "pt": "Fogo do Conjurador"
+          },
+          "description": {
+            "source": "90% immune to Burn effect. 30% chance to burn enemy who attack user - Reduce 3% HP for 2 turns",
+            "pt": "Concede 90% de imunidade ao efeito de Queimadura. Tem 30% de chance de infligir Queimadura ao inimigo que atacar o usuário: reduz o HP em 3% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1298,
+        "id": "back_687",
+        "fields": {
+          "name": {
+            "source": "Saint Knight Sword Set",
+            "pt": "Conjunto de Espadas do Cavaleiro Sagrado"
+          },
+          "description": {
+            "source": "Additional 70 HP damage upon all attack.",
+            "pt": "Causa 70 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 1299,
+        "id": "back_688",
+        "fields": {
+          "name": {
+            "source": "Magic Emissary Wing",
+            "pt": "Asa do Emissário Mágico"
+          },
+          "description": {
+            "source": "Recover 5% CP after dealing damage and increase dodge chance by 3%.",
+            "pt": "Recupera 5% do CP após causar dano e aumenta a chance de esquiva em 3%."
+          }
+        }
+      },
+      {
+        "index": 1300,
+        "id": "back_689",
+        "fields": {
+          "name": {
+            "source": "Cyborg Horn",
+            "pt": "Chifre de Ciborgue"
+          },
+          "description": {
+            "source": "Recover 10% extra CP when charge.",
+            "pt": "Recupera 10% adicionais de CP ao carregar."
+          }
+        }
+      },
+      {
+        "index": 1301,
+        "id": "back_680",
+        "fields": {
+          "name": {
+            "source": "Senbu Taiko",
+            "pt": "Taiko Senbu"
+          },
+          "description": {
+            "source": "Each turn recover 200 HP and 200 CP.",
+            "pt": "Recupera 200 HP e 200 CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1302,
+        "id": "back_504",
+        "fields": {
+          "name": {
+            "source": "Deka Backitem",
+            "pt": "Acessório de Costas de Deka"
+          },
+          "description": {
+            "source": "Backitem exclusively just for Dekasaurus.",
+            "pt": "Acessório de costas exclusivo de Dekasaurus."
+          }
+        }
+      },
+      {
+        "index": 1303,
+        "id": "back_84",
+        "fields": {
+          "name": {
+            "source": "Blue Bird Wings",
+            "pt": "Asas de Pássaro Azul"
+          }
+        }
+      },
+      {
+        "index": 1304,
+        "id": "back_418",
+        "fields": {
+          "name": {
+            "source": "Neptune Healing",
+            "pt": "Cura de Netuno"
+          },
+          "description": {
+            "source": "Amazing power from Neptune. 3% chance to convert damage taken to HP positively and recover 3% HP at the start of every turn.",
+            "pt": "Poder incrível de Netuno. Tem 3% de chance de converter o dano recebido em recuperação de HP e recupera 3% do HP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 1305,
+        "id": "back_422",
+        "fields": {
+          "name": {
+            "source": "Aries Taiko",
+            "pt": "Taiko de Áries"
+          },
+          "description": {
+            "source": "A magical taiko used in celebrations during the Aries zodiac months. Recovers 50 HP every turn and reduces damage taken by 25.",
+            "pt": "Um taiko mágico usado em celebrações durante os meses do signo de Áries. Recupera 50 HP a cada turno e reduz o dano recebido em 25."
+          }
+        }
+      },
+      {
+        "index": 1306,
+        "id": "back_426",
+        "fields": {
+          "name": {
+            "source": "Taurus Wand",
+            "pt": "Varinha de Touro"
+          },
+          "description": {
+            "source": "A necromantic wand with a figurehead of a bull. Used by necromancers in ancient times to amplify their power. Recover 100 HP at the start of every turn. Has a 12% chance to absorb 3% HP of enemies who attack you.",
+            "pt": "Uma varinha necromântica com uma figura de touro na extremidade. Usada por necromantes na antiguidade para ampliar seu poder. Recupera 100 HP no início de cada turno. Tem 12% de chance de absorver 3% do HP dos inimigos que atacarem você."
+          }
+        }
+      },
+      {
+        "index": 1307,
+        "id": "back_435",
+        "fields": {
+          "name": {
+            "source": "Gemini Halo Glyph",
+            "pt": "Glifo do Halo de Gêmeos"
+          },
+          "description": {
+            "source": "Increases damage by 4%. Reduce damage taken by 65.",
+            "pt": "Aumenta o dano em 4%. Reduz o dano recebido em 65."
+          }
+        }
+      },
+      {
+        "index": 1308,
+        "id": "back_436",
+        "fields": {
+          "name": {
+            "source": "Cancer Assegai",
+            "pt": "Azagaia de Câncer"
+          },
+          "description": {
+            "source": "Increases critical rate by 4%. Reduce damage taken by 3%.",
+            "pt": "Aumenta a chance de crítico em 4%. Reduz o dano recebido em 3%."
+          }
+        }
+      },
+      {
+        "index": 1309,
+        "id": "back_458",
+        "fields": {
+          "name": {
+            "source": "Leo's Recurve Bow",
+            "pt": "Arco Recurvo de Leão"
+          },
+          "description": {
+            "source": "Increases damage by 4% and dodge rate by 1%.",
+            "pt": "Aumenta o dano em 4% e a chance de esquiva em 1%."
+          }
+        }
+      },
+      {
+        "index": 1310,
+        "id": "back_466",
+        "fields": {
+          "name": {
+            "source": "Virgo's Eternal Wing",
+            "pt": "Asa Eterna de Virgem"
+          },
+          "description": {
+            "source": "Increases agility by 1. Increases user's attack damage by 3%.",
+            "pt": "Aumenta a agilidade em 1. Aumenta o dano dos ataques do usuário em 3%."
+          }
+        }
+      },
+      {
+        "index": 1311,
+        "id": "back_476",
+        "fields": {
+          "name": {
+            "source": "Mercy of Libra",
+            "pt": "Misericórdia de Libra"
+          },
+          "description": {
+            "source": "Recover 2% HP at the start of every turn. And recover 3% HP with every Charge.",
+            "pt": "Recupera 2% do HP no início de cada turno e recupera 3% do HP a cada carregamento."
+          }
+        }
+      },
+      {
+        "index": 1312,
+        "id": "back_477",
+        "fields": {
+          "name": {
+            "source": "Scorpion's Great Stinger",
+            "pt": "Grande Ferrão de Escorpião"
+          },
+          "description": {
+            "source": "Reduces damage taken by 3%. Converts 9% of damage taken into CP.",
+            "pt": "Reduz o dano recebido em 3%. Converte 9% do dano recebido em CP."
+          }
+        }
+      },
+      {
+        "index": 1313,
+        "id": "back_478",
+        "fields": {
+          "name": {
+            "source": "Sagittarius Hunting Set",
+            "pt": "Conjunto de Caça de Sagitário"
+          },
+          "description": {
+            "source": "Increases dodge rate by 4%. Additional 80 HP damage on all attacks.",
+            "pt": "Aumenta a chance de esquiva em 4%. Causa 80 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 1314,
+        "id": "back_480",
+        "fields": {
+          "name": {
+            "source": "Tail of Capricorn",
+            "pt": "Cauda de Capricórnio"
+          },
+          "description": {
+            "source": "Increases dodge rate by 4%. Recovers 3% HP with every charge.",
+            "pt": "Aumenta a chance de esquiva em 4%. Recupera 3% do HP a cada carregamento."
+          }
+        }
+      },
+      {
+        "index": 1315,
+        "id": "back_522",
+        "fields": {
+          "name": {
+            "source": "Sengoku Flag",
+            "pt": "Bandeira Sengoku"
+          },
+          "description": {
+            "source": "Increases damage by 8%. Each turn recover 170 HP.",
+            "pt": "Aumenta o dano em 8%. Recupera 170 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1316,
+        "id": "back_2001",
+        "fields": {
+          "name": {
+            "source": "Shark Tail",
+            "pt": "Cauda de Tubarão"
+          },
+          "description": {
+            "source": "Limited Shark Package. Increase purify rate by 10%.",
+            "pt": "Edição limitada do Pacote de Tubarão. Aumenta a chance de purificação em 10%."
+          }
+        }
+      },
+      {
+        "index": 1317,
+        "id": "back_2005",
+        "fields": {
+          "name": {
+            "source": "Crescent Moon",
+            "pt": "Lua Crescente"
+          },
+          "description": {
+            "source": "Limited 2022 Ramadhan Event. Increase purify rate by 3%.",
+            "pt": "Edição limitada do evento de Ramadã de 2022. Aumenta a chance de purificação em 3%."
+          }
+        }
+      },
+      {
+        "index": 1318,
+        "id": "back_2006",
+        "fields": {
+          "description": {
+            "source": "Limited 2022 Ramadhan Event. Increase Damage by 5%.",
+            "pt": "Edição limitada do evento de Ramadã de 2022. Aumenta o dano em 5%."
+          }
+        }
+      },
+      {
+        "index": 1319,
+        "id": "back_2007",
+        "fields": {
+          "name": {
+            "source": "Pirate Ship",
+            "pt": "Navio Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Packages. Increase Agility by 2 and increase critical damage by 50%.",
+            "pt": "Edição limitada dos pacotes piratas de 2022. Aumenta a agilidade em 2 e o dano crítico em 50%."
+          }
+        }
+      },
+      {
+        "index": 1320,
+        "id": "back_2008",
+        "fields": {
+          "name": {
+            "source": "Pigun Pirate Flag",
+            "pt": "Bandeira Pirata Pigun"
+          },
+          "description": {
+            "source": "Reduce 200 damage taken.",
+            "pt": "Reduz o dano recebido em 200."
+          }
+        }
+      },
+      {
+        "index": 1321,
+        "id": "back_2009",
+        "fields": {
+          "name": {
+            "source": "Old Barrel",
+            "pt": "Barril Antigo"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase max HP by 10%.",
+            "pt": "Edição limitada do evento pirata de 2022. Aumenta o HP máximo em 10%."
+          }
+        }
+      },
+      {
+        "index": 1322,
+        "id": "back_2010",
+        "fields": {
+          "name": {
+            "source": "Old Anchor",
+            "pt": "Âncora Antiga"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase critical chance 10% and critical damage 10%.",
+            "pt": "Edição limitada do evento pirata de 2022. Aumenta a chance de crítico em 10% e o dano crítico em 10%."
+          }
+        }
+      },
+      {
+        "index": 1323,
+        "id": "back_2011",
+        "fields": {
+          "name": {
+            "source": "Barrel Hammer",
+            "pt": "Martelo de Barril"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Reduce Damage Taken by 6%.",
+            "pt": "Edição limitada do evento pirata de 2022. Reduz o dano recebido em 6%."
+          }
+        }
+      },
+      {
+        "index": 1324,
+        "id": "back_2012",
+        "fields": {
+          "description": {
+            "source": "Limited 2022 Pirate Event. Has 50% chance to apply ‘Restriction’ on enemies who attacks the user for 1 turn.",
+            "pt": "Edição limitada do evento pirata de 2022. Tem 50% de chance de infligir Restrição aos inimigos que atacarem o usuário por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 1325,
+        "id": "back_2013",
+        "fields": {
+          "name": {
+            "source": "Tasty Rum",
+            "pt": "Rum Saboroso"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase max HP by 7%.",
+            "pt": "Edição limitada do evento pirata de 2022. Aumenta o HP máximo em 7%."
+          }
+        }
+      },
+      {
+        "index": 1326,
+        "id": "back_2014",
+        "fields": {
+          "name": {
+            "source": "Old Flintlock",
+            "pt": "Arma de Pederneira Antiga"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase critical chance 8%.",
+            "pt": "Edição limitada do evento pirata de 2022. Aumenta a chance de crítico em 8%."
+          }
+        }
+      },
+      {
+        "index": 1327,
+        "id": "back_2015",
+        "fields": {
+          "name": {
+            "source": "Blue Serpent Tail",
+            "pt": "Cauda de Serpente Azul"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase purify chance by 7%.",
+            "pt": "Edição limitada do evento pirata de 2022. Aumenta a chance de purificação em 7%."
+          }
+        }
+      },
+      {
+        "index": 1328,
+        "id": "back_2016",
+        "fields": {
+          "name": {
+            "source": " Ship in the bottle",
+            "pt": "Navio na Garrafa"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase max CP by 7%.",
+            "pt": "Edição limitada do evento pirata de 2022. Aumenta o CP máximo em 7%."
+          }
+        }
+      },
+      {
+        "index": 1329,
+        "id": "back_2017",
+        "fields": {
+          "name": {
+            "source": "Mini Backsword",
+            "pt": "Mini Espada de Um Gume"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase damage by 5%",
+            "pt": "Edição limitada do evento pirata de 2022. Aumenta o dano em 5%."
+          }
+        }
+      },
+      {
+        "index": 1330,
+        "id": "back_2018",
+        "fields": {
+          "name": {
+            "source": "Pigun Short Flag",
+            "pt": "Bandeira Curta Pigun"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase critical damage 12%",
+            "pt": "Edição limitada do evento pirata de 2022. Aumenta o dano crítico em 12%."
+          }
+        }
+      },
+      {
+        "index": 1331,
+        "id": "back_2019",
+        "fields": {
+          "name": {
+            "source": "Pile' O Golds",
+            "pt": "Pilha de Ouro"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase gold and xp reward by 200.",
+            "pt": "Edição limitada do evento pirata de 2022. Aumenta as recompensas de ouro e XP em 200."
+          }
+        }
+      },
+      {
+        "index": 1332,
+        "id": "back_2020",
+        "fields": {
+          "name": {
+            "source": "Ancient Rum",
+            "pt": "Rum Antigo"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Regen HP & CP by 2% every turn",
+            "pt": "Edição limitada do evento pirata de 2022. Recupera 2% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1333,
+        "id": "back_2021",
+        "fields": {
+          "name": {
+            "source": "Yellow Musket",
+            "pt": "Mosquete Amarelo"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase damage by 4%",
+            "pt": "Edição limitada do evento pirata de 2022. Aumenta o dano em 4%."
+          }
+        }
+      },
+      {
+        "index": 1334,
+        "id": "back_2022",
+        "fields": {
+          "name": {
+            "source": "Ancient Fish Rod",
+            "pt": "Vara de Pesca Antiga"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Regen HP 4% every turn",
+            "pt": "Edição limitada do evento pirata de 2022. Recupera 4% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1335,
+        "id": "back_2023",
+        "fields": {
+          "name": {
+            "source": "Fish Basket",
+            "pt": "Cesta de Peixes"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Regen CP by 4% every turn",
+            "pt": "Edição limitada do evento pirata de 2022. Recupera 4% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1336,
+        "id": "back_2024",
+        "fields": {
+          "name": {
+            "source": "Black Trident",
+            "pt": "Tridente Negro"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase damage by 9%",
+            "pt": "Edição limitada do evento pirata de 2022. Aumenta o dano em 9%."
+          }
+        }
+      },
+      {
+        "index": 1337,
+        "id": "back_2025",
+        "fields": {
+          "name": {
+            "source": "Black Balls",
+            "pt": "Esferas Negras"
+          },
+          "description": {
+            "source": "Limited 2022 Fighter Package. Regen HP and CP by 5% every turn",
+            "pt": "Edição limitada do Pacote de Lutador de 2022. Recupera 5% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1338,
+        "id": "back_2026",
+        "fields": {
+          "name": {
+            "source": "Parrot",
+            "pt": "Papagaio"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase critical chance by 5%",
+            "pt": "Edição limitada do evento pirata de 2022. Aumenta a chance de crítico em 5%."
+          }
+        }
+      },
+      {
+        "index": 1339,
+        "id": "back_2027",
+        "fields": {
+          "name": {
+            "source": "Shield",
+            "pt": "Escudo"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Reduce damage taken by 100",
+            "pt": "Edição limitada do evento pirata de 2022. Reduz o dano recebido em 100."
+          }
+        }
+      },
+      {
+        "index": 1340,
+        "id": "back_2028",
+        "fields": {
+          "name": {
+            "source": "Cloak",
+            "pt": "Manto"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase dodge chance by 4%",
+            "pt": "Edição limitada do evento pirata de 2022. Aumenta a chance de esquiva em 4%."
+          }
+        }
+      },
+      {
+        "index": 1341,
+        "id": "back_2029",
+        "fields": {
+          "name": {
+            "source": "Blue Edge Surfboard",
+            "pt": "Prancha de Surfe de Borda Azul"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event. Increase Max CP by 40 points and recover 1% CP every turn",
+            "pt": "Edição limitada do evento de verão de 2022. Aumenta o CP máximo em 40 pontos e recupera 1% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1342,
+        "id": "back_2030",
+        "fields": {
+          "name": {
+            "source": "Red Seafloat",
+            "pt": "Boia Marítima Vermelha"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event. Increase purify chance by 2% and rare chance to heal 10% HP after successful attack",
+            "pt": "Edição limitada do evento de verão de 2022. Aumenta a chance de purificação em 2% e tem uma chance rara de recuperar 10% do HP após um ataque bem-sucedido."
+          }
+        }
+      },
+      {
+        "index": 1343,
+        "id": "back_2031",
+        "fields": {
+          "name": {
+            "source": "Red Torpedo Float",
+            "pt": "Boia Torpedo Vermelha"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event. Increase Max HP and CP by 300",
+            "pt": "Edição limitada do evento de verão de 2022. Aumenta o HP e o CP máximos em 300."
+          }
+        }
+      },
+      {
+        "index": 1344,
+        "id": "back_2032",
+        "fields": {
+          "name": {
+            "source": "Tribal Surf",
+            "pt": "Prancha de Surfe Tribal"
+          },
+          "description": {
+            "source": "Limited 2022 Youth Summer Package. Increase max CP by 12% and Restore 2% CP every turn",
+            "pt": "Edição limitada do Pacote de Verão Juvenil de 2022. Aumenta o CP máximo em 12% e recupera 2% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1345,
+        "id": "back_2033",
+        "fields": {
+          "name": {
+            "source": "Garuda Bow",
+            "pt": "Arco Garuda"
+          },
+          "description": {
+            "source": "Limited 2022 Garuda Package. Increase dodge chance by 15% and increase agility by 3",
+            "pt": "Edição limitada do Pacote Garuda de 2022. Aumenta a chance de esquiva em 15% e a agilidade em 3."
+          }
+        }
+      },
+      {
+        "index": 1346,
+        "id": "back_2034",
+        "fields": {
+          "name": {
+            "source": "Independence Ribbon",
+            "pt": "Laço da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Package. Increase critical chance by 15%",
+            "pt": "Edição limitada do Pacote da Independência de 2022. Aumenta a chance de crítico em 15%."
+          }
+        }
+      },
+      {
+        "index": 1347,
+        "id": "back_2035",
+        "fields": {
+          "name": {
+            "source": "Flame Yari",
+            "pt": "Yari Flamejante"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. 80% chance to absorb 20% enemy damage to HP. Increase Damage by 2% of your max HP",
+            "pt": "Edição limitada do evento da Independência de 2022. Tem 80% de chance de absorver 20% do dano do inimigo em forma de HP. Aumenta o dano em 2% do seu HP máximo."
+          }
+        }
+      },
+      {
+        "index": 1348,
+        "id": "back_2036",
+        "fields": {
+          "name": {
+            "source": "Everlasting Ribbon",
+            "pt": "Laço Eterno"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase Max HP & CP by 200",
+            "pt": "Edição limitada do evento da Independência de 2022. Aumenta o HP e o CP máximos em 200."
+          }
+        }
+      },
+      {
+        "index": 1349,
+        "id": "back_2037",
+        "fields": {
+          "name": {
+            "source": "Blue Moon",
+            "pt": "Lua Azul"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase your damage and ignore enemy dodge chance by 3%",
+            "pt": "Edição limitada do evento da Independência de 2022. Aumenta seu dano e ignora a chance de esquiva do inimigo em 3%."
+          }
+        }
+      },
+      {
+        "index": 1350,
+        "id": "back_2038",
+        "fields": {
+          "name": {
+            "source": "Garuda Lantern",
+            "pt": "Lanterna Garuda"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Extra 5% CP when you charge",
+            "pt": "Edição limitada do evento da Independência de 2022. Concede 5% adicionais de CP ao carregar."
+          }
+        }
+      },
+      {
+        "index": 1351,
+        "id": "back_2039",
+        "fields": {
+          "name": {
+            "source": "Garuda Banner",
+            "pt": "Estandarte Garuda"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Recover HP & CP by 77",
+            "pt": "Edição limitada do evento da Independência de 2022. Recupera 77 HP e CP."
+          }
+        }
+      },
+      {
+        "index": 1352,
+        "id": "back_2040",
+        "fields": {
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase dodge chance by 3% and purify chance by 6%",
+            "pt": "Edição limitada do evento da Independência de 2022. Aumenta a chance de esquiva em 3% e a chance de purificação em 6%."
+          }
+        }
+      },
+      {
+        "index": 1353,
+        "id": "back_2041",
+        "fields": {
+          "name": {
+            "source": "Fan RI",
+            "pt": "Leque RI"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Reduce damage taken by 70",
+            "pt": "Edição limitada do evento da Independência de 2022. Reduz o dano recebido em 70."
+          }
+        }
+      },
+      {
+        "index": 1354,
+        "id": "back_2042",
+        "fields": {
+          "name": {
+            "source": "Banner RI",
+            "pt": "Estandarte RI"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase max HP by 3% & CP by 5%",
+            "pt": "Edição limitada do evento da Independência de 2022. Aumenta o HP máximo em 3% e o CP máximo em 5%."
+          }
+        }
+      },
+      {
+        "index": 1355,
+        "id": "back_2043",
+        "fields": {
+          "description": {
+            "source": "Limited 2022 Independence Event. Increases dodge rate by 5% and restores 2% of user’s max HP every turn.",
+            "pt": "Edição limitada do evento da Independência de 2022. Aumenta a chance de esquiva em 5% e recupera 2% do HP máximo do usuário a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1356,
+        "id": "back_2044",
+        "fields": {
+          "name": {
+            "source": "RI Flag",
+            "pt": "Bandeira RI"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase Damage by 10%",
+            "pt": "Edição limitada do evento da Independência de 2022. Aumenta o dano em 10%."
+          }
+        }
+      },
+      {
+        "index": 1357,
+        "id": "back_2045",
+        "fields": {
+          "name": {
+            "source": "Independence Medical",
+            "pt": "Acessório Médico da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase healing power of scrolls by 100%. Each turn recover 40 HP",
+            "pt": "Edição limitada do evento da Independência de 2022. Aumenta o poder de cura dos pergaminhos em 100%. Recupera 40 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1358,
+        "id": "back_2046",
+        "fields": {
+          "name": {
+            "source": "Independence Backpack",
+            "pt": "Mochila da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Has 15% chance to convert 50% damage taken to HP positively.",
+            "pt": "Edição limitada do evento da Independência de 2022. Tem 15% de chance de converter 50% do dano recebido em recuperação de HP."
+          }
+        }
+      },
+      {
+        "index": 1359,
+        "id": "back_2047",
+        "fields": {
+          "name": {
+            "source": "Gunbai Independence",
+            "pt": "Gunbai da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase dodge by 5%",
+            "pt": "Edição limitada do evento da Independência de 2022. Aumenta a chance de esquiva em 5%."
+          }
+        }
+      },
+      {
+        "index": 1360,
+        "id": "back_2048",
+        "fields": {
+          "name": {
+            "source": "Red Peacock Wand",
+            "pt": "Varinha de Pavão Vermelho"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase combustion by 12% & Recover 3% HP every turn",
+            "pt": "Edição limitada do evento da Independência de 2022. Aumenta a combustão em 12% e recupera 3% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1361,
+        "id": "back_2049",
+        "fields": {
+          "name": {
+            "source": "Triple Windmill",
+            "pt": "Catavento Triplo"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase max HP by 4%. 10% chance to convert damage taken to HP positively.",
+            "pt": "Edição limitada do evento da Independência de 2022. Aumenta o HP máximo em 4%. Tem 10% de chance de converter o dano recebido em recuperação de HP."
+          }
+        }
+      },
+      {
+        "index": 1362,
+        "id": "back_2050",
+        "fields": {
+          "name": {
+            "source": "Ninja Bag RI",
+            "pt": "Mochila Ninja RI"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Recover 50 HP & 50 CP every turn",
+            "pt": "Edição limitada do evento da Independência de 2022. Recupera 50 HP e 50 CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1363,
+        "id": "back_2051",
+        "fields": {
+          "name": {
+            "source": "Windmill",
+            "pt": "Catavento"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase critical chance & critical damage by 8%",
+            "pt": "Edição limitada do evento da Independência de 2022. Aumenta a chance de crítico e o dano crítico em 8%."
+          }
+        }
+      },
+      {
+        "index": 1364,
+        "id": "back_2052",
+        "fields": {
+          "name": {
+            "source": "Blue Peacock Wand",
+            "pt": "Varinha de Pavão Azul"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase purify chance by 4%, 12% chance to recover 4% your CP after dealing damage",
+            "pt": "Edição limitada do evento da Independência de 2022. Aumenta a chance de purificação em 4%. Tem 12% de chance de recuperar 4% do seu CP após causar dano."
+          }
+        }
       }
     ],
     "pending": [
@@ -17194,7 +18566,8 @@
       "Batch 22: Shadow War=Guerra das Sombras, Crew=Equipe provisional UI labels; wpn_6083 S46 name/S45 description mismatch preserved; wpn_7010 reversed HP/CP ratio preserved; wpn_7009 Blaze=Chamas distinct from Burn; wpn_8011 Dwan spelling retained; wpn_8004 Transform and wpn_8009 parry provisional; unspecified triggers not added.",
       "Batch 23: Rewind=Retrocesso, combustion=combustão and concentration=Concentração provisional UI terms; wpn_8036 two independent block chances retained; wpn_8053/wpn_8054 duplicate source names retained; wpn_8057 partial dodge wording and wpn_8060 accuracy conditions retained; wpn_8047/8050 fixed or percentage bleeding values preserved.",
       "Batch 24: duplicate original names wpn_8076/8077 retained; Umbra, Sharin, Jyubi and Yuanyang Yue proper terms retained; Chaos=Caos, charge=carregamento provisional; back_58 source does not specify damage direction, preserved; back_49 fixed HP and back_54 unspecified conversion amount preserved.",
-      "Batch 25: back_81 empty description preserved; Aka-Tsuki, Sakura Wah, Hanagara Dama/Hagoita, Peom, Kari, Sharin, Kyubi and Gobi spellings retained; back_78/536/298 recovery frequency unspecified; back_94/95 wording '50 of user's max' retained without inventing percent; back_378 unspecified damage direction preserved; back_900 trigger unspecified; back_797 Opening Packages and back_428 Axe Hammer Suit provisional names; charge wording provisional."
+      "Batch 25: back_81 empty description preserved; Aka-Tsuki, Sakura Wah, Hanagara Dama/Hagoita, Peom, Kari, Sharin, Kyubi and Gobi spellings retained; back_78/536/298 recovery frequency unspecified; back_94/95 wording '50 of user's max' retained without inventing percent; back_378 unspecified damage direction preserved; back_900 trigger unspecified; back_797 Opening Packages and back_428 Axe Hammer Suit provisional names; charge wording provisional.",
+      "Batch 26: back_84 empty description preserved; back_430 SP retained exactly; back_427 recovery trigger unspecified; back_2030 rare chance unquantified; back_2035 enemy damage wording retained, back_2037 shared 3% scope retained, back_2039 recovery frequency unspecified; back_2048 combustion not explicitly chance in source; Fadli Serenity, Dekasaurus, Tetangal, Pigun, RI, Bedug and Japanese names preserved; back_154/315/675/2045 names provisional pending asset review."
     ]
   },
   "notes": [
