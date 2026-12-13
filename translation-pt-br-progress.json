@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 1015,
-    "changed_fields": 1897,
-    "next_index": 1015,
+    "reviewed_records": 1065,
+    "changed_fields": 1997,
+    "next_index": 1065,
     "entries": [
       {
         "index": 0,
@@ -13693,6 +13693,706 @@
             "pt": "Recompensa de clã S38: Aumenta a precisão em 40%. Cada ataque bem-sucedido com a arma reduz o tempo de recarga de todos os jutsus em 2 turnos."
           }
         }
+      },
+      {
+        "index": 1015,
+        "id": "wpn_6071",
+        "fields": {
+          "name": {
+            "source": "S39 Clan: Frozen Blade",
+            "pt": "Clã S39: Lâmina Congelada"
+          },
+          "description": {
+            "source": "S39 Clan Reward: Increase accuracy by 45%. 35% chance to freeze target 1 turn when attack with weapon. (Frozen target cant move,  but -15% damage taken in 1 turn)",
+            "pt": "Recompensa de clã S39: Aumenta a precisão em 45%. Tem 35% de chance de congelar o alvo por 1 turno ao atacar com a arma. (O alvo congelado não pode se mover, mas recebe 15% menos dano por 1 turno)"
+          }
+        }
+      },
+      {
+        "index": 1016,
+        "id": "wpn_6072",
+        "fields": {
+          "name": {
+            "source": "S40 Clan: Gozen Breeze Fan",
+            "pt": "Clã S40: Leque da Brisa Gozen"
+          },
+          "description": {
+            "source": "S40 Clan Reward: Increase accuracy by 45%. Weaken enemy upon each weapon attack – reduce 400 HP damage for 3 turns.",
+            "pt": "Recompensa de clã S40: Aumenta a precisão em 45%. Enfraquece o inimigo a cada ataque com a arma: reduz o dano ao HP em 400 por 3 turnos."
+          }
+        }
+      },
+      {
+        "index": 1017,
+        "id": "wpn_6073",
+        "fields": {
+          "name": {
+            "source": "S41 Clan: Dragon Katana",
+            "pt": "Clã S41: Katana do Dragão"
+          },
+          "description": {
+            "source": "S41 Clan Reward: Increase accuracy by 45%. Burn enemy upon each weapon attack - additional 300 HP damage for 5 turns. Increase 8% reactive force chance.",
+            "pt": "Recompensa de clã S41: Aumenta a precisão em 45%. Inflige Queimadura ao inimigo a cada ataque com a arma: 300 de dano adicional ao HP por 5 turnos. Aumenta a chance de força reativa em 8%."
+          }
+        }
+      },
+      {
+        "index": 1018,
+        "id": "wpn_6074",
+        "fields": {
+          "name": {
+            "source": "S42 Clan: Ultimate Shuriken Genan",
+            "pt": "Clã S42: Shuriken Suprema Genan"
+          },
+          "description": {
+            "source": "S42 Clan Reward: Increase accuracy by 45%. Reduce damage received by 30%.",
+            "pt": "Recompensa de clã S42: Aumenta a precisão em 45%. Reduz o dano recebido em 30%."
+          }
+        }
+      },
+      {
+        "index": 1019,
+        "id": "wpn_6075",
+        "fields": {
+          "name": {
+            "source": "S43 Clan: Extreme Blade",
+            "pt": "Clã S43: Lâmina Extrema"
+          },
+          "description": {
+            "source": "S43 Clan Reward: Increase 45% accuracy. Recover 12% CP every turn if current CP is less than 80%.",
+            "pt": "Recompensa de clã S43: Aumenta a precisão em 45%. Recupera 12% do CP a cada turno se o CP atual estiver abaixo de 80%."
+          }
+        }
+      },
+      {
+        "index": 1020,
+        "id": "wpn_6076",
+        "fields": {
+          "name": {
+            "source": "S44 Clan: Rock Splitter",
+            "pt": "Clã S44: Rachador de Rochas"
+          },
+          "description": {
+            "source": "S44 Clan Reward: A mighty weapon that has the power of earth. Increases accuracy by 45%, each successful weapon attack reduces cooldown of all Jutsu by 1 turn.",
+            "pt": "Recompensa de clã S44: Uma arma poderosa que possui o poder da terra. Aumenta a precisão em 45%. Cada ataque bem-sucedido com a arma reduz o tempo de recarga de todos os jutsus em 1 turno."
+          }
+        }
+      },
+      {
+        "index": 1021,
+        "id": "wpn_6077",
+        "fields": {
+          "name": {
+            "source": "S31 Clan: Advance Ultimate Blade Ichisin",
+            "pt": "Clã S31: Lâmina Suprema Ichisin Avançada"
+          },
+          "description": {
+            "source": "Advance of S31 Clan Reward: Increase accuracy by 45%. Reduce damage taken by 35% and recover 10% HP every turn.",
+            "pt": "Versão avançada da recompensa de clã S31: Aumenta a precisão em 45%. Reduz o dano recebido em 35% e recupera 10% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1022,
+        "id": "wpn_6078",
+        "fields": {
+          "name": {
+            "source": "S32 Clan: Advance Great Katana Tobikage",
+            "pt": "Clã S32: Grande Katana Tobikage Avançada"
+          },
+          "description": {
+            "source": "Advance of S32 Clan Reward: Increase 50% Accuracy. Reduce damage taken by 350. 45% chance to use skill without cp.",
+            "pt": "Versão avançada da recompensa de clã S32: Aumenta a precisão em 50%. Reduz o dano recebido em 350. Tem 45% de chance de usar uma habilidade sem gastar CP."
+          }
+        }
+      },
+      {
+        "index": 1023,
+        "id": "wpn_6079",
+        "fields": {
+          "name": {
+            "source": "S33 Clan: Advance Ultimate Blade Rinmaru",
+            "pt": "Clã S33: Lâmina Suprema Rinmaru Avançada"
+          },
+          "description": {
+            "source": "Advance of S33 Clan Reward: Increase 50% Accuracy. Inflict numb on target for 3 turns. (Reduce 60% Dodge Chance)",
+            "pt": "Versão avançada da recompensa de clã S33: Aumenta a precisão em 50%. Inflige Dormência ao alvo por 3 turnos. (Reduz a chance de esquiva em 60%)"
+          }
+        }
+      },
+      {
+        "index": 1024,
+        "id": "wpn_6080",
+        "fields": {
+          "name": {
+            "source": "S34 Clan: Advance Ultimate Shuriken Amethyst",
+            "pt": "Clã S34: Shuriken Suprema de Ametista Avançada"
+          },
+          "description": {
+            "source": "Advance of S34 Clan Reward: Increase 50% accuracy. Increase all attack damage by 30%.",
+            "pt": "Versão avançada da recompensa de clã S34: Aumenta a precisão em 50%. Aumenta o dano de todos os ataques em 30%."
+          }
+        }
+      },
+      {
+        "index": 1025,
+        "id": "wpn_6081",
+        "fields": {
+          "name": {
+            "source": "S35 Clan: Advance Demon Shark Blade",
+            "pt": "Clã S35: Lâmina do Tubarão Demoníaco Avançada"
+          },
+          "description": {
+            "source": "Advance of S35 Clan Reward: Increase Accuracy by 45%. Take 45% of total damage by CP instead of HP. (1CP = 2HP)",
+            "pt": "Versão avançada da recompensa de clã S35: Aumenta a precisão em 45%. Recebe 45% do dano total no CP em vez do HP. (1 CP = 2 HP)"
+          }
+        }
+      },
+      {
+        "index": 1026,
+        "id": "wpn_6082",
+        "fields": {
+          "name": {
+            "source": "S45 Clan: Herakuresu Kabutomushi",
+            "pt": "Clã S45: Herakuresu Kabutomushi"
+          },
+          "description": {
+            "source": "S45 Clan Reward: Increases accuracy by 40%. 30% of damage received will be transferred from HP to CP (Ratio: 1CP = 2HP). Recovers 7% of max CP every turn.",
+            "pt": "Recompensa de clã S45: Aumenta a precisão em 40%. Transfere 30% do dano recebido do HP para o CP (proporção: 1 CP = 2 HP). Recupera 7% do CP máximo a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1027,
+        "id": "wpn_6083",
+        "fields": {
+          "name": {
+            "source": "S46 Clan: Ultimate Staff Supreme",
+            "pt": "Clã S46: Cajado Supremo Definitivo"
+          },
+          "description": {
+            "source": "S45 Clan Reward: Not Available",
+            "pt": "Recompensa de clã S45: Não disponível."
+          }
+        }
+      },
+      {
+        "index": 1028,
+        "id": "wpn_7000",
+        "fields": {
+          "name": {
+            "source": "S1 Shadow War: Frosted Magica",
+            "pt": "Guerra das Sombras S1: Magica Congelada"
+          },
+          "description": {
+            "source": "S1 Shadow War Reward: Increase accuracy by 45%, Recover 20% CP every turn and reduce damage taken by 400.",
+            "pt": "Recompensa de guerra das sombras S1: Aumenta a precisão em 45%. Recupera 20% do CP a cada turno e reduz o dano recebido em 400."
+          }
+        }
+      },
+      {
+        "index": 1029,
+        "id": "wpn_7001",
+        "fields": {
+          "name": {
+            "source": "S2 Shadow War: Wind Fan Blade",
+            "pt": "Guerra das Sombras S2: Lâmina do Leque de Vento"
+          },
+          "description": {
+            "source": "S2 Shadow War Reward: Increase accuracy by 45%. Increase user max HP by 2000, also increasing user dodge chance by 12%.",
+            "pt": "Recompensa de guerra das sombras S2: Aumenta a precisão em 45%. Aumenta o HP máximo do usuário em 2000 e sua chance de esquiva em 12%."
+          }
+        }
+      },
+      {
+        "index": 1030,
+        "id": "wpn_7002",
+        "fields": {
+          "name": {
+            "source": "S4 Shadow War: Flying Thunder God Blade",
+            "pt": "Guerra das Sombras S4: Lâmina do Deus Voador do Trovão"
+          },
+          "description": {
+            "source": "S4 Shadow War Reward: Increase Accuracy by 45%, Increase agility by 10 and reduce damage taken by 400.",
+            "pt": "Recompensa de guerra das sombras S4: Aumenta a precisão em 45%. Aumenta a agilidade em 10 e reduz o dano recebido em 400."
+          }
+        }
+      },
+      {
+        "index": 1031,
+        "id": "wpn_7003",
+        "fields": {
+          "name": {
+            "source": "S6 Shadow War: Twinblade of Two Tails",
+            "pt": "Guerra das Sombras S6: Lâmina Dupla das Duas Caudas"
+          },
+          "description": {
+            "source": "S6 Shadow War Reward: Increase Accuracy by 45%. Recover HP by 400 every turn. Recover 10% HP every turn if current CP is less than 80%.",
+            "pt": "Recompensa de guerra das sombras S6: Aumenta a precisão em 45%. Recupera 400 HP a cada turno. Recupera 10% do HP a cada turno se o CP atual estiver abaixo de 80%."
+          }
+        }
+      },
+      {
+        "index": 1032,
+        "id": "wpn_7004",
+        "fields": {
+          "name": {
+            "source": "S7 Shadow War: Shellbreaker Scepter",
+            "pt": "Guerra das Sombras S7: Cetro Quebra-Cascos"
+          },
+          "description": {
+            "source": "S7 Shadow War Reward: Increase Accuracy by 45%, Reduce incoming damage by 35%. Upon successful weapon attack, inflict Poison by 12% for 2 turn ",
+            "pt": "Recompensa de guerra das sombras S7: Aumenta a precisão em 45%. Reduz o dano recebido em 35%. Após um ataque bem-sucedido com a arma, inflige Veneno de 12% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1033,
+        "id": "wpn_7005",
+        "fields": {
+          "name": {
+            "source": "S9 Shadow War: Spirit of Kokuo",
+            "pt": "Guerra das Sombras S9: Espírito de Kokuo"
+          },
+          "description": {
+            "source": "S9 Shadow War Reward: Increase accuracy by 45%. Increase critical chance by 35%. Heals 15% of max HP every time the user hit a critical strike",
+            "pt": "Recompensa de guerra das sombras S9: Aumenta a precisão em 45%. Aumenta a chance de crítico em 35%. Recupera 15% do HP máximo sempre que o usuário acerta um golpe crítico."
+          }
+        }
+      },
+      {
+        "index": 1034,
+        "id": "wpn_7006",
+        "fields": {
+          "name": {
+            "source": "S10 Shadow War: White Gazing Eye Blade",
+            "pt": "Guerra das Sombras S10: Lâmina do Olhar Branco"
+          },
+          "description": {
+            "source": "S10 Shadow War Reward: Increase accuracy by 45%. 50% chance to poison the attacker by 7% for 2 turns. Reduce enemy dodge chance by 60% for 3 turns upon successful weapon attack.",
+            "pt": "Recompensa de guerra das sombras S10: Aumenta a precisão em 45%. Tem 50% de chance de envenenar o atacante em 7% por 2 turnos. Reduz a chance de esquiva do inimigo em 60% por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 1035,
+        "id": "wpn_7007",
+        "fields": {
+          "name": {
+            "source": "S11 Shadow War: Bow of the Wind",
+            "pt": "Guerra das Sombras S11: Arco do Vento"
+          },
+          "description": {
+            "source": "S11 Shadow War Reward: Increase Accuracy by 45%. Increase max HP by 1000. Increase all attack damage by max hp percentage. (Amount: 15%)",
+            "pt": "Recompensa de guerra das sombras S11: Aumenta a precisão em 45%. Aumenta o HP máximo em 1000. Aumenta o dano de todos os ataques com base em uma porcentagem do HP máximo. (Valor: 15%)"
+          }
+        }
+      },
+      {
+        "index": 1036,
+        "id": "wpn_7008",
+        "fields": {
+          "name": {
+            "source": "S12 Shadow War: Samehada",
+            "pt": "Guerra das Sombras S12: Samehada"
+          },
+          "description": {
+            "source": "S12 Shadow War Reward: Increase accuracy by 40%. Reduce damage taken by 200 and Reduce 5% enemy max HP for 2 turn after successful weapon attack.",
+            "pt": "Recompensa de guerra das sombras S12: Aumenta a precisão em 40%. Reduz o dano recebido em 200 e reduz o HP máximo do inimigo em 5% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 1037,
+        "id": "wpn_7009",
+        "fields": {
+          "name": {
+            "source": "S13 Shadow War: Blazing Wrath Sword",
+            "pt": "Guerra das Sombras S13: Espada da Fúria Flamejante"
+          },
+          "description": {
+            "source": "S13 Shadow War Reward: Increase accuracy by 45%. Inflict 'Blaze' status to target 7% for 3 turns after successful weapon attack.",
+            "pt": "Recompensa de guerra das sombras S13: Aumenta a precisão em 45%. Inflige Chamas de 7% ao alvo por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 1038,
+        "id": "wpn_7010",
+        "fields": {
+          "name": {
+            "source": "S14 Shadow War: Black Crystal Staff",
+            "pt": "Guerra das Sombras S14: Cajado de Cristal Negro"
+          },
+          "description": {
+            "source": "S14 Shadow War Reward: Increase accuracy by 35%, take 25% of total damage by CP instead of HP. (1HP = 2CP). Increase purify chance by 5%",
+            "pt": "Recompensa de guerra das sombras S14: Aumenta a precisão em 35%. Recebe 25% do dano total no CP em vez do HP. (1 HP = 2 CP). Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1039,
+        "id": "wpn_7011",
+        "fields": {
+          "name": {
+            "source": "S15 Shadow War: Dojigiri Yasutsuna",
+            "pt": "Guerra das Sombras S15: Dojigiri Yasutsuna"
+          },
+          "description": {
+            "source": "S15 Shadow War Reward: Increase accuracy by 45%. Reduce enemy max hp instantly by 6%, inflict bleeding by 50% for 2 turns after succesfull weapon attack.",
+            "pt": "Recompensa de guerra das sombras S15: Aumenta a precisão em 45%. Reduz instantaneamente o HP máximo do inimigo em 6% e inflige Sangramento de 50% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 1040,
+        "id": "wpn_7012",
+        "fields": {
+          "name": {
+            "source": "S16 Shadow War: Eclipse Fang – Glaive of Sealed Runes",
+            "pt": "Guerra das Sombras S16: Presa do Eclipse – Glaive das Runas Seladas"
+          },
+          "description": {
+            "source": "S16 Shadow War Reward: Increase accuracy by 37%. Increase user dodge chance by 10%. Reduce all incoming damage by 250",
+            "pt": "Recompensa de guerra das sombras S16: Aumenta a precisão em 37%. Aumenta a chance de esquiva do usuário em 10%. Reduz todo o dano recebido em 250."
+          }
+        }
+      },
+      {
+        "index": 1041,
+        "id": "wpn_7013",
+        "fields": {
+          "name": {
+            "source": "S17 Shadow War: Bloodfang Reaper",
+            "pt": "Guerra das Sombras S17: Ceifador da Presa Sangrenta"
+          },
+          "description": {
+            "source": "S17 Shadow War Reward: Increase accuracy by 45%. Reduce 10% enemy max HP instanly and drain 1% max enemy HP upon weapon attack.",
+            "pt": "Recompensa de guerra das sombras S17: Aumenta a precisão em 45%. Reduz instantaneamente o HP máximo do inimigo em 10% e drena 1% do HP máximo do inimigo ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 1042,
+        "id": "wpn_7014",
+        "fields": {
+          "name": {
+            "source": "S18 Shadow War: Ecliptic Fang",
+            "pt": "Guerra das Sombras S18: Presa do Eclipse"
+          },
+          "description": {
+            "source": "S18 Shadow War Reward: Increase accuracy by 55%. Increase all attack damage by 10%.",
+            "pt": "Recompensa de guerra das sombras S18: Aumenta a precisão em 55%. Aumenta o dano de todos os ataques em 10%."
+          }
+        }
+      },
+      {
+        "index": 1043,
+        "id": "wpn_7015",
+        "fields": {
+          "name": {
+            "source": "S19 Shadow War: Ecliptic Katana",
+            "pt": "Guerra das Sombras S19: Katana do Eclipse"
+          },
+          "description": {
+            "source": "S19 Shadow War Reward: Increase accuracy by 55%. Increase purify chance by 22% and increase maximum HP by 1230.",
+            "pt": "Recompensa de guerra das sombras S19: Aumenta a precisão em 55%. Aumenta a chance de purificação em 22% e o HP máximo em 1230."
+          }
+        }
+      },
+      {
+        "index": 1044,
+        "id": "wpn_7016",
+        "fields": {
+          "name": {
+            "source": "S20 Shadow War: Spear of Agony",
+            "pt": "Guerra das Sombras S20: Lança da Agonia"
+          },
+          "description": {
+            "source": "S20 Shadow War Reward: Increase accuracy 46%. Reduce incoming damage by 30% and every successful weapon attack inflict 'Burn' by 12% for 2 turns.",
+            "pt": "Recompensa de guerra das sombras S20: Aumenta a precisão em 46%. Reduz o dano recebido em 30% e inflige Queimadura de 12% por 2 turnos a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 1045,
+        "id": "wpn_8001",
+        "fields": {
+          "name": {
+            "source": "S0 Crew: Sword of Adaptable",
+            "pt": "Equipe S0: Espada Adaptável"
+          },
+          "description": {
+            "source": "S0 Crew Reward: A sword with pure crystal in it. Increase accuracy by 45% and inflict 'Frostbite' by 7% for 4 turns after successful weapon attack.",
+            "pt": "Recompensa de equipe S0: Uma espada que contém cristal puro. Aumenta a precisão em 45% e inflige Queimadura de Frio de 7% por 4 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 1046,
+        "id": "wpn_8002",
+        "fields": {
+          "name": {
+            "source": "S0 Crew: Greatsword of Water Release",
+            "pt": "Equipe S0: Espadão da Liberação de Água"
+          },
+          "description": {
+            "source": "S0 Crew Reward: Increase accuracy by 43%. Recover HP by 6% every turn. 38% chance to freeze target with weapon attack. (Frozen target can't move but -80% damage taken in 1 turns).",
+            "pt": "Recompensa de equipe S0: Aumenta a precisão em 43%. Recupera 6% do HP a cada turno. Tem 38% de chance de congelar o alvo ao atacar com a arma. (O alvo congelado não pode se mover, mas recebe 80% menos dano por 1 turno)."
+          }
+        }
+      },
+      {
+        "index": 1047,
+        "id": "wpn_8003",
+        "fields": {
+          "name": {
+            "source": "S0 Crew: Sea Star",
+            "pt": "Equipe S0: Estrela-do-Mar"
+          },
+          "description": {
+            "source": "S0 Crew Reward: Increase accuracy by 45% and dodge rate by 10%. Increase damage by 25% in the next turn after after dodging an attack.",
+            "pt": "Recompensa de equipe S0: Aumenta a precisão em 45% e a chance de esquiva em 10%. Aumenta o dano em 25% no turno seguinte após esquivar de um ataque."
+          }
+        }
+      },
+      {
+        "index": 1048,
+        "id": "wpn_8004",
+        "fields": {
+          "name": {
+            "source": "S1 Crew: Ethereal Blade",
+            "pt": "Equipe S1: Lâmina Etérea"
+          },
+          "description": {
+            "source": "S1 Crew Reward: Increase 35% accuracy. Each weapon attack will have 50% chance to add “Transform” on enemy 2 turns. (Transform: Target takes 20% of the damage taken as CP damage and consume more CP by 300%).",
+            "pt": "Recompensa de equipe S1: Aumenta a precisão em 35%. Cada ataque com a arma tem 50% de chance de infligir Transformação ao inimigo por 2 turnos. (Transformação: o alvo recebe 20% do dano recebido como dano ao CP e tem seu consumo de CP aumentado em 300%)."
+          }
+        }
+      },
+      {
+        "index": 1049,
+        "id": "wpn_8005",
+        "fields": {
+          "name": {
+            "source": "S1 Crew: Brush of Equilibrium",
+            "pt": "Equipe S1: Pincel do Equilíbrio"
+          },
+          "description": {
+            "source": "S1 Crew Reward: Increase accuracy by 35% and all attack damage by 15%. Has 70% chance to inflict bloodfeed - recover HP after attack. (Amount: 30% of the attack damage).",
+            "pt": "Recompensa de equipe S1: Aumenta a precisão em 35% e o dano de todos os ataques em 15%. Tem 70% de chance de infligir absorção de sangue, recuperando HP após atacar. (Quantidade: 30% do dano do ataque)."
+          }
+        }
+      },
+      {
+        "index": 1050,
+        "id": "wpn_8006",
+        "fields": {
+          "name": {
+            "source": "S1 Crew: Fan of Immolation",
+            "pt": "Equipe S1: Leque da Imolação"
+          },
+          "description": {
+            "source": "S1 Crew Reward: Increase 40% accuracy. Has 20% chance to weaken enemy upon each weapon attack (Reduce 100% damage for 2 turns). After receive damage, 50% chance to burn the attacker (Burn: Reduce 7% hp for 3 turns).",
+            "pt": "Recompensa de equipe S1: Aumenta a precisão em 40%. Tem 20% de chance de enfraquecer o inimigo a cada ataque com a arma (reduz o dano em 100% por 2 turnos). Após receber dano, tem 50% de chance de infligir Queimadura ao atacante (Queimadura: reduz o HP em 7% por 3 turnos)."
+          }
+        }
+      },
+      {
+        "index": 1051,
+        "id": "wpn_8007",
+        "fields": {
+          "name": {
+            "source": "S1 Crew: Fan of Eternal Embers",
+            "pt": "Equipe S1: Leque das Brasas Eternas"
+          },
+          "description": {
+            "source": "S1 Crew Reward: Increase accuracy by 35%. Each weapon attack will reduce 60% CP consume for next turn. Has 80% Chance to inflict 'Burning' when successfully attack with weapon (Reduce 8% HP for 2 turns).",
+            "pt": "Recompensa de equipe S1: Aumenta a precisão em 35%. Cada ataque com a arma reduz o consumo de CP em 60% no próximo turno. Tem 80% de chance de infligir Queimadura após um ataque bem-sucedido com a arma (reduz o HP em 8% por 2 turnos)."
+          }
+        }
+      },
+      {
+        "index": 1052,
+        "id": "wpn_8008",
+        "fields": {
+          "name": {
+            "source": "S1 Crew: Severing Knuckles",
+            "pt": "Equipe S1: Soqueiras Cortantes"
+          },
+          "description": {
+            "source": "S1 Crew Reward: Increase accuracy by 35% and critical damage by 15%. Each critical time will increase 20% critical chance for 2 turns.",
+            "pt": "Recompensa de equipe S1: Aumenta a precisão em 35% e o dano crítico em 15%. Cada golpe crítico aumenta a chance de crítico em 20% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1053,
+        "id": "wpn_8009",
+        "fields": {
+          "name": {
+            "source": "S1 Crew: Seraphic Buster Cleaver",
+            "pt": "Equipe S1: Cutelo Destruidor Seráfico"
+          },
+          "description": {
+            "source": "S1 Crew Reward: Increase accuracy by 35%. Has 35% chance to converts 40% of damage received as HP. After receive damage, has 25% chance to parry incoming damage.",
+            "pt": "Recompensa de equipe S1: Aumenta a precisão em 35%. Tem 35% de chance de converter 40% do dano recebido em HP. Após receber dano, tem 25% de chance de aparar o dano recebido."
+          }
+        }
+      },
+      {
+        "index": 1054,
+        "id": "wpn_8010",
+        "fields": {
+          "name": {
+            "source": "S2 Crew: Legendary Blazing Sword",
+            "pt": "Equipe S2: Espada Flamejante Lendária"
+          },
+          "description": {
+            "source": "S2 Crew Reward: Increases accuracy by 40%. Has 35% chance to remove target's all positive status. Burns 8% of target's max HP on successful weapon attack for 2 turns.",
+            "pt": "Recompensa de equipe S2: Aumenta a precisão em 40%. Tem 35% de chance de remover todos os efeitos de estado positivos do alvo. Queima 8% do HP máximo do alvo por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 1055,
+        "id": "wpn_8011",
+        "fields": {
+          "name": {
+            "source": "S2 Crew: Dwan Twin Sickle",
+            "pt": "Equipe S2: Foice Dupla Dwan"
+          },
+          "description": {
+            "source": "S2 Crew Reward: Famed weapon of the 'Blood Tribe'. The 'Bloody Curse' excels in killing any living creatures. Increases accuracy by 35%. Additional 450 damage on all attacks and bleed enemy upon each weapon attack - additional 400 HP damage for 2 turns.",
+            "pt": "Recompensa de equipe S2: Arma famosa da Tribo do Sangue. A Maldição Sangrenta se destaca por matar qualquer criatura viva. Aumenta a precisão em 35%. Causa 450 de dano adicional em todos os ataques e inflige Sangramento ao inimigo a cada ataque com a arma: 400 de dano adicional ao HP por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1056,
+        "id": "wpn_8012",
+        "fields": {
+          "name": {
+            "source": "S2 Crew: Verdant Kusarigama",
+            "pt": "Equipe S2: Kusarigama Verdejante"
+          },
+          "description": {
+            "source": "S2 Crew Reward: Weapon often used by assassins to eliminate high-profile corrupt political figures. Increases accuracy by 35%. Inflict poison when attack with weapon reducing 5% HP for 1 turn and blinds enemies who attacks the user for 1 turn. (22% accuracy reduction).",
+            "pt": "Recompensa de equipe S2: Arma frequentemente usada por assassinos para eliminar figuras políticas corruptas de alto escalão. Aumenta a precisão em 35%. Inflige Veneno ao atacar com a arma, reduzindo o HP em 5% por 1 turno, e causa Cegueira aos inimigos que atacam o usuário por 1 turno. (Redução de precisão de 22%)."
+          }
+        }
+      },
+      {
+        "index": 1057,
+        "id": "wpn_8013",
+        "fields": {
+          "name": {
+            "source": "S2 Crew: Heart Rend Dagger",
+            "pt": "Equipe S2: Adaga Rasga-Coração"
+          },
+          "description": {
+            "source": "S2 Crew Reward: A cursed dagger that has a power to rend its victim's heart. Increases accuracy by 35%. Recovers 6% HP every turn. Has 40% Chance to restrict target when attack with weapon (can not use skill for 1 turn).",
+            "pt": "Recompensa de equipe S2: Uma adaga amaldiçoada com o poder de rasgar o coração de sua vítima. Aumenta a precisão em 35%. Recupera 6% do HP a cada turno. Tem 40% de chance de infligir Restrição ao alvo ao atacar com a arma (não pode usar habilidades por 1 turno)."
+          }
+        }
+      },
+      {
+        "index": 1058,
+        "id": "wpn_8014",
+        "fields": {
+          "name": {
+            "source": "S3 Crew: Ancient Text Axe",
+            "pt": "Equipe S3: Machado dos Textos Antigos"
+          },
+          "description": {
+            "source": "S3 Crew Reward: Increase accuracy by 35%. Blinds enemies who attacks the user for 2 turns. (20% accuracy reduction) Has 35% chance to reduce skill cooldown by 1 turn (Not effective on talent skills)",
+            "pt": "Recompensa de equipe S3: Aumenta a precisão em 35%. Causa Cegueira aos inimigos que atacam o usuário por 2 turnos. (Redução de precisão de 20%) Tem 35% de chance de reduzir o tempo de recarga das habilidades em 1 turno (não se aplica às habilidades de talento)."
+          }
+        }
+      },
+      {
+        "index": 1059,
+        "id": "wpn_8015",
+        "fields": {
+          "name": {
+            "source": "S3 Crew: Cranium Axe",
+            "pt": "Equipe S3: Machado Craniano"
+          },
+          "description": {
+            "source": "S3 Crew Reward: Increase accuracy by 35%. Has 35% chances of remove target's positive status effect with weapon attack. Bleed enemy who attack the weapon holder (receive extra 30% damage) for 2 turns.",
+            "pt": "Recompensa de equipe S3: Aumenta a precisão em 35%. Tem 35% de chance de remover efeitos de estado positivos do alvo ao atacar com a arma. Inflige Sangramento ao inimigo que atacar o portador da arma (recebe 30% de dano adicional) por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1060,
+        "id": "wpn_8016",
+        "fields": {
+          "name": {
+            "source": "S3 Crew: Chidori Kunai",
+            "pt": "Equipe S3: Kunai Chidori"
+          },
+          "description": {
+            "source": "S3 Crew Reward: Increase accuracy by 40%. Has 80% chance to increase 25% critical rate when being attacked (1 turn). Each turn start when HP less than 80%, increase critical rate 30% for 2 turns.",
+            "pt": "Recompensa de equipe S3: Aumenta a precisão em 40%. Tem 80% de chance de aumentar a chance de crítico em 25% ao ser atacado (1 turno). No início de cada turno, se o HP estiver abaixo de 80%, aumenta a chance de crítico em 30% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1061,
+        "id": "wpn_8017",
+        "fields": {
+          "name": {
+            "source": "S3 Crew: Shining Broadsword",
+            "pt": "Equipe S3: Espada Larga Reluzente"
+          },
+          "description": {
+            "source": "S3 Crew Reward: Increase accuracy by 35%. Recovers 7% HP every turn. Reduce target 15% CP on every weapon attack.",
+            "pt": "Recompensa de equipe S3: Aumenta a precisão em 35%. Recupera 7% do HP a cada turno. Reduz o CP do alvo em 15% a cada ataque com a arma."
+          }
+        }
+      },
+      {
+        "index": 1062,
+        "id": "wpn_8018",
+        "fields": {
+          "name": {
+            "source": "S3 Crew: Wintery Spiked Club",
+            "pt": "Equipe S3: Clava Espinhosa Invernal"
+          },
+          "description": {
+            "source": "S3 Crew Reward: Increase accuracy by 40%. Has 50% chance to inflict bloodfeed - recover HP after attack. (Amount 70% of the attack damage) Inflict 'Blind' status on every successful weapon attack for 1 turn. (25% accuracy reduction)",
+            "pt": "Recompensa de equipe S3: Aumenta a precisão em 40%. Tem 50% de chance de infligir absorção de sangue, recuperando HP após atacar. (Quantidade: 70% do dano do ataque) Inflige Cegueira a cada ataque bem-sucedido com a arma por 1 turno. (Redução de precisão de 25%)"
+          }
+        }
+      },
+      {
+        "index": 1063,
+        "id": "wpn_8019",
+        "fields": {
+          "name": {
+            "source": "S4 Crew: Tooth of Whirlwind",
+            "pt": "Equipe S4: Dente do Redemoinho"
+          },
+          "description": {
+            "source": "S4 Crew Reward: Increase accuracy by 35% and agility by 2; Increase dodge chance by 8%.",
+            "pt": "Recompensa de equipe S4: Aumenta a precisão em 35% e a agilidade em 2. Aumenta a chance de esquiva em 8%."
+          }
+        }
+      },
+      {
+        "index": 1064,
+        "id": "wpn_8020",
+        "fields": {
+          "name": {
+            "source": "S4 Crew: Thunderbolt Wand",
+            "pt": "Equipe S4: Varinha do Raio"
+          },
+          "description": {
+            "source": "S4 Crew Reward: Increase accuracy by 35% and critical chance by 10%. Burns 7% of target's max HP on successful weapon attack for 2 turns.",
+            "pt": "Recompensa de equipe S4: Aumenta a precisão em 35% e a chance de crítico em 10%. Queima 7% do HP máximo do alvo por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
       }
     ],
     "pending": [
@@ -13714,7 +14414,8 @@
       "Index 818: Numb=Dormência, verify client. Index 827: removal target unspecified. Index 843: Severing Basket Blade literal provisional name. Index 848: Biden interpreted as Bident. Index 851: Burning fixed 250 preserved. Index 855: Darkness=Escuridão, verify client. Index 856: shared 25% scope ambiguous, retained. Index 858: removal quantity unspecified.",
       "Index 870: reactive force=força reativa, verify client. Index 877: burn trigger not specified separately in source. Index 884: Mechbuser retained. Index 888: Staff of Oblivious provisional name. Index 901: recovery interpreted as percentage of maximum HP/CP. Indices 909–914: clan season labels and Spirit designation preserved in translation.",
       "Batch 20: HP basis unspecified in S7; CP owner unspecified in S8; Lesão Interna provisional; fixed Burn values preserved; S33 and S3 Numb triggers not added; season and variant labels retained.",
-      "Batch 21: S35/S36 duplicate Demon Shark Blade name retained with distinct season labels; S8 CP owner unspecified; S33 Numb trigger unspecified; fixed burn and freeze mitigation values preserved."
+      "Batch 21: S35/S36 duplicate Demon Shark Blade name retained with distinct season labels; S8 CP owner unspecified; S33 Numb trigger unspecified; fixed burn and freeze mitigation values preserved.",
+      "Batch 22: Shadow War=Guerra das Sombras, Crew=Equipe provisional UI labels; wpn_6083 S46 name/S45 description mismatch preserved; wpn_7010 reversed HP/CP ratio preserved; wpn_7009 Blaze=Chamas distinct from Burn; wpn_8011 Dwan spelling retained; wpn_8004 Transform and wpn_8009 parry provisional; unspecified triggers not added."
     ]
   },
   "notes": [
