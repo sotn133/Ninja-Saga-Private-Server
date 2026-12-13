@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 305,
-    "changed_fields": 519,
-    "next_index": 305,
+    "reviewed_records": 455,
+    "changed_fields": 808,
+    "next_index": 455,
     "entries": [
       {
         "index": 0,
@@ -3922,13 +3922,2070 @@
             "pt": "Aumenta a precisão em 4% e a chance de crítico em 7%."
           }
         }
+      },
+      {
+        "index": 305,
+        "id": "wpn_1106",
+        "fields": {
+          "name": {
+            "source": "Bronze Blade",
+            "pt": "Lâmina de Bronze"
+          },
+          "description": {
+            "source": "Increases accuracy by 3% and critical chance by 5%.",
+            "pt": "Aumenta a precisão em 3% e a chance de crítico em 5%."
+          }
+        }
+      },
+      {
+        "index": 306,
+        "id": "wpn_1107",
+        "fields": {
+          "name": {
+            "source": "Iron Blade",
+            "pt": "Lâmina de Ferro"
+          },
+          "description": {
+            "source": "Increases accuracy by 2% and critical chance by 3%.",
+            "pt": "Aumenta a precisão em 2% e a chance de crítico em 3%."
+          }
+        }
+      },
+      {
+        "index": 307,
+        "id": "wpn_1108",
+        "fields": {
+          "name": {
+            "source": "Blood Skeleton Sword",
+            "pt": "Espada do Esqueleto Sangrento"
+          },
+          "description": {
+            "source": "Restore 4% CP and 4% HP every turn.",
+            "pt": "Restaura 4% do CP e 4% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 308,
+        "id": "wpn_1109",
+        "fields": {
+          "name": {
+            "source": "Blue Skeleton Axe",
+            "pt": "Machado do Esqueleto Azul"
+          },
+          "description": {
+            "source": "Increase accuracy by 2% and max HP by 315, has 5% chance to restrict target when attack with weapon (Cannot use skill for 1 turn).",
+            "pt": "Aumenta a precisão em 2% e o HP máximo em 315, com 5% de chance de restringir o alvo ao atacar com a arma (não pode usar habilidades por 1 turno)."
+          }
+        }
+      },
+      {
+        "index": 309,
+        "id": "wpn_1110",
+        "fields": {
+          "name": {
+            "source": "Toxic Dagger",
+            "pt": "Adaga Tóxica"
+          },
+          "description": {
+            "source": "Inflict poison when attack with weapon - Reduce 4% HP for 1 turn.",
+            "pt": "Inflige veneno ao atacar com a arma - Reduz 4% do HP por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 310,
+        "id": "wpn_1115",
+        "fields": {
+          "name": {
+            "source": "Dark Revenge",
+            "pt": "Vingança Sombria"
+          },
+          "description": {
+            "source": "Poisons the target by 2% for 2 turns. Burns the target by 1% for 2 turns.",
+            "pt": "Envenena o alvo em 2% por 2 turnos. Queima o alvo em 1% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 311,
+        "id": "wpn_1251",
+        "fields": {
+          "name": {
+            "source": "Eastern Jade Stick",
+            "pt": "Bastão de Jade Oriental"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Blinds enemies who user attack for 3 turns. (10% accuracy reduction)",
+            "pt": "Aumenta a precisão em 25%. Cega os inimigos atacados pelo usuário por 3 turnos. (Redução de precisão de 10%)"
+          }
+        }
+      },
+      {
+        "index": 312,
+        "id": "wpn_1316",
+        "fields": {
+          "name": {
+            "source": "Monarch’s Hammer",
+            "pt": "Martelo do Monarca"
+          },
+          "description": {
+            "source": "Increases accuracy by 20%. Increase 6% critical rate and 8% critical damage.",
+            "pt": "Aumenta a precisão em 20%, a taxa de crítico em 6% e o dano crítico em 8%."
+          }
+        }
+      },
+      {
+        "index": 313,
+        "id": "wpn_1371",
+        "fields": {
+          "name": {
+            "source": "The Deity of Snakes (I)",
+            "pt": "Divindade das Serpentes (I)"
+          },
+          "description": {
+            "source": "Increases accuracy by 15%. Inflict poison when attack with weapon reducing 2% HP for 1 turn.",
+            "pt": "Aumenta a precisão em 15%. Inflige veneno ao atacar com a arma, reduzindo 2% do HP por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 314,
+        "id": "wpn_1372",
+        "fields": {
+          "name": {
+            "source": "The Deity of Snakes (II)",
+            "pt": "Divindade das Serpentes (II)"
+          },
+          "description": {
+            "source": "Increases accuracy by 25%. Inflict poison when attack with weapon reducing 4% HP for 2 turns. 40% chance to inflict petrify when attack with weapon for 1 turn.",
+            "pt": "Aumenta a precisão em 25%. Inflige veneno ao atacar com a arma, reduzindo 4% do HP por 2 turnos. 40% de chance de petrificar ao atacar com a arma por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 315,
+        "id": "wpn_1486",
+        "fields": {
+          "name": {
+            "source": "Gold Dragon Drum Stick",
+            "pt": "Baqueta do Dragão Dourado"
+          },
+          "description": {
+            "source": "Recovers 88 HP every turn. Additional 88 damage on all attacks. Reduce 88 HP damage taken.",
+            "pt": "Recupera 88 HP a cada turno. Causa 88 de dano adicional em todos os ataques. Reduz o dano recebido ao HP em 88."
+          }
+        }
+      },
+      {
+        "index": 316,
+        "id": "wpn_862",
+        "fields": {
+          "name": {
+            "source": "Senior Kari Great Sword",
+            "pt": "Espadão Kari Sênior"
+          },
+          "description": {
+            "source": "Kill target instantly when target's HP is less than 5%.",
+            "pt": "Elimina o alvo instantaneamente quando seu HP está abaixo de 5%."
+          }
+        }
+      },
+      {
+        "index": 317,
+        "id": "wpn_676",
+        "fields": {
+          "name": {
+            "source": "Red Clay Ninjato",
+            "pt": "Ninjato de Argila Vermelha"
+          },
+          "description": {
+            "source": "Reduce 18 HP damage taken. Additional 21 HP damage upon all attack.",
+            "pt": "Reduz o dano recebido ao HP em 18. Causa 21 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 318,
+        "id": "wpn_677",
+        "fields": {
+          "name": {
+            "source": "Silver Cloud Ninjato",
+            "pt": "Ninjato da Nuvem Prateada"
+          },
+          "description": {
+            "source": "Reduce 8 HP damage taken. Additional 10 HP damage upon all attack.",
+            "pt": "Reduz o dano recebido ao HP em 8. Causa 10 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 319,
+        "id": "wpn_884",
+        "fields": {
+          "name": {
+            "source": "Golden Moon Sai",
+            "pt": "Sai da Lua Dourada"
+          },
+          "description": {
+            "source": "Reduce 45 HP damage taken. Additional 49 HP damage upon all attack.",
+            "pt": "Reduz o dano recebido ao HP em 45. Causa 49 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 320,
+        "id": "wpn_885",
+        "fields": {
+          "name": {
+            "source": "Break Steel Chained Kama",
+            "pt": "Kama com Corrente Quebra-Aço"
+          },
+          "description": {
+            "source": "Reduce 68 HP damage taken. Additional 83 HP damage upon all attack.",
+            "pt": "Reduz o dano recebido ao HP em 68. Causa 83 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 321,
+        "id": "wpn_886",
+        "fields": {
+          "name": {
+            "source": "Black Magnetic Katana",
+            "pt": "Katana Magnética Negra"
+          },
+          "description": {
+            "source": "Reduce 102 HP damage taken. Additional 124 HP damage upon all attack.",
+            "pt": "Reduz o dano recebido ao HP em 102. Causa 124 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 322,
+        "id": "wpn_895",
+        "fields": {
+          "name": {
+            "source": "Shinobu Twin Claw",
+            "pt": "Garra Dupla Shinobu"
+          },
+          "description": {
+            "source": "Additional 15 damage upon all attack.",
+            "pt": "Causa 15 de dano adicional em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 323,
+        "id": "wpn_896",
+        "fields": {
+          "name": {
+            "source": "Shinobu Shadow Blade",
+            "pt": "Lâmina das Sombras Shinobu"
+          },
+          "description": {
+            "source": "Additional 5% damage upon all attack and recover 75 HP every turn.",
+            "pt": "Causa 5% de dano adicional em todos os ataques e recupera 75 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 324,
+        "id": "wpn_897",
+        "fields": {
+          "name": {
+            "source": "Shinobu Iron Ring",
+            "pt": "Anel de Ferro Shinobu"
+          },
+          "description": {
+            "source": "Additional 5% damage upon all attack and recover 75 CP every turn.",
+            "pt": "Causa 5% de dano adicional em todos os ataques e recupera 75 CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 325,
+        "id": "wpn_1118",
+        "fields": {
+          "name": {
+            "source": "Vibrant Solar",
+            "pt": "Solar Vibrante"
+          },
+          "description": {
+            "source": "Increase maximum HP by 500 and maximum CP by 300.",
+            "pt": "Aumenta o HP máximo em 500 e o CP máximo em 300."
+          }
+        }
+      },
+      {
+        "index": 326,
+        "id": "wpn_1329",
+        "fields": {
+          "name": {
+            "source": "Scare Sickle",
+            "pt": "Foice do Medo"
+          },
+          "description": {
+            "source": "Increases accuracy by 20%. Recover HP by 2% every turn. Inflicts ‘Blind’ status on every successful weapon attack for 1 turn. (35% accuracy reduction)",
+            "pt": "Aumenta a precisão em 20%. Recupera 2% do HP a cada turno. Inflige o estado 'Cegueira' a cada ataque bem-sucedido com a arma por 1 turno. (Redução de precisão de 35%)"
+          }
+        }
+      },
+      {
+        "index": 327,
+        "id": "wpn_1337",
+        "fields": {
+          "name": {
+            "source": "Jack O’Scepter",
+            "pt": "Cetro de Jack"
+          },
+          "description": {
+            "source": "Increases accuracy by 15%. Restore 5% CP and 5% HP every turn.",
+            "pt": "Aumenta a precisão em 15%. Restaura 5% do CP e 5% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 328,
+        "id": "wpn_1338",
+        "fields": {
+          "name": {
+            "source": "Sword of the Wicked",
+            "pt": "Espada dos Malignos"
+          },
+          "description": {
+            "source": "Increases accuracy by 25%.",
+            "pt": "Aumenta a precisão em 25%."
+          }
+        }
+      },
+      {
+        "index": 329,
+        "id": "wpn_1339",
+        "fields": {
+          "name": {
+            "source": "Claws of Tormen",
+            "pt": "Garras do Tormento"
+          },
+          "description": {
+            "source": "Increases accuracy by 10%. Has 25% chance to “Transform” enemy for 2 turns. (Transform: Target takes 12% of the damage taken as CP damage and consume more CP by 300%)",
+            "pt": "Aumenta a precisão em 10%. Tem 25% de chance de “Transformar” o inimigo por 2 turnos. (Transformação: o alvo recebe 12% do dano recebido como dano ao CP e consome 300% a mais de CP)"
+          }
+        }
+      },
+      {
+        "index": 330,
+        "id": "wpn_1340",
+        "fields": {
+          "name": {
+            "source": "Death Pound",
+            "pt": "Golpe da Morte"
+          },
+          "description": {
+            "source": "Increases accuracy by 5%. Has 15% chance to block attack damage when HP is less than 45%.",
+            "pt": "Aumenta a precisão em 5%. Tem 15% de chance de bloquear o dano de ataque quando o HP está abaixo de 45%."
+          }
+        }
+      },
+      {
+        "index": 331,
+        "id": "wpn_544",
+        "fields": {
+          "name": {
+            "source": "Dark Red Stone Broadsword",
+            "pt": "Espada Larga de Pedra Vermelha Escura"
+          },
+          "description": {
+            "source": "Reduce target HP by 2% for each successful weapon attack.",
+            "pt": "Reduz o HP do alvo em 2% a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 332,
+        "id": "wpn_606",
+        "fields": {
+          "description": {
+            "source": "30% Chance to inflict 'Petrify' to enemy for 2 turns.",
+            "pt": "30% de chance de infligir 'Petrificação' ao inimigo por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 333,
+        "id": "wpn_520",
+        "fields": {
+          "name": {
+            "source": "Giant Arrow Kunai",
+            "pt": "Kunai Flecha Gigante"
+          },
+          "description": {
+            "source": "Inflict bleeding by 5% for each successful weapon attack. (2 turns)",
+            "pt": "Inflige sangramento de 5% a cada ataque bem-sucedido com a arma. (2 turnos)"
+          }
+        }
+      },
+      {
+        "index": 334,
+        "id": "wpn_427",
+        "fields": {
+          "name": {
+            "source": "Rock Kunai",
+            "pt": "Kunai de Rocha"
+          },
+          "description": {
+            "source": "Recover 35 HP and CP for each successful weapon attack.",
+            "pt": "Recupera 35 HP e CP a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 335,
+        "id": "wpn_2102",
+        "fields": {
+          "name": {
+            "source": "Purified Battle Turtle",
+            "pt": "Tartaruga de Batalha Purificada"
+          },
+          "description": {
+            "source": "Increases accuracy by 20%. Increase purify chance by 6%",
+            "pt": "Aumenta a precisão em 20%. Aumenta a chance de purificação em 6%."
+          }
+        }
+      },
+      {
+        "index": 336,
+        "id": "wpn_1880",
+        "fields": {
+          "name": {
+            "source": "Blazing Kunai",
+            "pt": "Kunai Flamejante"
+          },
+          "description": {
+            "source": "Recover HP 3% on every successful weapon attack.",
+            "pt": "Recupera 3% do HP a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 337,
+        "id": "wpn_1528",
+        "fields": {
+          "name": {
+            "source": "Pangu's Axe",
+            "pt": "Machado de Pangu"
+          },
+          "description": {
+            "source": "Increases accuracy by 13%. Reduce damage taken by 8%. Has 10% chance to block any damage when HP is less than 20%.",
+            "pt": "Aumenta a precisão em 13%. Reduz o dano recebido em 8%. Tem 10% de chance de bloquear qualquer dano quando o HP está abaixo de 20%."
+          }
+        }
+      },
+      {
+        "index": 338,
+        "id": "wpn_1527",
+        "fields": {
+          "name": {
+            "source": "Ice and Fire Sword",
+            "pt": "Espada de Gelo e Fogo"
+          },
+          "description": {
+            "source": "Increases accuracy by 11%. 25% chance to inflict burn when attack with weapon - Reduce 5% HP for 1 turns. Has 25% chance to freeze target for 2 turns when attack with weapon.",
+            "pt": "Aumenta a precisão em 11%. 25% de chance de infligir queimadura ao atacar com a arma - Reduz 5% do HP por 1 turno. Tem 25% de chance de congelar o alvo por 2 turnos ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 339,
+        "id": "wpn_1196",
+        "fields": {
+          "name": {
+            "source": "Phoenix Torch",
+            "pt": "Tocha da Fênix"
+          },
+          "description": {
+            "source": "Increase accuracy by 12%. Recover HP by 6% every turn.",
+            "pt": "Aumenta a precisão em 12%. Recupera 6% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 340,
+        "id": "wpn_1197",
+        "fields": {
+          "name": {
+            "source": "Phoenix Hammer",
+            "pt": "Martelo da Fênix"
+          },
+          "description": {
+            "source": "Increase accuracy by 12%. Recover HP by 4% every turn. Reduce damage taken by 12% until the end of next turn after using the weapon.",
+            "pt": "Aumenta a precisão em 12%. Recupera 4% do HP a cada turno. Reduz o dano recebido em 12% até o fim do próximo turno após usar a arma."
+          }
+        }
+      },
+      {
+        "index": 341,
+        "id": "wpn_1198",
+        "fields": {
+          "name": {
+            "source": "Phoenix Axe",
+            "pt": "Machado da Fênix"
+          },
+          "description": {
+            "source": "Increase accuracy by 13%. Recover HP by 5% every turn. Inflict 'Bleeding' on successful weapon attack. (20% 'Bleeding' effect for 1 turns)",
+            "pt": "Aumenta a precisão em 13%. Recupera 5% do HP a cada turno. Inflige 'Sangramento' após um ataque bem-sucedido com a arma. (Efeito de 'Sangramento' de 20% por 1 turno)"
+          }
+        }
+      },
+      {
+        "index": 342,
+        "id": "wpn_1200",
+        "fields": {
+          "name": {
+            "source": "Phoenix Greatsword",
+            "pt": "Espadão da Fênix"
+          },
+          "description": {
+            "source": "Increase accuracy by 10%. Recover HP by 4% every turn. Recovers 15% of the CP cost after using a 'Jutsu' as HP.",
+            "pt": "Aumenta a precisão em 10%. Recupera 4% do HP a cada turno. Recupera como HP 15% do custo de CP após usar um 'Jutsu'."
+          }
+        }
+      },
+      {
+        "index": 343,
+        "id": "wpn_939",
+        "fields": {
+          "name": {
+            "source": "Native Dart",
+            "pt": "Dardo Nativo"
+          },
+          "description": {
+            "source": "Increase 8% accuracy. Increase max CP by 4%.",
+            "pt": "Aumenta a precisão em 8%. Aumenta o CP máximo em 4%."
+          }
+        }
+      },
+      {
+        "index": 344,
+        "id": "wpn_940",
+        "fields": {
+          "name": {
+            "source": "Native Claw",
+            "pt": "Garra Nativa"
+          },
+          "description": {
+            "source": "Rare chance to increase 30% critical for 1 turn on using weapon attack. (10% Chance)",
+            "pt": "Chance rara de aumentar o crítico em 30% por 1 turno ao atacar com a arma. (10% de chance)"
+          }
+        }
+      },
+      {
+        "index": 345,
+        "id": "wpn_941",
+        "fields": {
+          "name": {
+            "source": "Native Sword",
+            "pt": "Espada Nativa"
+          },
+          "description": {
+            "source": "Increase purify chance by 4%. Increase max HP by 4%.",
+            "pt": "Aumenta a chance de purificação em 4%. Aumenta o HP máximo em 4%."
+          }
+        }
+      },
+      {
+        "index": 346,
+        "id": "wpn_1193",
+        "fields": {
+          "name": {
+            "source": "Blunderbuss Gun",
+            "pt": "Bacamarte"
+          },
+          "description": {
+            "source": "Increases accuracy by 12%. Increase all attack damage by 5%.",
+            "pt": "Aumenta a precisão em 12%. Aumenta o dano de todos os ataques em 5%."
+          }
+        }
+      },
+      {
+        "index": 347,
+        "id": "wpn_1237",
+        "fields": {
+          "name": {
+            "source": "Snow Wolf Cleaver",
+            "pt": "Cutelo do Lobo da Neve"
+          },
+          "description": {
+            "source": "Increases accuracy by 15%. Reduces target's CP by 3% on every successful weapon attack.",
+            "pt": "Aumenta a precisão em 15%. Reduz o CP do alvo em 3% a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 348,
+        "id": "wpn_981",
+        "fields": {
+          "name": {
+            "source": "Goalkeeper's Might",
+            "pt": "Poder do Goleiro"
+          },
+          "description": {
+            "source": "A prized memento of a legendary world class goalkeeper. Increases accuracy by 5% and has a 10% chance to block an attack.",
+            "pt": "Uma lembrança preciosa de um goleiro lendário de nível mundial. Aumenta a precisão em 5% e tem 10% de chance de bloquear um ataque."
+          }
+        }
+      },
+      {
+        "index": 349,
+        "id": "wpn_984",
+        "fields": {
+          "name": {
+            "source": "Rage Razor Cleats",
+            "pt": "Chuteiras Navalha da Fúria"
+          },
+          "description": {
+            "source": "Footwear used by world class strikers. Has 40% chance to increase critical rate by 10% on that turn and increases dodge chance by 4%.",
+            "pt": "Calçados usados por atacantes de nível mundial. Tem 40% de chance de aumentar a taxa de crítico em 10% naquele turno e aumenta a chance de esquiva em 4%."
+          }
+        }
+      },
+      {
+        "index": 350,
+        "id": "wpn_985",
+        "fields": {
+          "name": {
+            "source": "Champion's Goal",
+            "pt": "Gol do Campeão"
+          },
+          "description": {
+            "source": "A sturdy and impressive goal that can't be damaged. Increases accuracy by 6% and reduces damage taken by 4%.",
+            "pt": "Uma trave resistente e impressionante que não pode ser danificada. Aumenta a precisão em 6% e reduz o dano recebido em 4%."
+          }
+        }
+      },
+      {
+        "index": 351,
+        "id": "wpn_989",
+        "fields": {
+          "name": {
+            "source": "World Cup Horn",
+            "pt": "Corneta da Copa do Mundo"
+          },
+          "description": {
+            "source": "Increases accuracy by 10%. Inflicts numb on every weapon attack for 2 turns. (Reduce 15% dodge chance)",
+            "pt": "Aumenta a precisão em 10%. Inflige dormência a cada ataque com a arma por 2 turnos. (Reduz a chance de esquiva em 15%)"
+          }
+        }
+      },
+      {
+        "index": 352,
+        "id": "wpn_1317",
+        "fields": {
+          "name": {
+            "source": "Gold Soccer Trophy",
+            "pt": "Troféu de Futebol Dourado"
+          },
+          "description": {
+            "source": "Increase 15% accuracy. Recover 100 HP at the start of every turn.",
+            "pt": "Aumenta a precisão em 15%. Recupera 100 HP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 353,
+        "id": "wpn_1201",
+        "fields": {
+          "name": {
+            "source": "Jade Crystal Sword",
+            "pt": "Espada de Cristal de Jade"
+          },
+          "description": {
+            "source": "Increase 8% accuracy. Recovers 3% of the user's max HP every turn.",
+            "pt": "Aumenta a precisão em 8%. Recupera 3% do HP máximo do usuário a cada turno."
+          }
+        }
+      },
+      {
+        "index": 354,
+        "id": "wpn_1202",
+        "fields": {
+          "name": {
+            "source": "Jade Crystal Sword (II)",
+            "pt": "Espada de Cristal de Jade (II)"
+          },
+          "description": {
+            "source": "Increases accuracy by 12%. Recovers 6% of the user's max HP every turn. Restores 4% of the user's max CP every turn",
+            "pt": "Aumenta a precisão em 12%. Recupera 6% do HP máximo do usuário a cada turno. Restaura 4% do CP máximo do usuário a cada turno."
+          }
+        }
+      },
+      {
+        "index": 355,
+        "id": "wpn_899",
+        "fields": {
+          "name": {
+            "source": "Golden Sword of Thunderbolt",
+            "pt": "Espada Dourada do Relâmpago"
+          },
+          "description": {
+            "source": "Increase 13% critical chance. Additional 80 HP damage upon critical attack.",
+            "pt": "Aumenta a chance de crítico em 13%. Causa 80 de dano adicional ao HP em ataques críticos."
+          }
+        }
+      },
+      {
+        "index": 356,
+        "id": "wpn_900",
+        "fields": {
+          "name": {
+            "source": "Silver Sword of Thunderbolt",
+            "pt": "Espada Prateada do Relâmpago"
+          },
+          "description": {
+            "source": "Increase 10% critical chance. Additional 60 HP damage upon critical attack.",
+            "pt": "Aumenta a chance de crítico em 10%. Causa 60 de dano adicional ao HP em ataques críticos."
+          }
+        }
+      },
+      {
+        "index": 357,
+        "id": "wpn_901",
+        "fields": {
+          "name": {
+            "source": "Bronze Sword of Thunderbolt",
+            "pt": "Espada de Bronze do Relâmpago"
+          },
+          "description": {
+            "source": "Increase 7% critical chance. Additional 40 HP damage upon critical attack.",
+            "pt": "Aumenta a chance de crítico em 7%. Causa 40 de dano adicional ao HP em ataques críticos."
+          }
+        }
+      },
+      {
+        "index": 358,
+        "id": "wpn_902",
+        "fields": {
+          "name": {
+            "source": "Sword of Thunderbolt",
+            "pt": "Espada do Relâmpago"
+          },
+          "description": {
+            "source": "Increase 4% critical chance. Additional 20 HP damage upon critical attack.",
+            "pt": "Aumenta a chance de crítico em 4%. Causa 20 de dano adicional ao HP em ataques críticos."
+          }
+        }
+      },
+      {
+        "index": 359,
+        "id": "wpn_946",
+        "fields": {
+          "name": {
+            "source": "Christmas Star Scepter",
+            "pt": "Cetro da Estrela de Natal"
+          },
+          "description": {
+            "source": "Increases accuracy by 10%. 50% Chance to inflict bleeding when attack with weapon. (Bleeding - Increase 20% damage taken for 2 turn)",
+            "pt": "Aumenta a precisão em 10%. 50% de chance de infligir sangramento ao atacar com a arma. (Sangramento - Aumenta o dano recebido em 20% por 2 turnos)"
+          }
+        }
+      },
+      {
+        "index": 360,
+        "id": "wpn_1029",
+        "fields": {
+          "name": {
+            "source": "Sword of Ice",
+            "pt": "Espada de Gelo"
+          },
+          "description": {
+            "source": "Restore 85 CP on every successful weapon attack. Take amount damage by CP instead of HP. (10% damage. Ratio 1CP = 2HP).",
+            "pt": "Restaura 85 CP a cada ataque bem-sucedido com a arma. Recebe parte do dano em CP em vez de HP. (10% do dano. Proporção 1CP = 2HP)."
+          }
+        }
+      },
+      {
+        "index": 361,
+        "id": "wpn_1031",
+        "fields": {
+          "name": {
+            "source": "Kokumo Sword",
+            "pt": "Espada Kokumo"
+          },
+          "description": {
+            "source": "Increases accuracy by 15%. Inflicts 'Burn' and 'Bleeding' status on every successful weapon attack for 2 turns. (Additional 190 HP damage for 'Bleeding' and 3% HP damage for 'Burn'.",
+            "pt": "Aumenta a precisão em 15%. Inflige os estados 'Queimadura' e 'Sangramento' a cada ataque bem-sucedido com a arma por 2 turnos. (190 de dano adicional ao HP por 'Sangramento' e 3% de dano ao HP por 'Queimadura')."
+          }
+        }
+      },
+      {
+        "index": 362,
+        "id": "wpn_1032",
+        "fields": {
+          "name": {
+            "source": "Magical Lollipop",
+            "pt": "Pirulito Mágico"
+          },
+          "description": {
+            "source": "A mysterious lollipop that never melts. Ignores 9% of target's dodge rate. Recovers 5% HP every turn.",
+            "pt": "Um pirulito misterioso que nunca derrete. Ignora 9% da taxa de esquiva do alvo. Recupera 5% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 363,
+        "id": "wpn_1765",
+        "fields": {
+          "description": {
+            "source": "No Description.",
+            "pt": "Sem descrição."
+          }
+        }
+      },
+      {
+        "index": 364,
+        "id": "wpn_1045",
+        "fields": {
+          "name": {
+            "source": "Love Seeker Mallet",
+            "pt": "Marreta Busca-Amor"
+          },
+          "description": {
+            "source": "Mallet used by cupids after creating a perfect match. Has 50% chance to convert 10% of your attack damage to HP.",
+            "pt": "Marreta usada pelos cupidos após formar um par perfeito. Tem 50% de chance de converter 10% do dano do seu ataque em HP."
+          }
+        }
+      },
+      {
+        "index": 365,
+        "id": "wpn_1046",
+        "fields": {
+          "name": {
+            "source": "Love Seeker Mallet (II)",
+            "pt": "Marreta Busca-Amor (II)"
+          },
+          "description": {
+            "source": "Mallet used by cupids after creating a perfect match. Increases accuracy by 10%. Has 50% chance to convert 20% of your attack damage to HP. (Needs Love Seeker Mallet(I) to upgrade)",
+            "pt": "Marreta usada pelos cupidos após formar um par perfeito. Aumenta a precisão em 10%. Tem 50% de chance de converter 20% do dano do seu ataque em HP. (Requer Marreta Busca-Amor (I) para aprimorar)"
+          }
+        }
+      },
+      {
+        "index": 366,
+        "id": "wpn_1047",
+        "fields": {
+          "name": {
+            "source": "Love Seeker Mallet (III)",
+            "pt": "Marreta Busca-Amor (III)"
+          },
+          "description": {
+            "source": "Mallet used by cupids after creating a perfect match. Increases accuracy by 15%. Has 50% chance to convert 30% of your attack damage to HP. Has 50% chance to increase damage by 10%. (Needs Love Seeker Mallet(II) to upgrade)",
+            "pt": "Marreta usada pelos cupidos após formar um par perfeito. Aumenta a precisão em 15%. Tem 50% de chance de converter 30% do dano do seu ataque em HP. Tem 50% de chance de aumentar o dano em 10%. (Requer Marreta Busca-Amor (II) para aprimorar)"
+          }
+        }
+      },
+      {
+        "index": 367,
+        "id": "wpn_1061",
+        "fields": {
+          "description": {
+            "source": "Increases 18% accuracy. Inflicts 'Numb' status (reduce 15% dodge chance) on every successful weapon attack for 2 turns.",
+            "pt": "Aumenta a precisão em 18%. Inflige o estado 'Dormência' (reduz a chance de esquiva em 15%) a cada ataque bem-sucedido com a arma por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 368,
+        "id": "wpn_879",
+        "fields": {
+          "description": {
+            "source": "Increase 1% accuracy. Increase maximum HP by 138. Increase maximum CP by 184.",
+            "pt": "Aumenta a precisão em 1%. Aumenta o HP máximo em 138. Aumenta o CP máximo em 184."
+          }
+        }
+      },
+      {
+        "index": 369,
+        "id": "wpn_880",
+        "fields": {
+          "description": {
+            "source": "Increase 3% accuracy. Increase maximum HP by 258. Increase maximum CP by 344.",
+            "pt": "Aumenta a precisão em 3%. Aumenta o HP máximo em 258. Aumenta o CP máximo em 344."
+          }
+        }
+      },
+      {
+        "index": 370,
+        "id": "wpn_881",
+        "fields": {
+          "description": {
+            "source": "Increase 7% accuracy. Increase maximum HP by 498. Increase maximum CP by 664.",
+            "pt": "Aumenta a precisão em 7%. Aumenta o HP máximo em 498. Aumenta o CP máximo em 664."
+          }
+        }
+      },
+      {
+        "index": 371,
+        "id": "wpn_882",
+        "fields": {
+          "description": {
+            "source": "Increase 10% accuracy. Increase maximum HP by 788. Increase maximum CP by 984.",
+            "pt": "Aumenta a precisão em 10%. Aumenta o HP máximo em 788. Aumenta o CP máximo em 984."
+          }
+        }
+      },
+      {
+        "index": 372,
+        "id": "wpn_883",
+        "fields": {
+          "description": {
+            "source": "Increase 15% accuracy. Increase maximum HP by 978. Increase maximum CP by 1304.",
+            "pt": "Aumenta a precisão em 15%. Aumenta o HP máximo em 978. Aumenta o CP máximo em 1304."
+          }
+        }
+      },
+      {
+        "index": 373,
+        "id": "wpn_1138",
+        "fields": {
+          "name": {
+            "source": "Devil Wind",
+            "pt": "Vento Demoníaco"
+          },
+          "description": {
+            "source": "Mysterious sharp aura surrounds this weapon. You can feel the air being sliced around it.",
+            "pt": "Uma misteriosa aura cortante envolve esta arma. É possível sentir o ar sendo cortado ao seu redor."
+          }
+        }
+      },
+      {
+        "index": 374,
+        "id": "wpn_1139",
+        "fields": {
+          "name": {
+            "source": "Devil Wind II",
+            "pt": "Vento Demoníaco II"
+          },
+          "description": {
+            "source": "Mysterious sharp aura surrounds this weapon. You can feel the air being sliced around it. Increases accuracy by 10%. Has 100% chance to inflict bloodfeed - recover HP after successful weapon attack. (Amount: 5% of the attack damage) Inflict 'Bleeding' on successful weapon attack. (10% 'Bleeding' effect for 2 turns).",
+            "pt": "Uma misteriosa aura cortante envolve esta arma. É possível sentir o ar sendo cortado ao seu redor. Aumenta a precisão em 10%. Tem 100% de chance de infligir absorção de sangue - recupera HP após um ataque bem-sucedido com a arma. (Quantidade: 5% do dano do ataque) Inflige 'Sangramento' após um ataque bem-sucedido com a arma. (Efeito de 'Sangramento' de 10% por 2 turnos)."
+          }
+        }
+      },
+      {
+        "index": 375,
+        "id": "wpn_1140",
+        "fields": {
+          "name": {
+            "source": "Firemane Blade",
+            "pt": "Lâmina da Juba Flamejante"
+          },
+          "description": {
+            "source": "All previous owners of this weapon was succumbed to darkness.",
+            "pt": "Todos os antigos donos desta arma sucumbiram à escuridão."
+          }
+        }
+      },
+      {
+        "index": 376,
+        "id": "wpn_1141",
+        "fields": {
+          "name": {
+            "source": "Firemane Blade II",
+            "pt": "Lâmina da Juba Flamejante II"
+          },
+          "description": {
+            "source": "All previous owners of this weapon was succumbed to darkness. Increases accuracy by 13% and recover HP by 2% every turn. inflict burning when attack with weapon - Reduce 2% HP for 2 turns.",
+            "pt": "Todos os antigos donos desta arma sucumbiram à escuridão. Aumenta a precisão em 13% e recupera 2% do HP a cada turno. Inflige queimadura ao atacar com a arma - Reduz 2% do HP por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 377,
+        "id": "wpn_1142",
+        "fields": {
+          "name": {
+            "source": "Beetle King Shuriken",
+            "pt": "Shuriken do Rei dos Besouros"
+          },
+          "description": {
+            "source": "The blades of this weapon never gets dull and blunt.",
+            "pt": "As lâminas desta arma nunca perdem o fio."
+          }
+        }
+      },
+      {
+        "index": 378,
+        "id": "wpn_1143",
+        "fields": {
+          "name": {
+            "source": "Beetle King Shuriken II",
+            "pt": "Shuriken do Rei dos Besouros II"
+          },
+          "description": {
+            "source": "The blades of this weapon never gets dull and blunt. Increases accuracy by 15%. Recover 60% of damage received as CP. Increase maximum HP by 367.",
+            "pt": "As lâminas desta arma nunca perdem o fio. Aumenta a precisão em 15%. Recupera 60% do dano recebido como CP. Aumenta o HP máximo em 367."
+          }
+        }
+      },
+      {
+        "index": 379,
+        "id": "wpn_1144",
+        "fields": {
+          "name": {
+            "source": "Talon of Kinkaku",
+            "pt": "Garra de Kinkaku"
+          },
+          "description": {
+            "source": "A claw that dominates the mind of the weak-willed.",
+            "pt": "Uma garra que domina a mente dos que têm pouca força de vontade."
+          }
+        }
+      },
+      {
+        "index": 380,
+        "id": "wpn_1145",
+        "fields": {
+          "name": {
+            "source": "Talon of Kinkaku II",
+            "pt": "Garra de Kinkaku II"
+          },
+          "description": {
+            "source": "A claw that dominates the mind of the weak-willed. Increases accuracy by 16%. Recovers 10% of the user's HP & CP when inflicted by debuff status.",
+            "pt": "Uma garra que domina a mente dos que têm pouca força de vontade. Aumenta a precisão em 16%. Recupera 10% do HP e CP do usuário ao receber um efeito negativo."
+          }
+        }
+      },
+      {
+        "index": 381,
+        "id": "wpn_1146",
+        "fields": {
+          "name": {
+            "source": "Guillotine of Ginkaku",
+            "pt": "Guilhotina de Ginkaku"
+          },
+          "description": {
+            "source": "The wielder feels rage every time this weapon was swung.",
+            "pt": "O portador sente fúria sempre que maneja esta arma."
+          }
+        }
+      },
+      {
+        "index": 382,
+        "id": "wpn_1147",
+        "fields": {
+          "name": {
+            "source": "Guillotine of Ginkaku II",
+            "pt": "Guilhotina de Ginkaku II"
+          },
+          "description": {
+            "source": "The wielder feels rage every time this weapon was swung. Increases accuracy by 16%. Recovers 10% of the user's HP & CP after using buffs.",
+            "pt": "O portador sente fúria sempre que maneja esta arma. Aumenta a precisão em 16%. Recupera 10% do HP e CP do usuário após usar efeitos benéficos."
+          }
+        }
+      },
+      {
+        "index": 383,
+        "id": "wpn_1148",
+        "fields": {
+          "name": {
+            "source": "Thunderbird Sword",
+            "pt": "Espada do Pássaro do Trovão"
+          },
+          "description": {
+            "source": "A sword possessed by the spirit of a valiant soldier who was deserted by his comrades.",
+            "pt": "Uma espada possuída pelo espírito de um soldado valente abandonado por seus companheiros."
+          }
+        }
+      },
+      {
+        "index": 384,
+        "id": "wpn_1149",
+        "fields": {
+          "name": {
+            "source": "Thunderbird Sword II",
+            "pt": "Espada do Pássaro do Trovão II"
+          },
+          "description": {
+            "source": "A sword possessed by the spirit of a valiant soldier who was deserted by his comrades. Increases accuracy by 17%, critical rate by 8% and all attack damage by 8%.",
+            "pt": "Uma espada possuída pelo espírito de um soldado valente abandonado por seus companheiros. Aumenta a precisão em 17%, a taxa de crítico em 8% e o dano de todos os ataques em 8%."
+          }
+        }
+      },
+      {
+        "index": 385,
+        "id": "wpn_1150",
+        "fields": {
+          "name": {
+            "source": "Alloy Hammer",
+            "pt": "Martelo de Liga Metálica"
+          },
+          "description": {
+            "source": "A gigantic hammer with immeasurable power. According to legends, it can split the world in half.",
+            "pt": "Um martelo gigantesco de poder imensurável. Segundo as lendas, pode dividir o mundo ao meio."
+          }
+        }
+      },
+      {
+        "index": 386,
+        "id": "wpn_1151",
+        "fields": {
+          "name": {
+            "source": "Alloy Hammer II",
+            "pt": "Martelo de Liga Metálica II"
+          },
+          "description": {
+            "source": "A gigantic hammer with immeasurable power. According to legends, it can split the world in half. Increases accuracy by 18% and recover HP by 3% every turn. 8% damage reduction.",
+            "pt": "Um martelo gigantesco de poder imensurável. Segundo as lendas, pode dividir o mundo ao meio. Aumenta a precisão em 18% e recupera 3% do HP a cada turno. Redução de dano de 8%."
+          }
+        }
+      },
+      {
+        "index": 387,
+        "id": "wpn_1152",
+        "fields": {
+          "name": {
+            "source": "Cursed Staff of the Kraken",
+            "pt": "Cajado Amaldiçoado do Kraken"
+          },
+          "description": {
+            "source": "A cursed staff that can greatly influence the feeble mind, resulting in corruption.",
+            "pt": "Um cajado amaldiçoado que pode influenciar fortemente as mentes frágeis, levando à corrupção."
+          }
+        }
+      },
+      {
+        "index": 388,
+        "id": "wpn_1153",
+        "fields": {
+          "name": {
+            "source": "Cursed Staff of the Kraken II",
+            "pt": "Cajado Amaldiçoado do Kraken II"
+          },
+          "description": {
+            "source": "A cursed staff that can greatly influence the feeble mind, resulting in corruption. Increases accuracy by 24%. 22% of damage received will be transferred from HP to CP (Ratio: 1CP = 2HP). Recovers 4% of Max. CP every turn.",
+            "pt": "Um cajado amaldiçoado que pode influenciar fortemente as mentes frágeis, levando à corrupção. Aumenta a precisão em 24%. 22% do dano recebido será transferido do HP para o CP (Proporção: 1CP = 2HP). Recupera 4% do CP máximo a cada turno."
+          }
+        }
+      },
+      {
+        "index": 389,
+        "id": "wpn_1154",
+        "fields": {
+          "name": {
+            "source": "Phantom Cross",
+            "pt": "Cruz Fantasma"
+          },
+          "description": {
+            "source": "A relic used by the Inquisition to torture heretics. It glows from the light of the souls it devoured.",
+            "pt": "Uma relíquia usada pela Inquisição para torturar hereges. Brilha com a luz das almas que devorou."
+          }
+        }
+      },
+      {
+        "index": 390,
+        "id": "wpn_1155",
+        "fields": {
+          "name": {
+            "source": "Phantom Cross II",
+            "pt": "Cruz Fantasma II"
+          },
+          "description": {
+            "source": "A relic used by the Inquisition to torture heretics. It glows from the light of the souls it devoured. Increases accuracy by 20%. 30% chance to ignore 15% target's dodge of that turn. Kill enemies instantly when their HP are less than 10%",
+            "pt": "Uma relíquia usada pela Inquisição para torturar hereges. Brilha com a luz das almas que devorou. Aumenta a precisão em 20%. 30% de chance de ignorar 15% da esquiva do alvo naquele turno. Elimina inimigos instantaneamente quando seu HP está abaixo de 10%."
+          }
+        }
+      },
+      {
+        "index": 391,
+        "id": "wpn_1156",
+        "fields": {
+          "name": {
+            "source": "Divine Horn",
+            "pt": "Chifre Divino"
+          },
+          "description": {
+            "source": "The lance used by the Battle Angels to purge the world of evil.",
+            "pt": "A lança usada pelos Anjos de Batalha para purificar o mundo do mal."
+          }
+        }
+      },
+      {
+        "index": 392,
+        "id": "wpn_1157",
+        "fields": {
+          "name": {
+            "source": "Divine Horn II",
+            "pt": "Chifre Divino II"
+          },
+          "description": {
+            "source": "The lance used by the Battle Angels to purge the world of evil. Increases accuracy by 30%. Increases purify chance by 7%. Blinds enemies who attacks the user for 1 turn. (18% accuracy reduction)",
+            "pt": "A lança usada pelos Anjos de Batalha para purificar o mundo do mal. Aumenta a precisão em 30%. Aumenta a chance de purificação em 7%. Cega os inimigos que atacam o usuário por 1 turno. (Redução de precisão de 18%)"
+          }
+        }
+      },
+      {
+        "index": 393,
+        "id": "wpn_1158",
+        "fields": {
+          "name": {
+            "source": "Beast King Sword",
+            "pt": "Espada do Rei das Bestas"
+          },
+          "description": {
+            "source": "An enchanted sword with demonic energy. It's imbued with the power of the 'Beast King'.",
+            "pt": "Uma espada encantada com energia demoníaca. Está imbuída do poder do 'Rei das Bestas'."
+          }
+        }
+      },
+      {
+        "index": 394,
+        "id": "wpn_1159",
+        "fields": {
+          "name": {
+            "source": "Beast King Sword II",
+            "pt": "Espada do Rei das Bestas II"
+          },
+          "description": {
+            "source": "An enchanted sword with demonic energy. It's imbued with the power of the 'Beast King'. Increases accuracy by 33%. Has 24% chance to remove all positive status of the target on every successful weapon attack. Inflict poison when attack with weapon reducing 7% HP for 4 turns.",
+            "pt": "Uma espada encantada com energia demoníaca. Está imbuída do poder do 'Rei das Bestas'. Aumenta a precisão em 33%. Tem 24% de chance de remover todos os efeitos positivos do alvo a cada ataque bem-sucedido com a arma. Inflige veneno ao atacar com a arma, reduzindo 7% do HP por 4 turnos."
+          }
+        }
+      },
+      {
+        "index": 395,
+        "id": "wpn_822",
+        "fields": {
+          "name": {
+            "source": "Ginko Tachi",
+            "pt": "Tachi Ginko"
+          },
+          "description": {
+            "source": "Bleed enemy upon each weapon attack - additional 27 HP damage for 2 turns.",
+            "pt": "Inflige sangramento ao inimigo a cada ataque com a arma - 27 de dano adicional ao HP por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 396,
+        "id": "wpn_823",
+        "fields": {
+          "name": {
+            "source": "Ginko Tachi: Ga",
+            "pt": "Tachi Ginko: Ga"
+          },
+          "description": {
+            "source": "Increase 5% accuracy. Bleed enemy upon each weapon attack - additional 55 HP damage for 2 turns.",
+            "pt": "Aumenta a precisão em 5%. Inflige sangramento ao inimigo a cada ataque com a arma - 55 de dano adicional ao HP por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 397,
+        "id": "wpn_824",
+        "fields": {
+          "name": {
+            "source": "Ginko Tachi: Takeshi",
+            "pt": "Tachi Ginko: Takeshi"
+          },
+          "description": {
+            "source": "Increase 14% accuracy. Bleed enemy upon each weapon attack - additional 126 HP damage for 2 turns.",
+            "pt": "Aumenta a precisão em 14%. Inflige sangramento ao inimigo a cada ataque com a arma - 126 de dano adicional ao HP por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 398,
+        "id": "wpn_825",
+        "fields": {
+          "name": {
+            "source": "Ginko Tachi: Mestsu",
+            "pt": "Tachi Ginko: Mestsu"
+          },
+          "description": {
+            "source": "Increase 20% accuracy. Bleed enemy upon each weapon attack - additional 215 HP damage for 2 turns.",
+            "pt": "Aumenta a precisão em 20%. Inflige sangramento ao inimigo a cada ataque com a arma - 215 de dano adicional ao HP por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 399,
+        "id": "wpn_826",
+        "fields": {
+          "name": {
+            "source": "Ginko Tachi: Ginko Messatsu",
+            "pt": "Tachi Ginko: Ginko Messatsu"
+          },
+          "description": {
+            "source": "Increase 30% accuracy. Bleed enemy upon each weapon attack - additional 321 HP damage for 2 turns.",
+            "pt": "Aumenta a precisão em 30%. Inflige sangramento ao inimigo a cada ataque com a arma - 321 de dano adicional ao HP por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 400,
+        "id": "wpn_827",
+        "fields": {
+          "name": {
+            "source": "Byakko Claw: Rai",
+            "pt": "Garra de Byakko: Rai"
+          },
+          "description": {
+            "source": "Increase 2% critical chance. Additional 33 HP damage upon all attack.",
+            "pt": "Aumenta a chance de crítico em 2%. Causa 33 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 401,
+        "id": "wpn_828",
+        "fields": {
+          "name": {
+            "source": "Byakko Claw: Jinrai",
+            "pt": "Garra de Byakko: Jinrai"
+          },
+          "description": {
+            "source": "Increase 2% critical chance. Additional 115 HP damage upon critical attack. Additional 75 HP damage upon all attack.",
+            "pt": "Aumenta a chance de crítico em 2%. Causa 115 de dano adicional ao HP em ataques críticos. Causa 75 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 402,
+        "id": "wpn_829",
+        "fields": {
+          "name": {
+            "source": "Byakko Claw: Raiga",
+            "pt": "Garra de Byakko: Raiga"
+          },
+          "description": {
+            "source": "Increase 3% critical chance. Additional 195 HP damage upon critical attack. Additional 127 HP damage upon all attack.",
+            "pt": "Aumenta a chance de crítico em 3%. Causa 195 de dano adicional ao HP em ataques críticos. Causa 127 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 403,
+        "id": "wpn_830",
+        "fields": {
+          "name": {
+            "source": "Byakko Claw: Shinshi Jinrai",
+            "pt": "Garra de Byakko: Shinshi Jinrai"
+          },
+          "description": {
+            "source": "Increase 5% critical chance. Additional 291 HP damage upon critical attack. Additional 190 HP damage upon all attack.",
+            "pt": "Aumenta a chance de crítico em 5%. Causa 291 de dano adicional ao HP em ataques críticos. Causa 190 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 404,
+        "id": "wpn_831",
+        "fields": {
+          "name": {
+            "source": "Mutoh Katana: Futsu",
+            "pt": "Katana Mutoh: Futsu"
+          },
+          "description": {
+            "source": "Increase 14% accuracy. Additional 75 HP damage upon all attack. Recover 166 HP upon each successful weapon attack.",
+            "pt": "Aumenta a precisão em 14%. Causa 75 de dano adicional ao HP em todos os ataques. Recupera 166 HP a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 405,
+        "id": "wpn_832",
+        "fields": {
+          "name": {
+            "source": "Mutoh Katana: Muramasa",
+            "pt": "Katana Mutoh: Muramasa"
+          },
+          "description": {
+            "source": "Increase 20% accuracy. Additional 127 HP damage upon all attack. Recover 246 HP upon each successful weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Causa 127 de dano adicional ao HP em todos os ataques. Recupera 246 HP a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 406,
+        "id": "wpn_833",
+        "fields": {
+          "name": {
+            "source": "Mutoh Katana: Ikken",
+            "pt": "Katana Mutoh: Ikken"
+          },
+          "description": {
+            "source": "Increase 30% accuracy. Additional 190 HP damage upon all attack. Recover 326 HP upon each successful weapon attack.",
+            "pt": "Aumenta a precisão em 30%. Causa 190 de dano adicional ao HP em todos os ataques. Recupera 326 HP a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 407,
+        "id": "wpn_834",
+        "fields": {
+          "name": {
+            "source": "Sessho Kunai",
+            "pt": "Kunai Sessho"
+          },
+          "description": {
+            "source": "Increase maximum HP by 138.",
+            "pt": "Aumenta o HP máximo em 138."
+          }
+        }
+      },
+      {
+        "index": 408,
+        "id": "wpn_835",
+        "fields": {
+          "name": {
+            "source": "Sessho Kunai: Iwa",
+            "pt": "Kunai Sessho: Iwa"
+          },
+          "description": {
+            "source": "Increase 5% accuracy. Increase maximum HP by 258.",
+            "pt": "Aumenta a precisão em 5%. Aumenta o HP máximo em 258."
+          }
+        }
+      },
+      {
+        "index": 409,
+        "id": "wpn_836",
+        "fields": {
+          "name": {
+            "source": "Sessho Kunai: Gedo",
+            "pt": "Kunai Sessho: Gedo"
+          },
+          "description": {
+            "source": "Increase 7% accuracy. Increase maximum HP by 498. Increase 3% reactive force chance.",
+            "pt": "Aumenta a precisão em 7%. Aumenta o HP máximo em 498. Aumenta a chance de força reativa em 3%."
+          }
+        }
+      },
+      {
+        "index": 410,
+        "id": "wpn_837",
+        "fields": {
+          "name": {
+            "source": "Sessho Kunai: Kongo",
+            "pt": "Kunai Sessho: Kongo"
+          },
+          "description": {
+            "source": "Increase 10% accuracy. Increase maximum HP by 783. Increase 5% reactive force chance.",
+            "pt": "Aumenta a precisão em 10%. Aumenta o HP máximo em 783. Aumenta a chance de força reativa em 5%."
+          }
+        }
+      },
+      {
+        "index": 411,
+        "id": "wpn_838",
+        "fields": {
+          "name": {
+            "source": "Sessho Kunai: Fudo Myoo",
+            "pt": "Kunai Sessho: Fudo Myoo"
+          },
+          "description": {
+            "source": "Increase 15% accuracy. Increase maximum HP by 978. Increase 8% reactive force chance.",
+            "pt": "Aumenta a precisão em 15%. Aumenta o HP máximo em 978. Aumenta a chance de força reativa em 8%."
+          }
+        }
+      },
+      {
+        "index": 412,
+        "id": "wpn_839",
+        "fields": {
+          "name": {
+            "source": "Yonkami Shuriken: Genbu",
+            "pt": "Shuriken Yonkami: Genbu"
+          },
+          "description": {
+            "source": "Increase 7% accuracy. Recover 100 HP when each turn start. Reduce 57 HP damage taken.",
+            "pt": "Aumenta a precisão em 7%. Recupera 100 HP no início de cada turno. Reduz o dano recebido ao HP em 57."
+          }
+        }
+      },
+      {
+        "index": 413,
+        "id": "wpn_840",
+        "fields": {
+          "name": {
+            "source": "Yonkami Shuriken: Shin Genbu",
+            "pt": "Shuriken Yonkami: Shin Genbu"
+          },
+          "description": {
+            "source": "Increase 10% accuracy. Recover 148 HP when each turn start. Reduce 98 HP damage taken.",
+            "pt": "Aumenta a precisão em 10%. Recupera 148 HP no início de cada turno. Reduz o dano recebido ao HP em 98."
+          }
+        }
+      },
+      {
+        "index": 414,
+        "id": "wpn_841",
+        "fields": {
+          "name": {
+            "source": "Yonkami Shuriken: Hokuto Genbu",
+            "pt": "Shuriken Yonkami: Hokuto Genbu"
+          },
+          "description": {
+            "source": "Increase 15% accuracy. Recover 196 HP when each turn start. Reduce 146 HP damage taken.",
+            "pt": "Aumenta a precisão em 15%. Recupera 196 HP no início de cada turno. Reduz o dano recebido ao HP em 146."
+          }
+        }
+      },
+      {
+        "index": 415,
+        "id": "wpn_842",
+        "fields": {
+          "name": {
+            "source": "Tengu Umbrella",
+            "pt": "Guarda-chuva de Tengu"
+          },
+          "description": {
+            "source": "Increase maximum CP by 184.",
+            "pt": "Aumenta o CP máximo em 184."
+          }
+        }
+      },
+      {
+        "index": 416,
+        "id": "wpn_843",
+        "fields": {
+          "name": {
+            "source": "Tengu Umbrella: Mu",
+            "pt": "Guarda-chuva de Tengu: Mu"
+          },
+          "description": {
+            "source": "Increase 3% accuracy. Increase maximum CP by 344.",
+            "pt": "Aumenta a precisão em 3%. Aumenta o CP máximo em 344."
+          }
+        }
+      },
+      {
+        "index": 417,
+        "id": "wpn_844",
+        "fields": {
+          "name": {
+            "source": "Tengu Umbrella: Hako",
+            "pt": "Guarda-chuva de Tengu: Hako"
+          },
+          "description": {
+            "source": "Increase 7% accuracy. Increase maximum CP by 664. Reduce 57 HP damage taken.",
+            "pt": "Aumenta a precisão em 7%. Aumenta o CP máximo em 664. Reduz o dano recebido ao HP em 57."
+          }
+        }
+      },
+      {
+        "index": 418,
+        "id": "wpn_845",
+        "fields": {
+          "name": {
+            "source": "Tengu Umbrella: Omiya",
+            "pt": "Guarda-chuva de Tengu: Omiya"
+          },
+          "description": {
+            "source": "Increase 10% accuracy. Increase maximum CP by 984. Reduce 98 HP damage taken.",
+            "pt": "Aumenta a precisão em 10%. Aumenta o CP máximo em 984. Reduz o dano recebido ao HP em 98."
+          }
+        }
+      },
+      {
+        "index": 419,
+        "id": "wpn_846",
+        "fields": {
+          "name": {
+            "source": "Tengu Umbrella: Hachiman",
+            "pt": "Guarda-chuva de Tengu: Hachiman"
+          },
+          "description": {
+            "source": "Increase 15% accuracy. Increase maximum CP by 1304. Reduce 146 HP damage taken.",
+            "pt": "Aumenta a precisão em 15%. Aumenta o CP máximo em 1304. Reduz o dano recebido ao HP em 146."
+          }
+        }
+      },
+      {
+        "index": 420,
+        "id": "wpn_847",
+        "fields": {
+          "name": {
+            "source": "Yanki Blade",
+            "pt": "Lâmina de Yanki"
+          },
+          "description": {
+            "source": "Burn enemy upon each weapon attack - additional 37 HP damage for 2 turns.",
+            "pt": "Queima o inimigo a cada ataque com a arma - 37 de dano adicional ao HP por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 421,
+        "id": "wpn_848",
+        "fields": {
+          "name": {
+            "source": "Yanki Blade: Yoruho",
+            "pt": "Lâmina de Yanki: Yoruho"
+          },
+          "description": {
+            "source": "Burn enemy upon each weapon attack - additional 69 HP damage for 2 turns. Additional 33 HP damage upon all attack.",
+            "pt": "Queima o inimigo a cada ataque com a arma - 69 de dano adicional ao HP por 2 turnos. Causa 33 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 422,
+        "id": "wpn_849",
+        "fields": {
+          "name": {
+            "source": "Yanki Blade: Gyoho",
+            "pt": "Lâmina de Yanki: Gyoho"
+          },
+          "description": {
+            "source": "Increase 7% accuracy. Burn enemy upon each weapon attack - additional 133 HP damage for 2 turns. Additional 75 HP damage upon all attack.",
+            "pt": "Aumenta a precisão em 7%. Queima o inimigo a cada ataque com a arma - 133 de dano adicional ao HP por 2 turnos. Causa 75 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 423,
+        "id": "wpn_850",
+        "fields": {
+          "name": {
+            "source": "Yanki Blade: Gokuho",
+            "pt": "Lâmina de Yanki: Gokuho"
+          },
+          "description": {
+            "source": "Increase 10% accuracy. Burn enemy upon each weapon attack - additional 197 HP damage for 2 turns. Additional 127 HP damage upon all attack.",
+            "pt": "Aumenta a precisão em 10%. Queima o inimigo a cada ataque com a arma - 197 de dano adicional ao HP por 2 turnos. Causa 127 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 424,
+        "id": "wpn_851",
+        "fields": {
+          "name": {
+            "source": "Yanki Blade: Kagutsuchi",
+            "pt": "Lâmina de Yanki: Kagutsuchi"
+          },
+          "description": {
+            "source": "Increase 15% accuracy. Burn enemy upon each weapon attack - additional 261 HP damage for 2 turns. Additional 190 HP damage upon all attack.",
+            "pt": "Aumenta a precisão em 15%. Queima o inimigo a cada ataque com a arma - 261 de dano adicional ao HP por 2 turnos. Causa 190 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 425,
+        "id": "wpn_852",
+        "fields": {
+          "name": {
+            "source": "Ape Rod: Juga",
+            "pt": "Bastão do Macaco: Juga"
+          },
+          "description": {
+            "source": "Increase 3% accuracy. Additional 33 HP damage upon all attack. Weaken enemy upon each weapon attack - reduce 55 HP damage for 2 turns.",
+            "pt": "Aumenta a precisão em 3%. Causa 33 de dano adicional ao HP em todos os ataques. Enfraquece o inimigo a cada ataque com a arma - reduz o dano ao HP em 55 por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 426,
+        "id": "wpn_853",
+        "fields": {
+          "name": {
+            "source": "Ape Rod: Senen O",
+            "pt": "Bastão do Macaco: Senen O"
+          },
+          "description": {
+            "source": "Increase 7% accuracy. Additional 75 HP damage upon all attack. Weaken enemy upon each weapon attack - reduce 126 HP damage for 2 turns.",
+            "pt": "Aumenta a precisão em 7%. Causa 75 de dano adicional ao HP em todos os ataques. Enfraquece o inimigo a cada ataque com a arma - reduz o dano ao HP em 126 por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 427,
+        "id": "wpn_854",
+        "fields": {
+          "name": {
+            "source": "Ape Rod: Goku",
+            "pt": "Bastão do Macaco: Goku"
+          },
+          "description": {
+            "source": "Increase 10% accuracy. Additional 127 HP damage upon all attack. Weaken enemy upon each weapon attack - reduce 215 HP damage for 2 turns.",
+            "pt": "Aumenta a precisão em 10%. Causa 127 de dano adicional ao HP em todos os ataques. Enfraquece o inimigo a cada ataque com a arma - reduz o dano ao HP em 215 por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 428,
+        "id": "wpn_855",
+        "fields": {
+          "name": {
+            "source": "Ape Rod: Seiten Taisen",
+            "pt": "Bastão do Macaco: Seiten Taisen"
+          },
+          "description": {
+            "source": "Increase 15% accuracy. Additional 190 HP damage upon all attack. Weaken enemy upon each weapon attack - reduce 321 HP damage for 2 turns.",
+            "pt": "Aumenta a precisão em 15%. Causa 190 de dano adicional ao HP em todos os ataques. Enfraquece o inimigo a cada ataque com a arma - reduz o dano ao HP em 321 por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 429,
+        "id": "wpn_90",
+        "fields": {
+          "name": {
+            "source": "Red Scimitar",
+            "pt": "Cimitarra Vermelha"
+          },
+          "description": {
+            "source": "Increase 5% accuracy. Additional 100 HP damage upon all attack.",
+            "pt": "Aumenta a precisão em 5%. Causa 100 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 430,
+        "id": "wpn_407",
+        "fields": {
+          "description": {
+            "source": "Reduce damage taken by 85. Recover HP by 85 every turn.",
+            "pt": "Reduz o dano recebido em 85. Recupera 85 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 431,
+        "id": "wpn_390",
+        "fields": {
+          "name": {
+            "source": "Sumo Gunbai",
+            "pt": "Gunbai de Sumô"
+          },
+          "description": {
+            "source": "Increase accuracy by 13% and inflict Poison by 2% for 3 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 13% e inflige veneno de 2% por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 432,
+        "id": "wpn_391",
+        "fields": {
+          "name": {
+            "source": "Kikyo Paper Fan",
+            "pt": "Leque de Papel Kikyo"
+          },
+          "description": {
+            "source": "Increase accuracy by 15% and inflict Bleeding by 25% for 3 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 15% e inflige sangramento de 25% por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 433,
+        "id": "wpn_561",
+        "fields": {
+          "name": {
+            "source": "Blood Sand Claw",
+            "pt": "Garra de Areia Sangrenta"
+          },
+          "description": {
+            "source": "Increase accuracy by 10% and reduce damage taken by 150.",
+            "pt": "Aumenta a precisão em 10% e reduz o dano recebido em 150."
+          }
+        }
+      },
+      {
+        "index": 434,
+        "id": "wpn_556",
+        "fields": {
+          "name": {
+            "source": "Taboo Knife",
+            "pt": "Faca Proibida"
+          },
+          "description": {
+            "source": "Increase accuracy by 15% and regen HP and CP by 3%.",
+            "pt": "Aumenta a precisão em 15% e regenera 3% do HP e CP."
+          }
+        }
+      },
+      {
+        "index": 435,
+        "id": "wpn_545",
+        "fields": {
+          "name": {
+            "source": "Copper Reverse Hook Knife",
+            "pt": "Faca de Cobre com Gancho Invertido"
+          },
+          "description": {
+            "source": "Increase accuracy by 18% and increase damage by 6% from max HP.",
+            "pt": "Aumenta a precisão em 18% e aumenta o dano em 6% do HP máximo."
+          }
+        }
+      },
+      {
+        "index": 436,
+        "id": "wpn_540",
+        "fields": {
+          "name": {
+            "source": "Campaign Battle Umbrella",
+            "pt": "Guarda-chuva de Batalha de Campanha"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%, increase purify and dodge chance by 10%.",
+            "pt": "Aumenta a precisão em 20% e as chances de purificação e esquiva em 10%."
+          }
+        }
+      },
+      {
+        "index": 437,
+        "id": "wpn_562",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 25% and regen HP and CP by 6% also reduce damage taken by 100.",
+            "pt": "Aumenta a precisão em 25% e regenera 6% do HP e CP, além de reduzir o dano recebido em 100."
+          }
+        }
+      },
+      {
+        "index": 438,
+        "id": "wpn_1027",
+        "fields": {
+          "name": {
+            "source": "Magic Eye Wand",
+            "pt": "Varinha do Olho Mágico"
+          },
+          "description": {
+            "source": "Increases accuracy by 20%. Poisons the target by 2% for 1 turn. Burns the target by 1% for 1 turn.",
+            "pt": "Aumenta a precisão em 20%. Envenena o alvo em 2% por 1 turno. Queima o alvo em 1% por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 439,
+        "id": "wpn_988",
+        "fields": {
+          "name": {
+            "source": "Bloodstain Blade",
+            "pt": "Lâmina Manchada de Sangue"
+          },
+          "description": {
+            "source": "Increases accuracy by 25% and senjutsu damage by 5%. Has 70% chance to inflict bloodfeed on successful weapon attack. (Bloodfeed: Recovers 15% of damage dealt as HP after attacking)",
+            "pt": "Aumenta a precisão em 25% e o dano de senjutsu em 5%. Tem 70% de chance de infligir absorção de sangue após um ataque bem-sucedido com a arma. (Absorção de sangue: recupera 15% do dano causado como HP após atacar)"
+          }
+        }
+      },
+      {
+        "index": 440,
+        "id": "wpn_1343",
+        "fields": {
+          "name": {
+            "source": "Special Curse Kunai",
+            "pt": "Kunai da Maldição Especial"
+          },
+          "description": {
+            "source": "Increase dodge chance by 23%. Increase attack damage by 100% in the next turn after a successful dodge.",
+            "pt": "Aumenta a chance de esquiva em 23%. Aumenta o dano de ataque em 100% no próximo turno após uma esquiva bem-sucedida."
+          }
+        }
+      },
+      {
+        "index": 441,
+        "id": "wpn_1460",
+        "fields": {
+          "name": {
+            "source": "Fierce Ghost Blade",
+            "pt": "Lâmina do Fantasma Feroz"
+          },
+          "description": {
+            "source": "Increase 40% accuracy. Recover 300 HP when each turn start. Recover 8% HP every turn if current CP is less than 50%.",
+            "pt": "Aumenta a precisão em 40%. Recupera 300 HP no início de cada turno. Recupera 8% do HP a cada turno se o CP atual estiver abaixo de 50%."
+          }
+        }
+      },
+      {
+        "index": 442,
+        "id": "wpn_1461",
+        "fields": {
+          "name": {
+            "source": "Fierce Ghost Shuriken",
+            "pt": "Shuriken do Fantasma Feroz"
+          },
+          "description": {
+            "source": "Increase 30% accuracy. Recover 230 HP when each turn start. Converts 20% of the damage you take to CP damage. (Ratio: 1 CP = 2 HP)",
+            "pt": "Aumenta a precisão em 30%. Recupera 230 HP no início de cada turno. Converte 20% do dano recebido em dano ao CP. (Proporção: 1 CP = 2 HP)"
+          }
+        }
+      },
+      {
+        "index": 443,
+        "id": "wpn_1462",
+        "fields": {
+          "name": {
+            "source": "Fierce Ghost Kusarigama",
+            "pt": "Kusarigama do Fantasma Feroz"
+          },
+          "description": {
+            "source": "Increase 24% accuracy. Recover 150 HP when each turn start. Has 12% chance of inflicting Chaos on target for 1 turn.",
+            "pt": "Aumenta a precisão em 24%. Recupera 150 HP no início de cada turno. Tem 12% de chance de infligir caos ao alvo por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 444,
+        "id": "wpn_1463",
+        "fields": {
+          "name": {
+            "source": "Fierce Ghost Kunai",
+            "pt": "Kunai do Fantasma Feroz"
+          },
+          "description": {
+            "source": "Increase 20% accuracy. Recover 100 HP when each turn start.",
+            "pt": "Aumenta a precisão em 20%. Recupera 100 HP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 445,
+        "id": "wpn_1341",
+        "fields": {
+          "name": {
+            "source": "Chakra Ancestor Scepter",
+            "pt": "Cetro do Ancestral do Chakra"
+          },
+          "description": {
+            "source": "Increases 20% accuracy and dodge chance by 10%.",
+            "pt": "Aumenta a precisão em 20% e a chance de esquiva em 10%."
+          }
+        }
+      },
+      {
+        "index": 446,
+        "id": "wpn_95",
+        "fields": {
+          "name": {
+            "source": "Handle Paper Fans",
+            "pt": "Leques de Papel com Cabo"
+          },
+          "description": {
+            "source": "Increase accuracy 25%. Recover HP by 150 hp every turn.",
+            "pt": "Aumenta a precisão em 25%. Recupera 150 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 447,
+        "id": "wpn_92",
+        "fields": {
+          "name": {
+            "source": "Steel Strike Sword",
+            "pt": "Espada do Golpe de Aço"
+          },
+          "description": {
+            "source": "Increase accuracy 25%. Recover HP by 150 every turn and reduce damage taken by 100.",
+            "pt": "Aumenta a precisão em 25%. Recupera 150 HP a cada turno e reduz o dano recebido em 100."
+          }
+        }
+      },
+      {
+        "index": 448,
+        "id": "wpn_91",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy 25%. Recover HP by 150 every turn and increase all attack damage by 100.",
+            "pt": "Aumenta a precisão em 25%. Recupera 150 HP a cada turno e aumenta o dano de todos os ataques em 100."
+          }
+        }
+      },
+      {
+        "index": 449,
+        "id": "wpn_99",
+        "fields": {
+          "name": {
+            "source": "Iron Ring Broadsword",
+            "pt": "Espada Larga com Anel de Ferro"
+          },
+          "description": {
+            "source": "Increase accuracy 25%. Recover HP and CP by 150 every turn.",
+            "pt": "Aumenta a precisão em 25%. Recupera 150 HP e CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 450,
+        "id": "wpn_1480",
+        "fields": {
+          "name": {
+            "source": "Fire Demon Katana",
+            "pt": "Katana do Demônio de Fogo"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Reduce target 3% HP on every successful weapon attack. Has 60% chance to inflict bloodfeed - recover HP after attack. (Amount: 35% of the attack damage)",
+            "pt": "Aumenta a precisão em 20%. Reduz 3% do HP do alvo a cada ataque bem-sucedido com a arma. Tem 60% de chance de infligir absorção de sangue - recupera HP após atacar. (Quantidade: 35% do dano do ataque)"
+          }
+        }
+      },
+      {
+        "index": 451,
+        "id": "wpn_1481",
+        "fields": {
+          "name": {
+            "source": "Tsunami Sword",
+            "pt": "Espada Tsunami"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Recover HP by 5% every turn. Reduces 6% of the target's max CP on every successful weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Recupera 5% do HP a cada turno. Reduz 6% do CP máximo do alvo a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 452,
+        "id": "wpn_1482",
+        "fields": {
+          "name": {
+            "source": "Whirlwind Shuriken",
+            "pt": "Shuriken do Redemoinho"
+          },
+          "description": {
+            "source": "Increase accuracy by 20% and agility by 1. Inflicts 'Bleeding' status on every successful weapon attack. (Increases damage taken by 25% for 2 turns)",
+            "pt": "Aumenta a precisão em 20% e a agilidade em 1. Inflige o estado 'Sangramento' a cada ataque bem-sucedido com a arma. (Aumenta o dano recebido em 25% por 2 turnos)"
+          }
+        }
+      },
+      {
+        "index": 453,
+        "id": "wpn_1483",
+        "fields": {
+          "name": {
+            "source": "Black Thunder Axe",
+            "pt": "Machado do Trovão Negro"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. When each turn start with HP less than 20%, increase critical rate 40% for 1 turn. Has 60% chance to increase 30% critical rate when being attacked (1 turn).",
+            "pt": "Aumenta a precisão em 20%. Ao iniciar um turno com HP abaixo de 20%, aumenta a taxa de crítico em 40% por 1 turno. Tem 60% de chance de aumentar a taxa de crítico em 30% ao receber um ataque (1 turno)."
+          }
+        }
+      },
+      {
+        "index": 454,
+        "id": "wpn_1484",
+        "fields": {
+          "name": {
+            "source": "Rock Hill Cudgel",
+            "pt": "Clava da Colina Rochosa"
+          },
+          "description": {
+            "source": "Increases accuracy by 20%. Reduce 200 HP damage taken. Weaken enemy upon successful weapon attack - reduce 300 HP damage for 1 turn.",
+            "pt": "Aumenta a precisão em 20%. Reduz o dano recebido ao HP em 200. Enfraquece o inimigo após um ataque bem-sucedido com a arma - reduz o dano ao HP em 300 por 1 turno."
+          }
+        }
       }
     ],
     "pending": [
       "wpn_01 name is Test in actual fork; retain pending review",
       "public/game_data/56 distinct version not selected yet",
       "compressed library.bin files not regenerated; client display not tested",
-      "verify all name comparisons in server/client before release"
+      "verify all name comparisons in server/client before release",
+      "wpn_562 Test and wpn_1765 Dev's Weapon names retained pending internal-item review."
     ]
   },
   "notes": [
