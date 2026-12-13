@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 585,
-    "changed_fields": 1056,
-    "next_index": 585,
+    "reviewed_records": 625,
+    "changed_fields": 1128,
+    "next_index": 625,
     "entries": [
       {
         "index": 0,
@@ -7750,6 +7750,534 @@
             "pt": "Arma especial de Ano-Novo."
           }
         }
+      },
+      {
+        "index": 585,
+        "id": "wpn_2084",
+        "fields": {
+          "name": {
+            "source": "Lighter Saber",
+            "pt": "Sabre Isqueiro"
+          },
+          "description": {
+            "source": "Burn target HP by 2% for 1 turns.",
+            "pt": "Queima 2% do HP do alvo por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 586,
+        "id": "wpn_2085",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 25% and increase max HP by 1000",
+            "pt": "Aumenta a precisão em 25% e o HP máximo em 1000."
+          }
+        }
+      },
+      {
+        "index": 587,
+        "id": "wpn_2086",
+        "fields": {
+          "name": {
+            "source": "Black Allende Katana",
+            "pt": "Katana Allende Negra"
+          },
+          "description": {
+            "source": "Increase accuracy by 20% and inflict 'Blaze' by 4% for 2 turns",
+            "pt": "Aumenta a precisão em 20% e inflige Chamas de 4% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 588,
+        "id": "wpn_2087",
+        "fields": {
+          "name": {
+            "source": "Rose Staff",
+            "pt": "Cajado de Rosas"
+          },
+          "description": {
+            "source": "Increase accuracy by 15% and reduce CP instantly by 10% upon successful weapon attack",
+            "pt": "Aumenta a precisão em 15% e reduz instantaneamente o CP em 10% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 589,
+        "id": "wpn_2088",
+        "fields": {
+          "name": {
+            "source": "Winglove Sword",
+            "pt": "Espada Winglove"
+          },
+          "description": {
+            "source": "Reduce enemy HP by 4% upon successful weapon attack",
+            "pt": "Reduz o HP do inimigo em 4% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 590,
+        "id": "wpn_2089",
+        "fields": {
+          "name": {
+            "source": "Rose Garden Sword",
+            "pt": "Espada do Jardim de Rosas"
+          },
+          "description": {
+            "source": "Increase accuracy by 10% and inflict 'Burn' by 3% for 2 turns",
+            "pt": "Aumenta a precisão em 10% e inflige Queimadura de 3% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 591,
+        "id": "wpn_2090",
+        "fields": {
+          "name": {
+            "source": "Choco Wing Greatsword",
+            "pt": "Espadão de Asas de Chocolate"
+          },
+          "description": {
+            "source": "Increase accuracy by 13% and increase all attack damage by 150",
+            "pt": "Aumenta a precisão em 13% e o dano de todos os ataques em 150."
+          }
+        }
+      },
+      {
+        "index": 592,
+        "id": "wpn_2091",
+        "fields": {
+          "name": {
+            "source": "Mix-Choco Glaive",
+            "pt": "Glaive de Chocolate Misto"
+          },
+          "description": {
+            "source": "Inflict 'Numb' by 28% upon successful weapon attack",
+            "pt": "Inflige Dormência de 28% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 593,
+        "id": "wpn_2092",
+        "fields": {
+          "name": {
+            "source": "Mix-Choco Shuriken",
+            "pt": "Shuriken de Chocolate Misto"
+          },
+          "description": {
+            "source": "Inflict 'Bleeding' by 25% upon successful weapon attack. (2 turns)",
+            "pt": "Inflige Sangramento de 25% após um ataque bem-sucedido com a arma. (2 turnos)"
+          }
+        }
+      },
+      {
+        "index": 594,
+        "id": "wpn_2093",
+        "fields": {
+          "name": {
+            "source": "Olympus Black Thunder",
+            "pt": "Trovão Negro do Olimpo"
+          },
+          "description": {
+            "source": "Increase Accuracy by 16% and increase critical chance by 15%",
+            "pt": "Aumenta a precisão em 16% e a chance de crítico em 15%."
+          }
+        }
+      },
+      {
+        "index": 595,
+        "id": "wpn_2094",
+        "fields": {
+          "name": {
+            "source": "Carnival Bachi",
+            "pt": "Bachi de Carnaval"
+          },
+          "description": {
+            "source": "Increase all attack damage by 100",
+            "pt": "Aumenta o dano de todos os ataques em 100."
+          }
+        }
+      },
+      {
+        "index": 596,
+        "id": "wpn_2095",
+        "fields": {
+          "name": {
+            "source": "Quattuor Caeruleum Shuriken",
+            "pt": "Shuriken Quattuor Caeruleum"
+          },
+          "description": {
+            "source": "Increase 12% accuracy. Recover HP by 3% every turn.",
+            "pt": "Aumenta a precisão em 12%. Recupera 3% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 597,
+        "id": "wpn_2096",
+        "fields": {
+          "name": {
+            "source": "Niveus Shuriken",
+            "pt": "Shuriken Niveus"
+          },
+          "description": {
+            "source": "Increase 10% accuracy. Recover HP by 3% every turn. Reduce incoming damage by 100.",
+            "pt": "Aumenta a precisão em 10%. Recupera 3% do HP a cada turno. Reduz o dano recebido em 100."
+          }
+        }
+      },
+      {
+        "index": 598,
+        "id": "wpn_2097",
+        "fields": {
+          "name": {
+            "source": "Ancient Shortsword",
+            "pt": "Espada Curta Antiga"
+          },
+          "description": {
+            "source": "Increase 10% accuracy. Inflict 'Burn' by 2% for 3 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 10%. Inflige Queimadura de 2% por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 599,
+        "id": "wpn_2098",
+        "fields": {
+          "name": {
+            "source": "Green Aura Moonblade",
+            "pt": "Lâmina Lunar de Aura Verde"
+          },
+          "description": {
+            "source": "Increase 12% accuracy. Inflict 'Numb' by 20% for 2 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 12%. Inflige Dormência de 20% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 600,
+        "id": "wpn_2099",
+        "fields": {
+          "name": {
+            "source": "Black Chainless Umbrella",
+            "pt": "Guarda-chuva Negro sem Correntes"
+          },
+          "description": {
+            "source": "Increase 15% accuracy. Recover CP by 4% every turn and reduce incoming damage by 120",
+            "pt": "Aumenta a precisão em 15%. Recupera 4% do CP a cada turno e reduz o dano recebido em 120."
+          }
+        }
+      },
+      {
+        "index": 601,
+        "id": "wpn_2101",
+        "fields": {
+          "name": {
+            "source": "Soulstealer Sickle",
+            "pt": "Foice Ladra de Almas"
+          },
+          "description": {
+            "source": "Increase Accuracy by 15% and reduce 2% HP on weapon attack.",
+            "pt": "Aumenta a precisão em 15% e reduz 2% do HP ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 602,
+        "id": "wpn_2100",
+        "fields": {
+          "name": {
+            "source": "Nine Flower Umbrella",
+            "pt": "Guarda-chuva de Nove Flores"
+          },
+          "description": {
+            "source": "Increase 13% accuracy. Increase all attack damage 8%",
+            "pt": "Aumenta a precisão em 13%. Aumenta o dano de todos os ataques em 8%."
+          }
+        }
+      },
+      {
+        "index": 603,
+        "id": "wpn_2103",
+        "fields": {
+          "name": {
+            "source": "Blue Thunder Glaive",
+            "pt": "Glaive do Trovão Azul"
+          },
+          "description": {
+            "source": "Increase 17% accuracy. Recover HP by 4% every turn and increase max HP by 3%",
+            "pt": "Aumenta a precisão em 17%. Recupera 4% do HP a cada turno e aumenta o HP máximo em 3%."
+          }
+        }
+      },
+      {
+        "index": 604,
+        "id": "wpn_2104",
+        "fields": {
+          "name": {
+            "source": "Dark Lord Shuriken",
+            "pt": "Shuriken do Lorde das Trevas"
+          },
+          "description": {
+            "source": "Increase 14% accuracy. Inflict 'Bleeding' by 20% for 2 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 14%. Inflige Sangramento de 20% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 605,
+        "id": "wpn_2105",
+        "fields": {
+          "name": {
+            "source": "Quinque Caeruleum Shuriken",
+            "pt": "Shuriken Quinque Caeruleum"
+          },
+          "description": {
+            "source": "Increase 16% accuracy and increase damage by 7%.",
+            "pt": "Aumenta a precisão em 16% e o dano em 7%."
+          }
+        }
+      },
+      {
+        "index": 606,
+        "id": "wpn_2106",
+        "fields": {
+          "name": {
+            "source": "Spearclub of Thunder",
+            "pt": "Lança-Clava do Trovão"
+          },
+          "description": {
+            "source": "Increase 14% accuracy and increase dodge chance by 9%",
+            "pt": "Aumenta a precisão em 14% e a chance de esquiva em 9%."
+          }
+        }
+      },
+      {
+        "index": 607,
+        "id": "wpn_2107",
+        "fields": {
+          "name": {
+            "source": "Archangel Sword",
+            "pt": "Espada do Arcanjo"
+          },
+          "description": {
+            "source": "Increase Accuracy by 25%, regen HP by 7% every turn and inflict 'Blind' by 40% for 2 turns for successful weapon attack.",
+            "pt": "Aumenta a precisão em 25%, regenera 7% do HP a cada turno e inflige Cegueira de 40% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 608,
+        "id": "wpn_2108",
+        "fields": {
+          "name": {
+            "source": "Naturia Fan",
+            "pt": "Leque Naturia"
+          },
+          "description": {
+            "source": "Increase Accuracy by 15%. Inflict 'Bleeding' by 30% and inflict 'Burn' by 3% for 2 turns for successful weapon attack.",
+            "pt": "Aumenta a precisão em 15%. Inflige Sangramento de 30% e Queimadura de 3% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 609,
+        "id": "wpn_2109",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 25%. Increase attack damage by 200.",
+            "pt": "Aumenta a precisão em 25%. Aumenta o dano de ataque em 200."
+          }
+        }
+      },
+      {
+        "index": 610,
+        "id": "wpn_2110",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 10%. Restore 100 HP on every successful weapon attack",
+            "pt": "Aumenta a precisão em 10%. Recupera 100 HP a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 611,
+        "id": "wpn_2111",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 15%. Inflict 'Blind' by 10% for 3 turns and Reduce HP by 3% for 1 turn on every successful weapon attack",
+            "pt": "Aumenta a precisão em 15%. Inflige Cegueira de 10% por 3 turnos e reduz o HP em 3% por 1 turno a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 612,
+        "id": "wpn_2112",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 20%. Inflict 'Burn' by 4% and 'Poison' by 2% for 1 turn on every successful weapon attack",
+            "pt": "Aumenta a precisão em 20%. Inflige Queimadura de 4% e Veneno de 2% por 1 turno a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 613,
+        "id": "wpn_2113",
+        "fields": {
+          "name": {
+            "source": "Moonlight Staff",
+            "pt": "Cajado do Luar"
+          },
+          "description": {
+            "source": "Increase 10% accuracy. Recover HP by 5% every turn.",
+            "pt": "Aumenta a precisão em 10%. Recupera 5% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 614,
+        "id": "wpn_2114",
+        "fields": {
+          "name": {
+            "source": "Holy Wanderer Staff",
+            "pt": "Cajado do Peregrino Sagrado"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Have 15% chance to Reduce 500 HP 3 turn after successful weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Tem 15% de chance de reduzir 500 HP por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 615,
+        "id": "wpn_2115",
+        "fields": {
+          "name": {
+            "source": "Scythe of Black Death",
+            "pt": "Foice da Peste Negra"
+          },
+          "description": {
+            "source": "Increase 15% accuracy. Inflict 'Poison' by 3% for 4 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 15%. Inflige Veneno de 3% por 4 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 616,
+        "id": "wpn_2116",
+        "fields": {
+          "name": {
+            "source": "Playful Cloud",
+            "pt": "Nuvem Brincalhona"
+          },
+          "description": {
+            "source": "Increase 20% accuracy. Reduce 330 HP damage taken. Inflict 'Slow' on successful weapon attack. (Agility reduce by 25% for 3 turns)",
+            "pt": "Aumenta a precisão em 20%. Reduz o dano recebido ao HP em 330. Inflige Lentidão após um ataque bem-sucedido com a arma. (Reduz a agilidade em 25% por 3 turnos)"
+          }
+        }
+      },
+      {
+        "index": 617,
+        "id": "wpn_2117",
+        "fields": {
+          "description": {
+            "source": "Reduce damage taken by 75 and recover 50 HP every turn.",
+            "pt": "Reduz o dano recebido em 75 e recupera 50 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 618,
+        "id": "wpn_2118",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 15%. Recover HP by 2% and reduce damage taken by 200.",
+            "pt": "Aumenta a precisão em 15%. Recupera 2% do HP e reduz o dano recebido em 200."
+          }
+        }
+      },
+      {
+        "index": 619,
+        "id": "wpn_2119",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 20%. Reduce damage taken by 20%",
+            "pt": "Aumenta a precisão em 20%. Reduz o dano recebido em 20%."
+          }
+        }
+      },
+      {
+        "index": 620,
+        "id": "wpn_2120",
+        "fields": {
+          "name": {
+            "source": "Wolf Blade",
+            "pt": "Lâmina do Lobo"
+          },
+          "description": {
+            "source": "Increase accuracy by 15%. 30% chance to inflict 'Frozen' for 2 turns.",
+            "pt": "Aumenta a precisão em 15%. Tem 30% de chance de infligir Congelamento por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 621,
+        "id": "wpn_2121",
+        "fields": {
+          "name": {
+            "source": "White Rabbit Sword",
+            "pt": "Espada do Coelho Branco"
+          },
+          "description": {
+            "source": "Increase critical chance 20%.",
+            "pt": "Aumenta a chance de crítico em 20%."
+          }
+        }
+      },
+      {
+        "index": 622,
+        "id": "wpn_2122",
+        "fields": {
+          "name": {
+            "source": "Pink Rabbit Sword",
+            "pt": "Espada do Coelho Rosa"
+          },
+          "description": {
+            "source": "Increase all attack damage by 15%.",
+            "pt": "Aumenta o dano de todos os ataques em 15%."
+          }
+        }
+      },
+      {
+        "index": 623,
+        "id": "wpn_2123",
+        "fields": {
+          "name": {
+            "source": "Double Point Carrot Sword",
+            "pt": "Espada de Cenoura de Ponta Dupla"
+          },
+          "description": {
+            "source": "Increase accuracy by 10%. Inflict 'Slow' by 10% for 2 turns upon successful weapon attack",
+            "pt": "Aumenta a precisão em 10%. Inflige Lentidão de 10% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 624,
+        "id": "wpn_2124",
+        "fields": {
+          "name": {
+            "source": "Carrot Bucket",
+            "pt": "Balde de Cenouras"
+          },
+          "description": {
+            "source": "Increase max HP & CP by 300.",
+            "pt": "Aumenta o HP e o CP máximos em 300."
+          }
+        }
       }
     ],
     "pending": [
@@ -7760,7 +8288,8 @@
       "wpn_562 Test and wpn_1765 Dev's Weapon names retained pending internal-item review.",
       "wpn_1119: original ambiguo atribui recuperacao de HP ao alvo; mantido para revisao no jogo.",
       "Index 521: Deflate Sword Origin has unclear original name; provisional literal translation. Index 544: Baton of Freedom regeneration frequency unspecified in original; not added.",
-      "Indices 556, 560, 575, 578: unclear original terms Disarter, Scarlet Gealm, Thunderblood Scrimmage and Pricess; provisional translations, review with assets."
+      "Indices 556, 560, 575, 578: unclear original terms Disarter, Scarlet Gealm, Thunderblood Scrimmage and Pricess; provisional translations, review with assets.",
+      "Index 587: Blaze translated as Chamas to distinguish from Burn. Index 614: duration wording '500 HP 3 turn' interpreted as duration, verify in game. Index 618: HP recovery frequency unspecified, retained."
     ]
   },
   "notes": [
