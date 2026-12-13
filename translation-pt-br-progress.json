@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 1165,
-    "changed_fields": 2197,
-    "next_index": 1165,
+    "reviewed_records": 1265,
+    "changed_fields": 2391,
+    "next_index": 1265,
     "entries": [
       {
         "index": 0,
@@ -15793,6 +15793,1382 @@
             "pt": "Causa 40 de dano adicional ao HP em todos os ataques."
           }
         }
+      },
+      {
+        "index": 1165,
+        "id": "back_65",
+        "fields": {
+          "name": {
+            "source": "Stuffed Bunny",
+            "pt": "Coelhinho de Pelúcia"
+          },
+          "description": {
+            "source": "Increase Max. HP by 2% and Max. CP by 4%.",
+            "pt": "Aumenta o HP máximo em 2% e o CP máximo em 4%."
+          }
+        }
+      },
+      {
+        "index": 1166,
+        "id": "back_66",
+        "fields": {
+          "name": {
+            "source": "Cupid Wings",
+            "pt": "Asas de Cupido"
+          },
+          "description": {
+            "source": "Increase critical chance 4% and critical damage 10%.",
+            "pt": "Aumenta a chance de crítico em 4% e o dano crítico em 10%."
+          }
+        }
+      },
+      {
+        "index": 1167,
+        "id": "back_67",
+        "fields": {
+          "name": {
+            "source": "Cursed Wings",
+            "pt": "Asas Amaldiçoadas"
+          },
+          "description": {
+            "source": "Use the power of the cursed wings to recover HP and CP by 1% every turn.",
+            "pt": "Usa o poder das asas amaldiçoadas para recuperar 1% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1168,
+        "id": "back_68",
+        "fields": {
+          "name": {
+            "source": "Sealing Pot",
+            "pt": "Pote de Selamento"
+          },
+          "description": {
+            "source": "Increases Max. HP by 4% and recover 3% HP at the start of every turn.",
+            "pt": "Aumenta o HP máximo em 4% e recupera 3% do HP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 1169,
+        "id": "back_350",
+        "fields": {
+          "name": {
+            "source": "Fire Sharin",
+            "pt": "Sharin de Fogo"
+          },
+          "description": {
+            "source": "Increase Agility by 1.",
+            "pt": "Aumenta a agilidade em 1."
+          }
+        }
+      },
+      {
+        "index": 1170,
+        "id": "back_383",
+        "fields": {
+          "name": {
+            "source": "Native Drum",
+            "pt": "Tambor Nativo"
+          },
+          "description": {
+            "source": "5% chance to convert damage taken to HP positively.",
+            "pt": "Tem 5% de chance de converter o dano recebido em recuperação de HP."
+          }
+        }
+      },
+      {
+        "index": 1171,
+        "id": "back_402",
+        "fields": {
+          "name": {
+            "source": "Drum of Euphoria",
+            "pt": "Tambor da Euforia"
+          },
+          "description": {
+            "source": "Recover 3% HP at the start of every turn, and increase dodge by 6%",
+            "pt": "Recupera 3% do HP no início de cada turno e aumenta a chance de esquiva em 6%."
+          }
+        }
+      },
+      {
+        "index": 1172,
+        "id": "back_797",
+        "fields": {
+          "description": {
+            "source": "Opening Packages Limited. Increase Dodge change and All Attack by 5%.",
+            "pt": "Edição limitada dos pacotes de abertura. Aumenta a chance de esquiva e o dano de todos os ataques em 5%."
+          }
+        }
+      },
+      {
+        "index": 1173,
+        "id": "back_73",
+        "fields": {
+          "name": {
+            "source": "Sakura Fan",
+            "pt": "Leque de Sakura"
+          },
+          "description": {
+            "source": "Recover 20 HP and 150 CP at the start of every turn.",
+            "pt": "Recupera 20 HP e 150 CP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 1174,
+        "id": "back_74",
+        "fields": {
+          "name": {
+            "source": "Sakura Dance",
+            "pt": "Dança de Sakura"
+          },
+          "description": {
+            "source": "Increase damage by 3% and max. HP by 4%.",
+            "pt": "Aumenta o dano em 3% e o HP máximo em 4%."
+          }
+        }
+      },
+      {
+        "index": 1175,
+        "id": "back_76",
+        "fields": {
+          "name": {
+            "source": "Paper Umbrella",
+            "pt": "Guarda-Chuva de Papel"
+          },
+          "description": {
+            "source": "Increase dodge by 3%. Reduce damage taken by 80.",
+            "pt": "Aumenta a chance de esquiva em 3%. Reduz o dano recebido em 80."
+          }
+        }
+      },
+      {
+        "index": 1176,
+        "id": "back_72",
+        "fields": {
+          "name": {
+            "source": "Blue Crystal Wings",
+            "pt": "Asas de Cristal Azul"
+          },
+          "description": {
+            "source": "Recover 15% extra CP when charge.",
+            "pt": "Recupera 15% adicionais de CP ao carregar."
+          }
+        }
+      },
+      {
+        "index": 1177,
+        "id": "back_70",
+        "fields": {
+          "description": {
+            "source": "Increase max. CP by 6%",
+            "pt": "Aumenta o CP máximo em 6%."
+          }
+        }
+      },
+      {
+        "index": 1178,
+        "id": "back_69",
+        "fields": {
+          "description": {
+            "source": "Increase max. HP by 3%.",
+            "pt": "Aumenta o HP máximo em 3%."
+          }
+        }
+      },
+      {
+        "index": 1179,
+        "id": "back_79",
+        "fields": {
+          "name": {
+            "source": "Sakura Straw Hat",
+            "pt": "Chapéu de Palha de Sakura"
+          },
+          "description": {
+            "source": "Recovers 2% of user's max HP every turn.",
+            "pt": "Recupera 2% do HP máximo do usuário a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1180,
+        "id": "back_81",
+        "fields": {
+          "name": {
+            "source": "Writing Brush",
+            "pt": "Pincel de Caligrafia"
+          }
+        }
+      },
+      {
+        "index": 1181,
+        "id": "back_77",
+        "fields": {
+          "description": {
+            "source": "Restore HP by 3% and CP by 99 each turn.",
+            "pt": "Recupera 3% do HP e 99 CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1182,
+        "id": "back_75",
+        "fields": {
+          "name": {
+            "source": "Sakura Lucky Bag",
+            "pt": "Saco da Sorte de Sakura"
+          },
+          "description": {
+            "source": "Increase 3% damage, 4% Chance to Freezee Attackers for 1 Turn.",
+            "pt": "Aumenta o dano em 3%. Tem 4% de chance de congelar os atacantes por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 1183,
+        "id": "back_71",
+        "fields": {
+          "name": {
+            "source": "Tail of Kyubi",
+            "pt": "Cauda do Kyubi"
+          },
+          "description": {
+            "source": "Forged with Chakra of the Legendary Tailed Beast, Kyubi. 100% Immune to Burn Effect and Increase 3% Combustion Chance.",
+            "pt": "Forjada com o chakra da lendária besta com cauda, Kyubi. Concede 100% de imunidade ao efeito de Queimadura e aumenta a chance de combustão em 3%."
+          }
+        }
+      },
+      {
+        "index": 1184,
+        "id": "back_78",
+        "fields": {
+          "name": {
+            "source": "Successor Fan",
+            "pt": "Leque do Sucessor"
+          },
+          "description": {
+            "source": "Restore HP & CP by 2%. Has 7% Chance to Freeze enemy who Attacks User (2 Turns)..",
+            "pt": "Recupera 2% do HP e do CP. Tem 7% de chance de congelar o inimigo que atacar o usuário (2 turnos)."
+          }
+        }
+      },
+      {
+        "index": 1185,
+        "id": "back_20",
+        "fields": {
+          "name": {
+            "source": "Hanami Folding Fan",
+            "pt": "Leque Dobrável Hanami"
+          },
+          "description": {
+            "source": "Recovers 3% of user's max HP and CP every turn.",
+            "pt": "Recupera 3% do HP e do CP máximos do usuário a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1186,
+        "id": "back_88",
+        "fields": {
+          "name": {
+            "source": "Mini Goldfish",
+            "pt": "Mini Peixe-Dourado"
+          },
+          "description": {
+            "source": "Reduce damage taken by 100.",
+            "pt": "Reduz o dano recebido em 100."
+          }
+        }
+      },
+      {
+        "index": 1187,
+        "id": "back_94",
+        "fields": {
+          "name": {
+            "source": "Blue Shell",
+            "pt": "Concha Azul"
+          },
+          "description": {
+            "source": "Reduce 100 damage and recover 50 of user's max CP every turn.",
+            "pt": "Reduz o dano em 100 e recupera 50 do CP máximo do usuário a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1188,
+        "id": "back_95",
+        "fields": {
+          "name": {
+            "source": "Red Shell",
+            "pt": "Concha Vermelha"
+          },
+          "description": {
+            "source": "Reduce 100 damage and recover 50 of user's max HP every turn.",
+            "pt": "Reduz o dano em 100 e recupera 50 do HP máximo do usuário a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1189,
+        "id": "back_110",
+        "fields": {
+          "name": {
+            "source": "Gold Wand",
+            "pt": "Varinha de Ouro"
+          },
+          "description": {
+            "source": "Ignore 5% target dodge",
+            "pt": "Ignora 5% da esquiva do alvo."
+          }
+        }
+      },
+      {
+        "index": 1190,
+        "id": "back_128",
+        "fields": {
+          "name": {
+            "source": "Ritual Taiko",
+            "pt": "Taiko Ritual"
+          },
+          "description": {
+            "source": "50% chance to blinds enemies who attacks the user for 2 turns. (5% accuracy reduction)",
+            "pt": "Tem 50% de chance de causar Cegueira aos inimigos que atacarem o usuário por 2 turnos. (Redução de precisão de 5%)"
+          }
+        }
+      },
+      {
+        "index": 1191,
+        "id": "back_238",
+        "fields": {
+          "name": {
+            "source": "Carrot Launcher",
+            "pt": "Lançador de Cenouras"
+          },
+          "description": {
+            "source": "Increase agility by 1. (Easter 2022 Limited Edition).",
+            "pt": "Aumenta a agilidade em 1. (Edição limitada da Páscoa de 2022)."
+          }
+        }
+      },
+      {
+        "index": 1192,
+        "id": "back_239",
+        "fields": {
+          "name": {
+            "source": "Radish Launcher",
+            "pt": "Lançador de Rabanetes"
+          },
+          "description": {
+            "source": "It will fly you to the moon! (Easter 2022 Limited Edition).",
+            "pt": "Vai levar você voando até a Lua! (Edição limitada da Páscoa de 2022)."
+          }
+        }
+      },
+      {
+        "index": 1193,
+        "id": "back_240",
+        "fields": {
+          "name": {
+            "source": "Egg Hunter Basket",
+            "pt": "Cesta do Caçador de Ovos"
+          },
+          "description": {
+            "source": "Increase 6% accuracy. (Easter 2022 Limited Edition).",
+            "pt": "Aumenta a precisão em 6%. (Edição limitada da Páscoa de 2022)."
+          }
+        }
+      },
+      {
+        "index": 1194,
+        "id": "back_295",
+        "fields": {
+          "name": {
+            "source": "Soul of Egg Hunting Beast",
+            "pt": "Alma da Besta Caçadora de Ovos"
+          },
+          "description": {
+            "source": "(Easter 2022 Limited Edition).",
+            "pt": "(Edição limitada da Páscoa de 2022)."
+          }
+        }
+      },
+      {
+        "index": 1195,
+        "id": "back_494",
+        "fields": {
+          "name": {
+            "source": "Carrot Time Bomb",
+            "pt": "Bomba-Relógio de Cenoura"
+          },
+          "description": {
+            "source": "Has 8% chance to freeze enemy who attacks user (1 turn). 'Frozen' target cannot move but damage taken is reduced by 80%.",
+            "pt": "Tem 8% de chance de congelar o inimigo que atacar o usuário (1 turno). O alvo congelado não pode se mover, mas recebe 80% menos dano."
+          }
+        }
+      },
+      {
+        "index": 1196,
+        "id": "back_495",
+        "fields": {
+          "name": {
+            "source": "Colorful Moai Egg",
+            "pt": "Ovo Moai Colorido"
+          },
+          "description": {
+            "source": "Reduce damage taken by 100 and recover 10% extra CP when charge.",
+            "pt": "Reduz o dano recebido em 100 e recupera 10% adicionais de CP ao carregar."
+          }
+        }
+      },
+      {
+        "index": 1197,
+        "id": "back_519",
+        "fields": {
+          "name": {
+            "source": "Little Shikigami",
+            "pt": "Pequeno Shikigami"
+          },
+          "description": {
+            "source": "Increases accuracy by 5%. Adds 80 damage in all of your attacks.",
+            "pt": "Aumenta a precisão em 5%. Causa 80 de dano adicional em todos os seus ataques."
+          }
+        }
+      },
+      {
+        "index": 1198,
+        "id": "back_520",
+        "fields": {
+          "name": {
+            "source": "Triple Taiko",
+            "pt": "Taiko Triplo"
+          },
+          "description": {
+            "source": "Increases Max. HP by 4% and healing power of scrolls by 100%.",
+            "pt": "Aumenta o HP máximo em 4% e o poder de cura dos pergaminhos em 100%."
+          }
+        }
+      },
+      {
+        "index": 1199,
+        "id": "back_521",
+        "fields": {
+          "name": {
+            "source": "Giant Copper Coins",
+            "pt": "Moedas Gigantes de Cobre"
+          },
+          "description": {
+            "source": "Increase Mission gold reward by 30%. (Mission Only)",
+            "pt": "Aumenta a recompensa de ouro das missões em 30%. (Somente em missões)"
+          }
+        }
+      },
+      {
+        "index": 1200,
+        "id": "back_536",
+        "fields": {
+          "name": {
+            "source": "Ronin Idol",
+            "pt": "Ídolo Ronin"
+          },
+          "description": {
+            "source": "Reduce damage taken by 100 and restores 4% of user's max HP.",
+            "pt": "Reduz o dano recebido em 100 e recupera 4% do HP máximo do usuário."
+          }
+        }
+      },
+      {
+        "index": 1201,
+        "id": "back_537",
+        "fields": {
+          "name": {
+            "source": "Ultimate Taiko",
+            "pt": "Taiko Supremo"
+          },
+          "description": {
+            "source": "Recover 120 HP at the start of every turn. Has 15% chance to restrict enemy who attack user for 1 turn. 'Restriction' target will not be able to use ninjutsu skills.",
+            "pt": "Recupera 120 HP no início de cada turno. Tem 15% de chance de infligir Restrição ao inimigo que atacar o usuário por 1 turno. Sob Restrição, o alvo não poderá usar habilidades de ninjutsu."
+          }
+        }
+      },
+      {
+        "index": 1202,
+        "id": "back_538",
+        "fields": {
+          "name": {
+            "source": "Crimson Lanterns",
+            "pt": "Lanternas Carmesim"
+          },
+          "description": {
+            "source": "Increase attack damage by 6%. Has 6% chance to convert damage taken to HP positively.",
+            "pt": "Aumenta o dano dos ataques em 6%. Tem 6% de chance de converter o dano recebido em recuperação de HP."
+          }
+        }
+      },
+      {
+        "index": 1203,
+        "id": "back_547",
+        "fields": {
+          "name": {
+            "source": "Lucky Chess",
+            "pt": "Xadrez da Sorte"
+          },
+          "description": {
+            "source": "Has 5% chance to freeze enemy who attacks user (3 turn). 'Frozen' target cannot move but damage taken is reduced by 80%. Each turn recover 100 HP and 100 CP.",
+            "pt": "Tem 5% de chance de congelar o inimigo que atacar o usuário (3 turnos). O alvo congelado não pode se mover, mas recebe 80% menos dano. Recupera 100 HP e 100 CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1204,
+        "id": "back_641",
+        "fields": {
+          "name": {
+            "source": "Super Rabbit Doll",
+            "pt": "Super Boneco de Coelho"
+          },
+          "description": {
+            "source": "Increase damage by 9%.",
+            "pt": "Aumenta o dano em 9%."
+          }
+        }
+      },
+      {
+        "index": 1205,
+        "id": "back_645",
+        "fields": {
+          "name": {
+            "source": "Twins Sakura",
+            "pt": "Sakuras Gêmeas"
+          },
+          "description": {
+            "source": "Increase purify chance by 3%",
+            "pt": "Aumenta a chance de purificação em 3%."
+          }
+        }
+      },
+      {
+        "index": 1206,
+        "id": "back_667",
+        "fields": {
+          "name": {
+            "source": "Balloon Rabbit Doll",
+            "pt": "Boneco de Coelho de Balão"
+          },
+          "description": {
+            "source": "Has 8% Chance to convert damage taken to HP.",
+            "pt": "Tem 8% de chance de converter o dano recebido em HP."
+          }
+        }
+      },
+      {
+        "index": 1207,
+        "id": "back_720",
+        "fields": {
+          "name": {
+            "source": "Easter Gobi Tail",
+            "pt": "Cauda do Gobi de Páscoa"
+          },
+          "description": {
+            "source": "Increases Max. CP by 12%.",
+            "pt": "Aumenta o CP máximo em 12%."
+          }
+        }
+      },
+      {
+        "index": 1208,
+        "id": "back_721",
+        "fields": {
+          "name": {
+            "source": "Rabbit Lantern",
+            "pt": "Lanterna de Coelho"
+          },
+          "description": {
+            "source": "Increases max CP by 5%. Has 8% Chance to stun target when attack with weapon for 1 turn.",
+            "pt": "Aumenta o CP máximo em 5%. Tem 8% de chance de atordoar o alvo por 1 turno ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 1209,
+        "id": "back_783",
+        "fields": {
+          "name": {
+            "source": "Tick Tock Egg",
+            "pt": "Ovo Tique-Taque"
+          },
+          "description": {
+            "source": "Increases Max. HP by 10% and Max. CP by 10%. Increase purify chance by 4%.",
+            "pt": "Aumenta o HP máximo em 10% e o CP máximo em 10%. Aumenta a chance de purificação em 4%."
+          }
+        }
+      },
+      {
+        "index": 1210,
+        "id": "back_416",
+        "fields": {
+          "name": {
+            "source": "Ninja Bunny Doll",
+            "pt": "Boneco de Coelho Ninja"
+          },
+          "description": {
+            "source": "Increase 2% damage and ignore 3% target's dodge.",
+            "pt": "Aumenta o dano em 2% e ignora 3% da esquiva do alvo."
+          }
+        }
+      },
+      {
+        "index": 1211,
+        "id": "back_417",
+        "fields": {
+          "name": {
+            "source": "Moai Flagon",
+            "pt": "Jarro Moai"
+          },
+          "description": {
+            "source": "Increase Max. HP by 3%. Reduce damage taken by 100.",
+            "pt": "Aumenta o HP máximo em 3%. Reduz o dano recebido em 100."
+          }
+        }
+      },
+      {
+        "index": 1212,
+        "id": "back_428",
+        "fields": {
+          "name": {
+            "source": "Axe Hammer Suit",
+            "pt": "Conjunto de Machado e Martelo"
+          },
+          "description": {
+            "source": "Increase damage and accuracy by 2%. Recover 50 HP at the start of every turn.",
+            "pt": "Aumenta o dano e a precisão em 2%. Recupera 50 HP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 1213,
+        "id": "back_429",
+        "fields": {
+          "name": {
+            "source": "Spiked Blade",
+            "pt": "Lâmina Espinhosa"
+          },
+          "description": {
+            "source": "Increase dodge and critical chance by 2%. Recover 50 HP at the start of every turn.",
+            "pt": "Aumenta a chance de esquiva e de crítico em 2%. Recupera 50 HP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 1214,
+        "id": "back_566",
+        "fields": {
+          "name": {
+            "source": "Pirate Skull Flag",
+            "pt": "Bandeira de Caveira Pirata"
+          },
+          "description": {
+            "source": "Increase 6% purify chance. Reduce damage taken by 5%.",
+            "pt": "Aumenta a chance de purificação em 6%. Reduz o dano recebido em 5%."
+          }
+        }
+      },
+      {
+        "index": 1215,
+        "id": "back_296",
+        "fields": {
+          "name": {
+            "source": "Senior Kari Bagpack",
+            "pt": "Mochila Kari Sênior"
+          },
+          "description": {
+            "source": "Reduce 3% damage taken.",
+            "pt": "Reduz o dano recebido em 3%."
+          }
+        }
+      },
+      {
+        "index": 1216,
+        "id": "back_297",
+        "fields": {
+          "name": {
+            "source": "Dual Blade of Fire",
+            "pt": "Lâmina Dupla de Fogo"
+          },
+          "description": {
+            "source": "Increase 3% damage, recover self 2% HP each turn.",
+            "pt": "Aumenta o dano em 3% e recupera 2% do próprio HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1217,
+        "id": "back_298",
+        "fields": {
+          "name": {
+            "source": "Soul Capturing Hammer",
+            "pt": "Martelo Capturador de Almas"
+          },
+          "description": {
+            "source": "Recover self 2% HP, reduce 3% damage taken.",
+            "pt": "Recupera 2% do próprio HP e reduz o dano recebido em 3%."
+          }
+        }
+      },
+      {
+        "index": 1218,
+        "id": "back_302",
+        "fields": {
+          "name": {
+            "source": "Ishiyama Lantern",
+            "pt": "Lanterna Ishiyama"
+          },
+          "description": {
+            "source": "Reduce damage taken by 49.",
+            "pt": "Reduz o dano recebido em 49."
+          }
+        }
+      },
+      {
+        "index": 1219,
+        "id": "back_303",
+        "fields": {
+          "name": {
+            "source": "Sanmoku Gourd",
+            "pt": "Cabaça Sanmoku"
+          },
+          "description": {
+            "source": "Reduce damage taken by 65.",
+            "pt": "Reduz o dano recebido em 65."
+          }
+        }
+      },
+      {
+        "index": 1220,
+        "id": "back_335",
+        "fields": {
+          "name": {
+            "source": "Tailed Beast Chakra Crystal",
+            "pt": "Cristal de Chakra de Besta com Cauda"
+          },
+          "description": {
+            "source": "Increase damage 3% and reduce damage taken by 3%. Recover 2% HP each turn start.",
+            "pt": "Aumenta o dano em 3% e reduz o dano recebido em 3%. Recupera 2% do HP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 1221,
+        "id": "back_117",
+        "fields": {
+          "name": {
+            "source": "Evil Claw Hammer",
+            "pt": "Martelo da Garra Maligna"
+          },
+          "description": {
+            "source": "Reduce 7 HP damage taken.",
+            "pt": "Reduz o dano recebido ao HP em 7."
+          }
+        }
+      },
+      {
+        "index": 1222,
+        "id": "back_248",
+        "fields": {
+          "name": {
+            "source": "Vertical Light",
+            "pt": "Luz Vertical"
+          },
+          "description": {
+            "source": "Reduce 15 HP damage taken.",
+            "pt": "Reduz o dano recebido ao HP em 15."
+          }
+        }
+      },
+      {
+        "index": 1223,
+        "id": "back_249",
+        "fields": {
+          "name": {
+            "source": "Umiyuki Painted Wood",
+            "pt": "Madeira Pintada Umiyuki"
+          },
+          "description": {
+            "source": "Reduce 24 HP damage taken.",
+            "pt": "Reduz o dano recebido ao HP em 24."
+          }
+        }
+      },
+      {
+        "index": 1224,
+        "id": "back_250",
+        "fields": {
+          "name": {
+            "source": "Peom Fan",
+            "pt": "Leque Peom"
+          },
+          "description": {
+            "source": "Reduce 46 HP damage taken.",
+            "pt": "Reduz o dano recebido ao HP em 46."
+          }
+        }
+      },
+      {
+        "index": 1225,
+        "id": "back_266",
+        "fields": {
+          "name": {
+            "source": "Carnival Jiegu",
+            "pt": "Jiegu de Carnaval"
+          },
+          "description": {
+            "source": "Regen 100 HP and 100 CP every turn.",
+            "pt": "Recupera 100 HP e 100 CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1226,
+        "id": "back_274",
+        "fields": {
+          "name": {
+            "source": "Turkey Tail",
+            "pt": "Cauda de Peru"
+          },
+          "description": {
+            "source": "Regen 200 HP every turn.",
+            "pt": "Recupera 200 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1227,
+        "id": "back_278",
+        "fields": {
+          "name": {
+            "source": "Grand Light Gourd",
+            "pt": "Grande Cabaça de Luz"
+          },
+          "description": {
+            "source": "Increase 3% damage",
+            "pt": "Aumenta o dano em 3%."
+          }
+        }
+      },
+      {
+        "index": 1228,
+        "id": "back_279",
+        "fields": {
+          "name": {
+            "source": "Shogun Badge's Gourd",
+            "pt": "Cabaça do Brasão do Xogum"
+          },
+          "description": {
+            "source": "Increase max HP and CP by 3%",
+            "pt": "Aumenta o HP e o CP máximos em 3%."
+          }
+        }
+      },
+      {
+        "index": 1229,
+        "id": "back_282",
+        "fields": {
+          "name": {
+            "source": "Shadow Twin Blade",
+            "pt": "Lâmina Dupla das Sombras"
+          },
+          "description": {
+            "source": "Increase critical chance by 10%",
+            "pt": "Aumenta a chance de crítico em 10%."
+          }
+        }
+      },
+      {
+        "index": 1230,
+        "id": "back_378",
+        "fields": {
+          "name": {
+            "source": "Bat Back Item",
+            "pt": "Acessório de Costas de Morcego"
+          },
+          "description": {
+            "source": "Back item design with reference from Halloween - Bats. Increase 5% dodge rate and decrease damage 5% at the same time.",
+            "pt": "Acessório de costas inspirado nos morcegos do Halloween. Aumenta a chance de esquiva em 5% e reduz o dano em 5% ao mesmo tempo."
+          }
+        }
+      },
+      {
+        "index": 1231,
+        "id": "back_534",
+        "fields": {
+          "name": {
+            "source": "Mischievous Candy",
+            "pt": "Doce Travesso"
+          },
+          "description": {
+            "source": "Increase accuracy by 3%. Increase healing power of scrolls by 50%.",
+            "pt": "Aumenta a precisão em 3%. Aumenta o poder de cura dos pergaminhos em 50%."
+          }
+        }
+      },
+      {
+        "index": 1232,
+        "id": "back_535",
+        "fields": {
+          "name": {
+            "source": "Horror Scarecrow",
+            "pt": "Espantalho do Horror"
+          },
+          "description": {
+            "source": "Increase attack damage by 5%. Reduce damage taken by 80.",
+            "pt": "Aumenta o dano dos ataques em 5%. Reduz o dano recebido em 80."
+          }
+        }
+      },
+      {
+        "index": 1233,
+        "id": "back_556",
+        "fields": {
+          "name": {
+            "source": "Moonlight's Coffin",
+            "pt": "Caixão do Luar"
+          },
+          "description": {
+            "source": "Has 10% chance to absorb 3% HP of enemy who attack you. Has 10% chance to restrict enemy who attack user for 1 turn. 'Restriction' target will not be able to use ninjutsu skills.",
+            "pt": "Tem 10% de chance de absorver 3% do HP do inimigo que atacar você. Tem 10% de chance de infligir Restrição ao inimigo que atacar o usuário por 1 turno. Sob Restrição, o alvo não poderá usar habilidades de ninjutsu."
+          }
+        }
+      },
+      {
+        "index": 1234,
+        "id": "back_795",
+        "fields": {
+          "name": {
+            "source": "Blue Scarecrow",
+            "pt": "Espantalho Azul"
+          },
+          "description": {
+            "source": "Recovers 10% of the user's max HP every charge. Recover 10% extra CP when charge.",
+            "pt": "Recupera 10% do HP máximo do usuário a cada carregamento. Recupera 10% adicionais de CP ao carregar."
+          }
+        }
+      },
+      {
+        "index": 1235,
+        "id": "back_900",
+        "fields": {
+          "name": {
+            "source": "Red Devil Seal",
+            "pt": "Selo do Demônio Vermelho"
+          },
+          "description": {
+            "source": "13% chance to inflict chaos to enemy for 1 turn.",
+            "pt": "Tem 13% de chance de infligir Caos ao inimigo por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 1236,
+        "id": "back_601",
+        "fields": {
+          "name": {
+            "source": "Venom Ghost",
+            "pt": "Fantasma Venenoso"
+          },
+          "description": {
+            "source": "Has 5% chance to convert damage taken to HP positively. Recover HP by 100 every turn.",
+            "pt": "Tem 5% de chance de converter o dano recebido em recuperação de HP. Recupera 100 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1237,
+        "id": "back_614",
+        "fields": {
+          "name": {
+            "source": "Grave of the Undying",
+            "pt": "Túmulo do Imortal"
+          },
+          "description": {
+            "source": "Increase purify chance by 8%, but decrease agility by 15.",
+            "pt": "Aumenta a chance de purificação em 8%, mas reduz a agilidade em 15."
+          }
+        }
+      },
+      {
+        "index": 1238,
+        "id": "back_652",
+        "fields": {
+          "name": {
+            "source": "Sickle of Fall",
+            "pt": "Foice do Outono"
+          },
+          "description": {
+            "source": "Reduce damage taken by 125.",
+            "pt": "Reduz o dano recebido em 125."
+          }
+        }
+      },
+      {
+        "index": 1239,
+        "id": "back_700",
+        "fields": {
+          "name": {
+            "source": "Shuriken Balloon",
+            "pt": "Balão de Shuriken"
+          },
+          "description": {
+            "source": "Increase 6% purify chance",
+            "pt": "Aumenta a chance de purificação em 6%."
+          }
+        }
+      },
+      {
+        "index": 1240,
+        "id": "back_1448",
+        "fields": {
+          "name": {
+            "source": "Thanksgiving Balloons",
+            "pt": "Balões de Ação de Graças"
+          },
+          "description": {
+            "source": "Increase max HP by 2%",
+            "pt": "Aumenta o HP máximo em 2%."
+          }
+        }
+      },
+      {
+        "index": 1241,
+        "id": "back_275",
+        "fields": {
+          "name": {
+            "source": "Wooden Repeating Crossbow",
+            "pt": "Besta de Repetição de Madeira"
+          },
+          "description": {
+            "source": "Increase damage by 2%",
+            "pt": "Aumenta o dano em 2%."
+          }
+        }
+      },
+      {
+        "index": 1242,
+        "id": "back_276",
+        "fields": {
+          "name": {
+            "source": "Flour Stick",
+            "pt": "Bastão de Farinha"
+          },
+          "description": {
+            "source": "Increase max CP by 2%",
+            "pt": "Aumenta o CP máximo em 2%."
+          }
+        }
+      },
+      {
+        "index": 1243,
+        "id": "back_380",
+        "fields": {
+          "name": {
+            "source": "Smoothbore Musket",
+            "pt": "Mosquete de Cano Liso"
+          },
+          "description": {
+            "source": "Increase 6% damage. Reduce 3% damage taken.",
+            "pt": "Aumenta o dano em 6%. Reduz o dano recebido em 3%."
+          }
+        }
+      },
+      {
+        "index": 1244,
+        "id": "back_381",
+        "fields": {
+          "name": {
+            "source": "Native Horn",
+            "pt": "Chifre Nativo"
+          },
+          "description": {
+            "source": "Increase max CP by 3%, Recover 1% HP every turn.",
+            "pt": "Aumenta o CP máximo em 3% e recupera 1% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1245,
+        "id": "back_539",
+        "fields": {
+          "name": {
+            "source": "Turkey Balloon",
+            "pt": "Balão de Peru"
+          },
+          "description": {
+            "source": "Reduce damage taken by 7%. Recover 4% CP every turn.",
+            "pt": "Reduz o dano recebido em 7%. Recupera 4% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1246,
+        "id": "back_540",
+        "fields": {
+          "name": {
+            "source": "Cornucopia",
+            "pt": "Cornucópia"
+          },
+          "description": {
+            "source": "Increase healing power of scrolls by 100%. Has 6% chance to convert damage taken to HP positively.",
+            "pt": "Aumenta o poder de cura dos pergaminhos em 100%. Tem 6% de chance de converter o dano recebido em recuperação de HP."
+          }
+        }
+      },
+      {
+        "index": 1247,
+        "id": "back_541",
+        "fields": {
+          "name": {
+            "source": "Thanksgiving Candle",
+            "pt": "Vela de Ação de Graças"
+          },
+          "description": {
+            "source": "Increase max CP by 7% and increase 7% Combustion chance.",
+            "pt": "Aumenta o CP máximo em 7% e a chance de combustão em 7%."
+          }
+        }
+      },
+      {
+        "index": 1248,
+        "id": "back_542",
+        "fields": {
+          "name": {
+            "source": "Black Double Gun",
+            "pt": "Arma Dupla Negra"
+          },
+          "description": {
+            "source": "Ignore enemy's dodge rate by 3%. Increase accuracy by 3%.",
+            "pt": "Ignora 3% da chance de esquiva do inimigo. Aumenta a precisão em 3%."
+          }
+        }
+      },
+      {
+        "index": 1249,
+        "id": "back_333",
+        "fields": {
+          "name": {
+            "source": "Champion Cup!",
+            "pt": "Taça do Campeão!"
+          },
+          "description": {
+            "source": "Reduce damage taken by 64",
+            "pt": "Reduz o dano recebido em 64."
+          }
+        }
+      },
+      {
+        "index": 1250,
+        "id": "back_423",
+        "fields": {
+          "name": {
+            "source": "Spirit Flag",
+            "pt": "Bandeira do Espírito"
+          },
+          "description": {
+            "source": "An inspiring banner that boosts the holder's morale. Increase critical chance and dodge rate by 3%.",
+            "pt": "Uma bandeira inspiradora que eleva o moral de seu portador. Aumenta a chance de crítico e de esquiva em 3%."
+          }
+        }
+      },
+      {
+        "index": 1251,
+        "id": "back_424",
+        "fields": {
+          "name": {
+            "source": "World Cup Whistle",
+            "pt": "Apito da Copa do Mundo"
+          },
+          "description": {
+            "source": "Recover 100 CP at the start of every turn and reduces damage taken by 80.",
+            "pt": "Recupera 100 CP no início de cada turno e reduz o dano recebido em 80."
+          }
+        }
+      },
+      {
+        "index": 1252,
+        "id": "back_398",
+        "fields": {
+          "name": {
+            "source": "Sweet Treat",
+            "pt": "Doce Delicioso"
+          },
+          "description": {
+            "source": "Increase critical chance by 2% and dodge rate by 3%.",
+            "pt": "Aumenta a chance de crítico em 2% e a chance de esquiva em 3%."
+          }
+        }
+      },
+      {
+        "index": 1253,
+        "id": "back_397",
+        "fields": {
+          "name": {
+            "source": "Ninja's Stocking",
+            "pt": "Meia do Ninja"
+          },
+          "description": {
+            "source": "Increase 5% Combustion chance and attack damage by 3%.",
+            "pt": "Aumenta a chance de combustão em 5% e o dano dos ataques em 3%."
+          }
+        }
+      },
+      {
+        "index": 1254,
+        "id": "back_384",
+        "fields": {
+          "name": {
+            "source": "Jingle Bell",
+            "pt": "Sino de Natal"
+          },
+          "description": {
+            "source": "Reduce 2% damage taken. Recover 3% HP at the start of every turn.",
+            "pt": "Reduz o dano recebido em 2%. Recupera 3% do HP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 1255,
+        "id": "back_385",
+        "fields": {
+          "name": {
+            "source": "Christmas Stick",
+            "pt": "Bastão de Natal"
+          },
+          "description": {
+            "source": "Increase 1% damage. Recover 3% HP with every Charge.",
+            "pt": "Aumenta o dano em 1%. Recupera 3% do HP a cada carregamento."
+          }
+        }
+      },
+      {
+        "index": 1256,
+        "id": "back_386",
+        "fields": {
+          "name": {
+            "source": "Christmas Wreath",
+            "pt": "Guirlanda de Natal"
+          },
+          "description": {
+            "source": "Increase agility by 1 and Max HP by 1%.",
+            "pt": "Aumenta a agilidade em 1 e o HP máximo em 1%."
+          }
+        }
+      },
+      {
+        "index": 1257,
+        "id": "back_400",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 5% and increase healing power of scrolls by 25%.",
+            "pt": "Aumenta a precisão em 5% e o poder de cura dos pergaminhos em 25%."
+          }
+        }
+      },
+      {
+        "index": 1258,
+        "id": "back_482",
+        "fields": {
+          "name": {
+            "source": "Sack of Hearts",
+            "pt": "Saco de Corações"
+          },
+          "description": {
+            "source": "Cupid's sack of hearts. Recovers 3% HP every turn. Has 5% chance to convert any damage to HP.",
+            "pt": "Saco de corações do Cupido. Recupera 3% do HP a cada turno. Tem 5% de chance de converter qualquer dano em HP."
+          }
+        }
+      },
+      {
+        "index": 1259,
+        "id": "back_484",
+        "fields": {
+          "name": {
+            "source": "Rose Cloak",
+            "pt": "Manto de Rosas"
+          },
+          "description": {
+            "source": "Restores 80 CP at the start of every turn. Converts 8% of damage taken into CP.",
+            "pt": "Recupera 80 CP no início de cada turno. Converte 8% do dano recebido em CP."
+          }
+        }
+      },
+      {
+        "index": 1260,
+        "id": "back_485",
+        "fields": {
+          "name": {
+            "source": "Love of Coffee",
+            "pt": "Amor pelo Café"
+          },
+          "description": {
+            "source": "Prepared with love and empathy. Recovers 100 HP every turn. Increases attack damage by 4%.",
+            "pt": "Preparado com amor e empatia. Recupera 100 HP a cada turno. Aumenta o dano dos ataques em 4%."
+          }
+        }
+      },
+      {
+        "index": 1261,
+        "id": "back_486",
+        "fields": {
+          "name": {
+            "source": "Cupid's Flying Envelop",
+            "pt": "Envelope Voador do Cupido"
+          },
+          "description": {
+            "source": "A message to a far away lover. Reduces damage taken by 60. Increases max HP by 5%.",
+            "pt": "Uma mensagem para um amor distante. Reduz o dano recebido em 60. Aumenta o HP máximo em 5%."
+          }
+        }
+      },
+      {
+        "index": 1262,
+        "id": "back_487",
+        "fields": {
+          "name": {
+            "source": "Charmed Heart",
+            "pt": "Coração Encantado"
+          },
+          "description": {
+            "source": "There's no escaping love. Increases accuracy by 5%. Adds 40 damage in all of your attacks.",
+            "pt": "Não há como escapar do amor. Aumenta a precisão em 5%. Causa 40 de dano adicional em todos os seus ataques."
+          }
+        }
+      },
+      {
+        "index": 1263,
+        "id": "back_318",
+        "fields": {
+          "name": {
+            "source": "Ocean Ring",
+            "pt": "Anel do Oceano"
+          },
+          "description": {
+            "source": "Increase 1% accuracy. Additional 20 HP damage upon all attack",
+            "pt": "Aumenta a precisão em 1%. Causa 20 de dano adicional ao HP em todos os ataques."
+          }
+        }
+      },
+      {
+        "index": 1264,
+        "id": "back_319",
+        "fields": {
+          "name": {
+            "source": "Chakra Magatama",
+            "pt": "Magatama de Chakra"
+          },
+          "description": {
+            "source": "Increase 2% accuracy. Additional 40 HP damage upon all attack.",
+            "pt": "Aumenta a precisão em 2%. Causa 40 de dano adicional ao HP em todos os ataques."
+          }
+        }
       }
     ],
     "pending": [
@@ -15817,7 +17193,8 @@
       "Batch 21: S35/S36 duplicate Demon Shark Blade name retained with distinct season labels; S8 CP owner unspecified; S33 Numb trigger unspecified; fixed burn and freeze mitigation values preserved.",
       "Batch 22: Shadow War=Guerra das Sombras, Crew=Equipe provisional UI labels; wpn_6083 S46 name/S45 description mismatch preserved; wpn_7010 reversed HP/CP ratio preserved; wpn_7009 Blaze=Chamas distinct from Burn; wpn_8011 Dwan spelling retained; wpn_8004 Transform and wpn_8009 parry provisional; unspecified triggers not added.",
       "Batch 23: Rewind=Retrocesso, combustion=combustão and concentration=Concentração provisional UI terms; wpn_8036 two independent block chances retained; wpn_8053/wpn_8054 duplicate source names retained; wpn_8057 partial dodge wording and wpn_8060 accuracy conditions retained; wpn_8047/8050 fixed or percentage bleeding values preserved.",
-      "Batch 24: duplicate original names wpn_8076/8077 retained; Umbra, Sharin, Jyubi and Yuanyang Yue proper terms retained; Chaos=Caos, charge=carregamento provisional; back_58 source does not specify damage direction, preserved; back_49 fixed HP and back_54 unspecified conversion amount preserved."
+      "Batch 24: duplicate original names wpn_8076/8077 retained; Umbra, Sharin, Jyubi and Yuanyang Yue proper terms retained; Chaos=Caos, charge=carregamento provisional; back_58 source does not specify damage direction, preserved; back_49 fixed HP and back_54 unspecified conversion amount preserved.",
+      "Batch 25: back_81 empty description preserved; Aka-Tsuki, Sakura Wah, Hanagara Dama/Hagoita, Peom, Kari, Sharin, Kyubi and Gobi spellings retained; back_78/536/298 recovery frequency unspecified; back_94/95 wording '50 of user's max' retained without inventing percent; back_378 unspecified damage direction preserved; back_900 trigger unspecified; back_797 Opening Packages and back_428 Axe Hammer Suit provisional names; charge wording provisional."
     ]
   },
   "notes": [
