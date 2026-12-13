@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 675,
-    "changed_fields": 1224,
-    "next_index": 675,
+    "reviewed_records": 705,
+    "changed_fields": 1282,
+    "next_index": 705,
     "entries": [
       {
         "index": 0,
@@ -8962,6 +8962,418 @@
             "pt": "Aumenta a precisão em 40%. Sempre que o usuário desta arma acerta um golpe crítico, inflige Hemorragia de 4% ao inimigo por 4 turnos. (Hemorragia: reduz o HP máximo do inimigo)"
           }
         }
+      },
+      {
+        "index": 675,
+        "id": "wpn_2175",
+        "fields": {
+          "name": {
+            "source": "Mysterious Bone Sword",
+            "pt": "Espada de Osso Misteriosa"
+          },
+          "description": {
+            "source": "Increase accuracy by 32% and inflict Burning by 2% for 5 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 32% e inflige Queimadura de 2% por 5 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 676,
+        "id": "wpn_2176",
+        "fields": {
+          "name": {
+            "source": "Blood Aura Sword",
+            "pt": "Espada de Aura Sanguínea"
+          },
+          "description": {
+            "source": "Increase 30% accuracy and 80% chance to drain 2% enemy HP after successful weapon attack.",
+            "pt": "Aumenta a precisão em 30% e tem 80% de chance de drenar 2% do HP do inimigo após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 677,
+        "id": "wpn_2177",
+        "fields": {
+          "name": {
+            "source": "Pigsy Chainsaw",
+            "pt": "Motosserra de Pigsy"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Increase all attack damage by 200 and reduce 4% enemy max HP after successful weapon attack.",
+            "pt": "Aumenta a precisão em 25%. Aumenta o dano de todos os ataques em 200 e reduz 4% do HP máximo do inimigo após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 678,
+        "id": "wpn_2178",
+        "fields": {
+          "name": {
+            "source": "Scythe of Black Angel",
+            "pt": "Foice do Anjo Negro"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Recover HP by 6% when current hp less than 80% and inflict 'Poison' by 4% enemy max HP for 3 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 25%. Recupera 6% do HP quando o HP atual é inferior a 80% e inflige Veneno de 4% do HP máximo do inimigo por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 679,
+        "id": "wpn_2179",
+        "fields": {
+          "name": {
+            "source": "Psycho Axe",
+            "pt": "Machado Psicótico"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Reduce damage taken by 100 and reduce 3% enemy max HP for 3 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 25%. Reduz o dano recebido em 100 e reduz 3% do HP máximo do inimigo por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 680,
+        "id": "wpn_2180",
+        "fields": {
+          "name": {
+            "source": "Black Sword of Bone",
+            "pt": "Espada Negra de Osso"
+          },
+          "description": {
+            "source": "Increase accuracy by 40%. Inflict 'darkness' by 35% for 2 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 40%. Inflige Escuridão de 35% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 681,
+        "id": "wpn_2181",
+        "fields": {
+          "name": {
+            "source": "Talon of Beast",
+            "pt": "Garra da Fera"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Inflict 'Bloodfeed' by 80% after successful weapon attack.",
+            "pt": "Aumenta a precisão em 25%. Inflige absorção de sangue de 80% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 682,
+        "id": "wpn_2182",
+        "fields": {
+          "name": {
+            "source": "Staff of Mysterious Creature",
+            "pt": "Cajado da Criatura Misteriosa"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. 'Blind' enemy by 35% and 25% chance to inflict 'Internal Injury' for 2 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 35%. Inflige Cegueira de 35% ao inimigo e tem 25% de chance de infligir Lesão Interna por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 683,
+        "id": "wpn_2183",
+        "fields": {
+          "name": {
+            "source": "Blade of Sealed Beast",
+            "pt": "Lâmina da Fera Selada"
+          }
+        }
+      },
+      {
+        "index": 684,
+        "id": "wpn_2184",
+        "fields": {
+          "name": {
+            "source": "Hopper Dagger",
+            "pt": "Adaga Hopper"
+          },
+          "description": {
+            "source": "Increase accuracy 40%. Inflict 'Infection' effect upon weapon attack by 5% for 3 turns. (Infection effect : Reduce enemy max hp overtime and reduce their attack damage by 40%.)",
+            "pt": "Aumenta a precisão em 40%. Inflige o efeito Infecção de 5% por 3 turnos ao atacar com a arma. (Efeito Infecção: reduz o HP máximo do inimigo ao longo do tempo e reduz o dano de seus ataques em 40%.)"
+          }
+        }
+      },
+      {
+        "index": 685,
+        "id": "wpn_2185",
+        "fields": {
+          "name": {
+            "source": "Harvest Sickle",
+            "pt": "Foice da Colheita"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Inflict Poison 4% for 2 turn when succesfull weapon attack.",
+            "pt": "Aumenta a precisão em 30%. Inflige Veneno de 4% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 686,
+        "id": "wpn_2186",
+        "fields": {
+          "name": {
+            "source": "Botanical Staff",
+            "pt": "Cajado Botânico"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Increase max CP by 600 and increase purify chance by 6%.",
+            "pt": "Aumenta a precisão em 35%. Aumenta o CP máximo em 600 e a chance de purificação em 6%."
+          }
+        }
+      },
+      {
+        "index": 687,
+        "id": "wpn_2187",
+        "fields": {
+          "name": {
+            "source": "Fruit Garden Rapier",
+            "pt": "Rapieira do Pomar"
+          },
+          "description": {
+            "source": "Increase accuracy by 20% and increase all attack damage by 220.",
+            "pt": "Aumenta a precisão em 20% e o dano de todos os ataques em 220."
+          }
+        }
+      },
+      {
+        "index": 688,
+        "id": "wpn_2188",
+        "fields": {
+          "name": {
+            "source": "Nature Driller",
+            "pt": "Perfurador da Natureza"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. 30% chance to inflict Chaos to enemy when succesfull weapon attack for 2 turn.",
+            "pt": "Aumenta a precisão em 35%. Tem 30% de chance de infligir Caos ao inimigo por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 689,
+        "id": "wpn_2189",
+        "fields": {
+          "name": {
+            "source": "Sword of Night",
+            "pt": "Espada da Noite"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. 50% chance to clear enemy positive status with weapon attack. Instan reduce enemy max HP by 4% upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 35%. Tem 50% de chance de remover os efeitos de estado positivos do inimigo ao atacar com a arma. Reduz instantaneamente o HP máximo do inimigo em 4% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 690,
+        "id": "wpn_2190",
+        "fields": {
+          "name": {
+            "source": "Christmas Battle Fan",
+            "pt": "Leque de Batalha Natalino"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Regen HP by 3% and reduce damage taken by 6%.",
+            "pt": "Aumenta a precisão em 25%. Regenera 3% do HP e reduz o dano recebido em 6%."
+          }
+        }
+      },
+      {
+        "index": 691,
+        "id": "wpn_2191",
+        "fields": {
+          "name": {
+            "source": "Christmas Battle Fan II",
+            "pt": "Leque de Batalha Natalino II"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Regen HP by 5% and reduce damage taken by 10%.",
+            "pt": "Aumenta a precisão em 30%. Regenera 5% do HP e reduz o dano recebido em 10%."
+          }
+        }
+      },
+      {
+        "index": 692,
+        "id": "wpn_2192",
+        "fields": {
+          "name": {
+            "source": "Fishing Rod",
+            "pt": "Vara de Pesca"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. Increase dodge, combustion, purify by 5%.",
+            "pt": "Aumenta a precisão em 25%. Aumenta a esquiva, a combustão e a purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 693,
+        "id": "wpn_2193",
+        "fields": {
+          "name": {
+            "source": "Frozen Cold Katana",
+            "pt": "Katana Gélida"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Regen CP by 8% every turn and increase purify chance by 10%",
+            "pt": "Aumenta a precisão em 30%. Regenera 8% do CP a cada turno e aumenta a chance de purificação em 10%."
+          }
+        }
+      },
+      {
+        "index": 694,
+        "id": "wpn_2194",
+        "fields": {
+          "name": {
+            "source": "Christmas Glaive",
+            "pt": "Glaive Natalina"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Reduce damage taken by 60 and recover HP by 3% when being put on a debuff.",
+            "pt": "Aumenta a precisão em 20%. Reduz o dano recebido em 60 e recupera 3% do HP ao receber um efeito negativo."
+          }
+        }
+      },
+      {
+        "index": 695,
+        "id": "wpn_2195",
+        "fields": {
+          "name": {
+            "source": "Snow Star Shuriken",
+            "pt": "Shuriken Estrela de Neve"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%. 35% chance to inflict Frozen for 2 turns when successful weapon attack.",
+            "pt": "Aumenta a precisão em 25%. Tem 35% de chance de infligir Congelamento por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 696,
+        "id": "wpn_2196",
+        "fields": {
+          "name": {
+            "source": "Christmas Hammer",
+            "pt": "Martelo Natalino"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Reduce damage taken by 20%",
+            "pt": "Aumenta a precisão em 30%. Reduz o dano recebido em 20%."
+          }
+        }
+      },
+      {
+        "index": 697,
+        "id": "wpn_2197",
+        "fields": {
+          "name": {
+            "source": "Christmas Toy Sword",
+            "pt": "Espada de Brinquedo Natalina"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%. Recover 120 HP every turn",
+            "pt": "Aumenta a precisão em 30%. Recupera 120 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 698,
+        "id": "wpn_2198",
+        "fields": {
+          "name": {
+            "source": "Snow Bucket",
+            "pt": "Balde de Neve"
+          },
+          "description": {
+            "source": "Increase accuracy by 30% and increase maximum HP by 1100.",
+            "pt": "Aumenta a precisão em 30% e o HP máximo em 1100."
+          }
+        }
+      },
+      {
+        "index": 699,
+        "id": "wpn_2199",
+        "fields": {
+          "name": {
+            "source": "Carol Greatsword",
+            "pt": "Espadão da Canção Natalina"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Inflict 'Burning' to enemy by 5% for 2 turns.",
+            "pt": "Aumenta a precisão em 35%. Inflige Queimadura de 5% ao inimigo por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 700,
+        "id": "wpn_2200",
+        "fields": {
+          "name": {
+            "source": "Shadow Pursuer",
+            "pt": "Perseguidor das Sombras"
+          },
+          "description": {
+            "source": "Increase accuracy by 25%.",
+            "pt": "Aumenta a precisão em 25%."
+          }
+        }
+      },
+      {
+        "index": 701,
+        "id": "wpn_2201",
+        "fields": {
+          "name": {
+            "source": "Curse Katana",
+            "pt": "Katana da Maldição"
+          },
+          "description": {
+            "source": "Increase accuracy by 35%. Burns 6% target's max HP on succesful weapon attack for 3 turns. (Burning)",
+            "pt": "Aumenta a precisão em 35%. Queima 6% do HP máximo do alvo por 3 turnos após um ataque bem-sucedido com a arma. (Queimadura)"
+          }
+        }
+      },
+      {
+        "index": 702,
+        "id": "wpn_2202",
+        "fields": {
+          "description": {
+            "source": "Weapon exclusively just for Fadli Serenity.",
+            "pt": "Arma exclusiva de Fadli Serenity."
+          }
+        }
+      },
+      {
+        "index": 703,
+        "id": "wpn_2203",
+        "fields": {
+          "name": {
+            "source": "Dragon Staff",
+            "pt": "Cajado do Dragão"
+          },
+          "description": {
+            "source": "Increase accuracy by 28%. Recover 2% HP every turn and reduce damage taken by 180.",
+            "pt": "Aumenta a precisão em 28%. Recupera 2% do HP a cada turno e reduz o dano recebido em 180."
+          }
+        }
+      },
+      {
+        "index": 704,
+        "id": "wpn_2204",
+        "fields": {
+          "name": {
+            "source": "Advance Dragon Staff",
+            "pt": "Cajado do Dragão Avançado"
+          },
+          "description": {
+            "source": "Increase accuracy by 33%. Recover 5% HP every turn and reduce damage taken by 280.",
+            "pt": "Aumenta a precisão em 33%. Recupera 5% do HP a cada turno e reduz o dano recebido em 280."
+          }
+        }
       }
     ],
     "pending": [
@@ -8975,7 +9387,8 @@
       "Indices 556, 560, 575, 578: unclear original terms Disarter, Scarlet Gealm, Thunderblood Scrimmage and Pricess; provisional translations, review with assets.",
       "Index 587: Blaze translated as Chamas to distinguish from Burn. Index 614: duration wording '500 HP 3 turn' interpreted as duration, verify in game. Index 618: HP recovery frequency unspecified, retained.",
       "Index 632: Dismantle translated as Desmantelamento provisionally; verify effect terminology in client.",
-      "Indices 646, 668: bloodfeed amount and removal target unspecified in source; preserved. Indices 649, 659, 674: Distract=Distração, Demonic Curse=Maldição Demoníaca, Hemorrhage=Hemorragia (distinct from Bleeding=Sangramento); verify in client."
+      "Indices 646, 668: bloodfeed amount and removal target unspecified in source; preserved. Indices 649, 659, 674: Distract=Distração, Demonic Curse=Maldição Demoníaca, Hemorrhage=Hemorragia (distinct from Bleeding=Sangramento); verify in client.",
+      "Index 682: Internal Injury=Lesão Interna; duration scope ambiguous. Index 683: source description '.' retained. Index 684: Infection=Infecção, verify in client. Indices 690–691: regeneration frequency unspecified, not added. Index 702: exclusive Fadli Weapon name retained."
     ]
   },
   "notes": [
