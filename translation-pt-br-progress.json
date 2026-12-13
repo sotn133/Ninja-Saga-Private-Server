@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 625,
-    "changed_fields": 1128,
-    "next_index": 625,
+    "reviewed_records": 645,
+    "changed_fields": 1167,
+    "next_index": 645,
     "entries": [
       {
         "index": 0,
@@ -8278,6 +8278,282 @@
             "pt": "Aumenta o HP e o CP máximos em 300."
           }
         }
+      },
+      {
+        "index": 625,
+        "id": "wpn_2125",
+        "fields": {
+          "name": {
+            "source": "Egg Glove",
+            "pt": "Luva de Ovo"
+          },
+          "description": {
+            "source": "Reduce damage taken by 70.",
+            "pt": "Reduz o dano recebido em 70."
+          }
+        }
+      },
+      {
+        "index": 626,
+        "id": "wpn_2126",
+        "fields": {
+          "name": {
+            "source": "Staff of Egg Illusion",
+            "pt": "Cajado da Ilusão do Ovo"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Recover HP & CP by 200 every turn.",
+            "pt": "Aumenta a precisão em 20%. Recupera 200 HP e CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 627,
+        "id": "wpn_2127",
+        "fields": {
+          "name": {
+            "source": "Azwar Dagger",
+            "pt": "Adaga Azwar"
+          },
+          "description": {
+            "source": "Increase accuracy by 15%. Has 20% chance to inflict 'Poison' to target by 10% for 2 turns.",
+            "pt": "Aumenta a precisão em 15%. Tem 20% de chance de infligir Veneno de 10% ao alvo por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 628,
+        "id": "wpn_2128",
+        "fields": {
+          "name": {
+            "source": "Wulmar Mace",
+            "pt": "Maça Wulmar"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Inflict 'burn' to target by 3% for 3 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Inflige Queimadura de 3% ao alvo por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 629,
+        "id": "wpn_2129",
+        "fields": {
+          "name": {
+            "source": "Sword of King",
+            "pt": "Espada do Rei"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Reduce target's CP by 300 upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Reduz o CP do alvo em 300 após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 630,
+        "id": "wpn_2130",
+        "fields": {
+          "name": {
+            "source": "Black Mark Sword",
+            "pt": "Espada da Marca Negra"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Inflict Burn and Poison by 4% for 2 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Inflige Queimadura e Veneno de 4% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 631,
+        "id": "wpn_2131",
+        "fields": {
+          "name": {
+            "source": "Dark Forest Shortsword",
+            "pt": "Espada Curta da Floresta Sombria"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Has 30% chances of remove target's positive status effect with weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Tem 30% de chance de remover um efeito de estado positivo do alvo ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 632,
+        "id": "wpn_2132",
+        "fields": {
+          "name": {
+            "source": "Pink Flash Katana",
+            "pt": "Katana do Clarão Rosa"
+          },
+          "description": {
+            "source": "Increase accuracy by 15% and inflict Dismantle for 3 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 15% e inflige Desmantelamento por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 633,
+        "id": "wpn_2133",
+        "fields": {
+          "description": {
+            "source": "Increase accuracy by 16% and kill target instantly when target HP is less than 7%.",
+            "pt": "Aumenta a precisão em 16% e mata o alvo instantaneamente quando seu HP é inferior a 7%."
+          }
+        }
+      },
+      {
+        "index": 634,
+        "id": "wpn_2134",
+        "fields": {
+          "name": {
+            "source": "Sakura Paper Shuriken",
+            "pt": "Shuriken de Papel Sakura"
+          },
+          "description": {
+            "source": "Increase accuracy by 16% and reduce 400 enemy max CP upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 16% e reduz o CP máximo do inimigo em 400 após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 635,
+        "id": "wpn_2135",
+        "fields": {
+          "name": {
+            "source": "Sakura Fan Spear",
+            "pt": "Lança-Leque Sakura"
+          },
+          "description": {
+            "source": "Increase accuracy by 16% and ignore enemy dodge rate by 10%.",
+            "pt": "Aumenta a precisão em 16% e ignora 10% da taxa de esquiva do inimigo."
+          }
+        }
+      },
+      {
+        "index": 636,
+        "id": "wpn_2136",
+        "fields": {
+          "name": {
+            "source": "Sakura Baton",
+            "pt": "Bastão Sakura"
+          },
+          "description": {
+            "source": "Increase accuracy by 17% and recover HP & CP by 5% every turn",
+            "pt": "Aumenta a precisão em 17% e recupera 5% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 637,
+        "id": "wpn_2137",
+        "fields": {
+          "name": {
+            "source": "Sakura Gunbai",
+            "pt": "Gunbai Sakura"
+          },
+          "description": {
+            "source": "Increase accuracy by 16% and reduce 3% enemy max HP upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 16% e reduz o HP máximo do inimigo em 3% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 638,
+        "id": "wpn_2138",
+        "fields": {
+          "name": {
+            "source": "Black Gunbai",
+            "pt": "Gunbai Negro"
+          },
+          "description": {
+            "source": "Increase accuracy 15%. Inflict Burn by 4% and reduce 200 CP for 2 turns after successful weapon attack.",
+            "pt": "Aumenta a precisão em 15%. Inflige Queimadura de 4% e reduz 200 CP por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 639,
+        "id": "wpn_2139",
+        "fields": {
+          "name": {
+            "source": "Sakura Kunai",
+            "pt": "Kunai Sakura"
+          },
+          "description": {
+            "source": "Increase accuracy by 20%. Recover 170 HP upon each successful weapon attack.",
+            "pt": "Aumenta a precisão em 20%. Recupera 170 HP a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 640,
+        "id": "wpn_2140",
+        "fields": {
+          "name": {
+            "source": "Sakura Kunai II",
+            "pt": "Kunai Sakura II"
+          },
+          "description": {
+            "source": "Increase accuracy by 23%. Recover 430 HP upon each successful weapon attack.",
+            "pt": "Aumenta a precisão em 23%. Recupera 430 HP a cada ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 641,
+        "id": "wpn_2141",
+        "fields": {
+          "name": {
+            "source": "Red Lightning Sakura Naginata",
+            "pt": "Naginata Sakura do Relâmpago Vermelho"
+          },
+          "description": {
+            "source": "Increase accuracy by 30%",
+            "pt": "Aumenta a precisão em 30%."
+          }
+        }
+      },
+      {
+        "index": 642,
+        "id": "wpn_2142",
+        "fields": {
+          "name": {
+            "source": "White Heavenly Shortsword",
+            "pt": "Espada Curta Celestial Branca"
+          },
+          "description": {
+            "source": "Increase 25% accuracy. Inflict Blind by 35% for 3 turns upon successful weapon attack.",
+            "pt": "Aumenta a precisão em 25%. Inflige Cegueira de 35% por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 643,
+        "id": "wpn_2143",
+        "fields": {
+          "name": {
+            "source": "Crescent Moon Dagger",
+            "pt": "Adaga da Lua Crescente"
+          },
+          "description": {
+            "source": "Increase accuracy by 30% and reduce damage taken by 30%.",
+            "pt": "Aumenta a precisão em 30% e reduz o dano recebido em 30%."
+          }
+        }
+      },
+      {
+        "index": 644,
+        "id": "wpn_2144",
+        "fields": {
+          "name": {
+            "source": "Iron Katana",
+            "pt": "Katana de Ferro"
+          },
+          "description": {
+            "source": "Increase 15% accuracy. Increase all attack damage by 150.",
+            "pt": "Aumenta a precisão em 15%. Aumenta o dano de todos os ataques em 150."
+          }
+        }
       }
     ],
     "pending": [
@@ -8289,7 +8565,8 @@
       "wpn_1119: original ambiguo atribui recuperacao de HP ao alvo; mantido para revisao no jogo.",
       "Index 521: Deflate Sword Origin has unclear original name; provisional literal translation. Index 544: Baton of Freedom regeneration frequency unspecified in original; not added.",
       "Indices 556, 560, 575, 578: unclear original terms Disarter, Scarlet Gealm, Thunderblood Scrimmage and Pricess; provisional translations, review with assets.",
-      "Index 587: Blaze translated as Chamas to distinguish from Burn. Index 614: duration wording '500 HP 3 turn' interpreted as duration, verify in game. Index 618: HP recovery frequency unspecified, retained."
+      "Index 587: Blaze translated as Chamas to distinguish from Burn. Index 614: duration wording '500 HP 3 turn' interpreted as duration, verify in game. Index 618: HP recovery frequency unspecified, retained.",
+      "Index 632: Dismantle translated as Desmantelamento provisionally; verify effect terminology in client."
     ]
   },
   "notes": [
