@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 5110,
-    "changed_fields": 9753,
-    "next_index": 5110,
+    "reviewed_records": 5376,
+    "changed_fields": 10285,
+    "next_index": 5376,
     "entries": [
       {
         "index": 0,
@@ -69686,6 +69686,3730 @@
             "pt": "Penteado limitado do evento de Natal."
           }
         }
+      },
+      {
+        "index": 5110,
+        "id": "hair_2249_0",
+        "fields": {
+          "name": {
+            "source": "Traditional Chinese Hairstyle",
+            "pt": "Penteado Tradicional Chinês"
+          },
+          "description": {
+            "source": "Limited Chinese New Year Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ano Novo Chinês."
+          }
+        }
+      },
+      {
+        "index": 5111,
+        "id": "hair_2249_1",
+        "fields": {
+          "name": {
+            "source": "Traditional Chinese Hairstyle",
+            "pt": "Penteado Tradicional Chinês"
+          },
+          "description": {
+            "source": "Limited Chinese New Year Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ano Novo Chinês."
+          }
+        }
+      },
+      {
+        "index": 5112,
+        "id": "hair_2250_0",
+        "fields": {
+          "name": {
+            "source": "Chinese Festival Hairstyle",
+            "pt": "Penteado de Festival Chinês"
+          },
+          "description": {
+            "source": "Limited Chinese New Year Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ano Novo Chinês."
+          }
+        }
+      },
+      {
+        "index": 5113,
+        "id": "hair_2250_1",
+        "fields": {
+          "name": {
+            "source": "Chinese Festival Hairstyle",
+            "pt": "Penteado de Festival Chinês"
+          },
+          "description": {
+            "source": "Limited Chinese New Year Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ano Novo Chinês."
+          }
+        }
+      },
+      {
+        "index": 5114,
+        "id": "hair_2251_0",
+        "fields": {
+          "name": {
+            "source": "Snake Believer Hairstyle",
+            "pt": "Penteado do Devoto da Serpente"
+          },
+          "description": {
+            "source": "Limited Chinese New Year Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ano Novo Chinês."
+          }
+        }
+      },
+      {
+        "index": 5115,
+        "id": "hair_2251_1",
+        "fields": {
+          "name": {
+            "source": "Snake Believer Hairstyle",
+            "pt": "Penteado do Devoto da Serpente"
+          },
+          "description": {
+            "source": "Limited Chinese New Year Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ano Novo Chinês."
+          }
+        }
+      },
+      {
+        "index": 5116,
+        "id": "hair_2252_0",
+        "fields": {
+          "name": {
+            "source": "Desert Dweller Bandana",
+            "pt": "Bandana do Habitante do Deserto"
+          },
+          "description": {
+            "source": "Desert Dweller Hairstyle from Exotic Package.",
+            "pt": "Penteado do Habitante do Deserto do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 5117,
+        "id": "hair_2252_1",
+        "fields": {
+          "name": {
+            "source": "Desert Dweller Bandana",
+            "pt": "Bandana do Habitante do Deserto"
+          },
+          "description": {
+            "source": "Desert Dweller Hairstyle from Exotic Package.",
+            "pt": "Penteado do Habitante do Deserto do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 5118,
+        "id": "hair_2253_0",
+        "fields": {
+          "name": {
+            "source": "Mad Hatter Special Hat",
+            "pt": "Chapéu Especial do Chapeleiro Maluco"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5119,
+        "id": "hair_2253_1",
+        "fields": {
+          "name": {
+            "source": "Mad Alice Hairstyle",
+            "pt": "Penteado da Alice Maluca"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5120,
+        "id": "hair_2254_0",
+        "fields": {
+          "name": {
+            "source": "Couple Greed Hairstyle (Male)",
+            "pt": "Penteado do Casal da Ganância (Masculino)"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5121,
+        "id": "hair_2254_1",
+        "fields": {
+          "name": {
+            "source": "Couple Greed Hairstyle (Female)",
+            "pt": "Penteado do Casal da Ganância (Feminino)"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5122,
+        "id": "hair_2255_0",
+        "fields": {
+          "name": {
+            "source": "Chesire Hat",
+            "pt": "Chapéu Chesire"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5123,
+        "id": "hair_2255_1",
+        "fields": {
+          "name": {
+            "source": "Chesire Hat",
+            "pt": "Chapéu Chesire"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5124,
+        "id": "hair_2256_0",
+        "fields": {
+          "name": {
+            "source": "Magic Wonderland Hairstyle",
+            "pt": "Penteado do País das Maravilhas Mágico"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5125,
+        "id": "hair_2256_1",
+        "fields": {
+          "name": {
+            "source": "Magic Wonderland Hairstyle",
+            "pt": "Penteado do País das Maravilhas Mágico"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5126,
+        "id": "hair_2257_0",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 1 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 1"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5127,
+        "id": "hair_2257_1",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 1 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 1"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5128,
+        "id": "hair_2258_0",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 2 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 2"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5129,
+        "id": "hair_2258_1",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 2 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 2"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5130,
+        "id": "hair_2259_0",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 3 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 3"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5131,
+        "id": "hair_2259_1",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 3 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 3"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5132,
+        "id": "hair_2260_0",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 4 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 4"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5133,
+        "id": "hair_2260_1",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 4 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 4"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5134,
+        "id": "hair_2261_0",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 5 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 5"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5135,
+        "id": "hair_2261_1",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 5 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 5"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5136,
+        "id": "hair_2262_0",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 6 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 6"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5137,
+        "id": "hair_2262_1",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 6 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 6"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5138,
+        "id": "hair_2263_0",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 7 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 7"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5139,
+        "id": "hair_2263_1",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 7 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 7"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5140,
+        "id": "hair_2264_0",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 8 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 8"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5141,
+        "id": "hair_2264_1",
+        "fields": {
+          "name": {
+            "source": "Wonderland Valentine 8 Hairstyle",
+            "pt": "Penteado de Dia dos Namorados do País das Maravilhas 8"
+          },
+          "description": {
+            "source": "Limited Valentine Event Hairstyle.",
+            "pt": "Penteado limitado do evento do Dia dos Namorados."
+          }
+        }
+      },
+      {
+        "index": 5142,
+        "id": "hair_2265_0",
+        "fields": {
+          "name": {
+            "source": "Guardian King of the North Hairstyle",
+            "pt": "Penteado do Rei Guardião do Norte"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5143,
+        "id": "hair_2265_1",
+        "fields": {
+          "name": {
+            "source": "Guardian King of the North Hairstyle",
+            "pt": "Penteado do Rei Guardião do Norte"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5144,
+        "id": "hair_2266_0",
+        "fields": {
+          "name": {
+            "source": "Shichifukujin Hairstyle",
+            "pt": "Penteado Shichifukujin"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5145,
+        "id": "hair_2266_1",
+        "fields": {
+          "name": {
+            "source": "Shichifukujin Hairstyle",
+            "pt": "Penteado Shichifukujin"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5146,
+        "id": "hair_2267_0",
+        "fields": {
+          "name": {
+            "source": "God of Prosperity Hairstyle",
+            "pt": "Penteado do Deus da Prosperidade"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5147,
+        "id": "hair_2267_1",
+        "fields": {
+          "name": {
+            "source": "Goddess of Prosperity Hairstyle",
+            "pt": "Penteado da Deusa da Prosperidade"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5148,
+        "id": "hair_2268_0",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 1 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 1"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5149,
+        "id": "hair_2268_1",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 1 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 1"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5150,
+        "id": "hair_2269_0",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 2 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 2"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5151,
+        "id": "hair_2269_1",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 2 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 2"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5152,
+        "id": "hair_2270_0",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 3 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 3"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5153,
+        "id": "hair_2270_1",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 3 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 3"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5154,
+        "id": "hair_2271_0",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 4 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 4"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5155,
+        "id": "hair_2271_1",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 4 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 4"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5156,
+        "id": "hair_2272_0",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 5 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 5"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5157,
+        "id": "hair_2272_1",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 5 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 5"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5158,
+        "id": "hair_2273_0",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 6 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 6"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5159,
+        "id": "hair_2273_1",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 6 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 6"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5160,
+        "id": "hair_2274_0",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 7 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 7"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5161,
+        "id": "hair_2274_1",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 7 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 7"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5162,
+        "id": "hair_2275_0",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 8 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 8"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5163,
+        "id": "hair_2275_1",
+        "fields": {
+          "name": {
+            "source": "Anniversary Festival 8 Hairstyle",
+            "pt": "Penteado do Festival de Aniversário 8"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5164,
+        "id": "hair_2276_0",
+        "fields": {
+          "name": {
+            "source": "God of Longevity Hairstyle",
+            "pt": "Penteado do Deus da Longevidade"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5165,
+        "id": "hair_2276_1",
+        "fields": {
+          "name": {
+            "source": "Goddess of Longevity Hairstyle",
+            "pt": "Penteado da Deusa da Longevidade"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5166,
+        "id": "hair_2277_0",
+        "fields": {
+          "name": {
+            "source": "God of Popularity Hairstyle",
+            "pt": "Penteado do Deus da Popularidade"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5167,
+        "id": "hair_2277_1",
+        "fields": {
+          "name": {
+            "source": "Goddess of Popularity Hairstyle",
+            "pt": "Penteado da Deusa da Popularidade"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5168,
+        "id": "hair_2278_0",
+        "fields": {
+          "name": {
+            "source": "Demon Emperor Mask",
+            "pt": "Máscara do Imperador Demoníaco"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5169,
+        "id": "hair_2278_1",
+        "fields": {
+          "name": {
+            "source": "Demon Emperor Mask",
+            "pt": "Máscara do Imperador Demoníaco"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5170,
+        "id": "hair_2279_0",
+        "fields": {
+          "name": {
+            "source": "Muslim Ramadhan Hairstyle",
+            "pt": "Penteado Muçulmano do Ramadã"
+          },
+          "description": {
+            "source": "Limited Ramadhan Kareem Event Hairstyle.",
+            "pt": "Penteado limitado do evento Ramadã Kareem."
+          }
+        }
+      },
+      {
+        "index": 5171,
+        "id": "hair_2279_1",
+        "fields": {
+          "name": {
+            "source": "Muslim Ramadhan Hairstyle",
+            "pt": "Penteado Muçulmano do Ramadã"
+          },
+          "description": {
+            "source": "Limited Ramadhan Kareem Event Hairstyle.",
+            "pt": "Penteado limitado do evento Ramadã Kareem."
+          }
+        }
+      },
+      {
+        "index": 5172,
+        "id": "hair_2280_0",
+        "fields": {
+          "name": {
+            "source": "God of Wealth Hairstyle",
+            "pt": "Penteado do Deus da Riqueza"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5173,
+        "id": "hair_2280_1",
+        "fields": {
+          "name": {
+            "source": "Goddess of Wealth Hairstyle",
+            "pt": "Penteado da Deusa da Riqueza"
+          },
+          "description": {
+            "source": "Limited 3rd Anniversary Event Hairstyle.",
+            "pt": "Penteado limitado do evento de 3º aniversário."
+          }
+        }
+      },
+      {
+        "index": 5174,
+        "id": "hair_2281_0",
+        "fields": {
+          "name": {
+            "source": "Eid Ramadhan Hairstyle",
+            "pt": "Penteado Eid do Ramadã"
+          },
+          "description": {
+            "source": "Limited Ramadhan Kareem Event Hairstyle.",
+            "pt": "Penteado limitado do evento Ramadã Kareem."
+          }
+        }
+      },
+      {
+        "index": 5175,
+        "id": "hair_2281_1",
+        "fields": {
+          "name": {
+            "source": "Eid Ramadhan Hairstyle",
+            "pt": "Penteado Eid do Ramadã"
+          },
+          "description": {
+            "source": "Limited Ramadhan Kareem Event Hairstyle.",
+            "pt": "Penteado limitado do evento Ramadã Kareem."
+          }
+        }
+      },
+      {
+        "index": 5176,
+        "id": "hair_2282_0",
+        "fields": {
+          "name": {
+            "source": "Casual Ramadhan Hairstyle",
+            "pt": "Penteado Casual do Ramadã"
+          },
+          "description": {
+            "source": "Limited Ramadhan Kareem Event Hairstyle.",
+            "pt": "Penteado limitado do evento Ramadã Kareem."
+          }
+        }
+      },
+      {
+        "index": 5177,
+        "id": "hair_2282_1",
+        "fields": {
+          "name": {
+            "source": "Casual Ramadhan Hairstyle",
+            "pt": "Penteado Casual do Ramadã"
+          },
+          "description": {
+            "source": "Limited Ramadhan Kareem Event Hairstyle.",
+            "pt": "Penteado limitado do evento Ramadã Kareem."
+          }
+        }
+      },
+      {
+        "index": 5178,
+        "id": "hair_2283_0",
+        "fields": {
+          "name": {
+            "source": "Fierce Warrior Hairstyle",
+            "pt": "Penteado do Guerreiro Feroz"
+          },
+          "description": {
+            "source": "Limited Ramadhan Kareem Event Hairstyle.",
+            "pt": "Penteado limitado do evento Ramadã Kareem."
+          }
+        }
+      },
+      {
+        "index": 5179,
+        "id": "hair_2283_1",
+        "fields": {
+          "name": {
+            "source": "Fierce Warrior Hairstyle",
+            "pt": "Penteado do Guerreiro Feroz"
+          },
+          "description": {
+            "source": "Limited Ramadhan Kareem Event Hairstyle.",
+            "pt": "Penteado limitado do evento Ramadã Kareem."
+          }
+        }
+      },
+      {
+        "index": 5180,
+        "id": "hair_2284_0",
+        "fields": {
+          "name": {
+            "source": "Yin Warrior Hairstyle",
+            "pt": "Penteado do Guerreiro Yin"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5181,
+        "id": "hair_2284_1",
+        "fields": {
+          "name": {
+            "source": "Yin Warrior Hairstyle",
+            "pt": "Penteado do Guerreiro Yin"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5182,
+        "id": "hair_2285_0",
+        "fields": {
+          "name": {
+            "source": "Seiryuu Hairstyle",
+            "pt": "Penteado Seiryuu"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5183,
+        "id": "hair_2285_1",
+        "fields": {
+          "name": {
+            "source": "Seiryuu Hairstyle",
+            "pt": "Penteado Seiryuu"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5184,
+        "id": "hair_2286_0",
+        "fields": {
+          "name": {
+            "source": "Genbu Hairstyle",
+            "pt": "Penteado Genbu"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5185,
+        "id": "hair_2286_1",
+        "fields": {
+          "name": {
+            "source": "Genbu Hairstyle",
+            "pt": "Penteado Genbu"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5186,
+        "id": "hair_2287_0",
+        "fields": {
+          "name": {
+            "source": "Yang Warrior Hairstyle",
+            "pt": "Penteado do Guerreiro Yang"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5187,
+        "id": "hair_2287_1",
+        "fields": {
+          "name": {
+            "source": "Yang Warrior Hairstyle",
+            "pt": "Penteado do Guerreiro Yang"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5188,
+        "id": "hair_2288_0",
+        "fields": {
+          "name": {
+            "source": "Byakko Hairstyle",
+            "pt": "Penteado Byakko"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5189,
+        "id": "hair_2288_1",
+        "fields": {
+          "name": {
+            "source": "Byakko Hairstyle",
+            "pt": "Penteado Byakko"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5190,
+        "id": "hair_2289_0",
+        "fields": {
+          "name": {
+            "source": "Suzaku Hairstyle",
+            "pt": "Penteado Suzaku"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5191,
+        "id": "hair_2289_1",
+        "fields": {
+          "name": {
+            "source": "Suzaku Hairstyle",
+            "pt": "Penteado Suzaku"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5192,
+        "id": "hair_2290_0",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 1 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 1"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5193,
+        "id": "hair_2290_1",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 1 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 1"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5194,
+        "id": "hair_2291_0",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 2 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 2"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5195,
+        "id": "hair_2291_1",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 2 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 2"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5196,
+        "id": "hair_2292_0",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 3 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 3"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5197,
+        "id": "hair_2292_1",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 3 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 3"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5198,
+        "id": "hair_2293_0",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 4 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 4"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5199,
+        "id": "hair_2293_1",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 4 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 4"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5200,
+        "id": "hair_2294_0",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 5 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 5"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5201,
+        "id": "hair_2294_1",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 5 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 5"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5202,
+        "id": "hair_2295_0",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 6 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 6"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5203,
+        "id": "hair_2295_1",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 6 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 6"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5204,
+        "id": "hair_2296_0",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 7 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 7"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5205,
+        "id": "hair_2296_1",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 7 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 7"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5206,
+        "id": "hair_2297_0",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 8 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 8"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5207,
+        "id": "hair_2297_1",
+        "fields": {
+          "name": {
+            "source": "Heaven Rift Warrior 8 Hairstyle",
+            "pt": "Penteado do Guerreiro da Fenda Celestial 8"
+          },
+          "description": {
+            "source": "Limited Easter Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 5208,
+        "id": "hair_2298_0",
+        "fields": {
+          "name": {
+            "source": "Shangri-La Hairstyle",
+            "pt": "Penteado Shangri-La"
+          },
+          "description": {
+            "source": "Limited Ultimate Adventurer's Bundle Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Supremo do Aventureiro."
+          }
+        }
+      },
+      {
+        "index": 5209,
+        "id": "hair_2298_1",
+        "fields": {
+          "name": {
+            "source": "Shangri-La Hairstyle",
+            "pt": "Penteado Shangri-La"
+          },
+          "description": {
+            "source": "Limited Ultimate Adventurer's Bundle Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Supremo do Aventureiro."
+          }
+        }
+      },
+      {
+        "index": 5210,
+        "id": "hair_2299_0",
+        "fields": {
+          "name": {
+            "source": "American Football Tournament Hairstyle",
+            "pt": "Penteado do Torneio de Futebol Americano"
+          },
+          "description": {
+            "source": "Limited World Master Games Event Hairstyle.",
+            "pt": "Penteado limitado do evento World Master Games."
+          }
+        }
+      },
+      {
+        "index": 5211,
+        "id": "hair_2299_1",
+        "fields": {
+          "name": {
+            "source": "American Football Tournament Hairstyle",
+            "pt": "Penteado do Torneio de Futebol Americano"
+          },
+          "description": {
+            "source": "Limited World Master Games Event Hairstyle.",
+            "pt": "Penteado limitado do evento World Master Games."
+          }
+        }
+      },
+      {
+        "index": 5212,
+        "id": "hair_2300_0",
+        "fields": {
+          "name": {
+            "source": "White Golf Tournament Hairstyle",
+            "pt": "Penteado Branco do Torneio de Golfe"
+          },
+          "description": {
+            "source": "Limited World Master Games Event Hairstyle.",
+            "pt": "Penteado limitado do evento World Master Games."
+          }
+        }
+      },
+      {
+        "index": 5213,
+        "id": "hair_2300_1",
+        "fields": {
+          "name": {
+            "source": "White Golf Tournament Hairstyle",
+            "pt": "Penteado Branco do Torneio de Golfe"
+          },
+          "description": {
+            "source": "Limited World Master Games Event Hairstyle.",
+            "pt": "Penteado limitado do evento World Master Games."
+          }
+        }
+      },
+      {
+        "index": 5214,
+        "id": "hair_2301_0",
+        "fields": {
+          "name": {
+            "source": "Badminton Blue Visor Hairstyle",
+            "pt": "Penteado com Viseira Azul de Badminton"
+          },
+          "description": {
+            "source": "Limited World Master Games Event Hairstyle.",
+            "pt": "Penteado limitado do evento World Master Games."
+          }
+        }
+      },
+      {
+        "index": 5215,
+        "id": "hair_2301_1",
+        "fields": {
+          "name": {
+            "source": "Badminton Blue Visor Hairstyle",
+            "pt": "Penteado com Viseira Azul de Badminton"
+          },
+          "description": {
+            "source": "Limited World Master Games Event Hairstyle.",
+            "pt": "Penteado limitado do evento World Master Games."
+          }
+        }
+      },
+      {
+        "index": 5216,
+        "id": "hair_2302_0",
+        "fields": {
+          "name": {
+            "source": "Volley Player Hairstyle",
+            "pt": "Penteado de Jogador de Vôlei"
+          },
+          "description": {
+            "source": "Limited Master Volley Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Mestre de Vôlei."
+          }
+        }
+      },
+      {
+        "index": 5217,
+        "id": "hair_2302_1",
+        "fields": {
+          "name": {
+            "source": "Volley Player Hairstyle",
+            "pt": "Penteado de Jogador de Vôlei"
+          },
+          "description": {
+            "source": "Limited Master Volley Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Mestre de Vôlei."
+          }
+        }
+      },
+      {
+        "index": 5218,
+        "id": "hair_2303_0",
+        "fields": {
+          "name": {
+            "source": "Basketball Player Hairstyle",
+            "pt": "Penteado de Jogador de Basquete"
+          },
+          "description": {
+            "source": "Limited Master Basketball Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Mestre de Basquete."
+          }
+        }
+      },
+      {
+        "index": 5219,
+        "id": "hair_2303_1",
+        "fields": {
+          "name": {
+            "source": "Basketball Player Hairstyle",
+            "pt": "Penteado de Jogador de Basquete"
+          },
+          "description": {
+            "source": "Limited Master Basketball Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Mestre de Basquete."
+          }
+        }
+      },
+      {
+        "index": 5220,
+        "id": "hair_2304_0",
+        "fields": {
+          "name": {
+            "source": "Fencing Player Hairstyle",
+            "pt": "Penteado de Esgrimista"
+          },
+          "description": {
+            "source": "Limited Master Fencing Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Mestre de Esgrima."
+          }
+        }
+      },
+      {
+        "index": 5221,
+        "id": "hair_2304_1",
+        "fields": {
+          "name": {
+            "source": "Fencing Player Hairstyle",
+            "pt": "Penteado de Esgrimista"
+          },
+          "description": {
+            "source": "Limited Master Fencing Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Mestre de Esgrima."
+          }
+        }
+      },
+      {
+        "index": 5222,
+        "id": "hair_2305_0",
+        "fields": {
+          "name": {
+            "source": "Ancient Monster Hairstyle",
+            "pt": "Penteado do Monstro Ancestral"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5223,
+        "id": "hair_2305_1",
+        "fields": {
+          "name": {
+            "source": "Ancient Monster Hairstyle",
+            "pt": "Penteado do Monstro Ancestral"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5224,
+        "id": "hair_2306_0",
+        "fields": {
+          "name": {
+            "source": "Ancient Moth Hairstyle",
+            "pt": "Penteado da Mariposa Ancestral"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5225,
+        "id": "hair_2306_1",
+        "fields": {
+          "name": {
+            "source": "Ancient Moth Hairstyle",
+            "pt": "Penteado da Mariposa Ancestral"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5226,
+        "id": "hair_2307_0",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 1 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 1"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5227,
+        "id": "hair_2307_1",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 1 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 1"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5228,
+        "id": "hair_2308_0",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 2 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 2"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5229,
+        "id": "hair_2308_1",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 2 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 2"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5230,
+        "id": "hair_2309_0",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 3 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 3"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5231,
+        "id": "hair_2309_1",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 3 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 3"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5232,
+        "id": "hair_2310_0",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 4 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 4"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5233,
+        "id": "hair_2310_1",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 4 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 4"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5234,
+        "id": "hair_2311_0",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 5 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 5"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5235,
+        "id": "hair_2311_1",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 5 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 5"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5236,
+        "id": "hair_2312_0",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 6 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 6"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5237,
+        "id": "hair_2312_1",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 6 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 6"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5238,
+        "id": "hair_2313_0",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 7 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 7"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5239,
+        "id": "hair_2313_1",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 7 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 7"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5240,
+        "id": "hair_2314_0",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 8 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 8"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5241,
+        "id": "hair_2314_1",
+        "fields": {
+          "name": {
+            "source": "Summer Kaiju 8 Hairstyle",
+            "pt": "Penteado Kaiju de Verão 8"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5242,
+        "id": "hair_2315_0",
+        "fields": {
+          "name": {
+            "source": "Rodan Monster Hairstyle",
+            "pt": "Penteado do Monstro Rodan"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5243,
+        "id": "hair_2315_1",
+        "fields": {
+          "name": {
+            "source": "Rodan Monster Hairstyle",
+            "pt": "Penteado do Monstro Rodan"
+          },
+          "description": {
+            "source": "Limited Summer Event Hairstyle",
+            "pt": "Penteado limitado do evento de Verão"
+          }
+        }
+      },
+      {
+        "index": 5244,
+        "id": "hair_2316_0",
+        "fields": {
+          "name": {
+            "source": "Leak Hairstyle",
+            "pt": "Penteado Leak"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5245,
+        "id": "hair_2316_1",
+        "fields": {
+          "name": {
+            "source": "Leak Hairstyle",
+            "pt": "Penteado Leak"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5246,
+        "id": "hair_2317_0",
+        "fields": {
+          "name": {
+            "source": "Sembrani Hairstyle",
+            "pt": "Penteado Sembrani"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5247,
+        "id": "hair_2317_1",
+        "fields": {
+          "name": {
+            "source": "Sembrani Hairstyle",
+            "pt": "Penteado Sembrani"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5248,
+        "id": "hair_2318_0",
+        "fields": {
+          "name": {
+            "source": "Lembuswana Hairstyle",
+            "pt": "Penteado Lembuswana"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5249,
+        "id": "hair_2318_1",
+        "fields": {
+          "name": {
+            "source": "Lembuswana Hairstyle",
+            "pt": "Penteado Lembuswana"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5250,
+        "id": "hair_2319_0",
+        "fields": {
+          "name": {
+            "source": "Garuda Traditional Hairstyle",
+            "pt": "Penteado Tradicional Garuda"
+          },
+          "description": {
+            "source": "Limited Independence Day Spending Hairstyle",
+            "pt": "Penteado limitado de recompensa por gastos do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5251,
+        "id": "hair_2319_1",
+        "fields": {
+          "name": {
+            "source": "Garuda Traditional Hairstyle",
+            "pt": "Penteado Tradicional Garuda"
+          },
+          "description": {
+            "source": "Limited Independence Day Spending Hairstyle",
+            "pt": "Penteado limitado de recompensa por gastos do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5252,
+        "id": "hair_2320_0",
+        "fields": {
+          "name": {
+            "source": "Sun Knight Hairstyle",
+            "pt": "Penteado do Cavaleiro do Sol"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5253,
+        "id": "hair_2320_1",
+        "fields": {
+          "name": {
+            "source": "Sun Knight Hairstyle",
+            "pt": "Penteado do Cavaleiro do Sol"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5254,
+        "id": "hair_2321_0",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 1 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 1"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5255,
+        "id": "hair_2321_1",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 1 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 1"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5256,
+        "id": "hair_2322_0",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 2 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 2"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5257,
+        "id": "hair_2322_1",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 2 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 2"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5258,
+        "id": "hair_2323_0",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 3 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 3"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5259,
+        "id": "hair_2323_1",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 3 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 3"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5260,
+        "id": "hair_2324_0",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 4 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 4"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5261,
+        "id": "hair_2324_1",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 4 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 4"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5262,
+        "id": "hair_2325_0",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 5 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 5"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5263,
+        "id": "hair_2325_1",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 5 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 5"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5264,
+        "id": "hair_2326_0",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 6 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 6"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5265,
+        "id": "hair_2326_1",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 6 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 6"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5266,
+        "id": "hair_2327_0",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 7 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 7"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5267,
+        "id": "hair_2327_1",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 7 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 7"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5268,
+        "id": "hair_2328_0",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 8 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 8"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5269,
+        "id": "hair_2328_1",
+        "fields": {
+          "name": {
+            "source": "Independence Traditional 8 Hairstyle",
+            "pt": "Penteado Tradicional da Independência 8"
+          },
+          "description": {
+            "source": "Limited Independence Day Event Hairstyle",
+            "pt": "Penteado limitado do evento do Dia da Independência"
+          }
+        }
+      },
+      {
+        "index": 5270,
+        "id": "hair_2329_0",
+        "fields": {
+          "name": {
+            "source": "Mekkorvath Hairstyle",
+            "pt": "Penteado Mekkorvath"
+          },
+          "description": {
+            "source": "Limited Mekkorvath Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Mekkorvath."
+          }
+        }
+      },
+      {
+        "index": 5271,
+        "id": "hair_2329_1",
+        "fields": {
+          "name": {
+            "source": "Mekkorvath Hairstyle",
+            "pt": "Penteado Mekkorvath"
+          },
+          "description": {
+            "source": "Limited Mekkorvath Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Mekkorvath."
+          }
+        }
+      },
+      {
+        "index": 5272,
+        "id": "hair_2330_0",
+        "fields": {
+          "name": {
+            "source": "Ominous Hairstyle",
+            "pt": "Penteado Sinistro"
+          },
+          "description": {
+            "source": "Limited Ominous Ninja Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Ninja Sinistro."
+          }
+        }
+      },
+      {
+        "index": 5273,
+        "id": "hair_2330_1",
+        "fields": {
+          "name": {
+            "source": "Ominous Hairstyle",
+            "pt": "Penteado Sinistro"
+          },
+          "description": {
+            "source": "Limited Ominous Ninja Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Ninja Sinistro."
+          }
+        }
+      },
+      {
+        "index": 5274,
+        "id": "hair_2331_0",
+        "fields": {
+          "name": {
+            "source": "Water Samurai Hairstyle",
+            "pt": "Penteado do Samurai da Água"
+          },
+          "description": {
+            "source": "Limited Aqua Ronin Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Ronin da Água."
+          }
+        }
+      },
+      {
+        "index": 5275,
+        "id": "hair_2331_1",
+        "fields": {
+          "name": {
+            "source": "Water Samurai Hairstyle",
+            "pt": "Penteado do Samurai da Água"
+          },
+          "description": {
+            "source": "Limited Aqua Ronin Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Ronin da Água."
+          }
+        }
+      },
+      {
+        "index": 5276,
+        "id": "hair_2332_0",
+        "fields": {
+          "name": {
+            "source": "Yin Celestial Hairstyle",
+            "pt": "Penteado Celestial Yin"
+          },
+          "description": {
+            "source": "Limited Yin Yang Event Hairstyle.",
+            "pt": "Penteado limitado do evento Yin Yang."
+          }
+        }
+      },
+      {
+        "index": 5277,
+        "id": "hair_2332_1",
+        "fields": {
+          "name": {
+            "source": "Yin Celestial Hairstyle",
+            "pt": "Penteado Celestial Yin"
+          },
+          "description": {
+            "source": "Limited Yin Yang Event Hairstyle.",
+            "pt": "Penteado limitado do evento Yin Yang."
+          }
+        }
+      },
+      {
+        "index": 5278,
+        "id": "hair_2333_0",
+        "fields": {
+          "name": {
+            "source": "Yang Celestial Hairstyle",
+            "pt": "Penteado Celestial Yang"
+          },
+          "description": {
+            "source": "Limited Yin Yang Event Hairstyle.",
+            "pt": "Penteado limitado do evento Yin Yang."
+          }
+        }
+      },
+      {
+        "index": 5279,
+        "id": "hair_2333_1",
+        "fields": {
+          "name": {
+            "source": "Yang Celestial Hairstyle",
+            "pt": "Penteado Celestial Yang"
+          },
+          "description": {
+            "source": "Limited Yin Yang Event Hairstyle.",
+            "pt": "Penteado limitado do evento Yin Yang."
+          }
+        }
+      },
+      {
+        "index": 5280,
+        "id": "hair_2334_0",
+        "fields": {
+          "name": {
+            "source": "Yin Ninja Hairstyle",
+            "pt": "Penteado do Ninja Yin"
+          },
+          "description": {
+            "source": "Limited Yin Yang Event Hairstyle.",
+            "pt": "Penteado limitado do evento Yin Yang."
+          }
+        }
+      },
+      {
+        "index": 5281,
+        "id": "hair_2334_1",
+        "fields": {
+          "name": {
+            "source": "Yin Ninja Hairstyle",
+            "pt": "Penteado do Ninja Yin"
+          },
+          "description": {
+            "source": "Limited Yin Yang Event Hairstyle.",
+            "pt": "Penteado limitado do evento Yin Yang."
+          }
+        }
+      },
+      {
+        "index": 5282,
+        "id": "hair_2335_0",
+        "fields": {
+          "name": {
+            "source": "Yang Ninja Hairstyle",
+            "pt": "Penteado do Ninja Yang"
+          },
+          "description": {
+            "source": "Limited Yin Yang Event Hairstyle.",
+            "pt": "Penteado limitado do evento Yin Yang."
+          }
+        }
+      },
+      {
+        "index": 5283,
+        "id": "hair_2335_1",
+        "fields": {
+          "name": {
+            "source": "Yang Ninja Hairstyle",
+            "pt": "Penteado do Ninja Yang"
+          },
+          "description": {
+            "source": "Limited Yin Yang Event Hairstyle.",
+            "pt": "Penteado limitado do evento Yin Yang."
+          }
+        }
+      },
+      {
+        "index": 5284,
+        "id": "hair_2336_0",
+        "fields": {
+          "name": {
+            "source": "Ruin Snatcher Hairstyle",
+            "pt": "Penteado do Saqueador de Ruínas"
+          },
+          "description": {
+            "source": "Ancient Ruin Snatcher Hairstyle from Exotic Package.",
+            "pt": "Penteado do Saqueador de Ruínas Antigas do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 5285,
+        "id": "hair_2336_1",
+        "fields": {
+          "name": {
+            "source": "Ruin Snatcher Hairstyle",
+            "pt": "Penteado do Saqueador de Ruínas"
+          },
+          "description": {
+            "source": "Ancient Ruin Snatcher Hairstyle from Exotic Package.",
+            "pt": "Penteado do Saqueador de Ruínas Antigas do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 5286,
+        "id": "hair_2337_0",
+        "fields": {
+          "name": {
+            "source": "Tears Kingdom Hairstyle",
+            "pt": "Penteado das Lágrimas do Reino"
+          },
+          "description": {
+            "source": "Tears of the Kingdom Hairstyle from Exotic Package.",
+            "pt": "Penteado das Lágrimas do Reino do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 5287,
+        "id": "hair_2337_1",
+        "fields": {
+          "name": {
+            "source": "Tears Kingdom Hairstyle",
+            "pt": "Penteado das Lágrimas do Reino"
+          },
+          "description": {
+            "source": "Tears of the Kingdom Hairstyle from Exotic Package.",
+            "pt": "Penteado das Lágrimas do Reino do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 5288,
+        "id": "hair_2338_0",
+        "fields": {
+          "name": {
+            "source": "Necromancer Hairstyle",
+            "pt": "Penteado do Necromante"
+          },
+          "description": {
+            "source": "Necromancer Hairstyle from Exotic Package.",
+            "pt": "Penteado do Necromante do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 5289,
+        "id": "hair_2338_1",
+        "fields": {
+          "name": {
+            "source": "Necromancer Hairstyle",
+            "pt": "Penteado do Necromante"
+          },
+          "description": {
+            "source": "Necromancer Hairstyle from Exotic Package.",
+            "pt": "Penteado do Necromante do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 5290,
+        "id": "hair_2339_0",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Pin Hairstyle",
+            "pt": "Penteado com Presilha de Abóbora"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5291,
+        "id": "hair_2339_1",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Pin Hairstyle",
+            "pt": "Penteado com Presilha de Abóbora"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5292,
+        "id": "hair_2340_0",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Crown Hairstyle",
+            "pt": "Penteado com Coroa de Abóbora"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5293,
+        "id": "hair_2340_1",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Crown Hairstyle",
+            "pt": "Penteado com Coroa de Abóbora"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5294,
+        "id": "hair_2341_0",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Mask Hairstyle",
+            "pt": "Penteado com Máscara de Abóbora"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5295,
+        "id": "hair_2341_1",
+        "fields": {
+          "name": {
+            "source": "Pumpkin Mask Hairstyle",
+            "pt": "Penteado com Máscara de Abóbora"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5296,
+        "id": "hair_2342_0",
+        "fields": {
+          "name": {
+            "source": "Dusk Pumpkin Head Hairstyle",
+            "pt": "Penteado de Cabeça de Abóbora do Crepúsculo"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5297,
+        "id": "hair_2342_1",
+        "fields": {
+          "name": {
+            "source": "Dusk Pumpkin Head Hairstyle",
+            "pt": "Penteado de Cabeça de Abóbora do Crepúsculo"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5298,
+        "id": "hair_2343_0",
+        "fields": {
+          "name": {
+            "source": "Dawn Pumpkin Head Hairstyle",
+            "pt": "Penteado de Cabeça de Abóbora da Aurora"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5299,
+        "id": "hair_2343_1",
+        "fields": {
+          "name": {
+            "source": "Dawn Pumpkin Head Hairstyle",
+            "pt": "Penteado de Cabeça de Abóbora da Aurora"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5300,
+        "id": "hair_2344_0",
+        "fields": {
+          "name": {
+            "source": "Halloween Bone Hairstyle",
+            "pt": "Penteado de Ossos de Halloween"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5301,
+        "id": "hair_2344_1",
+        "fields": {
+          "name": {
+            "source": "Halloween Bone Hairstyle",
+            "pt": "Penteado de Ossos de Halloween"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5302,
+        "id": "hair_2345_0",
+        "fields": {
+          "name": {
+            "source": "Halloween Spooky Hairstyle",
+            "pt": "Penteado Assustador de Halloween"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5303,
+        "id": "hair_2345_1",
+        "fields": {
+          "name": {
+            "source": "Halloween Spooky Hairstyle",
+            "pt": "Penteado Assustador de Halloween"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5304,
+        "id": "hair_2346_0",
+        "fields": {
+          "name": {
+            "source": "Halloween Zombie Hairstyle",
+            "pt": "Penteado Zumbi de Halloween"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5305,
+        "id": "hair_2346_1",
+        "fields": {
+          "name": {
+            "source": "Halloween Zombie Hairstyle",
+            "pt": "Penteado Zumbi de Halloween"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5306,
+        "id": "hair_2347_0",
+        "fields": {
+          "name": {
+            "source": "Halloween Franken Hairstyle",
+            "pt": "Penteado Franken de Halloween"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5307,
+        "id": "hair_2347_1",
+        "fields": {
+          "name": {
+            "source": "Halloween Franken Hairstyle",
+            "pt": "Penteado Franken de Halloween"
+          },
+          "description": {
+            "source": "Limited Halloween Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Halloween."
+          }
+        }
+      },
+      {
+        "index": 5308,
+        "id": "hair_2348_0",
+        "fields": {
+          "name": {
+            "source": "Mechbuser Helmet",
+            "pt": "Capacete Mechbuser"
+          },
+          "description": {
+            "source": "Mechbuser Hairstyle from Exotic Package.",
+            "pt": "Penteado Mechbuser do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 5309,
+        "id": "hair_2348_1",
+        "fields": {
+          "name": {
+            "source": "Mechbuser Helmet",
+            "pt": "Capacete Mechbuser"
+          },
+          "description": {
+            "source": "Mechbuser Hairstyle from Exotic Package.",
+            "pt": "Penteado Mechbuser do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 5310,
+        "id": "hair_2349_0",
+        "fields": {
+          "name": {
+            "source": "Orient Hairstyle",
+            "pt": "Penteado do Oriente"
+          },
+          "description": {
+            "source": "Spirit of the Orient Hairstyle from Exotic Package.",
+            "pt": "Penteado do Espírito do Oriente do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 5311,
+        "id": "hair_2349_1",
+        "fields": {
+          "name": {
+            "source": "Orient Hairstyle",
+            "pt": "Penteado do Oriente"
+          },
+          "description": {
+            "source": "Spirit of the Orient Hairstyle from Exotic Package.",
+            "pt": "Penteado do Espírito do Oriente do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 5312,
+        "id": "hair_2350_0",
+        "fields": {
+          "name": {
+            "source": "Golden Laurel Mane",
+            "pt": "Cabeleira com Louros Dourados"
+          },
+          "description": {
+            "source": "Limited Confronting Death Event Hairstyle.",
+            "pt": "Penteado limitado do evento Enfrentando a Morte."
+          }
+        }
+      },
+      {
+        "index": 5313,
+        "id": "hair_2350_1",
+        "fields": {
+          "name": {
+            "source": "Golden Laurel Updo",
+            "pt": "Penteado Preso com Louros Dourados"
+          },
+          "description": {
+            "source": "Limited Confronting Death Event Hairstyle.",
+            "pt": "Penteado limitado do evento Enfrentando a Morte."
+          }
+        }
+      },
+      {
+        "index": 5314,
+        "id": "hair_2351_0",
+        "fields": {
+          "name": {
+            "source": "Fallen God Hair",
+            "pt": "Cabelo do Deus Caído"
+          },
+          "description": {
+            "source": "Limited Confronting Death Event Hairstyle.",
+            "pt": "Penteado limitado do evento Enfrentando a Morte."
+          }
+        }
+      },
+      {
+        "index": 5315,
+        "id": "hair_2351_1",
+        "fields": {
+          "name": {
+            "source": "Fallen God Hair",
+            "pt": "Cabelo do Deus Caído"
+          },
+          "description": {
+            "source": "Limited Confronting Death Event Hairstyle.",
+            "pt": "Penteado limitado do evento Enfrentando a Morte."
+          }
+        }
+      },
+      {
+        "index": 5316,
+        "id": "hair_2352_0",
+        "fields": {
+          "name": {
+            "source": "Cerbe Hair",
+            "pt": "Cabelo Cerbe"
+          },
+          "description": {
+            "source": "Limited Confronting Death Event Hairstyle.",
+            "pt": "Penteado limitado do evento Enfrentando a Morte."
+          }
+        }
+      },
+      {
+        "index": 5317,
+        "id": "hair_2352_1",
+        "fields": {
+          "name": {
+            "source": "Cerbe Hair",
+            "pt": "Cabelo Cerbe"
+          },
+          "description": {
+            "source": "Limited Confronting Death Event Hairstyle.",
+            "pt": "Penteado limitado do evento Enfrentando a Morte."
+          }
+        }
+      },
+      {
+        "index": 5318,
+        "id": "hair_2353_0",
+        "fields": {
+          "name": {
+            "source": "Vampire Hunter Hairstyle",
+            "pt": "Penteado do Caçador de Vampiros"
+          },
+          "description": {
+            "source": "Limited Monster Hunter Event Hairstyle.",
+            "pt": "Penteado limitado do evento Caçador de Monstros."
+          }
+        }
+      },
+      {
+        "index": 5319,
+        "id": "hair_2353_1",
+        "fields": {
+          "name": {
+            "source": "Vampire Hunter Hairstyle",
+            "pt": "Penteado do Caçador de Vampiros"
+          },
+          "description": {
+            "source": "Limited Monster Hunter Event Hairstyle.",
+            "pt": "Penteado limitado do evento Caçador de Monstros."
+          }
+        }
+      },
+      {
+        "index": 5320,
+        "id": "hair_2354_0",
+        "fields": {
+          "name": {
+            "source": "Kitsune Mask",
+            "pt": "Máscara Kitsune"
+          },
+          "description": {
+            "source": "Limited Monster Hunter Event Hairstyle.",
+            "pt": "Penteado limitado do evento Caçador de Monstros."
+          }
+        }
+      },
+      {
+        "index": 5321,
+        "id": "hair_2354_1",
+        "fields": {
+          "name": {
+            "source": "Kitsune Mask",
+            "pt": "Máscara Kitsune"
+          },
+          "description": {
+            "source": "Limited Monster Hunter Event Hairstyle.",
+            "pt": "Penteado limitado do evento Caçador de Monstros."
+          }
+        }
+      },
+      {
+        "index": 5322,
+        "id": "hair_2355_0",
+        "fields": {
+          "name": {
+            "source": "Brave Turkey Hair",
+            "pt": "Cabelo do Peru Valente"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 5323,
+        "id": "hair_2355_1",
+        "fields": {
+          "name": {
+            "source": "Brave Turkey Hair",
+            "pt": "Cabelo do Peru Valente"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 5324,
+        "id": "hair_2356_0",
+        "fields": {
+          "name": {
+            "source": "Feast Joy Hairstyle",
+            "pt": "Penteado da Alegria do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 5325,
+        "id": "hair_2356_1",
+        "fields": {
+          "name": {
+            "source": "Feast Joy Hairstyle",
+            "pt": "Penteado da Alegria do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 5326,
+        "id": "hair_2357_0",
+        "fields": {
+          "name": {
+            "source": "Feast Cooking Hairstyle",
+            "pt": "Penteado de Culinária do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 5327,
+        "id": "hair_2357_1",
+        "fields": {
+          "name": {
+            "source": "Feast Cooking Hairstyle",
+            "pt": "Penteado de Culinária do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 5328,
+        "id": "hair_2358_0",
+        "fields": {
+          "name": {
+            "source": "Feast Shinobi Hairstyle",
+            "pt": "Penteado do Shinobi do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 5329,
+        "id": "hair_2358_1",
+        "fields": {
+          "name": {
+            "source": "Feast Shinobi Hairstyle",
+            "pt": "Penteado do Shinobi do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 5330,
+        "id": "hair_2359_0",
+        "fields": {
+          "name": {
+            "source": "Feast Knight Helmet",
+            "pt": "Capacete do Cavaleiro do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 5331,
+        "id": "hair_2359_1",
+        "fields": {
+          "name": {
+            "source": "Feast Knight Helmet",
+            "pt": "Capacete do Cavaleiro do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 5332,
+        "id": "hair_2360_0",
+        "fields": {
+          "name": {
+            "source": "Blood Shinobi Hairstyle",
+            "pt": "Penteado do Shinobi de Sangue"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 5333,
+        "id": "hair_2360_1",
+        "fields": {
+          "name": {
+            "source": "Blood Shinobi Hairstyle",
+            "pt": "Penteado do Shinobi de Sangue"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 5334,
+        "id": "hair_2361_0",
+        "fields": {
+          "name": {
+            "source": "Ars Archmage Hairstyle",
+            "pt": "Penteado do Arquimago Ars"
+          },
+          "description": {
+            "source": "Limited Elemental Ars Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Ars Elemental."
+          }
+        }
+      },
+      {
+        "index": 5335,
+        "id": "hair_2361_1",
+        "fields": {
+          "name": {
+            "source": "Ars Archmage Hairstyle",
+            "pt": "Penteado do Arquimago Ars"
+          },
+          "description": {
+            "source": "Limited Elemental Ars Package Hairstyle.",
+            "pt": "Penteado limitado do Pacote Ars Elemental."
+          }
+        }
+      },
+      {
+        "index": 5336,
+        "id": "hair_2362_0",
+        "fields": {
+          "name": {
+            "source": "Yuki Warrior Helmet",
+            "pt": "Capacete do Guerreiro Yuki"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5337,
+        "id": "hair_2362_1",
+        "fields": {
+          "name": {
+            "source": "Yuki Warrior Helmet",
+            "pt": "Capacete do Guerreiro Yuki"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5338,
+        "id": "hair_2363_0",
+        "fields": {
+          "name": {
+            "source": "Frost Yuki Hairstyle",
+            "pt": "Penteado Yuki de Gelo"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5339,
+        "id": "hair_2363_1",
+        "fields": {
+          "name": {
+            "source": "Frost Yuki Hairstyle",
+            "pt": "Penteado Yuki de Gelo"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5340,
+        "id": "hair_2364_0",
+        "fields": {
+          "name": {
+            "source": "New Year 2026 Special Hair",
+            "pt": "Cabelo Especial de Ano Novo 2026"
+          },
+          "description": {
+            "source": "Limited New Year Hairstyle.",
+            "pt": "Penteado limitado de Ano Novo."
+          }
+        }
+      },
+      {
+        "index": 5341,
+        "id": "hair_2364_1",
+        "fields": {
+          "name": {
+            "source": "New Year 2026 Special Hair",
+            "pt": "Cabelo Especial de Ano Novo 2026"
+          },
+          "description": {
+            "source": "Limited New Year Hairstyle.",
+            "pt": "Penteado limitado de Ano Novo."
+          }
+        }
+      },
+      {
+        "index": 5342,
+        "id": "hair_2365_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Party Hairstyle",
+            "pt": "Penteado de Festa de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5343,
+        "id": "hair_2365_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Party Hairstyle",
+            "pt": "Penteado de Festa de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5344,
+        "id": "hair_2366_0",
+        "fields": {
+          "name": {
+            "source": "Yuki Mask",
+            "pt": "Máscara Yuki"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5345,
+        "id": "hair_2366_1",
+        "fields": {
+          "name": {
+            "source": "Yuki Mask",
+            "pt": "Máscara Yuki"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5346,
+        "id": "hair_2367_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 1 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 1"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5347,
+        "id": "hair_2367_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 1 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 1"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5348,
+        "id": "hair_2368_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 2 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 2"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5349,
+        "id": "hair_2368_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 2 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 2"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5350,
+        "id": "hair_2369_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 3 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 3"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5351,
+        "id": "hair_2369_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 3 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 3"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5352,
+        "id": "hair_2370_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 4 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 4"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5353,
+        "id": "hair_2370_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 4 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 4"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5354,
+        "id": "hair_2371_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 5 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 5"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5355,
+        "id": "hair_2371_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 5 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 5"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5356,
+        "id": "hair_2372_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 6 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 6"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5357,
+        "id": "hair_2372_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 6 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 6"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5358,
+        "id": "hair_2373_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 7 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 7"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5359,
+        "id": "hair_2373_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 7 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 7"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5360,
+        "id": "hair_2374_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 8 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 8"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5361,
+        "id": "hair_2374_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 8 Hairstyle",
+            "pt": "Penteado do Festival Yuki de Natal 8"
+          },
+          "description": {
+            "source": "Limited Christmas Event Hairstyle.",
+            "pt": "Penteado limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 5362,
+        "id": "hair_7000_0",
+        "fields": {
+          "name": {
+            "source": "S14 Shadow War Individual Hairstyle",
+            "pt": "Penteado Individual da Guerra das Sombras S14"
+          },
+          "description": {
+            "source": "Hair reward for Shadow War Season 14",
+            "pt": "Penteado de recompensa da Temporada 14 da Guerra das Sombras"
+          }
+        }
+      },
+      {
+        "index": 5363,
+        "id": "hair_7000_1",
+        "fields": {
+          "name": {
+            "source": "S14 Shadow War Individual Hairstyle",
+            "pt": "Penteado Individual da Guerra das Sombras S14"
+          },
+          "description": {
+            "source": "Hair reward for Shadow War Season 14",
+            "pt": "Penteado de recompensa da Temporada 14 da Guerra das Sombras"
+          }
+        }
+      },
+      {
+        "index": 5364,
+        "id": "hair_7001_0",
+        "fields": {
+          "name": {
+            "source": "S15 Shadow War Individual Hairstyle",
+            "pt": "Penteado Individual da Guerra das Sombras S15"
+          },
+          "description": {
+            "source": "Hair reward for Shadow War Season 15",
+            "pt": "Penteado de recompensa da Temporada 15 da Guerra das Sombras"
+          }
+        }
+      },
+      {
+        "index": 5365,
+        "id": "hair_7001_1",
+        "fields": {
+          "name": {
+            "source": "S15 Shadow War Individual Hairstyle",
+            "pt": "Penteado Individual da Guerra das Sombras S15"
+          },
+          "description": {
+            "source": "Hair reward for Shadow War Season 15",
+            "pt": "Penteado de recompensa da Temporada 15 da Guerra das Sombras"
+          }
+        }
+      },
+      {
+        "index": 5366,
+        "id": "hair_7002_0",
+        "fields": {
+          "name": {
+            "source": "S16 Shadow War Individual Hairstyle",
+            "pt": "Penteado Individual da Guerra das Sombras S16"
+          },
+          "description": {
+            "source": "Hair reward for Shadow War Season 16",
+            "pt": "Penteado de recompensa da Temporada 16 da Guerra das Sombras"
+          }
+        }
+      },
+      {
+        "index": 5367,
+        "id": "hair_7002_1",
+        "fields": {
+          "name": {
+            "source": "S16 Shadow War Individual Hairstyle",
+            "pt": "Penteado Individual da Guerra das Sombras S16"
+          },
+          "description": {
+            "source": "Hair reward for Shadow War Season 16",
+            "pt": "Penteado de recompensa da Temporada 16 da Guerra das Sombras"
+          }
+        }
+      },
+      {
+        "index": 5368,
+        "id": "hair_7003_0",
+        "fields": {
+          "name": {
+            "source": "S17 Shadow War Individual Hairstyle",
+            "pt": "Penteado Individual da Guerra das Sombras S17"
+          },
+          "description": {
+            "source": "Hair reward for Shadow War Season 17",
+            "pt": "Penteado de recompensa da Temporada 17 da Guerra das Sombras"
+          }
+        }
+      },
+      {
+        "index": 5369,
+        "id": "hair_7003_1",
+        "fields": {
+          "name": {
+            "source": "S17 Shadow War Individual Hairstyle",
+            "pt": "Penteado Individual da Guerra das Sombras S17"
+          },
+          "description": {
+            "source": "Hair reward for Shadow War Season 17",
+            "pt": "Penteado de recompensa da Temporada 17 da Guerra das Sombras"
+          }
+        }
+      },
+      {
+        "index": 5370,
+        "id": "hair_7004_0",
+        "fields": {
+          "name": {
+            "source": "S18 Shadow War Individual Hairstyle",
+            "pt": "Penteado Individual da Guerra das Sombras S18"
+          },
+          "description": {
+            "source": "Hair reward for Shadow War Season 18",
+            "pt": "Penteado de recompensa da Temporada 18 da Guerra das Sombras"
+          }
+        }
+      },
+      {
+        "index": 5371,
+        "id": "hair_7004_1",
+        "fields": {
+          "name": {
+            "source": "S18 Shadow War Individual Hairstyle",
+            "pt": "Penteado Individual da Guerra das Sombras S18"
+          },
+          "description": {
+            "source": "Hair reward for Shadow War Season 18",
+            "pt": "Penteado de recompensa da Temporada 18 da Guerra das Sombras"
+          }
+        }
+      },
+      {
+        "index": 5372,
+        "id": "hair_7005_0",
+        "fields": {
+          "name": {
+            "source": "S19 Shadow War Individual Hairstyle",
+            "pt": "Penteado Individual da Guerra das Sombras S19"
+          },
+          "description": {
+            "source": "Hair reward for Shadow War Season 19",
+            "pt": "Penteado de recompensa da Temporada 19 da Guerra das Sombras"
+          }
+        }
+      },
+      {
+        "index": 5373,
+        "id": "hair_7005_1",
+        "fields": {
+          "name": {
+            "source": "S19 Shadow War Individual Hairstyle",
+            "pt": "Penteado Individual da Guerra das Sombras S19"
+          },
+          "description": {
+            "source": "Hair reward for Shadow War Season 19",
+            "pt": "Penteado de recompensa da Temporada 19 da Guerra das Sombras"
+          }
+        }
+      },
+      {
+        "index": 5374,
+        "id": "hair_7006_0",
+        "fields": {
+          "name": {
+            "source": "S20 Shadow War Individual Hairstyle",
+            "pt": "Penteado Individual da Guerra das Sombras S20"
+          },
+          "description": {
+            "source": "Hair reward for Shadow War Season 20",
+            "pt": "Penteado de recompensa da Temporada 20 da Guerra das Sombras"
+          }
+        }
+      },
+      {
+        "index": 5375,
+        "id": "hair_7006_1",
+        "fields": {
+          "name": {
+            "source": "S20 Shadow War Individual Hairstyle",
+            "pt": "Penteado Individual da Guerra das Sombras S20"
+          },
+          "description": {
+            "source": "Hair reward for Shadow War Season 20",
+            "pt": "Penteado de recompensa da Temporada 20 da Guerra das Sombras"
+          }
+        }
       }
     ],
     "pending": [
@@ -69727,7 +73451,8 @@
       "Batch 38: set_2388_0 through set_6171_1 in library order. Preserved all clan proper names and capitalization, season numbers and explicit ranks; repeated Runner Up labels retained without assigning third place; S40 duplicate runner-up names retained. New Year 2026 clothing description says Hairstyle; translated as written. Mechbuser, Cerbe, Kitsune, Ars and Yuki retained; ambiguous feast names and event labels provisional pending visual review.",
       "Batch 39: set_6172_0 through hair_259_1 in library order. Completed set category and began hair category. Preserved all clan names, season numbers, repeated runner-up labels, Christmas years, empty descriptions and original hairstyle labels for masks and headgear. Shadow War=Guerra das Sombras, Hanami, Gakuran, Sailor Fuku, ANBU and Tenson retained. Shock Snowman, Marine Top Hat, Opening Kimono, Frosty and other ambiguous cosmetic names provisional pending visual review.",
       "Batch 40: hair_286_0 through hair_2091_1 in library order. Preserved colors, ordinal ranks, gender variants, event years including New Year 2023 names with 2022 descriptions, empty descriptions, Fadli Serenity and Dekasaurus exclusivity, Kari, Kyubi, Amano Iwato, Hannya, Pigun, Garuda, Hachi RI, Twingaruda, Salus, Gamis, Abaya, Ahoge and Sakura. Pirate wingsman/wingswoman, Lifeguard Groom, Black Spike, Number Hair, Spirit of Youth Half Beanie, Festival Sweetbands, and other ambiguous cosmetic labels provisional pending asset review.",
-      "Batch 41: hair_2092_0 through hair_2248_1 in library order. Preserved all event years, ordinal anniversary numbers, variant numbers, color and gender distinctions, source Halloween vs Thanksgiving distinction in hair_2127 variants. Proper names Garuda, Pigsy, Leatherface, Isotakeru, Gobi, Rokubi, Nanabi, Hachibi, Kyubi, Sagejek, Hanyaoni, Nen, Chainer, Treant, Mark 1 Zord, Kappa, Yokai, Darkhaze and Volga Frost retained. Participant Race, Summer Light, Shadowstride, Ambush at Delivery, Settle the Grudge, Spooky Mech, The Tarnished and other ambiguous cosmetic and event labels provisional pending visual review."
+      "Batch 41: hair_2092_0 through hair_2248_1 in library order. Preserved all event years, ordinal anniversary numbers, variant numbers, color and gender distinctions, source Halloween vs Thanksgiving distinction in hair_2127 variants. Proper names Garuda, Pigsy, Leatherface, Isotakeru, Gobi, Rokubi, Nanabi, Hachibi, Kyubi, Sagejek, Hanyaoni, Nen, Chainer, Treant, Mark 1 Zord, Kappa, Yokai, Darkhaze and Volga Frost retained. Participant Race, Summer Light, Shadowstride, Ambush at Delivery, Settle the Grudge, Spooky Mech, The Tarnished and other ambiguous cosmetic and event labels provisional pending visual review.",
+      "Batch 42: completed hair_2249_0 through hair_7006_1. All library records reviewed. Preserved variant and gender distinctions, 3rd anniversary, 2026, S14–S20, original hairstyle descriptions for masks and helmets, and proper names. Couple Greed, Ruin Snatcher, Golden Laurel, feast names and event/package labels provisional pending visual review."
     ]
   },
   "notes": [
