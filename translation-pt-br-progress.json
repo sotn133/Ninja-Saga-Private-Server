@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 965,
-    "changed_fields": 1797,
-    "next_index": 965,
+    "reviewed_records": 1015,
+    "changed_fields": 1897,
+    "next_index": 1015,
     "entries": [
       {
         "index": 0,
@@ -12993,6 +12993,706 @@
             "pt": "Recompensa de clã S11: Aumenta a precisão em 25%. Recupera 8% do HP a cada turno. Inflige Queimadura de 200 por 3 turnos após um ataque bem-sucedido com a arma."
           }
         }
+      },
+      {
+        "index": 965,
+        "id": "wpn_6021",
+        "fields": {
+          "name": {
+            "source": "S12 Clan: Hidden Shuriken Kyuhoshi",
+            "pt": "Clã S12: Shuriken Oculta Kyuhoshi"
+          },
+          "description": {
+            "source": "S12 Clan Reward: Increase accuracy by 25% and increase critical chance by 30%.",
+            "pt": "Recompensa de clã S12: Aumenta a precisão em 25% e a chance de crítico em 30%."
+          }
+        }
+      },
+      {
+        "index": 966,
+        "id": "wpn_6022",
+        "fields": {
+          "name": {
+            "source": "S13 Clan: Hidden Katana Yoake",
+            "pt": "Clã S13: Katana Oculta Yoake"
+          },
+          "description": {
+            "source": "S13 Clan Reward: Increase 80% accuracy. Increase all attack damage by 5%.",
+            "pt": "Recompensa de clã S13: Aumenta a precisão em 80%. Aumenta o dano de todos os ataques em 5%."
+          }
+        }
+      },
+      {
+        "index": 967,
+        "id": "wpn_6023",
+        "fields": {
+          "name": {
+            "source": "S14 Clan: Hidden Katana Akashi",
+            "pt": "Clã S14: Katana Oculta Akashi"
+          },
+          "description": {
+            "source": "S14 Clan Reward: Increase accuracy by 30%. Recovers 40% of the CP cost after using a 'Jutsu' as HP.",
+            "pt": "Recompensa de clã S14: Aumenta a precisão em 30%. Recupera como HP 40% do custo de CP após usar um jutsu."
+          }
+        }
+      },
+      {
+        "index": 968,
+        "id": "wpn_6024",
+        "fields": {
+          "name": {
+            "source": "S15 Clan: Hidden Sickle Bloody Mist",
+            "pt": "Clã S15: Foice Oculta da Névoa Sangrenta"
+          },
+          "description": {
+            "source": "S15 Clan Reward: Increase accuracy by 40%. Increase agility by 3.",
+            "pt": "Recompensa de clã S15: Aumenta a precisão em 40%. Aumenta a agilidade em 3."
+          }
+        }
+      },
+      {
+        "index": 969,
+        "id": "wpn_6025",
+        "fields": {
+          "name": {
+            "source": "S16 Clan: Hidden Sai Minori",
+            "pt": "Clã S16: Sai Oculto Minori"
+          },
+          "description": {
+            "source": "S16 Clan Reward: Increase accuracy by 40%. Increase damage by 300 and reduce damage taken by 30%.",
+            "pt": "Recompensa de clã S16: Aumenta a precisão em 40%. Aumenta o dano em 300 e reduz o dano recebido em 30%."
+          }
+        }
+      },
+      {
+        "index": 970,
+        "id": "wpn_6026",
+        "fields": {
+          "name": {
+            "source": "S17 Clan: Ultimate Katana Anko",
+            "pt": "Clã S17: Katana Suprema Anko"
+          },
+          "description": {
+            "source": "S17 Clan Reward: Increase Accuracy 40%, Reduce enemy CP upon succesfull weapon attack by 35%.",
+            "pt": "Recompensa de clã S17: Aumenta a precisão em 40%. Reduz o CP do inimigo em 35% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 971,
+        "id": "wpn_6027",
+        "fields": {
+          "name": {
+            "source": "S18 Clan: Ultimate Katana Yiwashimizu",
+            "pt": "Clã S18: Katana Suprema Yiwashimizu"
+          },
+          "description": {
+            "source": "S18 Clan Reward: Increase 40% accuracy. Inflict poison when attack with weapon - Reduce 10% HP for 2 turns.",
+            "pt": "Recompensa de clã S18: Aumenta a precisão em 40%. Inflige Veneno ao atacar com a arma: reduz o HP em 10% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 972,
+        "id": "wpn_6028",
+        "fields": {
+          "name": {
+            "source": "S19 Clan: Ultimate Blade Gawari",
+            "pt": "Clã S19: Lâmina Suprema Gawari"
+          },
+          "description": {
+            "source": "S19 Clan Reward: Increase 40% accuracy and recover CP by 20% every turn.",
+            "pt": "Recompensa de clã S19: Aumenta a precisão em 40% e recupera 20% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 973,
+        "id": "wpn_6029",
+        "fields": {
+          "name": {
+            "source": "S8 Clan: Advance Inabikari Blade",
+            "pt": "Clã S8: Lâmina Inabikari Avançada"
+          },
+          "description": {
+            "source": "Advance of S8 Clan Reward: Increase accuracy 40%. Reduce CP by 30% and inflict 'Numb' by 45% for 2 turns after successful weapon attack.",
+            "pt": "Versão avançada da recompensa de clã S8: Aumenta a precisão em 40%. Reduz o CP em 30% e inflige Dormência de 45% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 974,
+        "id": "wpn_6030",
+        "fields": {
+          "name": {
+            "source": "S9 Clan: Advance Soul Spear Nanakiri",
+            "pt": "Clã S9: Lança Espiritual Nanakiri Avançada"
+          },
+          "description": {
+            "source": "Advance of S9 Clan Reward: Increase accuracy 40%. Inflict 'Weaken' by 50% for 3 turns and 'Internal Injury' for 2 turns after successful weapon attack.",
+            "pt": "Versão avançada da recompensa de clã S9: Aumenta a precisão em 40%. Inflige Enfraquecimento de 50% por 3 turnos e Lesão Interna por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 975,
+        "id": "wpn_6031",
+        "fields": {
+          "name": {
+            "source": "S10 Clan: Advance Hidden Gunbai Yokozuna",
+            "pt": "Clã S10: Gunbai Oculto Yokozuna Avançado"
+          },
+          "description": {
+            "source": "Advance of S10 Clan Reward: Increase accuracy by 40% and recover HP & CP by 9% every turn.",
+            "pt": "Versão avançada da recompensa de clã S10: Aumenta a precisão em 40% e recupera 9% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 976,
+        "id": "wpn_6032",
+        "fields": {
+          "name": {
+            "source": "S20 Clan: Ultimate Claw Kurokiba",
+            "pt": "Clã S20: Garra Suprema Kurokiba"
+          },
+          "description": {
+            "source": "S20 Clan Reward: Increase 40% accuracy. Upon weapon attack Reduce enemy 350 HP for 3 turns, Bleed enemy who attack the weapon holder – receive 35% extra damage for 3 turns.",
+            "pt": "Recompensa de clã S20: Aumenta a precisão em 40%. Ao atacar com a arma, reduz o HP do inimigo em 350 por 3 turnos. Inflige Sangramento ao inimigo que atacar o portador da arma: recebe 35% de dano adicional por 3 turnos."
+          }
+        }
+      },
+      {
+        "index": 977,
+        "id": "wpn_6033",
+        "fields": {
+          "name": {
+            "source": "S21 Clan: Ultimate Spear Kiwa",
+            "pt": "Clã S21: Lança Suprema Kiwa"
+          },
+          "description": {
+            "source": "S21 Clan Reward: Increase 40% accuracy. 50% chance to clear enemy positive status upon weapon attack. increase dodge chance by 10%.",
+            "pt": "Recompensa de clã S21: Aumenta a precisão em 40%. Tem 50% de chance de remover efeitos de estado positivos do inimigo ao atacar com a arma. Aumenta a chance de esquiva em 10%."
+          }
+        }
+      },
+      {
+        "index": 978,
+        "id": "wpn_6034",
+        "fields": {
+          "name": {
+            "source": "S22 Clan: Ultimate Spear Gin Rider",
+            "pt": "Clã S22: Lança Suprema Gin Rider"
+          },
+          "description": {
+            "source": "S22 Clan Reward: Increase 40% accuracy. Reduce damage taken by 35% and convert reduced damage into CP (Recover CP) also increase max CP by 15%.",
+            "pt": "Recompensa de clã S22: Aumenta a precisão em 40%. Reduz o dano recebido em 35% e converte o dano reduzido em CP (recupera CP). Também aumenta o CP máximo em 15%."
+          }
+        }
+      },
+      {
+        "index": 979,
+        "id": "wpn_6035",
+        "fields": {
+          "name": {
+            "source": "S11 Clan: Advance Hidden Katana Keio",
+            "pt": "Clã S11: Katana Oculta Keio Avançada"
+          },
+          "description": {
+            "source": "Advance of S11 Clan Reward: Increase accuracy by 40%. Recover HP by 9% every turn. Inflict 'Burn' by 300 for 3 turns upon succesfull weapon attack.",
+            "pt": "Versão avançada da recompensa de clã S11: Aumenta a precisão em 40%. Recupera 9% do HP a cada turno. Inflige Queimadura de 300 por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 980,
+        "id": "wpn_6036",
+        "fields": {
+          "name": {
+            "source": "S12 Clan: Advance Hidden Shuriken Kyuhoshi",
+            "pt": "Clã S12: Shuriken Oculta Kyuhoshi Avançada"
+          },
+          "description": {
+            "source": "Advance of S12 Clan Reward: Increase accuracy by 40% and increase critical chance by 35%.",
+            "pt": "Versão avançada da recompensa de clã S12: Aumenta a precisão em 40% e a chance de crítico em 35%."
+          }
+        }
+      },
+      {
+        "index": 981,
+        "id": "wpn_6037",
+        "fields": {
+          "name": {
+            "source": "S13 Clan: Advance Hidden Katana Yoake",
+            "pt": "Clã S13: Katana Oculta Yoake Avançada"
+          },
+          "description": {
+            "source": "Advance of S13 Clan Reward: Increase 85% accuracy. Increase all attack damage by 10%.",
+            "pt": "Versão avançada da recompensa de clã S13: Aumenta a precisão em 85%. Aumenta o dano de todos os ataques em 10%."
+          }
+        }
+      },
+      {
+        "index": 982,
+        "id": "wpn_6038",
+        "fields": {
+          "name": {
+            "source": "S14 Clan: Advance Hidden Katana Akashi",
+            "pt": "Clã S14: Katana Oculta Akashi Avançada"
+          },
+          "description": {
+            "source": "Advance of S14 Clan Reward: Increase accuracy by 40%. Recovers 50% of the CP cost after using a 'Jutsu' as HP",
+            "pt": "Versão avançada da recompensa de clã S14: Aumenta a precisão em 40%. Recupera como HP 50% do custo de CP após usar um jutsu."
+          }
+        }
+      },
+      {
+        "index": 983,
+        "id": "wpn_6039",
+        "fields": {
+          "name": {
+            "source": "S15 Clan: Advance Hidden Sickle Bloody Mist",
+            "pt": "Clã S15: Foice Oculta da Névoa Sangrenta Avançada"
+          },
+          "description": {
+            "source": "Advance of S15 Clan Reward: Increase accuracy by 45%. Increase agility by 5.",
+            "pt": "Versão avançada da recompensa de clã S15: Aumenta a precisão em 45%. Aumenta a agilidade em 5."
+          }
+        }
+      },
+      {
+        "index": 984,
+        "id": "wpn_6040",
+        "fields": {
+          "name": {
+            "source": "S16 Clan: Advance Hidden Sai Minori",
+            "pt": "Clã S16: Sai Oculto Minori Avançado"
+          },
+          "description": {
+            "source": "Advance of S16 Clan Reward: Increase accuracy by 45%. Increase damage by 400 and reduce damage taken by 35%.",
+            "pt": "Versão avançada da recompensa de clã S16: Aumenta a precisão em 45%. Aumenta o dano em 400 e reduz o dano recebido em 35%."
+          }
+        }
+      },
+      {
+        "index": 985,
+        "id": "wpn_6041",
+        "fields": {
+          "name": {
+            "source": "S17 Clan: Advance Ultimate Katana Anko",
+            "pt": "Clã S17: Katana Suprema Anko Avançada"
+          },
+          "description": {
+            "source": "Advance of S17 Clan Reward: Increase Accuracy 45%, Reduce enemy CP upon succesfull weapon attack by 45%.",
+            "pt": "Versão avançada da recompensa de clã S17: Aumenta a precisão em 45%. Reduz o CP do inimigo em 45% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 986,
+        "id": "wpn_6042",
+        "fields": {
+          "name": {
+            "source": "S18 Clan: Advance Ultimate Katana Yiwashimizu",
+            "pt": "Clã S18: Katana Suprema Yiwashimizu Avançada"
+          },
+          "description": {
+            "source": "Advance of S18 Clan Reward: Increase 45% accuracy. Inflict poison when attack with weapon - Reduce 12% HP for 2 turns.",
+            "pt": "Versão avançada da recompensa de clã S18: Aumenta a precisão em 45%. Inflige Veneno ao atacar com a arma: reduz o HP em 12% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 987,
+        "id": "wpn_6043",
+        "fields": {
+          "name": {
+            "source": "S19 Clan: Advance Ultimate Blade Gawari",
+            "pt": "Clã S19: Lâmina Suprema Gawari Avançada"
+          },
+          "description": {
+            "source": "Advance of S19 Clan Reward: Increase 45% accuracy and recover CP by 25% every turn.",
+            "pt": "Versão avançada da recompensa de clã S19: Aumenta a precisão em 45% e recupera 25% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 988,
+        "id": "wpn_6044",
+        "fields": {
+          "name": {
+            "source": "S20 Clan: Advance Ultimate Claw Kurokiba",
+            "pt": "Clã S20: Garra Suprema Kurokiba Avançada"
+          },
+          "description": {
+            "source": "Advance of S20 Clan Reward: Increase 45% accuracy. Upon weapon attack Reduce enemy 450 HP for 3 turns, Bleed enemy who attack the weapon holder – receive 45% extra damage for 3 turns.",
+            "pt": "Versão avançada da recompensa de clã S20: Aumenta a precisão em 45%. Ao atacar com a arma, reduz o HP do inimigo em 450 por 3 turnos. Inflige Sangramento ao inimigo que atacar o portador da arma: recebe 45% de dano adicional por 3 turnos."
+          }
+        }
+      },
+      {
+        "index": 989,
+        "id": "wpn_6045",
+        "fields": {
+          "name": {
+            "source": "S21 Clan: Advance Ultimate Spear Kiwa",
+            "pt": "Clã S21: Lança Suprema Kiwa Avançada"
+          },
+          "description": {
+            "source": "Advance of S21 Clan Reward: Increase 45% accuracy. 60% chance to clear enemy positive status upon weapon attack. increase dodge chance by 15%.",
+            "pt": "Versão avançada da recompensa de clã S21: Aumenta a precisão em 45%. Tem 60% de chance de remover efeitos de estado positivos do inimigo ao atacar com a arma. Aumenta a chance de esquiva em 15%."
+          }
+        }
+      },
+      {
+        "index": 990,
+        "id": "wpn_6046",
+        "fields": {
+          "name": {
+            "source": "S22 Clan: Advance Ultimate Spear Gin Rider",
+            "pt": "Clã S22: Lança Suprema Gin Rider Avançada"
+          },
+          "description": {
+            "source": "Advance of S22 Clan Reward: Increase 45% accuracy. Reduce damage taken by 40% and convert reduced damage into CP (Recover CP) also increase max CP by 20%.",
+            "pt": "Versão avançada da recompensa de clã S22: Aumenta a precisão em 45%. Reduz o dano recebido em 40% e converte o dano reduzido em CP (recupera CP). Também aumenta o CP máximo em 20%."
+          }
+        }
+      },
+      {
+        "index": 991,
+        "id": "wpn_6047",
+        "fields": {
+          "name": {
+            "source": "S23 Clan: Ultimate Spear Aoju",
+            "pt": "Clã S23: Lança Suprema Aoju"
+          },
+          "description": {
+            "source": "S23 Clan Reward: Increase accuracy by 40%. Reduce target CP by 35% on every successful weapon attack. Recover HP by 350 every turn.",
+            "pt": "Recompensa de clã S23: Aumenta a precisão em 40%. Reduz o CP do alvo em 35% a cada ataque bem-sucedido com a arma. Recupera 350 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 992,
+        "id": "wpn_6048",
+        "fields": {
+          "name": {
+            "source": "S24 Clan: Ultimate Blade Donda",
+            "pt": "Clã S24: Lâmina Suprema Donda"
+          },
+          "description": {
+            "source": "S24 Clan Reward: Increase accuracy by 40%. Recover HP and CP by 350 every turn. Increase purify chance by 8%.",
+            "pt": "Recompensa de clã S24: Aumenta a precisão em 40%. Recupera 350 HP e CP a cada turno. Aumenta a chance de purificação em 8%."
+          }
+        }
+      },
+      {
+        "index": 993,
+        "id": "wpn_6049",
+        "fields": {
+          "name": {
+            "source": "S25 Clan: Ultimate Shuriken Kagemu",
+            "pt": "Clã S25: Shuriken Suprema Kagemu"
+          },
+          "description": {
+            "source": "S25 Clan Reward: Increase accuracy by 40%, Recover 8% HP every turn, Increase max HP by 500.",
+            "pt": "Recompensa de clã S25: Aumenta a precisão em 40%. Recupera 8% do HP a cada turno. Aumenta o HP máximo em 500."
+          }
+        }
+      },
+      {
+        "index": 994,
+        "id": "wpn_6050",
+        "fields": {
+          "name": {
+            "source": "S26 Clan: Ultimate Blade Kuraogi",
+            "pt": "Clã S26: Lâmina Suprema Kuraogi"
+          },
+          "description": {
+            "source": "S26 Clan Reward: Increase accuracy by 40%. Increase all attack damage by 500 and 25% chance to use skill without CP.",
+            "pt": "Recompensa de clã S26: Aumenta a precisão em 40%. Aumenta o dano de todos os ataques em 500 e concede 25% de chance de usar uma habilidade sem gastar CP."
+          }
+        }
+      },
+      {
+        "index": 995,
+        "id": "wpn_6051",
+        "fields": {
+          "name": {
+            "source": "S27 Clan: Ultimate Blade Yukihaku",
+            "pt": "Clã S27: Lâmina Suprema Yukihaku"
+          },
+          "description": {
+            "source": "S27 Clan Reward: Increase 45% accuracy. 35% chance to freeze target with weapon attack. (Frozen target can’t move but -30% damage taken in 2 turn).",
+            "pt": "Recompensa de clã S27: Aumenta a precisão em 45%. Tem 35% de chance de congelar o alvo ao atacar com a arma. (O alvo congelado não pode se mover, mas recebe 30% menos dano por 2 turnos)."
+          }
+        }
+      },
+      {
+        "index": 996,
+        "id": "wpn_6052",
+        "fields": {
+          "name": {
+            "source": "S28 Clan: Ultimate Blade Yamiga",
+            "pt": "Clã S28: Lâmina Suprema Yamiga"
+          },
+          "description": {
+            "source": "S28 Clan Reward: Increase accuracy by 45%. Inflict poison when attack with weapon – reduce 10% HP for 2 turn.",
+            "pt": "Recompensa de clã S28: Aumenta a precisão em 45%. Inflige Veneno ao atacar com a arma: reduz o HP em 10% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 997,
+        "id": "wpn_6053",
+        "fields": {
+          "name": {
+            "source": "S29 Clan: Ultimate Blade Murasame",
+            "pt": "Clã S29: Lâmina Suprema Murasame"
+          },
+          "description": {
+            "source": "S29 Clan Reward: Increase accuracy by 45%, Reduce 7% enemy max hp instantly and  drain 1% max enemy HP upon weapon attack.",
+            "pt": "Recompensa de clã S29: Aumenta a precisão em 45%. Reduz instantaneamente o HP máximo do inimigo em 7% e drena 1% do HP máximo do inimigo ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 998,
+        "id": "wpn_6054",
+        "fields": {
+          "name": {
+            "source": "S30 Clan: Ultimate Minonoken Wrath",
+            "pt": "Clã S30: Fúria Suprema de Minonoken"
+          },
+          "description": {
+            "source": "S30 Clan Reward: Increase accuracy by 45%. Increase max HP by 1000 and increase purify chance by 15%",
+            "pt": "Recompensa de clã S30: Aumenta a precisão em 45%. Aumenta o HP máximo em 1000 e a chance de purificação em 15%."
+          }
+        }
+      },
+      {
+        "index": 999,
+        "id": "wpn_6055",
+        "fields": {
+          "name": {
+            "source": "S31 Clan: Ultimate Blade Ichisin",
+            "pt": "Clã S31: Lâmina Suprema Ichisin"
+          },
+          "description": {
+            "source": "S31 Clan Reward: Increase accuracy by 40%. Reduce damage taken by 30% and recover 9% HP every turn.",
+            "pt": "Recompensa de clã S31: Aumenta a precisão em 40%. Reduz o dano recebido em 30% e recupera 9% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1000,
+        "id": "wpn_6056",
+        "fields": {
+          "name": {
+            "source": "S23 Clan: Advance Ultimate Spear Aoju",
+            "pt": "Clã S23: Lança Suprema Aoju Avançada"
+          },
+          "description": {
+            "source": "Advance of S23 Clan Reward: Increase accuracy by 45%. Reduce target CP by 40% on every successful weapon attack. Recover HP by 400 every turn.",
+            "pt": "Versão avançada da recompensa de clã S23: Aumenta a precisão em 45%. Reduz o CP do alvo em 40% a cada ataque bem-sucedido com a arma. Recupera 400 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1001,
+        "id": "wpn_6057",
+        "fields": {
+          "name": {
+            "source": "S24 Clan: Advance Ultimate Blade Donda",
+            "pt": "Clã S24: Lâmina Suprema Donda Avançada"
+          },
+          "description": {
+            "source": "Advance of S24 Clan Reward: Increase accuracy by 45%. Recover HP and CP by 400 every turn. Increase purify chance by 10%.",
+            "pt": "Versão avançada da recompensa de clã S24: Aumenta a precisão em 45%. Recupera 400 HP e CP a cada turno. Aumenta a chance de purificação em 10%."
+          }
+        }
+      },
+      {
+        "index": 1002,
+        "id": "wpn_6058",
+        "fields": {
+          "name": {
+            "source": "S25 Clan: Advance Ultimate Shuriken Kagemu",
+            "pt": "Clã S25: Shuriken Suprema Kagemu Avançada"
+          },
+          "description": {
+            "source": "Advance of S25 Clan Reward: Increase accuracy by 45%, Recover 9% HP every turn. Increase max HP by 750.",
+            "pt": "Versão avançada da recompensa de clã S25: Aumenta a precisão em 45%. Recupera 9% do HP a cada turno. Aumenta o HP máximo em 750."
+          }
+        }
+      },
+      {
+        "index": 1003,
+        "id": "wpn_6059",
+        "fields": {
+          "name": {
+            "source": "S32 Clan: Great Katana Tobikage",
+            "pt": "Clã S32: Grande Katana Tobikage"
+          },
+          "description": {
+            "source": "S32 Clan Reward: Increase 45% Accuracy. Reduce damage taken by 300. 35% chance to use skill without cp.",
+            "pt": "Recompensa de clã S32: Aumenta a precisão em 45%. Reduz o dano recebido em 300. Tem 35% de chance de usar uma habilidade sem gastar CP."
+          }
+        }
+      },
+      {
+        "index": 1004,
+        "id": "wpn_6060",
+        "fields": {
+          "name": {
+            "source": "S33 Clan: Ultimate Blade Rinmaru",
+            "pt": "Clã S33: Lâmina Suprema Rinmaru"
+          },
+          "description": {
+            "source": "S33 Clan Reward: Increase 45% Accuracy. Inflict numb on target for 2 turns. (Reduce 50% Dodge Chance)",
+            "pt": "Recompensa de clã S33: Aumenta a precisão em 45%. Inflige Dormência ao alvo por 2 turnos. (Reduz a chance de esquiva em 50%)"
+          }
+        }
+      },
+      {
+        "index": 1005,
+        "id": "wpn_6061",
+        "fields": {
+          "name": {
+            "source": "S34 Clan: Ultimate Shuriken Amethyst",
+            "pt": "Clã S34: Shuriken Suprema de Ametista"
+          },
+          "description": {
+            "source": "S34 Clan Reward: Increase 40% accuracy. Increase all attack damage by 20%.",
+            "pt": "Recompensa de clã S34: Aumenta a precisão em 40%. Aumenta o dano de todos os ataques em 20%."
+          }
+        }
+      },
+      {
+        "index": 1006,
+        "id": "wpn_6062",
+        "fields": {
+          "name": {
+            "source": "S35 Clan: Demon Shark Blade",
+            "pt": "Clã S35: Lâmina do Tubarão Demoníaco"
+          },
+          "description": {
+            "source": "S35 Clan Reward: Increase Accuracy by 40%. Take 35% of total damage by CP instead of HP. (1CP = 2HP)",
+            "pt": "Recompensa de clã S35: Aumenta a precisão em 40%. Recebe 35% do dano total no CP em vez do HP. (1 CP = 2 HP)"
+          }
+        }
+      },
+      {
+        "index": 1007,
+        "id": "wpn_6063",
+        "fields": {
+          "name": {
+            "source": "S36 Clan: Demon Shark Blade",
+            "pt": "Clã S36: Lâmina do Tubarão Demoníaco"
+          },
+          "description": {
+            "source": "S36 Clan Reward: Increase accuracy by 30%. Increase attack damage by 100% in the next turn after user successful dodge.",
+            "pt": "Recompensa de clã S36: Aumenta a precisão em 30%. Aumenta o dano de ataque em 100% no turno seguinte a uma esquiva bem-sucedida do usuário."
+          }
+        }
+      },
+      {
+        "index": 1008,
+        "id": "wpn_6064",
+        "fields": {
+          "name": {
+            "source": "S37 Clan: Vampire Blade - Janen",
+            "pt": "Clã S37: Lâmina Vampírica - Janen"
+          },
+          "description": {
+            "source": "S37 Clan Reward: Increase accuracy by 40%. 100% chance to inflict bloodfeed – recover HP after successful weapon attack. (Amount: 80% of the attack damage). Recover HP by 8% every turn.",
+            "pt": "Recompensa de clã S37: Aumenta a precisão em 40%. Tem 100% de chance de infligir absorção de sangue, recuperando HP após um ataque bem-sucedido com a arma. (Quantidade: 80% do dano do ataque). Recupera 8% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1009,
+        "id": "wpn_6065",
+        "fields": {
+          "name": {
+            "source": "S26 Clan: Advance Ultimate Blade Kuraogi",
+            "pt": "Clã S26: Lâmina Suprema Kuraogi Avançada"
+          },
+          "description": {
+            "source": "Advance of S26 Clan Reward: Increase accuracy by 50%. Increase all attack damage by 600 and 35% chance to use skill without CP.",
+            "pt": "Versão avançada da recompensa de clã S26: Aumenta a precisão em 50%. Aumenta o dano de todos os ataques em 600 e concede 35% de chance de usar uma habilidade sem gastar CP."
+          }
+        }
+      },
+      {
+        "index": 1010,
+        "id": "wpn_6066",
+        "fields": {
+          "name": {
+            "source": "S27 Clan: Advance Ultimate Blade Yukihaku",
+            "pt": "Clã S27: Lâmina Suprema Yukihaku Avançada"
+          },
+          "description": {
+            "source": "Advance of S27 Clan Reward: Increase 50% accuracy. 35% chance to freeze target with weapon attack. (Frozen target can’t move but -15% damage taken in 2 turn)",
+            "pt": "Versão avançada da recompensa de clã S27: Aumenta a precisão em 50%. Tem 35% de chance de congelar o alvo ao atacar com a arma. (O alvo congelado não pode se mover, mas recebe 15% menos dano por 2 turnos)"
+          }
+        }
+      },
+      {
+        "index": 1011,
+        "id": "wpn_6067",
+        "fields": {
+          "name": {
+            "source": "S28 Clan: Advance Ultimate Blade Yamiga",
+            "pt": "Clã S28: Lâmina Suprema Yamiga Avançada"
+          },
+          "description": {
+            "source": "Advance of S28 Clan Reward: Increase accuracy by 50%. Inflict poison when attack with weapon - reduce 12% HP for 2 turn",
+            "pt": "Versão avançada da recompensa de clã S28: Aumenta a precisão em 50%. Inflige Veneno ao atacar com a arma: reduz o HP em 12% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1012,
+        "id": "wpn_6068",
+        "fields": {
+          "name": {
+            "source": "S29 Clan: Advance Ultimate Blade Murasame",
+            "pt": "Clã S29: Lâmina Suprema Murasame Avançada"
+          },
+          "description": {
+            "source": "Advance of S29 Clan Reward: Increase accuracy by 45%, Reduce 8% enemy max hp instantly and drain 1% max enemy HP upon weapon attack.",
+            "pt": "Versão avançada da recompensa de clã S29: Aumenta a precisão em 45%. Reduz instantaneamente o HP máximo do inimigo em 8% e drena 1% do HP máximo do inimigo ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 1013,
+        "id": "wpn_6069",
+        "fields": {
+          "name": {
+            "source": "S30 Clan: Advance Ultimate Minonoken Wrath",
+            "pt": "Clã S30: Fúria Suprema de Minonoken Avançada"
+          },
+          "description": {
+            "source": "Advance of S30 Clan Reward: Increase accuracy by 50%. Increase max HP by 1200 and increase purify chance by 17%.",
+            "pt": "Versão avançada da recompensa de clã S30: Aumenta a precisão em 50%. Aumenta o HP máximo em 1200 e a chance de purificação em 17%."
+          }
+        }
+      },
+      {
+        "index": 1014,
+        "id": "wpn_6070",
+        "fields": {
+          "name": {
+            "source": "S38 Clan: Jyuuou Blade",
+            "pt": "Clã S38: Lâmina Jyuuou"
+          },
+          "description": {
+            "source": "S38 Clan Reward: Increase 40% accuracy. Each successful attack by weapon will reduce cooldown of All Jutsu for 2 turns.",
+            "pt": "Recompensa de clã S38: Aumenta a precisão em 40%. Cada ataque bem-sucedido com a arma reduz o tempo de recarga de todos os jutsus em 2 turnos."
+          }
+        }
       }
     ],
     "pending": [
@@ -13013,7 +13713,8 @@
       "Indices 765–766: fixed HP burn values preserved. Index 783: recovery frequency unspecified. Index 786: Frostbite=Queimadura de Frio, verify client. Index 800: Slow=Lentidão. Index 801: HP owner unspecified. Index 805: Chesire spelling retained.",
       "Index 818: Numb=Dormência, verify client. Index 827: removal target unspecified. Index 843: Severing Basket Blade literal provisional name. Index 848: Biden interpreted as Bident. Index 851: Burning fixed 250 preserved. Index 855: Darkness=Escuridão, verify client. Index 856: shared 25% scope ambiguous, retained. Index 858: removal quantity unspecified.",
       "Index 870: reactive force=força reativa, verify client. Index 877: burn trigger not specified separately in source. Index 884: Mechbuser retained. Index 888: Staff of Oblivious provisional name. Index 901: recovery interpreted as percentage of maximum HP/CP. Indices 909–914: clan season labels and Spirit designation preserved in translation.",
-      "Batch 20: HP basis unspecified in S7; CP owner unspecified in S8; Lesão Interna provisional; fixed Burn values preserved; S33 and S3 Numb triggers not added; season and variant labels retained."
+      "Batch 20: HP basis unspecified in S7; CP owner unspecified in S8; Lesão Interna provisional; fixed Burn values preserved; S33 and S3 Numb triggers not added; season and variant labels retained.",
+      "Batch 21: S35/S36 duplicate Demon Shark Blade name retained with distinct season labels; S8 CP owner unspecified; S33 Numb trigger unspecified; fixed burn and freeze mitigation values preserved."
     ]
   },
   "notes": [
