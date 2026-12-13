@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 95,
-    "changed_fields": 163,
-    "next_index": 95,
+    "reviewed_records": 125,
+    "changed_fields": 198,
+    "next_index": 125,
     "entries": [
       {
         "index": 0,
@@ -1236,6 +1236,326 @@
           "description": {
             "source": "A katana that attached the soul of a corrupted samurai. (Premium user only).",
             "pt": "Uma katana à qual está ligada a alma de um samurai corrompido. (Apenas usuários premium)."
+          }
+        }
+      },
+      {
+        "index": 95,
+        "id": "wpn_217",
+        "fields": {
+          "name": {
+            "source": "Cone Dual Head Kunai",
+            "pt": "Kunai Cônica de Ponta Dupla"
+          }
+        }
+      },
+      {
+        "index": 96,
+        "id": "wpn_404",
+        "fields": {
+          "name": {
+            "source": "Red Cone Kunai",
+            "pt": "Kunai Cônica Vermelha"
+          }
+        }
+      },
+      {
+        "index": 97,
+        "id": "wpn_87",
+        "fields": {
+          "name": {
+            "source": "Rusty Scissor Kunai",
+            "pt": "Kunai Tesoura Enferrujada"
+          },
+          "description": {
+            "source": "A rusty kunai shaped like scissors.",
+            "pt": "Uma kunai enferrujada em formato de tesoura."
+          }
+        }
+      },
+      {
+        "index": 98,
+        "id": "wpn_543",
+        "fields": {
+          "name": {
+            "source": "Ancient Sickle Hook Knife",
+            "pt": "Faca Antiga com Gancho de Foice"
+          }
+        }
+      },
+      {
+        "index": 99,
+        "id": "wpn_479",
+        "fields": {
+          "name": {
+            "source": "Advance Steel Kodachi",
+            "pt": "Kodachi de Aço Avançado"
+          }
+        }
+      },
+      {
+        "index": 100,
+        "id": "wpn_478",
+        "fields": {
+          "name": {
+            "source": "Combined Fist Blade",
+            "pt": "Lâmina de Punho Combinada"
+          }
+        }
+      },
+      {
+        "index": 101,
+        "id": "wpn_486",
+        "fields": {
+          "name": {
+            "source": "Eye Sai",
+            "pt": "Sai do Olho"
+          }
+        }
+      },
+      {
+        "index": 102,
+        "id": "wpn_501",
+        "fields": {
+          "name": {
+            "source": "Strong Broadsword",
+            "pt": "Espada Larga Resistente"
+          }
+        }
+      },
+      {
+        "index": 103,
+        "id": "wpn_80",
+        "fields": {
+          "name": {
+            "source": "Blade of Concealment",
+            "pt": "Lâmina de Ocultação"
+          },
+          "description": {
+            "source": "A blade used by assassins to hide the weapon inside the sleeves.",
+            "pt": "Uma lâmina usada por assassinos para ocultar a arma dentro das mangas."
+          }
+        }
+      },
+      {
+        "index": 104,
+        "id": "wpn_267",
+        "fields": {
+          "name": {
+            "source": "Iron Sickle",
+            "pt": "Foice de Ferro"
+          }
+        }
+      },
+      {
+        "index": 105,
+        "id": "wpn_226",
+        "fields": {
+          "name": {
+            "source": "Machine Claw",
+            "pt": "Garra Mecânica"
+          }
+        }
+      },
+      {
+        "index": 106,
+        "id": "wpn_63",
+        "fields": {
+          "name": {
+            "source": "Rising-Sun Sword",
+            "pt": "Espada do Sol Nascente"
+          },
+          "description": {
+            "source": "A sword that is made from a fragment meteorite from the Sun. (Premium user only)",
+            "pt": "Uma espada feita de um fragmento de meteorito vindo do Sol. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 107,
+        "id": "wpn_382",
+        "fields": {
+          "name": {
+            "source": "Breaker Ninjato",
+            "pt": "Ninjato Destruidor"
+          }
+        }
+      },
+      {
+        "index": 108,
+        "id": "wpn_383",
+        "fields": {
+          "name": {
+            "source": "Root Ninjato",
+            "pt": "Ninjato da Raiz"
+          }
+        }
+      },
+      {
+        "index": 109,
+        "id": "wpn_445",
+        "fields": {
+          "name": {
+            "source": "Yoshiwara Umbrella",
+            "pt": "Guarda-chuva Yoshiwara"
+          }
+        }
+      },
+      {
+        "index": 110,
+        "id": "wpn_74",
+        "fields": {
+          "name": {
+            "source": "Skull Broadsword",
+            "pt": "Espada Larga da Caveira"
+          },
+          "description": {
+            "source": "A broadsword used by indigenous people in the far east. (Premium user only)",
+            "pt": "Uma espada larga usada por povos indígenas do Extremo Oriente. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 111,
+        "id": "wpn_601",
+        "fields": {
+          "name": {
+            "source": "Bridge Katana",
+            "pt": "Katana da Ponte"
+          }
+        }
+      },
+      {
+        "index": 112,
+        "id": "wpn_402",
+        "fields": {
+          "name": {
+            "source": "Mirror Pata",
+            "pt": "Pata Espelhada"
+          }
+        }
+      },
+      {
+        "index": 113,
+        "id": "wpn_378",
+        "fields": {
+          "name": {
+            "source": "Silver Katana",
+            "pt": "Katana de Prata"
+          }
+        }
+      },
+      {
+        "index": 114,
+        "id": "wpn_408",
+        "fields": {
+          "name": {
+            "source": "Shallow Ninjato",
+            "pt": "Ninjato Raso"
+          }
+        }
+      },
+      {
+        "index": 115,
+        "id": "wpn_109",
+        "fields": {
+          "name": {
+            "source": "Dorsal Fin Sword",
+            "pt": "Espada de Barbatana Dorsal"
+          },
+          "description": {
+            "source": "A sword with a shark fin on the back. (Premium user only)",
+            "pt": "Uma espada com uma barbatana de tubarão na parte de trás. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 116,
+        "id": "wpn_580",
+        "fields": {
+          "name": {
+            "source": "Carrier Broadsword",
+            "pt": "Espada Larga do Portador"
+          }
+        }
+      },
+      {
+        "index": 117,
+        "id": "wpn_215",
+        "fields": {
+          "name": {
+            "source": "Blue Beads Dual Head Kunai",
+            "pt": "Kunai de Ponta Dupla com Contas Azuis"
+          }
+        }
+      },
+      {
+        "index": 118,
+        "id": "wpn_83",
+        "fields": {
+          "name": {
+            "source": "Giant Torsion Sword",
+            "pt": "Espada Gigante de Torção"
+          }
+        }
+      },
+      {
+        "index": 119,
+        "id": "wpn_569",
+        "fields": {
+          "name": {
+            "source": "Arcane Shuriken",
+            "pt": "Shuriken Arcana"
+          }
+        }
+      },
+      {
+        "index": 120,
+        "id": "wpn_229",
+        "fields": {
+          "name": {
+            "source": "Reverse Hook Shuriken",
+            "pt": "Shuriken de Gancho Invertido"
+          }
+        }
+      },
+      {
+        "index": 121,
+        "id": "wpn_243",
+        "fields": {
+          "name": {
+            "source": "War Chained Kama",
+            "pt": "Kama de Guerra com Corrente"
+          }
+        }
+      },
+      {
+        "index": 122,
+        "id": "wpn_263",
+        "fields": {
+          "name": {
+            "source": "Chained Battle Umbrella",
+            "pt": "Guarda-chuva de Batalha com Corrente"
+          }
+        }
+      },
+      {
+        "index": 123,
+        "id": "wpn_274",
+        "fields": {
+          "name": {
+            "source": "Cult Sickle",
+            "pt": "Foice do Culto"
+          }
+        }
+      },
+      {
+        "index": 124,
+        "id": "wpn_396",
+        "fields": {
+          "name": {
+            "source": "Sixth Star Shuriken",
+            "pt": "Shuriken da Sexta Estrela"
           }
         }
       }
