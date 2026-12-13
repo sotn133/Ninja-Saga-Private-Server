@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 45,
-    "changed_fields": 87,
-    "next_index": 45,
+    "reviewed_records": 95,
+    "changed_fields": 163,
+    "next_index": 95,
     "entries": [
       {
         "index": 0,
@@ -632,6 +632,610 @@
           "name": {
             "source": "Platinum Jutte",
             "pt": "Jutte de Platina"
+          }
+        }
+      },
+      {
+        "index": 45,
+        "id": "wpn_53",
+        "fields": {
+          "name": {
+            "source": "Nomad Blade",
+            "pt": "Lâmina Nômade"
+          },
+          "description": {
+            "source": "A weapon that resembles a sai but with two side guard.",
+            "pt": "Uma arma semelhante a um sai, mas com duas guardas laterais."
+          }
+        }
+      },
+      {
+        "index": 46,
+        "id": "wpn_06",
+        "fields": {
+          "name": {
+            "source": "Battle Umbrella",
+            "pt": "Guarda-chuva de Batalha"
+          },
+          "description": {
+            "source": "A weapon that resembles a sai but with two side guard.",
+            "pt": "Uma arma semelhante a um sai, mas com duas guardas laterais."
+          }
+        }
+      },
+      {
+        "index": 47,
+        "id": "wpn_07",
+        "fields": {
+          "name": {
+            "source": "Ocean Sword",
+            "pt": "Espada do Oceano"
+          },
+          "description": {
+            "source": "A sword; rumored to be made by mermans. (Premium User only)",
+            "pt": "Uma espada que, segundo rumores, foi feita por tritões. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 48,
+        "id": "wpn_37",
+        "fields": {
+          "name": {
+            "source": "Quad Edge Claw",
+            "pt": "Garra de Quatro Lâminas"
+          },
+          "description": {
+            "source": "A claw that has been perfectly designed to carry out quick assassinations. (Premium User only)",
+            "pt": "Uma garra perfeitamente projetada para realizar assassinatos rápidos. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 49,
+        "id": "wpn_05",
+        "fields": {
+          "name": {
+            "source": "Windmill Shuriken",
+            "pt": "Shuriken Moinho de Vento"
+          },
+          "description": {
+            "source": "An enormous shuriken also known as Windmill of Death.(Premium User only)",
+            "pt": "Uma shuriken enorme, também conhecida como Moinho da Morte. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 50,
+        "id": "wpn_49",
+        "fields": {
+          "description": {
+            "source": "A dagger which has an elegant style blade. (Premium user only)",
+            "pt": "Uma adaga com lâmina de estilo elegante. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 51,
+        "id": "wpn_45",
+        "fields": {
+          "name": {
+            "source": "Bloody Ritual Kunai",
+            "pt": "Kunai do Ritual Sangrento"
+          },
+          "description": {
+            "source": "A kunai that is used to kill hogs for ritual offerings. (Premium user only)",
+            "pt": "Uma kunai usada para matar porcos em oferendas rituais. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 52,
+        "id": "wpn_46",
+        "fields": {
+          "name": {
+            "source": "Wolf Claw Dagger",
+            "pt": "Adaga Garra de Lobo"
+          },
+          "description": {
+            "source": "A dagger which has a wolf claw-like blade. (Premium user only)",
+            "pt": "Uma adaga com lâmina semelhante à garra de um lobo. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 53,
+        "id": "wpn_60",
+        "fields": {
+          "name": {
+            "source": "Blood Charm Tessen",
+            "pt": "Tessen do Amuleto de Sangue"
+          },
+          "description": {
+            "source": "A giant battle fan with blades all over it. (Premium user only)",
+            "pt": "Um leque de batalha gigante coberto de lâminas. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 54,
+        "id": "wpn_62",
+        "fields": {
+          "name": {
+            "source": "Blazing Shuriken",
+            "pt": "Shuriken Flamejante"
+          },
+          "description": {
+            "source": "A red giant shuriken that symbolizes fire. (Premium user only)",
+            "pt": "Uma shuriken gigante vermelha que simboliza o fogo. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 55,
+        "id": "wpn_61",
+        "fields": {
+          "name": {
+            "source": "Ice Wolf Sword",
+            "pt": "Espada do Lobo de Gelo"
+          },
+          "description": {
+            "source": "A weapon used by wolf tribes in Snow Village. (Premium user only)",
+            "pt": "Uma arma usada pelas tribos de lobos da Vila da Neve. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 56,
+        "id": "wpn_79",
+        "fields": {
+          "name": {
+            "source": "Dark Plate Blade",
+            "pt": "Lâmina de Placa Sombria"
+          },
+          "description": {
+            "source": "A blade made from pure black stone.",
+            "pt": "Uma lâmina feita de pedra negra pura."
+          }
+        }
+      },
+      {
+        "index": 57,
+        "id": "wpn_44",
+        "fields": {
+          "name": {
+            "source": "Wavy Blade",
+            "pt": "Lâmina Ondulada"
+          },
+          "description": {
+            "source": "a wavy blade used by water village ninja. It represent a tide of a water.",
+            "pt": "Uma lâmina ondulada usada por ninjas da Vila da Água. Representa a maré."
+          }
+        }
+      },
+      {
+        "index": 58,
+        "id": "wpn_231",
+        "fields": {
+          "name": {
+            "source": "Blue Steel Shuriken",
+            "pt": "Shuriken de Aço Azul"
+          }
+        }
+      },
+      {
+        "index": 59,
+        "id": "wpn_245",
+        "fields": {
+          "name": {
+            "source": "Chrome Chain Sickle",
+            "pt": "Foice de Cromo com Corrente"
+          }
+        }
+      },
+      {
+        "index": 60,
+        "id": "wpn_212",
+        "fields": {
+          "name": {
+            "source": "Stone Dual Head Kunai",
+            "pt": "Kunai de Pedra de Ponta Dupla"
+          }
+        }
+      },
+      {
+        "index": 61,
+        "id": "wpn_71",
+        "fields": {
+          "name": {
+            "source": "Shark Head Sword",
+            "pt": "Espada Cabeça de Tubarão"
+          },
+          "description": {
+            "source": "A sword which has a head of a baby shark. (Premium user only)",
+            "pt": "Uma espada com a cabeça de um filhote de tubarão. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 62,
+        "id": "wpn_154",
+        "fields": {
+          "name": {
+            "source": "Dull Blade Katana",
+            "pt": "Katana de Lâmina Cega"
+          },
+          "description": {
+            "source": "A katana with dull blade uses not in slicing but in knocking out opponents. Inflict bleeding for 1 turn (5% bleeding)",
+            "pt": "Uma katana de lâmina cega usada para nocautear adversários, não para cortá-los. Inflige sangramento por 1 turno (5% de sangramento)"
+          }
+        }
+      },
+      {
+        "index": 63,
+        "id": "wpn_158",
+        "fields": {
+          "name": {
+            "source": "Stone Kunai",
+            "pt": "Kunai de Pedra"
+          },
+          "description": {
+            "source": "A kunai that is completely made of stone.",
+            "pt": "Uma kunai feita inteiramente de pedra."
+          }
+        }
+      },
+      {
+        "index": 64,
+        "id": "wpn_57",
+        "fields": {
+          "name": {
+            "source": "Tusk Sword",
+            "pt": "Espada de Presa"
+          },
+          "description": {
+            "source": "A sword which uses the tusk of an elephant as its blade.",
+            "pt": "Uma espada que usa uma presa de elefante como lâmina."
+          }
+        }
+      },
+      {
+        "index": 65,
+        "id": "wpn_604",
+        "fields": {
+          "name": {
+            "source": "Hatamoto Katana",
+            "pt": "Katana Hatamoto"
+          }
+        }
+      },
+      {
+        "index": 66,
+        "id": "wpn_392",
+        "fields": {
+          "name": {
+            "source": "Sharp Ninjato",
+            "pt": "Ninjato Afiado"
+          }
+        }
+      },
+      {
+        "index": 67,
+        "id": "wpn_168",
+        "fields": {
+          "name": {
+            "source": "Short Wing Sai",
+            "pt": "Sai Asa Curta"
+          },
+          "description": {
+            "source": "A sai often used by ninja spy.",
+            "pt": "Um sai frequentemente usado por espiões ninjas."
+          }
+        }
+      },
+      {
+        "index": 68,
+        "id": "wpn_505",
+        "fields": {
+          "name": {
+            "source": "Eagle Knife",
+            "pt": "Faca da Águia"
+          }
+        }
+      },
+      {
+        "index": 69,
+        "id": "wpn_403",
+        "fields": {
+          "name": {
+            "source": "Claw of the Rock",
+            "pt": "Garra da Rocha"
+          }
+        }
+      },
+      {
+        "index": 70,
+        "id": "wpn_161",
+        "fields": {
+          "name": {
+            "source": "Dart Kunai",
+            "pt": "Kunai Dardo"
+          },
+          "description": {
+            "source": "A tiny, dart-shaped kunai.",
+            "pt": "Uma pequena kunai em formato de dardo."
+          }
+        }
+      },
+      {
+        "index": 71,
+        "id": "wpn_429",
+        "fields": {
+          "name": {
+            "source": "Eye Kunai",
+            "pt": "Kunai do Olho"
+          }
+        }
+      },
+      {
+        "index": 72,
+        "id": "wpn_211",
+        "fields": {
+          "name": {
+            "source": "Hiding Combat Knife",
+            "pt": "Faca de Combate Oculta"
+          }
+        }
+      },
+      {
+        "index": 73,
+        "id": "wpn_156",
+        "fields": {
+          "name": {
+            "source": "Wind Katana",
+            "pt": "Katana do Vento"
+          },
+          "description": {
+            "source": "A katana that symbolizes the power of Wind.",
+            "pt": "Uma katana que simboliza o poder do vento."
+          }
+        }
+      },
+      {
+        "index": 74,
+        "id": "wpn_568",
+        "fields": {
+          "name": {
+            "source": "Penetration Shuriken",
+            "pt": "Shuriken de Penetração"
+          }
+        }
+      },
+      {
+        "index": 75,
+        "id": "wpn_524",
+        "fields": {
+          "name": {
+            "source": "Armor Breaker Kunai",
+            "pt": "Kunai Quebra-Armadura"
+          }
+        }
+      },
+      {
+        "index": 76,
+        "id": "wpn_68",
+        "fields": {
+          "name": {
+            "source": "Green Leaf Sickle",
+            "pt": "Foice da Folha Verde"
+          },
+          "description": {
+            "source": "A sickle that represent nature and wind",
+            "pt": "Uma foice que representa a natureza e o vento."
+          }
+        }
+      },
+      {
+        "index": 77,
+        "id": "wpn_518",
+        "fields": {
+          "name": {
+            "source": "Hard Steel Katana",
+            "pt": "Katana de Aço Duro"
+          }
+        }
+      },
+      {
+        "index": 78,
+        "id": "wpn_69",
+        "fields": {
+          "name": {
+            "source": "Nen-ryu Tessen",
+            "pt": "Tessen Nen-ryu"
+          },
+          "description": {
+            "source": "A battle fan used by legendary kabuki ninjas. (Premium user only)",
+            "pt": "Um leque de batalha usado por lendários ninjas kabuki. (Apenas usuários premium)"
+          }
+        }
+      },
+      {
+        "index": 79,
+        "id": "wpn_259",
+        "fields": {
+          "name": {
+            "source": "Dark Iron Battle Umbrella",
+            "pt": "Guarda-chuva de Batalha de Ferro Negro"
+          }
+        }
+      },
+      {
+        "index": 80,
+        "id": "wpn_173",
+        "fields": {
+          "name": {
+            "source": "Blue Pearl Kunai",
+            "pt": "Kunai Pérola Azul"
+          }
+        }
+      },
+      {
+        "index": 81,
+        "id": "wpn_174",
+        "fields": {
+          "description": {
+            "source": "Increase damage by 5%",
+            "pt": "Aumenta o dano em 5%"
+          }
+        }
+      },
+      {
+        "index": 82,
+        "id": "wpn_398",
+        "fields": {
+          "name": {
+            "source": "Blunt Short Sickle",
+            "pt": "Foice Curta Cega"
+          }
+        }
+      },
+      {
+        "index": 83,
+        "id": "wpn_225",
+        "fields": {
+          "name": {
+            "source": "Pata Claw",
+            "pt": "Garra Pata"
+          }
+        }
+      },
+      {
+        "index": 84,
+        "id": "wpn_82",
+        "fields": {
+          "name": {
+            "source": "Dark Ruby Edge",
+            "pt": "Lâmina de Rubi Sombrio"
+          },
+          "description": {
+            "source": "A sword which has a dark ruby at the center.",
+            "pt": "Uma espada com um rubi escuro no centro."
+          }
+        }
+      },
+      {
+        "index": 85,
+        "id": "wpn_234",
+        "fields": {
+          "name": {
+            "source": "Eight Blade Shuriken",
+            "pt": "Shuriken de Oito Lâminas"
+          }
+        }
+      },
+      {
+        "index": 86,
+        "id": "wpn_405",
+        "fields": {
+          "name": {
+            "source": "Evil Snake Knife",
+            "pt": "Faca da Serpente Maligna"
+          }
+        }
+      },
+      {
+        "index": 87,
+        "id": "wpn_406",
+        "fields": {
+          "name": {
+            "source": "Phoenix Gunbai",
+            "pt": "Gunbai da Fênix"
+          },
+          "description": {
+            "source": "Increase combustion by 1% and reduce 2% HP on successful weapon attack.",
+            "pt": "Aumenta a combustão em 1% e reduz 2% do HP após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 88,
+        "id": "wpn_160",
+        "fields": {
+          "name": {
+            "source": "Knot Dagger Kunai",
+            "pt": "Kunai Adaga com Nó"
+          },
+          "description": {
+            "source": "A kunai with a knot in the middle.",
+            "pt": "Uma kunai com um nó no meio."
+          }
+        }
+      },
+      {
+        "index": 89,
+        "id": "wpn_530",
+        "fields": {
+          "name": {
+            "source": "Steel Tri-blade Claw",
+            "pt": "Garra de Aço de Três Lâminas"
+          }
+        }
+      },
+      {
+        "index": 90,
+        "id": "wpn_603",
+        "fields": {
+          "name": {
+            "source": "Ice Breaker Katana",
+            "pt": "Katana Quebra-Gelo"
+          }
+        }
+      },
+      {
+        "index": 91,
+        "id": "wpn_395",
+        "fields": {
+          "name": {
+            "source": "Five Rhombus Shuriken",
+            "pt": "Shuriken de Cinco Losangos"
+          }
+        }
+      },
+      {
+        "index": 92,
+        "id": "wpn_207",
+        "fields": {
+          "name": {
+            "source": "Red Steel Knife",
+            "pt": "Faca de Aço Vermelho"
+          }
+        }
+      },
+      {
+        "index": 93,
+        "id": "wpn_107",
+        "fields": {
+          "name": {
+            "source": "Heavy Armor Blade",
+            "pt": "Lâmina de Armadura Pesada"
+          },
+          "description": {
+            "source": "A sharp heavy blade that requires strength to use. (Premium user only).",
+            "pt": "Uma lâmina pesada e afiada que exige força para ser usada. (Apenas usuários premium)."
+          }
+        }
+      },
+      {
+        "index": 94,
+        "id": "wpn_157",
+        "fields": {
+          "name": {
+            "source": "Dark Soul Katana",
+            "pt": "Katana da Alma Sombria"
+          },
+          "description": {
+            "source": "A katana that attached the soul of a corrupted samurai. (Premium user only).",
+            "pt": "Uma katana à qual está ligada a alma de um samurai corrompido. (Apenas usuários premium)."
           }
         }
       }
