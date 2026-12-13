@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 2005,
-    "changed_fields": 3846,
-    "next_index": 2005,
+    "reviewed_records": 2190,
+    "changed_fields": 4208,
+    "next_index": 2190,
     "entries": [
       {
         "index": 0,
@@ -27429,6 +27429,2564 @@
             "pt": "Recupera 75% do HP e do CP ao ser usado."
           }
         }
+      },
+      {
+        "index": 2005,
+        "id": "item_35",
+        "fields": {
+          "name": {
+            "source": "Advance Forbidden Rune Medicine",
+            "pt": "Medicamento Rúnico Proibido Avançado"
+          },
+          "description": {
+            "source": "Recover 50% HP & CP when used.",
+            "pt": "Recupera 50% do HP e do CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2006,
+        "id": "item_36",
+        "fields": {
+          "name": {
+            "source": "Forbidden Rune Medicine",
+            "pt": "Medicamento Rúnico Proibido"
+          },
+          "description": {
+            "source": "Recover 30% HP & CP when used.",
+            "pt": "Recupera 30% do HP e do CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2007,
+        "id": "item_37",
+        "fields": {
+          "name": {
+            "source": "Military HP Medicine",
+            "pt": "Medicamento Militar de HP"
+          },
+          "description": {
+            "source": "Recover 30% HP when used.",
+            "pt": "Recupera 30% do HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2008,
+        "id": "item_38",
+        "fields": {
+          "name": {
+            "source": "Advance Military HP Medicine",
+            "pt": "Medicamento Militar de HP Avançado"
+          },
+          "description": {
+            "source": "Recover 50% HP when used.",
+            "pt": "Recupera 50% do HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2009,
+        "id": "item_39",
+        "fields": {
+          "name": {
+            "source": "Elite Military HP Medicine",
+            "pt": "Medicamento Militar de HP de Elite"
+          },
+          "description": {
+            "source": "Recover 75% HP when used.",
+            "pt": "Recupera 75% do HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2010,
+        "id": "item_40",
+        "fields": {
+          "name": {
+            "source": "Secret Military HP Medicine",
+            "pt": "Medicamento Militar de HP Secreto"
+          },
+          "description": {
+            "source": "Recover 100% HP when used.",
+            "pt": "Recupera 100% do HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2011,
+        "id": "item_41",
+        "fields": {
+          "name": {
+            "source": "Military CP Medicine",
+            "pt": "Medicamento Militar de CP"
+          },
+          "description": {
+            "source": "Recover 30% CP when used.",
+            "pt": "Recupera 30% do CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2012,
+        "id": "item_42",
+        "fields": {
+          "name": {
+            "source": "Advance Military CP Medicine",
+            "pt": "Medicamento Militar de CP Avançado"
+          },
+          "description": {
+            "source": "Recover 50% CP when used.",
+            "pt": "Recupera 50% do CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2013,
+        "id": "item_43",
+        "fields": {
+          "name": {
+            "source": "Elite Military CP Medicine",
+            "pt": "Medicamento Militar de CP de Elite"
+          },
+          "description": {
+            "source": "Recover 75% CP when used.",
+            "pt": "Recupera 75% do CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2014,
+        "id": "item_44",
+        "fields": {
+          "name": {
+            "source": "Secret Military CP Medicine",
+            "pt": "Medicamento Militar de CP Secreto"
+          },
+          "description": {
+            "source": "Recover 100% CP when used.",
+            "pt": "Recupera 100% do CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2015,
+        "id": "item_45",
+        "fields": {
+          "description": {
+            "source": "Recover 70% CP and 50% HP when used.",
+            "pt": "Recupera 70% do CP e 50% do HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2016,
+        "id": "item_46",
+        "fields": {
+          "description": {
+            "source": "Recover 40% HP when used.",
+            "pt": "Recupera 40% do HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2017,
+        "id": "item_47",
+        "fields": {
+          "name": {
+            "source": "Sake",
+            "pt": "Saquê"
+          },
+          "description": {
+            "source": "Recover 60% CP when used.",
+            "pt": "Recupera 60% do CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2018,
+        "id": "item_48",
+        "fields": {
+          "description": {
+            "source": "Recover 70% HP when used.",
+            "pt": "Recupera 70% do HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2019,
+        "id": "item_49",
+        "fields": {
+          "description": {
+            "source": "Recover 30% HP & CP when used.",
+            "pt": "Recupera 30% do HP e do CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2020,
+        "id": "item_50",
+        "fields": {
+          "description": {
+            "source": "Recover 30% HP when used.",
+            "pt": "Recupera 30% do HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2021,
+        "id": "item_51",
+        "fields": {
+          "description": {
+            "source": "Recover 30% CP when used.",
+            "pt": "Recupera 30% do CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2022,
+        "id": "item_52",
+        "fields": {
+          "name": {
+            "source": "Sealing Scroll",
+            "pt": "Pergaminho de Selamento"
+          },
+          "description": {
+            "source": "A special scroll , containing various chakra inside. Often used for sealing strong monsters.\n(Dragon Hunt Limited)",
+            "pt": "Um pergaminho especial que contém diversos tipos de chakra. Frequentemente usado para selar monstros fortes.\n(Exclusivo da Caçada ao Dragão)"
+          }
+        }
+      },
+      {
+        "index": 2023,
+        "id": "item_53",
+        "fields": {
+          "name": {
+            "source": "Ultimate Sealing Scroll",
+            "pt": "Pergaminho de Selamento Supremo"
+          },
+          "description": {
+            "source": "A special scroll , containing various chakra inside. Can be used for sealing any strong monsters under any % of HP.\n(Dragon Hunt Limited)",
+            "pt": "Um pergaminho especial que contém diversos tipos de chakra. Pode ser usado para selar qualquer monstro forte, independentemente da % de HP.\n(Exclusivo da Caçada ao Dragão)"
+          }
+        }
+      },
+      {
+        "index": 2024,
+        "id": "item_54",
+        "fields": {
+          "name": {
+            "source": "Futomaki Sushi",
+            "pt": "Sushi Futomaki"
+          },
+          "description": {
+            "source": "Detect opponent's HP and recover 50% CP when used.",
+            "pt": "Detecta o HP do oponente e recupera 50% do CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2025,
+        "id": "item_55",
+        "fields": {
+          "name": {
+            "source": "Christmas Cupcake",
+            "pt": "Cupcake de Natal"
+          },
+          "description": {
+            "source": "Recover 30% HP when used.",
+            "pt": "Recupera 30% do HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2026,
+        "id": "item_56",
+        "fields": {
+          "name": {
+            "source": "Christmas Candy Cane",
+            "pt": "Bengala Doce de Natal"
+          },
+          "description": {
+            "source": "Recover 30% CP when used.",
+            "pt": "Recupera 30% do CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2027,
+        "id": "item_57",
+        "fields": {
+          "name": {
+            "source": "Christmas Gingerbread",
+            "pt": "Biscoito de Gengibre de Natal"
+          },
+          "description": {
+            "source": "Fill 20% SP when used.",
+            "pt": "Preenche 20% do SP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2028,
+        "id": "item_58",
+        "fields": {
+          "name": {
+            "source": "Chinese Sealing Scroll",
+            "pt": "Pergaminho de Selamento Chinês"
+          },
+          "description": {
+            "source": "A special scroll, containing various unique chakra inside. Often used for sealing strong monster during Chinese New Year Event.",
+            "pt": "Um pergaminho especial que contém diversos tipos únicos de chakra. Frequentemente usado para selar monstros fortes durante o evento de Ano-Novo Chinês."
+          }
+        }
+      },
+      {
+        "index": 2029,
+        "id": "material_01",
+        "fields": {
+          "name": {
+            "source": "Dark Magatama",
+            "pt": "Magatama Sombria"
+          },
+          "description": {
+            "source": "Magatama can be used to upgrade your weapons or help your pet to learn new skills.",
+            "pt": "As magatamas podem ser usadas para aprimorar suas armas ou ajudar seu pet a aprender novas habilidades."
+          }
+        }
+      },
+      {
+        "index": 2030,
+        "id": "material_02",
+        "fields": {
+          "name": {
+            "source": "Green Magatama",
+            "pt": "Magatama Verde"
+          },
+          "description": {
+            "source": "Magatama can be used to upgrade your weapons or help your pet to learn new skills.",
+            "pt": "As magatamas podem ser usadas para aprimorar suas armas ou ajudar seu pet a aprender novas habilidades."
+          }
+        }
+      },
+      {
+        "index": 2031,
+        "id": "material_03",
+        "fields": {
+          "name": {
+            "source": "Blue Magatama",
+            "pt": "Magatama Azul"
+          },
+          "description": {
+            "source": "Magatama can be used to upgrade your weapons or help your pet to learn new skills.",
+            "pt": "As magatamas podem ser usadas para aprimorar suas armas ou ajudar seu pet a aprender novas habilidades."
+          }
+        }
+      },
+      {
+        "index": 2032,
+        "id": "material_04",
+        "fields": {
+          "name": {
+            "source": "Purple Magatama",
+            "pt": "Magatama Roxa"
+          },
+          "description": {
+            "source": "Magatama can be used to upgrade your weapons or help your pet to learn new skills.",
+            "pt": "As magatamas podem ser usadas para aprimorar suas armas ou ajudar seu pet a aprender novas habilidades."
+          }
+        }
+      },
+      {
+        "index": 2033,
+        "id": "material_05",
+        "fields": {
+          "name": {
+            "source": "Yellow Magatama",
+            "pt": "Magatama Amarela"
+          },
+          "description": {
+            "source": "Magatama can be used to upgrade your weapons or help your pet to learn new skills.",
+            "pt": "As magatamas podem ser usadas para aprimorar suas armas ou ajudar seu pet a aprender novas habilidades."
+          }
+        }
+      },
+      {
+        "index": 2034,
+        "id": "material_06",
+        "fields": {
+          "name": {
+            "source": "Multicolor Magatama",
+            "pt": "Magatama Multicolorida"
+          },
+          "description": {
+            "source": "Magatama can be used to upgrade your weapons.",
+            "pt": "As magatamas podem ser usadas para aprimorar suas armas."
+          }
+        }
+      },
+      {
+        "index": 2035,
+        "id": "material_51",
+        "fields": {
+          "name": {
+            "source": "Blue Christmas Ball",
+            "pt": "Bola de Natal Azul"
+          },
+          "description": {
+            "source": "Christmas Balls can be used to forge item in material market during christmas event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2036,
+        "id": "material_52",
+        "fields": {
+          "name": {
+            "source": "Green Christmas Ball",
+            "pt": "Bola de Natal Verde"
+          },
+          "description": {
+            "source": "Christmas Balls can be used to forge item in material market during christmas event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2037,
+        "id": "material_53",
+        "fields": {
+          "name": {
+            "source": "Red Christmas Ball",
+            "pt": "Bola de Natal Vermelha"
+          },
+          "description": {
+            "source": "Christmas Balls can be used to forge item in material market during christmas event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2038,
+        "id": "material_54",
+        "fields": {
+          "name": {
+            "source": "White Christmas Ball",
+            "pt": "Bola de Natal Branca"
+          },
+          "description": {
+            "source": "Christmas Balls can be used to forge item in material market during christmas event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2039,
+        "id": "material_55",
+        "fields": {
+          "name": {
+            "source": "Purple Christmas Ball",
+            "pt": "Bola de Natal Roxa"
+          },
+          "description": {
+            "source": "Christmas Balls can be used to forge item in material market during christmas event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2040,
+        "id": "material_56",
+        "fields": {
+          "name": {
+            "source": "Christmas Star",
+            "pt": "Estrela de Natal"
+          },
+          "description": {
+            "source": "Christmas Star can be used to forge item in material market during christmas event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2041,
+        "id": "material_57",
+        "fields": {
+          "name": {
+            "source": "Christmas Coin",
+            "pt": "Moeda de Natal"
+          },
+          "description": {
+            "source": "Christmas Coin can be used to Draw reward in the gacha during christmas event 2022.",
+            "pt": "Pode ser usado para sortear recompensas no gacha durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2042,
+        "id": "material_58",
+        "fields": {
+          "name": {
+            "source": "Valentines Heart Coin",
+            "pt": "Moeda de Coração do Dia dos Namorados"
+          },
+          "description": {
+            "source": "Valentines Heart Coins can be used to Draw reward in the gacha during christmas event 2022.",
+            "pt": "Pode ser usado para sortear recompensas no gacha durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2043,
+        "id": "material_59",
+        "fields": {
+          "name": {
+            "source": "White Chocolate",
+            "pt": "Chocolate Branco"
+          },
+          "description": {
+            "source": "Chocolate can be used to forge item in material market during Valentines event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento do Dia dos Namorados de 2022."
+          }
+        }
+      },
+      {
+        "index": 2044,
+        "id": "material_60",
+        "fields": {
+          "name": {
+            "source": "Brown Chocolate",
+            "pt": "Chocolate Marrom"
+          },
+          "description": {
+            "source": "Chocolate can be used to forge item in material market during Valentines event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento do Dia dos Namorados de 2022."
+          }
+        }
+      },
+      {
+        "index": 2045,
+        "id": "material_61",
+        "fields": {
+          "name": {
+            "source": "Black Chocolate",
+            "pt": "Chocolate Preto"
+          },
+          "description": {
+            "source": "Chocolate can be used to forge item in material market during Valentines event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento do Dia dos Namorados de 2022."
+          }
+        }
+      },
+      {
+        "index": 2046,
+        "id": "material_62",
+        "fields": {
+          "name": {
+            "source": "Silver Hanami Foll",
+            "pt": "Foll Hanami de Prata"
+          },
+          "description": {
+            "source": "This Foll can be used to forge item in material market during Hanami event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento Hanami de 2022."
+          }
+        }
+      },
+      {
+        "index": 2047,
+        "id": "material_63",
+        "fields": {
+          "name": {
+            "source": "Gold Hanami Foll",
+            "pt": "Foll Hanami de Ouro"
+          },
+          "description": {
+            "source": "This Foll can be used to forge item in material market during Hanami event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento Hanami de 2022."
+          }
+        }
+      },
+      {
+        "index": 2048,
+        "id": "material_64",
+        "fields": {
+          "name": {
+            "source": "Origami Shuriken",
+            "pt": "Shuriken de Origami"
+          },
+          "description": {
+            "source": "This Origami Shuriken can be used to gacha reward during Hanami event 2022.",
+            "pt": "Pode ser usado para sortear recompensas no gacha durante o evento Hanami de 2022."
+          }
+        }
+      },
+      {
+        "index": 2049,
+        "id": "material_69",
+        "fields": {
+          "description": {
+            "source": "Restore 50 stamina (For clan battle only).",
+            "pt": "Restaura 50 de vigor (apenas para batalhas de clã)."
+          }
+        }
+      },
+      {
+        "index": 2050,
+        "id": "material_874",
+        "fields": {
+          "name": {
+            "source": "Moyai Coin",
+            "pt": "Moeda Moyai"
+          },
+          "description": {
+            "source": "This Coin can be used to gacha reward in Daily Gacha.",
+            "pt": "Esta moeda pode ser usada para sortear recompensas no Gacha Diário."
+          }
+        }
+      },
+      {
+        "index": 2051,
+        "id": "material_1202",
+        "fields": {
+          "name": {
+            "source": "Christmas Sock",
+            "pt": "Meia de Natal"
+          },
+          "description": {
+            "source": "This Christmas Sock can be used to play minigames in Christmas Event 2022.",
+            "pt": "Esta meia de Natal pode ser usada para jogar minijogos no evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2052,
+        "id": "material_930",
+        "fields": {
+          "name": {
+            "source": "Christmas Hat",
+            "pt": "Gorro de Natal"
+          },
+          "description": {
+            "source": "This Christmas Hat can be used to forge item material market in Christmas Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2053,
+        "id": "material_931",
+        "fields": {
+          "name": {
+            "source": "Snow Shovel",
+            "pt": "Pá de Neve"
+          },
+          "description": {
+            "source": "This items can be used to battle in Christmas Event 2022.",
+            "pt": "Este item pode ser usado para batalhar no evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2054,
+        "id": "material_932",
+        "fields": {
+          "name": {
+            "source": "Snowflake",
+            "pt": "Floco de Neve"
+          },
+          "description": {
+            "source": "This Snowflake can be used to forge item in material market during Christmas Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2055,
+        "id": "material_933",
+        "fields": {
+          "name": {
+            "source": "Broken Hilt",
+            "pt": "Cabo Quebrado"
+          },
+          "description": {
+            "source": "This Broken Hilt can be used to forge item in material market during Christmas Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2056,
+        "id": "material_934",
+        "fields": {
+          "name": {
+            "source": "Ancient Skull",
+            "pt": "Crânio Antigo"
+          },
+          "description": {
+            "source": "This Ancient Skull can be used to forge item in material market during Christmas Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2057,
+        "id": "material_935",
+        "fields": {
+          "name": {
+            "source": "Frost Fire",
+            "pt": "Fogo Gélido"
+          },
+          "description": {
+            "source": "This Frost Fire can be used to forge item in material market during Christmas Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2058,
+        "id": "material_936",
+        "fields": {
+          "name": {
+            "source": "Cold Dew",
+            "pt": "Orvalho Frio"
+          },
+          "description": {
+            "source": "This Cold Dew can be used to forge item in material market during Christmas Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2059,
+        "id": "material_937",
+        "fields": {
+          "name": {
+            "source": "Ice Monster's Hair",
+            "pt": "Pelo de Monstro de Gelo"
+          },
+          "description": {
+            "source": "This Ice Monster's Hair can be used to forge item in material market during Christmas Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2060,
+        "id": "material_938",
+        "fields": {
+          "name": {
+            "source": "Ice Diamond",
+            "pt": "Diamante de Gelo"
+          },
+          "description": {
+            "source": "This Ice Diamond can be used to forge item in material market during Christmas Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2061,
+        "id": "material_940",
+        "fields": {
+          "name": {
+            "source": "Christmas Coin",
+            "pt": "Moeda de Natal"
+          },
+          "description": {
+            "source": "This Coin can be used to gacha reward in Christmas Event 2022.",
+            "pt": "Pode ser usado para sortear recompensas no gacha durante o evento de Natal de 2022."
+          }
+        }
+      },
+      {
+        "index": 2062,
+        "id": "material_1001",
+        "fields": {
+          "name": {
+            "source": "Ninja Seal Gan",
+            "pt": "Gan de Selamento Ninja"
+          },
+          "description": {
+            "source": "This Gan can be used to Reset your Element.",
+            "pt": "Este Gan pode ser usado para redefinir seu elemento."
+          }
+        }
+      },
+      {
+        "index": 2063,
+        "id": "material_1002",
+        "fields": {
+          "name": {
+            "source": "Friendship Kunai",
+            "pt": "Kunai da Amizade"
+          },
+          "description": {
+            "source": "Obtained from Challenge Friends. Can be used to Exchange Reward on Friendship Shop.",
+            "pt": "Obtida ao desafiar amigos. Pode ser usada para trocar por recompensas na Loja da Amizade."
+          }
+        }
+      },
+      {
+        "index": 2064,
+        "id": "material_1026",
+        "fields": {
+          "name": {
+            "source": "Gold Crown Pumpkin",
+            "pt": "Abóbora com Coroa de Ouro"
+          },
+          "description": {
+            "source": "This Gold Crown Pumpkin can be obtained from Gift Friends. Can be used to Exchange Reward on Material Market.",
+            "pt": "Esta abóbora com coroa de ouro pode ser obtida ao receber presentes de amigos. Pode ser usada para trocar por recompensas no Mercado de Materiais."
+          }
+        }
+      },
+      {
+        "index": 2065,
+        "id": "material_1027",
+        "fields": {
+          "name": {
+            "source": "Silver Crown Pumpkin",
+            "pt": "Abóbora com Coroa de Prata"
+          },
+          "description": {
+            "source": "Obtained from Enemy Event. Can be used to Exchange Reward on Material Market.",
+            "pt": "Obtida de inimigos do evento. Pode ser usada para trocar por recompensas no Mercado de Materiais."
+          }
+        }
+      },
+      {
+        "index": 2066,
+        "id": "material_1028",
+        "fields": {
+          "name": {
+            "source": "Little Pumpkin",
+            "pt": "Abóbora Pequena"
+          },
+          "description": {
+            "source": "Little Pumpkin can be used to Draw reward in the gacha during Halloween Event 2022.",
+            "pt": "Pode ser usado para sortear recompensas no gacha durante o evento de Halloween de 2022."
+          }
+        }
+      },
+      {
+        "index": 2067,
+        "id": "material_1062",
+        "fields": {
+          "name": {
+            "source": "Fire Element Badge",
+            "pt": "Insígnia do Elemento Fogo"
+          },
+          "description": {
+            "source": "This Badge can be used to forge item in material market during Anniversary Event 2024.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Aniversário de 2024."
+          }
+        }
+      },
+      {
+        "index": 2068,
+        "id": "material_1063",
+        "fields": {
+          "name": {
+            "source": "Water Element Badge",
+            "pt": "Insígnia do Elemento Água"
+          },
+          "description": {
+            "source": "This Badge can be used to forge item in material market during Anniversary Event 2024.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Aniversário de 2024."
+          }
+        }
+      },
+      {
+        "index": 2069,
+        "id": "material_1064",
+        "fields": {
+          "name": {
+            "source": "Wind Element Badge",
+            "pt": "Insígnia do Elemento Vento"
+          },
+          "description": {
+            "source": "This Badge can be used to forge item in material market during Anniversary Event 2024.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Aniversário de 2024."
+          }
+        }
+      },
+      {
+        "index": 2070,
+        "id": "material_1065",
+        "fields": {
+          "name": {
+            "source": "Lightning Element Badge",
+            "pt": "Insígnia do Elemento Relâmpago"
+          },
+          "description": {
+            "source": "This Badge can be used to forge item in material market during Anniversary Event 2024.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Aniversário de 2024."
+          }
+        }
+      },
+      {
+        "index": 2071,
+        "id": "material_1066",
+        "fields": {
+          "name": {
+            "source": "Earth Element Badge",
+            "pt": "Insígnia do Elemento Terra"
+          },
+          "description": {
+            "source": "This Badge can be used to forge item in material market during Anniversary Event 2024.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Aniversário de 2024."
+          }
+        }
+      },
+      {
+        "index": 2072,
+        "id": "material_1067",
+        "fields": {
+          "name": {
+            "source": "Challenger Token",
+            "pt": "Ficha do Desafiante"
+          },
+          "description": {
+            "source": "This Challenger Token can be used as Anniversary Event Battle Requirement during Anniversary Event 2024.",
+            "pt": "Esta ficha do desafiante pode ser usada como requisito para batalhas no evento de Aniversário de 2024."
+          }
+        }
+      },
+      {
+        "index": 2073,
+        "id": "material_1069",
+        "fields": {
+          "name": {
+            "source": "Anniversary Lottery Ticket",
+            "pt": "Bilhete da Loteria de Aniversário"
+          },
+          "description": {
+            "source": "This Ticket can be used to Draw reward in the gacha during Anniversary Event 2024.",
+            "pt": "Pode ser usado para sortear recompensas no gacha durante o evento de Aniversário de 2024."
+          }
+        }
+      },
+      {
+        "index": 2074,
+        "id": "material_1070",
+        "fields": {
+          "name": {
+            "source": "Ramen Bowl (Red)",
+            "pt": "Tigela de Ramen (Vermelha)"
+          },
+          "description": {
+            "source": "This Ramen Bowl can be used to forge item in material market during Anniversary Event 2024.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Aniversário de 2024."
+          }
+        }
+      },
+      {
+        "index": 2075,
+        "id": "material_1071",
+        "fields": {
+          "name": {
+            "source": "Ramen Bowl (Blue)",
+            "pt": "Tigela de Ramen (Azul)"
+          },
+          "description": {
+            "source": "This Ramen Bowl can be used to forge item in material market during Anniversary Event 2024.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Aniversário de 2024."
+          }
+        }
+      },
+      {
+        "index": 2076,
+        "id": "material_1072",
+        "fields": {
+          "name": {
+            "source": "Ramen Bowl (Gold)",
+            "pt": "Tigela de Ramen (Dourada)"
+          },
+          "description": {
+            "source": "This Ramen Bowl can be used to forge item in material market during Anniversary Event 2024.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Aniversário de 2024."
+          }
+        }
+      },
+      {
+        "index": 2077,
+        "id": "material_1115",
+        "fields": {
+          "name": {
+            "source": "Easter Coin",
+            "pt": "Moeda de Páscoa"
+          },
+          "description": {
+            "source": "This Coin can be used to gacha reward in Easter Egg Gacha.",
+            "pt": "Esta moeda pode ser usada para sortear recompensas no Gacha de Ovos de Páscoa."
+          }
+        }
+      },
+      {
+        "index": 2078,
+        "id": "material_1116",
+        "fields": {
+          "name": {
+            "source": "Secret Egg (No.6)",
+            "pt": "Ovo Secreto (Nº 6)"
+          },
+          "description": {
+            "source": "This Egg can be used to forge item in material market during Easter Egg Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Páscoa de 2022."
+          }
+        }
+      },
+      {
+        "index": 2079,
+        "id": "material_1117",
+        "fields": {
+          "name": {
+            "source": "Easter Rokubi’s Hair",
+            "pt": "Pelo de Rokubi de Páscoa"
+          },
+          "description": {
+            "source": "This Rokubi's Hair can be used to forge item in material market during Easter Egg Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Páscoa de 2022."
+          }
+        }
+      },
+      {
+        "index": 2080,
+        "id": "material_1118",
+        "fields": {
+          "name": {
+            "source": "Secret Egg (No.5)",
+            "pt": "Ovo Secreto (Nº 5)"
+          },
+          "description": {
+            "source": "This Egg can be used to forge item in material market during Easter Egg Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Páscoa de 2022."
+          }
+        }
+      },
+      {
+        "index": 2081,
+        "id": "material_1119",
+        "fields": {
+          "name": {
+            "source": "Easter Gobi's Hair",
+            "pt": "Pelo de Gobi de Páscoa"
+          },
+          "description": {
+            "source": "This Gobi's Hair can be used to forge item in material market during Easter Egg Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Páscoa de 2022."
+          }
+        }
+      },
+      {
+        "index": 2082,
+        "id": "material_1120",
+        "fields": {
+          "name": {
+            "source": "Old Egg",
+            "pt": "Ovo Velho"
+          },
+          "description": {
+            "source": "This Old Egg can be used as Giant Beasts Event Battle Requirement during Easter Egg Event 2022.",
+            "pt": "Este ovo pode ser usado como requisito para batalhas do evento de Bestas Gigantes durante o evento de Páscoa de 2022."
+          }
+        }
+      },
+      {
+        "index": 2083,
+        "id": "material_1087",
+        "fields": {
+          "name": {
+            "source": "Maple Leaf (A)",
+            "pt": "Folha de Bordo (A)"
+          },
+          "description": {
+            "source": "This Leaf can be used to forge item in material market during Invasion of Turkey Tengu Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento Invasão do Tengu Peru de 2022."
+          }
+        }
+      },
+      {
+        "index": 2084,
+        "id": "material_1088",
+        "fields": {
+          "name": {
+            "source": "Maple Leaf (B)",
+            "pt": "Folha de Bordo (B)"
+          },
+          "description": {
+            "source": "This Leaf can be used to forge item in material market during Invasion of Turkey Tengu Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento Invasão do Tengu Peru de 2022."
+          }
+        }
+      },
+      {
+        "index": 2085,
+        "id": "material_1089",
+        "fields": {
+          "name": {
+            "source": "Maple Leaf (C)",
+            "pt": "Folha de Bordo (C)"
+          },
+          "description": {
+            "source": "This Leaf can be used to forge item in material market during Invasion of Turkey Tengu Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento Invasão do Tengu Peru de 2022."
+          }
+        }
+      },
+      {
+        "index": 2086,
+        "id": "material_1090",
+        "fields": {
+          "name": {
+            "source": "Rainbow Puzzle",
+            "pt": "Quebra-cabeça Arco-íris"
+          },
+          "description": {
+            "source": "This Puzzle can be used to forge item in material market during Invasion of Turkey Tengu Event 2022.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento Invasão do Tengu Peru de 2022."
+          }
+        }
+      },
+      {
+        "index": 2087,
+        "id": "material_1091",
+        "fields": {
+          "name": {
+            "source": "Tengu’s Feather",
+            "pt": "Pena de Tengu"
+          },
+          "description": {
+            "source": "This Feather can be used as Giant Beasts Event Battle Requirement during Invasion of Turkey Tengu Event 2022.",
+            "pt": "Esta pena pode ser usada como requisito para batalhas do evento de Bestas Gigantes durante o evento Invasão do Tengu Peru de 2022."
+          }
+        }
+      },
+      {
+        "index": 2088,
+        "id": "material_1092",
+        "fields": {
+          "name": {
+            "source": "Maple Gold Coin",
+            "pt": "Moeda de Ouro de Bordo"
+          },
+          "description": {
+            "source": "This Coin can be used to gacha reward in Invasion of Turkey Tengu Event 2022.",
+            "pt": "Pode ser usado para sortear recompensas no gacha durante o evento Invasão do Tengu Peru de 2022."
+          }
+        }
+      },
+      {
+        "index": 2089,
+        "id": "material_1201",
+        "fields": {
+          "name": {
+            "source": "Fever Star",
+            "pt": "Estrela da Febre do Futebol"
+          },
+          "description": {
+            "source": "This Star can be used to forge item in material market during Soccer Fever 2022",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento Febre do Futebol de 2022."
+          }
+        }
+      },
+      {
+        "index": 2090,
+        "id": "material_509",
+        "fields": {
+          "name": {
+            "source": "Kari Badge",
+            "pt": "Insígnia Kari"
+          },
+          "description": {
+            "source": "Kari Badges are issued by Kari Gumi for permission to Boss Battles.",
+            "pt": "As insígnias Kari são emitidas pelo Kari Gumi para autorizar batalhas contra chefes."
+          }
+        }
+      },
+      {
+        "index": 2091,
+        "id": "material_549",
+        "fields": {
+          "name": {
+            "source": "Energy Capsule",
+            "pt": "Cápsula de Energia"
+          },
+          "description": {
+            "source": "This Energy Capsule can be used to recover 10 Energy points during Anniversary Event 2023.",
+            "pt": "Esta cápsula de energia pode ser usada para recuperar 10 pontos de energia durante o evento de Aniversário de 2023."
+          }
+        }
+      },
+      {
+        "index": 2092,
+        "id": "material_600",
+        "fields": {
+          "name": {
+            "source": "Wolf's Bone",
+            "pt": "Osso de Lobo"
+          },
+          "description": {
+            "source": "Huge bone from Ginkotsu",
+            "pt": "Osso enorme de Ginkotsu."
+          }
+        }
+      },
+      {
+        "index": 2093,
+        "id": "material_601",
+        "fields": {
+          "name": {
+            "source": "Wolf's Paw",
+            "pt": "Pata de Lobo"
+          },
+          "description": {
+            "source": "Sharp paw from Ginkotsu",
+            "pt": "Pata afiada de Ginkotsu."
+          }
+        }
+      },
+      {
+        "index": 2094,
+        "id": "material_602",
+        "fields": {
+          "name": {
+            "source": "Wolf's Perfect Tooth",
+            "pt": "Dente Perfeito de Lobo"
+          },
+          "description": {
+            "source": "Blinking tooth form Ginkotsu",
+            "pt": "Dente cintilante de Ginkotsu."
+          }
+        }
+      },
+      {
+        "index": 2095,
+        "id": "material_603",
+        "fields": {
+          "name": {
+            "source": "Wolf's Perfect Pelt",
+            "pt": "Pele Perfeita de Lobo"
+          },
+          "description": {
+            "source": "Perfect pelt from Ginkotsu",
+            "pt": "Pele perfeita de Ginkotsu."
+          }
+        }
+      },
+      {
+        "index": 2096,
+        "id": "material_604",
+        "fields": {
+          "name": {
+            "source": "Beast's Bone",
+            "pt": "Osso de Besta"
+          },
+          "description": {
+            "source": "Just a bone",
+            "pt": "Apenas um osso."
+          }
+        }
+      },
+      {
+        "index": 2097,
+        "id": "material_605",
+        "fields": {
+          "name": {
+            "source": "Beast's Pelt",
+            "pt": "Pele de Besta"
+          },
+          "description": {
+            "source": "Just a pelt",
+            "pt": "Apenas uma pele."
+          }
+        }
+      },
+      {
+        "index": 2098,
+        "id": "material_606",
+        "fields": {
+          "name": {
+            "source": "Beast's Skeleton",
+            "pt": "Esqueleto de Besta"
+          },
+          "description": {
+            "source": "Large hard Skeleton",
+            "pt": "Esqueleto grande e resistente."
+          }
+        }
+      },
+      {
+        "index": 2099,
+        "id": "material_607",
+        "fields": {
+          "name": {
+            "source": "Beast's Soul",
+            "pt": "Alma de Besta"
+          },
+          "description": {
+            "source": "Only come from beast lived long enough in wild",
+            "pt": "Só é obtida de uma besta que viveu tempo suficiente na natureza."
+          }
+        }
+      },
+      {
+        "index": 2100,
+        "id": "material_608",
+        "fields": {
+          "name": {
+            "source": "Tiger's Tooth",
+            "pt": "Dente de Tigre"
+          },
+          "description": {
+            "source": "Byakko's tooth with blood stain from an unlucky hunter",
+            "pt": "Dente de Byakko com manchas de sangue de um caçador azarado."
+          }
+        }
+      },
+      {
+        "index": 2101,
+        "id": "material_609",
+        "fields": {
+          "name": {
+            "source": "Tiger's Pelt",
+            "pt": "Pele de Tigre"
+          },
+          "description": {
+            "source": "Byakko's shiny pelt",
+            "pt": "Pele brilhante de Byakko."
+          }
+        }
+      },
+      {
+        "index": 2102,
+        "id": "material_610",
+        "fields": {
+          "name": {
+            "source": "Tiger's Claw",
+            "pt": "Garra de Tigre"
+          },
+          "description": {
+            "source": "Byakko's stunning paw",
+            "pt": "Pata impressionante de Byakko."
+          }
+        }
+      },
+      {
+        "index": 2103,
+        "id": "material_611",
+        "fields": {
+          "name": {
+            "source": "Fire Claw",
+            "pt": "Garra de Fogo"
+          },
+          "description": {
+            "source": "Fiery Claw from Yanki",
+            "pt": "Garra flamejante de Yanki."
+          }
+        }
+      },
+      {
+        "index": 2104,
+        "id": "material_612",
+        "fields": {
+          "name": {
+            "source": "Fire Nail",
+            "pt": "Unha de Fogo"
+          },
+          "description": {
+            "source": "Yanki's nail with his chakra remains",
+            "pt": "Unha de Yanki com resquícios de seu chakra."
+          }
+        }
+      },
+      {
+        "index": 2105,
+        "id": "material_613",
+        "fields": {
+          "name": {
+            "source": "Fire Soul",
+            "pt": "Alma de Fogo"
+          },
+          "description": {
+            "source": "Scarce item only come from Yanki",
+            "pt": "Item raro obtido apenas de Yanki."
+          }
+        }
+      },
+      {
+        "index": 2106,
+        "id": "material_614",
+        "fields": {
+          "name": {
+            "source": "Gravel",
+            "pt": "Cascalho"
+          },
+          "description": {
+            "source": "Just a gravel from Sessho",
+            "pt": "Apenas um fragmento de cascalho de Sessho."
+          }
+        }
+      },
+      {
+        "index": 2107,
+        "id": "material_615",
+        "fields": {
+          "name": {
+            "source": "Rock",
+            "pt": "Rocha"
+          },
+          "description": {
+            "source": "Large rock from Sessho",
+            "pt": "Rocha grande de Sessho."
+          }
+        }
+      },
+      {
+        "index": 2108,
+        "id": "material_616",
+        "fields": {
+          "name": {
+            "source": "Purified Sessho",
+            "pt": "Sessho Purificado"
+          },
+          "description": {
+            "source": "Extraordinary piece of rock",
+            "pt": "Um fragmento extraordinário de rocha."
+          }
+        }
+      },
+      {
+        "index": 2109,
+        "id": "material_617",
+        "fields": {
+          "name": {
+            "source": "Tengu Sengyi",
+            "pt": "Sengyi de Tengu"
+          },
+          "description": {
+            "source": "Extravagant Sengyi once Tengu worn",
+            "pt": "Sengyi extravagante que Tengu já usou."
+          }
+        }
+      },
+      {
+        "index": 2110,
+        "id": "material_618",
+        "fields": {
+          "name": {
+            "source": "Tengu's Shoe",
+            "pt": "Sapato de Tengu"
+          },
+          "description": {
+            "source": "Shoe once Tengu worn",
+            "pt": "Sapato que Tengu já usou."
+          }
+        }
+      },
+      {
+        "index": 2111,
+        "id": "material_619",
+        "fields": {
+          "name": {
+            "source": "Banana Peel",
+            "pt": "Casca de Banana"
+          },
+          "description": {
+            "source": "Ape King's precious item",
+            "pt": "Item precioso do Rei dos Macacos."
+          }
+        }
+      },
+      {
+        "index": 2112,
+        "id": "material_620",
+        "fields": {
+          "name": {
+            "source": "Ape's Pelt",
+            "pt": "Pele de Macaco"
+          },
+          "description": {
+            "source": "Sizable pelt from Ape King",
+            "pt": "Pele de tamanho considerável do Rei dos Macacos."
+          }
+        }
+      },
+      {
+        "index": 2113,
+        "id": "material_621",
+        "fields": {
+          "name": {
+            "source": "Ape's Tooth",
+            "pt": "Dente de Macaco"
+          },
+          "description": {
+            "source": "Sharp tooth from Ape King",
+            "pt": "Dente afiado do Rei dos Macacos."
+          }
+        }
+      },
+      {
+        "index": 2114,
+        "id": "material_622",
+        "fields": {
+          "name": {
+            "source": "Turtle's Shell",
+            "pt": "Casco de Tartaruga"
+          },
+          "description": {
+            "source": "Just a shell from Battle Turtle",
+            "pt": "Apenas um casco da Tartaruga de Batalha."
+          }
+        }
+      },
+      {
+        "index": 2115,
+        "id": "material_623",
+        "fields": {
+          "name": {
+            "source": "Turtle's Paw",
+            "pt": "Pata de Tartaruga"
+          },
+          "description": {
+            "source": "Enormous paw from Battle Turtle",
+            "pt": "Pata enorme da Tartaruga de Batalha."
+          }
+        }
+      },
+      {
+        "index": 2116,
+        "id": "material_624",
+        "fields": {
+          "name": {
+            "source": "Samurai's Armor Debris",
+            "pt": "Fragmentos da Armadura de Samurai"
+          },
+          "description": {
+            "source": "Shattered off from Mutoh",
+            "pt": "Fragmentos desprendidos de Mutoh."
+          }
+        }
+      },
+      {
+        "index": 2117,
+        "id": "material_625",
+        "fields": {
+          "name": {
+            "source": "Samurai's Broken Sword",
+            "pt": "Espada Quebrada de Samurai"
+          },
+          "description": {
+            "source": "Got from Mutoh",
+            "pt": "Obtida de Mutoh."
+          }
+        }
+      },
+      {
+        "index": 2118,
+        "id": "material_626",
+        "fields": {
+          "name": {
+            "source": "Samurai's Hilt",
+            "pt": "Cabo de Espada de Samurai"
+          },
+          "description": {
+            "source": "Got from Mutoh",
+            "pt": "Obtido de Mutoh."
+          }
+        }
+      },
+      {
+        "index": 2119,
+        "id": "material_627",
+        "fields": {
+          "name": {
+            "source": "Eternal Soul",
+            "pt": "Alma Eterna"
+          },
+          "description": {
+            "source": "Got from Immortal creatures",
+            "pt": "Obtida de criaturas imortais."
+          }
+        }
+      },
+      {
+        "index": 2120,
+        "id": "material_628",
+        "fields": {
+          "name": {
+            "source": "Eternal Spirit",
+            "pt": "Espírito Eterno"
+          },
+          "description": {
+            "source": "Got from Immortal creatures",
+            "pt": "Obtido de criaturas imortais."
+          }
+        }
+      },
+      {
+        "index": 2121,
+        "id": "material_629",
+        "fields": {
+          "name": {
+            "source": "Chakra Dust",
+            "pt": "Pó de Chakra"
+          },
+          "description": {
+            "source": "Got from Immortal creatures",
+            "pt": "Obtido de criaturas imortais."
+          }
+        }
+      },
+      {
+        "index": 2122,
+        "id": "material_630",
+        "fields": {
+          "name": {
+            "source": "Eternal Essence",
+            "pt": "Essência Eterna"
+          },
+          "description": {
+            "source": "Got from Immortal creatures",
+            "pt": "Obtida de criaturas imortais."
+          }
+        }
+      },
+      {
+        "index": 2123,
+        "id": "material_631",
+        "fields": {
+          "name": {
+            "source": "Chakra Ash",
+            "pt": "Cinzas de Chakra"
+          },
+          "description": {
+            "source": "Chakra demolished after Shikigami was eliminated",
+            "pt": "Chakra destruído após a eliminação de Shikigami."
+          }
+        }
+      },
+      {
+        "index": 2124,
+        "id": "material_632",
+        "fields": {
+          "name": {
+            "source": "Spell of Control",
+            "pt": "Feitiço de Controle"
+          },
+          "description": {
+            "source": "To control Shikigami",
+            "pt": "Para controlar Shikigami."
+          }
+        }
+      },
+      {
+        "index": 2125,
+        "id": "material_633",
+        "fields": {
+          "name": {
+            "source": "Spirit Essence",
+            "pt": "Essência Espiritual"
+          },
+          "description": {
+            "source": "To control Shikigami",
+            "pt": "Para controlar Shikigami."
+          }
+        }
+      },
+      {
+        "index": 2126,
+        "id": "material_637",
+        "fields": {
+          "name": {
+            "source": "Primary Ninja Ribbon",
+            "pt": "Faixa Ninja Básica"
+          },
+          "description": {
+            "source": "This Primary Ninja Ribbon can be used to forge item in material market during Anniversary Event 2023.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Aniversário de 2023."
+          }
+        }
+      },
+      {
+        "index": 2127,
+        "id": "material_638",
+        "fields": {
+          "name": {
+            "source": "Intermediate Ninja Ribbon",
+            "pt": "Faixa Ninja Intermediária"
+          },
+          "description": {
+            "source": "This Intermediate Ninja Ribbon can be used to forge item in material market during Anniversary Event 2023.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Aniversário de 2023."
+          }
+        }
+      },
+      {
+        "index": 2128,
+        "id": "material_639",
+        "fields": {
+          "name": {
+            "source": "Superior Ninja Ribbon",
+            "pt": "Faixa Ninja Superior"
+          },
+          "description": {
+            "source": "This Superior Ninja Ribbon can be used to forge item in material market during Anniversary Event 2023.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Aniversário de 2023."
+          }
+        }
+      },
+      {
+        "index": 2129,
+        "id": "material_640",
+        "fields": {
+          "name": {
+            "source": "Winner Certificate",
+            "pt": "Certificado de Vencedor"
+          },
+          "description": {
+            "source": "This Winner Certificate can be used to forge item in material market during Anniversary Event 2023.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Aniversário de 2023."
+          }
+        }
+      },
+      {
+        "index": 2130,
+        "id": "material_1077",
+        "fields": {
+          "name": {
+            "source": "Inferior Spirit",
+            "pt": "Espírito Inferior"
+          },
+          "description": {
+            "source": "This Inferior Spirit can be used to forge item in material market during Halloween Event 2023.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Halloween de 2023."
+          }
+        }
+      },
+      {
+        "index": 2131,
+        "id": "material_1078",
+        "fields": {
+          "name": {
+            "source": "Moderate Spirit",
+            "pt": "Espírito Intermediário"
+          },
+          "description": {
+            "source": "This Moderate Spirit can be used to forge item in material market during Halloween Event 2023.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Halloween de 2023."
+          }
+        }
+      },
+      {
+        "index": 2132,
+        "id": "material_1079",
+        "fields": {
+          "name": {
+            "source": "Superior Spirit",
+            "pt": "Espírito Superior"
+          },
+          "description": {
+            "source": "This Superior Spirit can be used to forge item in material market during Halloween Event 2023.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Halloween de 2023."
+          }
+        }
+      },
+      {
+        "index": 2133,
+        "id": "material_1080",
+        "fields": {
+          "name": {
+            "source": "Devil Horn",
+            "pt": "Chifre Demoníaco"
+          },
+          "description": {
+            "source": "This Devil Horn can be used as Halloween Event Battle Requirement during Halloween Event 2023.",
+            "pt": "Este chifre demoníaco pode ser usado como requisito para batalhas no evento de Halloween de 2023."
+          }
+        }
+      },
+      {
+        "index": 2134,
+        "id": "material_1085",
+        "fields": {
+          "name": {
+            "source": "Spirit of Light Shadow",
+            "pt": "Espírito da Sombra Luminosa"
+          },
+          "description": {
+            "source": "This Spirit of Light Shadow can be used to forge item in material market during Halloween Event 2023.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Halloween de 2023."
+          }
+        }
+      },
+      {
+        "index": 2135,
+        "id": "material_1086",
+        "fields": {
+          "name": {
+            "source": "Spirit of Evil Shadow",
+            "pt": "Espírito da Sombra Maligna"
+          },
+          "description": {
+            "source": "This Spirit of Evil Shadow can be used to forge item in material market during Halloween Event 2023.",
+            "pt": "Pode ser usado para forjar itens no Mercado de Materiais durante o evento de Halloween de 2023."
+          }
+        }
+      },
+      {
+        "index": 2136,
+        "id": "material_899",
+        "fields": {
+          "description": {
+            "source": "Refill 5 energy.",
+            "pt": "Recarrega 5 de energia."
+          }
+        }
+      },
+      {
+        "index": 2137,
+        "id": "material_900",
+        "fields": {
+          "name": {
+            "source": "Advanced Ramen",
+            "pt": "Ramen Avançado"
+          },
+          "description": {
+            "source": "Refill all energy.",
+            "pt": "Recarrega toda a energia."
+          }
+        }
+      },
+      {
+        "index": 2138,
+        "id": "material_775",
+        "fields": {
+          "name": {
+            "source": "Red Dragon Ball (No.1)",
+            "pt": "Esfera do Dragão Vermelha (Nº 1)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2139,
+        "id": "material_776",
+        "fields": {
+          "name": {
+            "source": "Red Dragon Ball (No.2)",
+            "pt": "Esfera do Dragão Vermelha (Nº 2)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2140,
+        "id": "material_777",
+        "fields": {
+          "name": {
+            "source": "Red Dragon Ball (No.3)",
+            "pt": "Esfera do Dragão Vermelha (Nº 3)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2141,
+        "id": "material_778",
+        "fields": {
+          "name": {
+            "source": "Red Dragon Ball (No.4)",
+            "pt": "Esfera do Dragão Vermelha (Nº 4)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2142,
+        "id": "material_779",
+        "fields": {
+          "name": {
+            "source": "Red Dragon Ball (No.5)",
+            "pt": "Esfera do Dragão Vermelha (Nº 5)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2143,
+        "id": "material_780",
+        "fields": {
+          "name": {
+            "source": "Red Dragon Ball (No.6)",
+            "pt": "Esfera do Dragão Vermelha (Nº 6)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2144,
+        "id": "material_781",
+        "fields": {
+          "name": {
+            "source": "Red Dragon Ball (No.7)",
+            "pt": "Esfera do Dragão Vermelha (Nº 7)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2145,
+        "id": "material_782",
+        "fields": {
+          "name": {
+            "source": "Blue Dragon Ball (No.1)",
+            "pt": "Esfera do Dragão Azul (Nº 1)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2146,
+        "id": "material_783",
+        "fields": {
+          "name": {
+            "source": "Blue Dragon Ball (No.2)",
+            "pt": "Esfera do Dragão Azul (Nº 2)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2147,
+        "id": "material_784",
+        "fields": {
+          "name": {
+            "source": "Blue Dragon Ball (No.3)",
+            "pt": "Esfera do Dragão Azul (Nº 3)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2148,
+        "id": "material_785",
+        "fields": {
+          "name": {
+            "source": "Blue Dragon Ball (No.4)",
+            "pt": "Esfera do Dragão Azul (Nº 4)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2149,
+        "id": "material_786",
+        "fields": {
+          "name": {
+            "source": "Blue Dragon Ball (No.5)",
+            "pt": "Esfera do Dragão Azul (Nº 5)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2150,
+        "id": "material_787",
+        "fields": {
+          "name": {
+            "source": "Blue Dragon Ball (No.6)",
+            "pt": "Esfera do Dragão Azul (Nº 6)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2151,
+        "id": "material_788",
+        "fields": {
+          "name": {
+            "source": "Blue Dragon Ball (No.7)",
+            "pt": "Esfera do Dragão Azul (Nº 7)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2152,
+        "id": "material_789",
+        "fields": {
+          "name": {
+            "source": "Yellow Dragon Ball (No.1)",
+            "pt": "Esfera do Dragão Amarela (Nº 1)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2153,
+        "id": "material_790",
+        "fields": {
+          "name": {
+            "source": "Yellow Dragon Ball (No.2)",
+            "pt": "Esfera do Dragão Amarela (Nº 2)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2154,
+        "id": "material_791",
+        "fields": {
+          "name": {
+            "source": "Yellow Dragon Ball (No.3)",
+            "pt": "Esfera do Dragão Amarela (Nº 3)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2155,
+        "id": "material_792",
+        "fields": {
+          "name": {
+            "source": "Yellow Dragon Ball (No.4)",
+            "pt": "Esfera do Dragão Amarela (Nº 4)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2156,
+        "id": "material_793",
+        "fields": {
+          "name": {
+            "source": "Yellow Dragon Ball (No.5)",
+            "pt": "Esfera do Dragão Amarela (Nº 5)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2157,
+        "id": "material_794",
+        "fields": {
+          "name": {
+            "source": "Yellow Dragon Ball (No.6)",
+            "pt": "Esfera do Dragão Amarela (Nº 6)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2158,
+        "id": "material_795",
+        "fields": {
+          "name": {
+            "source": "Yellow Dragon Ball (No.7)",
+            "pt": "Esfera do Dragão Amarela (Nº 7)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2159,
+        "id": "material_796",
+        "fields": {
+          "name": {
+            "source": "Green Dragon Ball (No.1)",
+            "pt": "Esfera do Dragão Verde (Nº 1)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2160,
+        "id": "material_797",
+        "fields": {
+          "name": {
+            "source": "Green Dragon Ball (No.2)",
+            "pt": "Esfera do Dragão Verde (Nº 2)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2161,
+        "id": "material_798",
+        "fields": {
+          "name": {
+            "source": "Green Dragon Ball (No.3)",
+            "pt": "Esfera do Dragão Verde (Nº 3)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2162,
+        "id": "material_799",
+        "fields": {
+          "name": {
+            "source": "Green Dragon Ball (No.4)",
+            "pt": "Esfera do Dragão Verde (Nº 4)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2163,
+        "id": "material_800",
+        "fields": {
+          "name": {
+            "source": "Green Dragon Ball (No.5)",
+            "pt": "Esfera do Dragão Verde (Nº 5)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2164,
+        "id": "material_801",
+        "fields": {
+          "name": {
+            "source": "Green Dragon Ball (No.6)",
+            "pt": "Esfera do Dragão Verde (Nº 6)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2165,
+        "id": "material_802",
+        "fields": {
+          "name": {
+            "source": "Green Dragon Ball (No.7)",
+            "pt": "Esfera do Dragão Verde (Nº 7)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2166,
+        "id": "material_803",
+        "fields": {
+          "name": {
+            "source": "Black Dragon Ball (No.1)",
+            "pt": "Esfera do Dragão Preta (Nº 1)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2167,
+        "id": "material_804",
+        "fields": {
+          "name": {
+            "source": "Black Dragon Ball (No.2)",
+            "pt": "Esfera do Dragão Preta (Nº 2)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2168,
+        "id": "material_805",
+        "fields": {
+          "name": {
+            "source": "Black Dragon Ball (No.3)",
+            "pt": "Esfera do Dragão Preta (Nº 3)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2169,
+        "id": "material_806",
+        "fields": {
+          "name": {
+            "source": "Black Dragon Ball (No.4)",
+            "pt": "Esfera do Dragão Preta (Nº 4)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2170,
+        "id": "material_807",
+        "fields": {
+          "name": {
+            "source": "Black Dragon Ball (No.5)",
+            "pt": "Esfera do Dragão Preta (Nº 5)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2171,
+        "id": "material_808",
+        "fields": {
+          "name": {
+            "source": "Black Dragon Ball (No.6)",
+            "pt": "Esfera do Dragão Preta (Nº 6)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2172,
+        "id": "material_809",
+        "fields": {
+          "name": {
+            "source": "Black Dragon Ball (No.7)",
+            "pt": "Esfera do Dragão Preta (Nº 7)"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2173,
+        "id": "material_812",
+        "fields": {
+          "name": {
+            "source": "Random Dragon Balls",
+            "pt": "Esferas do Dragão Aleatórias"
+          },
+          "description": {
+            "source": "Contain random Dragon Balls.",
+            "pt": "Contém esferas do dragão aleatórias."
+          }
+        }
+      },
+      {
+        "index": 2174,
+        "id": "material_816",
+        "fields": {
+          "name": {
+            "source": "Random Pet Food",
+            "pt": "Comida de Pet Aleatória"
+          },
+          "description": {
+            "source": "Contain random Pet Food (only for certain pets).",
+            "pt": "Contém comida de pet aleatória (apenas para determinados pets)."
+          }
+        }
+      },
+      {
+        "index": 2175,
+        "id": "material_819",
+        "fields": {
+          "name": {
+            "source": "Red Dragon Balls Package",
+            "pt": "Pacote de Esferas do Dragão Vermelhas"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2176,
+        "id": "material_820",
+        "fields": {
+          "name": {
+            "source": "Blue Dragon Balls Package",
+            "pt": "Pacote de Esferas do Dragão Azuis"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2177,
+        "id": "material_821",
+        "fields": {
+          "name": {
+            "source": "Yellow Dragon Balls Package",
+            "pt": "Pacote de Esferas do Dragão Amarelas"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2178,
+        "id": "material_822",
+        "fields": {
+          "name": {
+            "source": "Green Dragon Balls Package",
+            "pt": "Pacote de Esferas do Dragão Verdes"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2179,
+        "id": "material_823",
+        "fields": {
+          "name": {
+            "source": "Black Dragon Balls Package",
+            "pt": "Pacote de Esferas do Dragão Pretas"
+          },
+          "description": {
+            "source": "This Ball can be used as Dragon Hunt Battle Requirement in Dragon Hunt.",
+            "pt": "Pode ser usada como requisito para batalhas na Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2180,
+        "id": "material_200",
+        "fields": {
+          "name": {
+            "source": "Energy Banana",
+            "pt": "Banana Energética"
+          },
+          "description": {
+            "source": "Pet gets 13 MP when used. Only for specific pet.",
+            "pt": "O pet recebe 13 MP ao ser usada. Apenas para pets específicos."
+          }
+        }
+      },
+      {
+        "index": 2181,
+        "id": "material_201",
+        "fields": {
+          "name": {
+            "source": "Energy Apple",
+            "pt": "Maçã Energética"
+          },
+          "description": {
+            "source": "Pet gets 12 MP when used. Only for specific pet.",
+            "pt": "O pet recebe 12 MP ao ser usada. Apenas para pets específicos."
+          }
+        }
+      },
+      {
+        "index": 2182,
+        "id": "material_202",
+        "fields": {
+          "name": {
+            "source": "Energy Orange",
+            "pt": "Laranja Energética"
+          },
+          "description": {
+            "source": "Pet gets 11 MP when used. Only for specific pet.",
+            "pt": "O pet recebe 11 MP ao ser usada. Apenas para pets específicos."
+          }
+        }
+      },
+      {
+        "index": 2183,
+        "id": "material_203",
+        "fields": {
+          "name": {
+            "source": "Energy Watermelon",
+            "pt": "Melancia Energética"
+          },
+          "description": {
+            "source": "Pet gets 10 MP when used. Only for specific pet.",
+            "pt": "O pet recebe 10 MP ao ser usada. Apenas para pets específicos."
+          }
+        }
+      },
+      {
+        "index": 2184,
+        "id": "material_204",
+        "fields": {
+          "name": {
+            "source": "Magical Easter Egg",
+            "pt": "Ovo de Páscoa Mágico"
+          },
+          "description": {
+            "source": "Pet gets 30 MP when used. Only for specific pet.",
+            "pt": "O pet recebe 30 MP ao ser usado. Apenas para pets específicos."
+          }
+        }
+      },
+      {
+        "index": 2185,
+        "id": "material_205",
+        "fields": {
+          "name": {
+            "source": "Sacred Soul",
+            "pt": "Alma Sagrada"
+          },
+          "description": {
+            "source": "Pet gets 50 MP when used. Only for specific pet.",
+            "pt": "O pet recebe 50 MP ao ser usada. Apenas para pets específicos."
+          }
+        }
+      },
+      {
+        "index": 2186,
+        "id": "material_773",
+        "fields": {
+          "name": {
+            "source": "Dragon Coin",
+            "pt": "Moeda do Dragão"
+          },
+          "description": {
+            "source": "This Dragon Coin can be used to Draw reward in the gacha during Dragon Hunt.",
+            "pt": "Esta moeda do dragão pode ser usada para sortear recompensas no gacha durante a Caçada ao Dragão."
+          }
+        }
+      },
+      {
+        "index": 2187,
+        "id": "material_774",
+        "fields": {
+          "name": {
+            "source": "Seal Reel",
+            "pt": "Rolo de Selamento"
+          },
+          "description": {
+            "source": "Scroll of sealing the enemy of Five Dragon (Dragon Hunt Limited)",
+            "pt": "Pergaminho para selar o inimigo dos Cinco Dragões (Exclusivo da Caçada ao Dragão)."
+          }
+        }
+      },
+      {
+        "index": 2188,
+        "id": "material_939",
+        "fields": {
+          "name": {
+            "source": "Vitality Gourd",
+            "pt": "Cabaça de Vitalidade"
+          },
+          "description": {
+            "source": "Restore player 50 life bar (For crew battle only).",
+            "pt": "Restaura 50 da barra de vida do jogador (apenas para batalhas de equipe)."
+          }
+        }
+      },
+      {
+        "index": 2189,
+        "id": "material_941",
+        "fields": {
+          "name": {
+            "source": "Golden Stamina Roll",
+            "pt": "Pergaminho Dourado de Vigor"
+          },
+          "description": {
+            "source": "Restore 50 stamina (For crew battle only).",
+            "pt": "Restaura 50 de vigor (apenas para batalhas de equipe)."
+          }
+        }
       }
     ],
     "pending": [
@@ -27459,7 +30017,8 @@
       "Batch 27: Disarter, Scarlet Gealm, Sternflame, Lumping, Kabocha Monsuta, Horibyeong, Warjan, Kupat, Moonaqua, Meisou, Draco and Terrance retained or provisionally localized; back_2070/2073 recovery frequency unspecified; back_2075 combustion not explicitly chance; back_2081 distinct 21% chance and effect retained; back_2088 damage direction unspecified; back_2120 fixed 250 HP weakening preserved; back_2132 HP owner unspecified; back_2143 burn basis unspecified; back_2148 HP owner unspecified; back_2150 attacker HP retained. Names back_2057/2061/2062/2085/2146 provisional where visual context unavailable.",
       "Batch 28: back_2174/2192 empty descriptions retained; shared percentages kept without expanding effects for back_2173/2175/2206/2208/2230/2263/2268; back_2167/2191/2292/2310 recovery frequency not specified; back_2186/2235 original wording interpreted as chance and duration, verify in game; back_2257/2271 HP owner not added; back_2258 SP retained; back_2261 fixed 200 burn retained; back_2280 Rewind glossary retained; back_2169 Fear=Medo provisional; back_2154/2167/2169/2179/2190/2241/2273/2292 and other ambiguous names provisional pending asset review; proper names and source spellings retained where applicable.",
       "Batch 29: completed back category. Shared value/scope wording preserved for back_2350/2351/2364/2375/6003/6018/6029/6032/6036/6038/6043/7000/7011; back_6004 agility percentage preserved; back_6005/8004/8010/8012/8026 recovery frequency unspecified; back_6005 purify not explicitly chance; back_2376 dodge owner unspecified; back_2385/6033/7006 HP owner unspecified; back_6030 fixed burn 300; back_6028 SP preserved; back_8015/8016 SS8 description labels preserved distinct from S8 names; back_8027 restriction applies to any skills, back_6007/8028 frozen damage reduction 80% retained; back_6047 Not Available translated. Mechbuser, Leak, Sembrani, Lembuswana, Syal, proper names retained; back_2337/2367/2378/6017/6043/7012 names provisional pending visual review.",
-      "Batch 30: completed accessory category and item_01–34. Shared value scope preserved for accessory_2080/2098/2124/7003/7007; accessory_13 combustion not explicitly chance; accessory_29 restriction specifically ninjutsu; accessory_43 two separate HP recoveries; accessory_2004 malformed '4% turns' interpreted as per turn, verify; accessory_2109/2118 recovery frequency unspecified; accessory_2119 block wording retained; item_24 resource not explicitly specified after 800, not added; Wold, LOBAK, Warjan, Kupat, Giok, Wulmar and other proper names retained. Accessory_30/2005/2013/2056/2088/2090/2096/2101/2122 name or spelling provisional pending visual review."
+      "Batch 30: completed accessory category and item_01–34. Shared value scope preserved for accessory_2080/2098/2124/7003/7007; accessory_13 combustion not explicitly chance; accessory_29 restriction specifically ninjutsu; accessory_43 two separate HP recoveries; accessory_2004 malformed '4% turns' interpreted as per turn, verify; accessory_2109/2118 recovery frequency unspecified; accessory_2119 block wording retained; item_24 resource not explicitly specified after 800, not added; Wold, LOBAK, Warjan, Kupat, Giok, Wulmar and other proper names retained. Accessory_30/2005/2013/2056/2088/2090/2096/2101/2122 name or spelling provisional pending visual review.",
+      "Batch 31: completed remaining item category (item_35–58), followed by materials through material_941. SageMie, Foll, Gan, Kari Gumi, Sengyi and proper names retained; material_58 Valentine's name/Christmas description mismatch preserved; material_601/610 source paw terminology preserved; material_774 Five Dragon wording provisional; event and gacha UI labels, stamina=vigor, material market=Mercado de Materiais and Dragon Hunt=Caçada ao Dragão provisional pending client review. Item_53 literal % retained; original HP/CP/SP/MP and quantities preserved."
     ]
   },
   "notes": [
