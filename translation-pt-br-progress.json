@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 3696,
-    "changed_fields": 7203,
-    "next_index": 3696,
+    "reviewed_records": 4096,
+    "changed_fields": 7751,
+    "next_index": 4096,
     "entries": [
       {
         "index": 0,
@@ -51002,6 +51002,4598 @@
             "pt": "Conjunto limitado do evento de Halloween."
           }
         }
+      },
+      {
+        "index": 3696,
+        "id": "set_2388_0",
+        "fields": {
+          "name": {
+            "source": "Mechbuser Costume",
+            "pt": "Fantasia Mechbuser"
+          },
+          "description": {
+            "source": "Mechbuser Set from Exotic Package.",
+            "pt": "Conjunto Mechbuser do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 3697,
+        "id": "set_2388_1",
+        "fields": {
+          "name": {
+            "source": "Mechbuser Costume",
+            "pt": "Fantasia Mechbuser"
+          },
+          "description": {
+            "source": "Mechbuser Set from Exotic Package.",
+            "pt": "Conjunto Mechbuser do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 3698,
+        "id": "set_2389_0",
+        "fields": {
+          "name": {
+            "source": "Orient Costume",
+            "pt": "Fantasia do Oriente"
+          },
+          "description": {
+            "source": "Spirit of the Orient Set from Exotic Package.",
+            "pt": "Conjunto Espírito do Oriente do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 3699,
+        "id": "set_2389_1",
+        "fields": {
+          "name": {
+            "source": "Orient Costume",
+            "pt": "Fantasia do Oriente"
+          },
+          "description": {
+            "source": "Spirit of the Orient Set from Exotic Package.",
+            "pt": "Conjunto Espírito do Oriente do Pacote Exótico."
+          }
+        }
+      },
+      {
+        "index": 3700,
+        "id": "set_2390_0",
+        "fields": {
+          "name": {
+            "source": "Champion's Garb",
+            "pt": "Vestimenta do Campeão"
+          },
+          "description": {
+            "source": "Limited Confronting Death Event Set.",
+            "pt": "Conjunto limitado do evento Enfrentando a Morte."
+          }
+        }
+      },
+      {
+        "index": 3701,
+        "id": "set_2390_1",
+        "fields": {
+          "name": {
+            "source": "Champion's Garb",
+            "pt": "Vestimenta do Campeão"
+          },
+          "description": {
+            "source": "Limited Confronting Death Event Set.",
+            "pt": "Conjunto limitado do evento Enfrentando a Morte."
+          }
+        }
+      },
+      {
+        "index": 3702,
+        "id": "set_2391_0",
+        "fields": {
+          "name": {
+            "source": "Fallen God Costume",
+            "pt": "Fantasia do Deus Caído"
+          },
+          "description": {
+            "source": "Limited Confronting Death Event Set.",
+            "pt": "Conjunto limitado do evento Enfrentando a Morte."
+          }
+        }
+      },
+      {
+        "index": 3703,
+        "id": "set_2391_1",
+        "fields": {
+          "name": {
+            "source": "Fallen God Costume",
+            "pt": "Fantasia do Deus Caído"
+          },
+          "description": {
+            "source": "Limited Confronting Death Event Set.",
+            "pt": "Conjunto limitado do evento Enfrentando a Morte."
+          }
+        }
+      },
+      {
+        "index": 3704,
+        "id": "set_2392_0",
+        "fields": {
+          "name": {
+            "source": "Cerbe Set",
+            "pt": "Conjunto Cerbe"
+          },
+          "description": {
+            "source": "Limited Confronting Death Event Set.",
+            "pt": "Conjunto limitado do evento Enfrentando a Morte."
+          }
+        }
+      },
+      {
+        "index": 3705,
+        "id": "set_2392_1",
+        "fields": {
+          "name": {
+            "source": "Cerbe Set",
+            "pt": "Conjunto Cerbe"
+          },
+          "description": {
+            "source": "Limited Confronting Death Event Set.",
+            "pt": "Conjunto limitado do evento Enfrentando a Morte."
+          }
+        }
+      },
+      {
+        "index": 3706,
+        "id": "set_2393_0",
+        "fields": {
+          "name": {
+            "source": "Vampire Hunter Costume",
+            "pt": "Fantasia de Caçador de Vampiros"
+          },
+          "description": {
+            "source": "Limited Monster Hunter Event Set.",
+            "pt": "Conjunto limitado do evento Caçador de Monstros."
+          }
+        }
+      },
+      {
+        "index": 3707,
+        "id": "set_2393_1",
+        "fields": {
+          "name": {
+            "source": "Vampire Hunter Costume",
+            "pt": "Fantasia de Caçador de Vampiros"
+          },
+          "description": {
+            "source": "Limited Monster Hunter Event Set.",
+            "pt": "Conjunto limitado do evento Caçador de Monstros."
+          }
+        }
+      },
+      {
+        "index": 3708,
+        "id": "set_2394_0",
+        "fields": {
+          "name": {
+            "source": "Kitsune Costume",
+            "pt": "Fantasia Kitsune"
+          },
+          "description": {
+            "source": "Limited Monster Hunter Event Set.",
+            "pt": "Conjunto limitado do evento Caçador de Monstros."
+          }
+        }
+      },
+      {
+        "index": 3709,
+        "id": "set_2394_1",
+        "fields": {
+          "name": {
+            "source": "Kitsune Costume",
+            "pt": "Fantasia Kitsune"
+          },
+          "description": {
+            "source": "Limited Monster Hunter Event Set.",
+            "pt": "Conjunto limitado do evento Caçador de Monstros."
+          }
+        }
+      },
+      {
+        "index": 3710,
+        "id": "set_2395_0",
+        "fields": {
+          "name": {
+            "source": "Brave Turkey Costume",
+            "pt": "Fantasia de Peru Corajoso"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 3711,
+        "id": "set_2395_1",
+        "fields": {
+          "name": {
+            "source": "Brave Turkey Costume",
+            "pt": "Fantasia de Peru Corajoso"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 3712,
+        "id": "set_2396_0",
+        "fields": {
+          "name": {
+            "source": "Feast Joy Costume",
+            "pt": "Fantasia da Alegria do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 3713,
+        "id": "set_2396_1",
+        "fields": {
+          "name": {
+            "source": "Feast Joy Costume",
+            "pt": "Fantasia da Alegria do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 3714,
+        "id": "set_2397_0",
+        "fields": {
+          "name": {
+            "source": "Feast Cooking Costume",
+            "pt": "Fantasia de Cozinheiro do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 3715,
+        "id": "set_2397_1",
+        "fields": {
+          "name": {
+            "source": "Feast Cooking Costume",
+            "pt": "Fantasia de Cozinheiro do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 3716,
+        "id": "set_2398_0",
+        "fields": {
+          "name": {
+            "source": "Feast Shinobi Costume",
+            "pt": "Fantasia de Shinobi do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 3717,
+        "id": "set_2398_1",
+        "fields": {
+          "name": {
+            "source": "Feast Shinobi Costume",
+            "pt": "Fantasia de Shinobi do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 3718,
+        "id": "set_2399_0",
+        "fields": {
+          "name": {
+            "source": "Feast Knight Costume",
+            "pt": "Fantasia de Cavaleiro do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 3719,
+        "id": "set_2399_1",
+        "fields": {
+          "name": {
+            "source": "Feast Knight Costume",
+            "pt": "Fantasia de Cavaleiro do Banquete"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 3720,
+        "id": "set_2400_0",
+        "fields": {
+          "name": {
+            "source": "Blood Shinobi Costume",
+            "pt": "Fantasia de Shinobi de Sangue"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 3721,
+        "id": "set_2400_1",
+        "fields": {
+          "name": {
+            "source": "Blood Shinobi Costume",
+            "pt": "Fantasia de Shinobi de Sangue"
+          },
+          "description": {
+            "source": "Limited Thankgiving Event Event Set.",
+            "pt": "Conjunto limitado do evento de Ação de Graças."
+          }
+        }
+      },
+      {
+        "index": 3722,
+        "id": "set_2401_0",
+        "fields": {
+          "name": {
+            "source": "Ars Archmage Costume",
+            "pt": "Fantasia de Arquimago Ars"
+          },
+          "description": {
+            "source": "Limited Elemental Ars Package Set.",
+            "pt": "Conjunto limitado do pacote Ars Elemental."
+          }
+        }
+      },
+      {
+        "index": 3723,
+        "id": "set_2401_1",
+        "fields": {
+          "name": {
+            "source": "Ars Archmage Costume",
+            "pt": "Fantasia de Arquimago Ars"
+          },
+          "description": {
+            "source": "Limited Elemental Ars Package Set.",
+            "pt": "Conjunto limitado do pacote Ars Elemental."
+          }
+        }
+      },
+      {
+        "index": 3724,
+        "id": "set_2402_0",
+        "fields": {
+          "name": {
+            "source": "Ars Mage Costume",
+            "pt": "Fantasia de Mago Ars"
+          },
+          "description": {
+            "source": "Limited Elemental Ars Package Set.",
+            "pt": "Conjunto limitado do pacote Ars Elemental."
+          }
+        }
+      },
+      {
+        "index": 3725,
+        "id": "set_2402_1",
+        "fields": {
+          "name": {
+            "source": "Ars Mage Costume",
+            "pt": "Fantasia de Mago Ars"
+          },
+          "description": {
+            "source": "Limited Elemental Ars Package Set.",
+            "pt": "Conjunto limitado do pacote Ars Elemental."
+          }
+        }
+      },
+      {
+        "index": 3726,
+        "id": "set_2403_0",
+        "fields": {
+          "name": {
+            "source": "Yuki Warrior Costume",
+            "pt": "Fantasia do Guerreiro Yuki"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3727,
+        "id": "set_2403_1",
+        "fields": {
+          "name": {
+            "source": "Yuki Warrior Costume",
+            "pt": "Fantasia do Guerreiro Yuki"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3728,
+        "id": "set_2404_0",
+        "fields": {
+          "name": {
+            "source": "Frost Yuki Costume",
+            "pt": "Fantasia Yuki Gélida"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3729,
+        "id": "set_2404_1",
+        "fields": {
+          "name": {
+            "source": "Frost Yuki Costume",
+            "pt": "Fantasia Yuki Gélida"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3730,
+        "id": "set_2405_0",
+        "fields": {
+          "name": {
+            "source": "New Year 2026 Costume",
+            "pt": "Fantasia de Ano Novo de 2026"
+          },
+          "description": {
+            "source": "Limited New Year Hairstyle.",
+            "pt": "Penteado limitado de Ano Novo."
+          }
+        }
+      },
+      {
+        "index": 3731,
+        "id": "set_2405_1",
+        "fields": {
+          "name": {
+            "source": "New Year 2026 Costume",
+            "pt": "Fantasia de Ano Novo de 2026"
+          },
+          "description": {
+            "source": "Limited New Year Hairstyle.",
+            "pt": "Penteado limitado de Ano Novo."
+          }
+        }
+      },
+      {
+        "index": 3732,
+        "id": "set_2406_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Party Costume",
+            "pt": "Fantasia de Festa de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3733,
+        "id": "set_2406_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Party Costume",
+            "pt": "Fantasia de Festa de Natal"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3734,
+        "id": "set_2407_0",
+        "fields": {
+          "name": {
+            "source": "Yuki Ninja Costume",
+            "pt": "Fantasia de Ninja Yuki"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3735,
+        "id": "set_2407_1",
+        "fields": {
+          "name": {
+            "source": "Yuki Ninja Costume",
+            "pt": "Fantasia de Ninja Yuki"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set.",
+            "pt": "Conjunto limitado do evento de Natal."
+          }
+        }
+      },
+      {
+        "index": 3736,
+        "id": "set_2408_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 1 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 1"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3737,
+        "id": "set_2408_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 1 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 1"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3738,
+        "id": "set_2409_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 2 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 2"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3739,
+        "id": "set_2409_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 2 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 2"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3740,
+        "id": "set_2410_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 3 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 3"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3741,
+        "id": "set_2410_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 3 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 3"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3742,
+        "id": "set_2411_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 4 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 4"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3743,
+        "id": "set_2411_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 4 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 4"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3744,
+        "id": "set_2412_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 5 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 5"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3745,
+        "id": "set_2412_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 5 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 5"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3746,
+        "id": "set_2413_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 6 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 6"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3747,
+        "id": "set_2413_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 6 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 6"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3748,
+        "id": "set_2414_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 7 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 7"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3749,
+        "id": "set_2414_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 7 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 7"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3750,
+        "id": "set_2415_0",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 8 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 8"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3751,
+        "id": "set_2415_1",
+        "fields": {
+          "name": {
+            "source": "Christmas Yuki Festival 8 Set",
+            "pt": "Conjunto do Festival Yuki de Natal 8"
+          },
+          "description": {
+            "source": "Limited Christmas Event Set",
+            "pt": "Conjunto limitado do evento de Natal"
+          }
+        }
+      },
+      {
+        "index": 3752,
+        "id": "set_6000_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 0 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 0"
+          }
+        }
+      },
+      {
+        "index": 3753,
+        "id": "set_6000_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 0 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 0"
+          }
+        }
+      },
+      {
+        "index": 3754,
+        "id": "set_6001_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 0 1st runner-up",
+            "pt": "Recompensa de vestimenta para o vice-campeão (1º colocado após o campeão) do Torneio de Clãs da temporada 0"
+          }
+        }
+      },
+      {
+        "index": 3755,
+        "id": "set_6001_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 0 1st runner-up",
+            "pt": "Recompensa de vestimenta para o vice-campeão (1º colocado após o campeão) do Torneio de Clãs da temporada 0"
+          }
+        }
+      },
+      {
+        "index": 3756,
+        "id": "set_6002_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 0 2nd runner-up",
+            "pt": "Recompensa de vestimenta para o terceiro colocado do Torneio de Clãs da temporada 0"
+          }
+        }
+      },
+      {
+        "index": 3757,
+        "id": "set_6002_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 0 2nd runner-up",
+            "pt": "Recompensa de vestimenta para o terceiro colocado do Torneio de Clãs da temporada 0"
+          }
+        }
+      },
+      {
+        "index": 3758,
+        "id": "set_6003_0",
+        "fields": {
+          "name": {
+            "source": "S0 Costume",
+            "pt": "S0 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 0",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 0"
+          }
+        }
+      },
+      {
+        "index": 3759,
+        "id": "set_6003_1",
+        "fields": {
+          "name": {
+            "source": "S0 Costume",
+            "pt": "S0 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 0",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 0"
+          }
+        }
+      },
+      {
+        "index": 3760,
+        "id": "set_6004_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 1 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 1"
+          }
+        }
+      },
+      {
+        "index": 3761,
+        "id": "set_6004_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 1 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 1"
+          }
+        }
+      },
+      {
+        "index": 3762,
+        "id": "set_6005_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 1 Runner-Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 1"
+          }
+        }
+      },
+      {
+        "index": 3763,
+        "id": "set_6005_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 1 Runner-Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 1"
+          }
+        }
+      },
+      {
+        "index": 3764,
+        "id": "set_6006_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 1 2nd Runner-Up",
+            "pt": "Recompensa de vestimenta para o terceiro colocado do Torneio de Clãs da temporada 1"
+          }
+        }
+      },
+      {
+        "index": 3765,
+        "id": "set_6006_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 1 2nd runner-up",
+            "pt": "Recompensa de vestimenta para o terceiro colocado do Torneio de Clãs da temporada 1"
+          }
+        }
+      },
+      {
+        "index": 3766,
+        "id": "set_6007_0",
+        "fields": {
+          "name": {
+            "source": "S1 Costume",
+            "pt": "S1 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 1",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 1"
+          }
+        }
+      },
+      {
+        "index": 3767,
+        "id": "set_6007_1",
+        "fields": {
+          "name": {
+            "source": "S1 Costume",
+            "pt": "S1 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 1",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 1"
+          }
+        }
+      },
+      {
+        "index": 3768,
+        "id": "set_6008_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 2 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 2"
+          }
+        }
+      },
+      {
+        "index": 3769,
+        "id": "set_6008_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 2 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 2"
+          }
+        }
+      },
+      {
+        "index": 3770,
+        "id": "set_6009_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 2 Runner-Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 2"
+          }
+        }
+      },
+      {
+        "index": 3771,
+        "id": "set_6009_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 2 Runner-Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 2"
+          }
+        }
+      },
+      {
+        "index": 3772,
+        "id": "set_6010_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 2 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 2"
+          }
+        }
+      },
+      {
+        "index": 3773,
+        "id": "set_6010_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 2 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 2"
+          }
+        }
+      },
+      {
+        "index": 3774,
+        "id": "set_6011_0",
+        "fields": {
+          "name": {
+            "source": "S2 Costume",
+            "pt": "S2 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 2",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 2"
+          }
+        }
+      },
+      {
+        "index": 3775,
+        "id": "set_6011_1",
+        "fields": {
+          "name": {
+            "source": "S2 Costume",
+            "pt": "S2 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 2",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 2"
+          }
+        }
+      },
+      {
+        "index": 3776,
+        "id": "set_6012_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 3 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 3"
+          }
+        }
+      },
+      {
+        "index": 3777,
+        "id": "set_6012_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 3 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 3"
+          }
+        }
+      },
+      {
+        "index": 3778,
+        "id": "set_6013_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 3 Runner-Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 3"
+          }
+        }
+      },
+      {
+        "index": 3779,
+        "id": "set_6013_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 3 Runner-Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 3"
+          }
+        }
+      },
+      {
+        "index": 3780,
+        "id": "set_6014_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 3 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 3"
+          }
+        }
+      },
+      {
+        "index": 3781,
+        "id": "set_6014_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 3 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 3"
+          }
+        }
+      },
+      {
+        "index": 3782,
+        "id": "set_6015_0",
+        "fields": {
+          "name": {
+            "source": "S3 Costume",
+            "pt": "S3 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 3",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 3"
+          }
+        }
+      },
+      {
+        "index": 3783,
+        "id": "set_6015_1",
+        "fields": {
+          "name": {
+            "source": "S3 Costume",
+            "pt": "S3 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 3",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 3"
+          }
+        }
+      },
+      {
+        "index": 3784,
+        "id": "set_6016_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 4 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 4"
+          }
+        }
+      },
+      {
+        "index": 3785,
+        "id": "set_6016_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 4 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 4"
+          }
+        }
+      },
+      {
+        "index": 3786,
+        "id": "set_6017_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 4 Runner-Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 4"
+          }
+        }
+      },
+      {
+        "index": 3787,
+        "id": "set_6017_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 4 Runner-Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 4"
+          }
+        }
+      },
+      {
+        "index": 3788,
+        "id": "set_6018_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 4 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 4"
+          }
+        }
+      },
+      {
+        "index": 3789,
+        "id": "set_6018_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 4 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 4"
+          }
+        }
+      },
+      {
+        "index": 3790,
+        "id": "set_6019_0",
+        "fields": {
+          "name": {
+            "source": "S4 Costume",
+            "pt": "S4 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 4",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 4"
+          }
+        }
+      },
+      {
+        "index": 3791,
+        "id": "set_6019_1",
+        "fields": {
+          "name": {
+            "source": "S4 Costume",
+            "pt": "S4 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 4",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 4"
+          }
+        }
+      },
+      {
+        "index": 3792,
+        "id": "set_6020_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 5 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 5"
+          }
+        }
+      },
+      {
+        "index": 3793,
+        "id": "set_6020_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 5 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 5"
+          }
+        }
+      },
+      {
+        "index": 3794,
+        "id": "set_6021_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 5 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 5"
+          }
+        }
+      },
+      {
+        "index": 3795,
+        "id": "set_6021_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 5 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 5"
+          }
+        }
+      },
+      {
+        "index": 3796,
+        "id": "set_6022_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 5 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 5"
+          }
+        }
+      },
+      {
+        "index": 3797,
+        "id": "set_6022_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 5 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 5"
+          }
+        }
+      },
+      {
+        "index": 3798,
+        "id": "set_6023_0",
+        "fields": {
+          "name": {
+            "source": "S5 Costume",
+            "pt": "S5 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 5",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 5"
+          }
+        }
+      },
+      {
+        "index": 3799,
+        "id": "set_6023_1",
+        "fields": {
+          "name": {
+            "source": "S5 Costume",
+            "pt": "S5 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 5",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 5"
+          }
+        }
+      },
+      {
+        "index": 3800,
+        "id": "set_6024_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 6 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 6"
+          }
+        }
+      },
+      {
+        "index": 3801,
+        "id": "set_6024_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 6 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 6"
+          }
+        }
+      },
+      {
+        "index": 3802,
+        "id": "set_6025_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 6 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 6"
+          }
+        }
+      },
+      {
+        "index": 3803,
+        "id": "set_6025_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 6 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 6"
+          }
+        }
+      },
+      {
+        "index": 3804,
+        "id": "set_6026_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 6 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 6"
+          }
+        }
+      },
+      {
+        "index": 3805,
+        "id": "set_6026_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 6 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 6"
+          }
+        }
+      },
+      {
+        "index": 3806,
+        "id": "set_6027_0",
+        "fields": {
+          "name": {
+            "source": "S6 Costume",
+            "pt": "S6 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 6",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 6"
+          }
+        }
+      },
+      {
+        "index": 3807,
+        "id": "set_6027_1",
+        "fields": {
+          "name": {
+            "source": "S6 Costume",
+            "pt": "S6 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 6",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 6"
+          }
+        }
+      },
+      {
+        "index": 3808,
+        "id": "set_6028_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 7 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 7"
+          }
+        }
+      },
+      {
+        "index": 3809,
+        "id": "set_6028_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 7 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 7"
+          }
+        }
+      },
+      {
+        "index": 3810,
+        "id": "set_6029_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 7 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 7"
+          }
+        }
+      },
+      {
+        "index": 3811,
+        "id": "set_6029_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 7 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 7"
+          }
+        }
+      },
+      {
+        "index": 3812,
+        "id": "set_6030_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 7 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 7"
+          }
+        }
+      },
+      {
+        "index": 3813,
+        "id": "set_6030_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 7 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 7"
+          }
+        }
+      },
+      {
+        "index": 3814,
+        "id": "set_6031_0",
+        "fields": {
+          "name": {
+            "source": "S7 Costume",
+            "pt": "S7 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 7",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 7"
+          }
+        }
+      },
+      {
+        "index": 3815,
+        "id": "set_6031_1",
+        "fields": {
+          "name": {
+            "source": "S7 Costume",
+            "pt": "S7 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 7",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 7"
+          }
+        }
+      },
+      {
+        "index": 3816,
+        "id": "set_6032_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 8 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 8"
+          }
+        }
+      },
+      {
+        "index": 3817,
+        "id": "set_6032_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 8 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 8"
+          }
+        }
+      },
+      {
+        "index": 3818,
+        "id": "set_6033_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 8 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 8"
+          }
+        }
+      },
+      {
+        "index": 3819,
+        "id": "set_6033_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 8 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 8"
+          }
+        }
+      },
+      {
+        "index": 3820,
+        "id": "set_6034_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 8 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 8"
+          }
+        }
+      },
+      {
+        "index": 3821,
+        "id": "set_6034_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 8 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 8"
+          }
+        }
+      },
+      {
+        "index": 3822,
+        "id": "set_6035_0",
+        "fields": {
+          "name": {
+            "source": "S8 Costume",
+            "pt": "S8 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 8",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 8"
+          }
+        }
+      },
+      {
+        "index": 3823,
+        "id": "set_6035_1",
+        "fields": {
+          "name": {
+            "source": "S8 Costume",
+            "pt": "S8 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 8",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 8"
+          }
+        }
+      },
+      {
+        "index": 3824,
+        "id": "set_6036_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 9 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 9"
+          }
+        }
+      },
+      {
+        "index": 3825,
+        "id": "set_6036_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 9 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 9"
+          }
+        }
+      },
+      {
+        "index": 3826,
+        "id": "set_6037_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 9 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 9"
+          }
+        }
+      },
+      {
+        "index": 3827,
+        "id": "set_6037_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 9 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 9"
+          }
+        }
+      },
+      {
+        "index": 3828,
+        "id": "set_6038_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 9 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 9"
+          }
+        }
+      },
+      {
+        "index": 3829,
+        "id": "set_6038_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 9 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 9"
+          }
+        }
+      },
+      {
+        "index": 3830,
+        "id": "set_6039_0",
+        "fields": {
+          "name": {
+            "source": "S9 Costume",
+            "pt": "S9 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 9",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 9"
+          }
+        }
+      },
+      {
+        "index": 3831,
+        "id": "set_6039_1",
+        "fields": {
+          "name": {
+            "source": "S9 Costume",
+            "pt": "S9 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 9",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 9"
+          }
+        }
+      },
+      {
+        "index": 3832,
+        "id": "set_6040_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 10 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 10"
+          }
+        }
+      },
+      {
+        "index": 3833,
+        "id": "set_6040_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 10 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 10"
+          }
+        }
+      },
+      {
+        "index": 3834,
+        "id": "set_6041_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 10 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 10"
+          }
+        }
+      },
+      {
+        "index": 3835,
+        "id": "set_6041_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 10 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 10"
+          }
+        }
+      },
+      {
+        "index": 3836,
+        "id": "set_6042_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 10 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 10"
+          }
+        }
+      },
+      {
+        "index": 3837,
+        "id": "set_6042_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 10 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 10"
+          }
+        }
+      },
+      {
+        "index": 3838,
+        "id": "set_6043_0",
+        "fields": {
+          "name": {
+            "source": "S10 Costume",
+            "pt": "S10 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 10",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 10"
+          }
+        }
+      },
+      {
+        "index": 3839,
+        "id": "set_6043_1",
+        "fields": {
+          "name": {
+            "source": "S10 Costume",
+            "pt": "S10 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 10",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 10"
+          }
+        }
+      },
+      {
+        "index": 3840,
+        "id": "set_6044_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 11 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 11"
+          }
+        }
+      },
+      {
+        "index": 3841,
+        "id": "set_6044_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 11 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 11"
+          }
+        }
+      },
+      {
+        "index": 3842,
+        "id": "set_6045_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 11 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 11"
+          }
+        }
+      },
+      {
+        "index": 3843,
+        "id": "set_6045_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 11 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 11"
+          }
+        }
+      },
+      {
+        "index": 3844,
+        "id": "set_6046_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 11 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 11"
+          }
+        }
+      },
+      {
+        "index": 3845,
+        "id": "set_6046_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 11 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 11"
+          }
+        }
+      },
+      {
+        "index": 3846,
+        "id": "set_6047_0",
+        "fields": {
+          "name": {
+            "source": "S11 Costume",
+            "pt": "S11 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 11",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 11"
+          }
+        }
+      },
+      {
+        "index": 3847,
+        "id": "set_6047_1",
+        "fields": {
+          "name": {
+            "source": "S11 Costume",
+            "pt": "S11 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 11",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 11"
+          }
+        }
+      },
+      {
+        "index": 3848,
+        "id": "set_6048_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 12 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 12"
+          }
+        }
+      },
+      {
+        "index": 3849,
+        "id": "set_6048_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 12 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 12"
+          }
+        }
+      },
+      {
+        "index": 3850,
+        "id": "set_6049_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 12 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 12"
+          }
+        }
+      },
+      {
+        "index": 3851,
+        "id": "set_6049_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 12 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 12"
+          }
+        }
+      },
+      {
+        "index": 3852,
+        "id": "set_6050_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 12 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 12"
+          }
+        }
+      },
+      {
+        "index": 3853,
+        "id": "set_6050_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 12 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 12"
+          }
+        }
+      },
+      {
+        "index": 3854,
+        "id": "set_6051_0",
+        "fields": {
+          "name": {
+            "source": "S12 Costume",
+            "pt": "S12 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 12",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 12"
+          }
+        }
+      },
+      {
+        "index": 3855,
+        "id": "set_6051_1",
+        "fields": {
+          "name": {
+            "source": "S12 Costume",
+            "pt": "S12 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 12",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 12"
+          }
+        }
+      },
+      {
+        "index": 3856,
+        "id": "set_6052_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 13 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 13"
+          }
+        }
+      },
+      {
+        "index": 3857,
+        "id": "set_6052_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 13 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 13"
+          }
+        }
+      },
+      {
+        "index": 3858,
+        "id": "set_6053_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 13 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 13"
+          }
+        }
+      },
+      {
+        "index": 3859,
+        "id": "set_6053_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 13 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 13"
+          }
+        }
+      },
+      {
+        "index": 3860,
+        "id": "set_6054_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 13 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 13"
+          }
+        }
+      },
+      {
+        "index": 3861,
+        "id": "set_6054_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 13 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 13"
+          }
+        }
+      },
+      {
+        "index": 3862,
+        "id": "set_6055_0",
+        "fields": {
+          "name": {
+            "source": "S13 Costume",
+            "pt": "S13 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 13",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 13"
+          }
+        }
+      },
+      {
+        "index": 3863,
+        "id": "set_6055_1",
+        "fields": {
+          "name": {
+            "source": "S13 Costume",
+            "pt": "S13 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 13",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 13"
+          }
+        }
+      },
+      {
+        "index": 3864,
+        "id": "set_6056_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 14 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 14"
+          }
+        }
+      },
+      {
+        "index": 3865,
+        "id": "set_6056_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 14 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 14"
+          }
+        }
+      },
+      {
+        "index": 3866,
+        "id": "set_6057_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 14 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 14"
+          }
+        }
+      },
+      {
+        "index": 3867,
+        "id": "set_6057_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 14 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 14"
+          }
+        }
+      },
+      {
+        "index": 3868,
+        "id": "set_6058_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 14 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 14"
+          }
+        }
+      },
+      {
+        "index": 3869,
+        "id": "set_6058_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 14 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 14"
+          }
+        }
+      },
+      {
+        "index": 3870,
+        "id": "set_6059_0",
+        "fields": {
+          "name": {
+            "source": "S14 Costume",
+            "pt": "S14 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 14",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 14"
+          }
+        }
+      },
+      {
+        "index": 3871,
+        "id": "set_6059_1",
+        "fields": {
+          "name": {
+            "source": "S14 Costume",
+            "pt": "S14 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 14",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 14"
+          }
+        }
+      },
+      {
+        "index": 3872,
+        "id": "set_6060_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 15 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 15"
+          }
+        }
+      },
+      {
+        "index": 3873,
+        "id": "set_6060_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 15 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 15"
+          }
+        }
+      },
+      {
+        "index": 3874,
+        "id": "set_6061_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 15 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 15"
+          }
+        }
+      },
+      {
+        "index": 3875,
+        "id": "set_6061_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 15 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 15"
+          }
+        }
+      },
+      {
+        "index": 3876,
+        "id": "set_6062_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 15 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 15"
+          }
+        }
+      },
+      {
+        "index": 3877,
+        "id": "set_6062_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 15 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 15"
+          }
+        }
+      },
+      {
+        "index": 3878,
+        "id": "set_6063_0",
+        "fields": {
+          "name": {
+            "source": "S15 Costume",
+            "pt": "S15 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 15",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 15"
+          }
+        }
+      },
+      {
+        "index": 3879,
+        "id": "set_6063_1",
+        "fields": {
+          "name": {
+            "source": "S15 Costume",
+            "pt": "S15 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 15",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 15"
+          }
+        }
+      },
+      {
+        "index": 3880,
+        "id": "set_6064_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 16 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 16"
+          }
+        }
+      },
+      {
+        "index": 3881,
+        "id": "set_6064_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 16 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 16"
+          }
+        }
+      },
+      {
+        "index": 3882,
+        "id": "set_6065_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 16 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 16"
+          }
+        }
+      },
+      {
+        "index": 3883,
+        "id": "set_6065_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 16 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 16"
+          }
+        }
+      },
+      {
+        "index": 3884,
+        "id": "set_6066_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 16 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 16"
+          }
+        }
+      },
+      {
+        "index": 3885,
+        "id": "set_6066_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 16 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 16"
+          }
+        }
+      },
+      {
+        "index": 3886,
+        "id": "set_6067_0",
+        "fields": {
+          "name": {
+            "source": "S16 Costume",
+            "pt": "S16 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 16",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 16"
+          }
+        }
+      },
+      {
+        "index": 3887,
+        "id": "set_6067_1",
+        "fields": {
+          "name": {
+            "source": "S16 Costume",
+            "pt": "S16 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 16",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 16"
+          }
+        }
+      },
+      {
+        "index": 3888,
+        "id": "set_6068_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 17 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 17"
+          }
+        }
+      },
+      {
+        "index": 3889,
+        "id": "set_6068_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 17 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 17"
+          }
+        }
+      },
+      {
+        "index": 3890,
+        "id": "set_6069_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 17 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 17"
+          }
+        }
+      },
+      {
+        "index": 3891,
+        "id": "set_6069_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 17 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 17"
+          }
+        }
+      },
+      {
+        "index": 3892,
+        "id": "set_6070_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 17 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 17"
+          }
+        }
+      },
+      {
+        "index": 3893,
+        "id": "set_6070_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 17 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 17"
+          }
+        }
+      },
+      {
+        "index": 3894,
+        "id": "set_6071_0",
+        "fields": {
+          "name": {
+            "source": "S17 Costume",
+            "pt": "S17 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 17",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 17"
+          }
+        }
+      },
+      {
+        "index": 3895,
+        "id": "set_6071_1",
+        "fields": {
+          "name": {
+            "source": "S17 Costume",
+            "pt": "S17 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 17",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 17"
+          }
+        }
+      },
+      {
+        "index": 3896,
+        "id": "set_6072_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 18 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 18"
+          }
+        }
+      },
+      {
+        "index": 3897,
+        "id": "set_6072_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 18 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 18"
+          }
+        }
+      },
+      {
+        "index": 3898,
+        "id": "set_6073_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 18 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 18"
+          }
+        }
+      },
+      {
+        "index": 3899,
+        "id": "set_6073_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 18 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 18"
+          }
+        }
+      },
+      {
+        "index": 3900,
+        "id": "set_6074_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 18 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 18"
+          }
+        }
+      },
+      {
+        "index": 3901,
+        "id": "set_6074_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 18 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 18"
+          }
+        }
+      },
+      {
+        "index": 3902,
+        "id": "set_6075_0",
+        "fields": {
+          "name": {
+            "source": "S18 Costume",
+            "pt": "S18 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 18",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 18"
+          }
+        }
+      },
+      {
+        "index": 3903,
+        "id": "set_6075_1",
+        "fields": {
+          "name": {
+            "source": "S18 Costume",
+            "pt": "S18 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 18",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 18"
+          }
+        }
+      },
+      {
+        "index": 3904,
+        "id": "set_6076_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 19 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 19"
+          }
+        }
+      },
+      {
+        "index": 3905,
+        "id": "set_6076_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 19 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 19"
+          }
+        }
+      },
+      {
+        "index": 3906,
+        "id": "set_6077_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 19 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 19"
+          }
+        }
+      },
+      {
+        "index": 3907,
+        "id": "set_6077_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 19 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 19"
+          }
+        }
+      },
+      {
+        "index": 3908,
+        "id": "set_6078_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 19 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 19"
+          }
+        }
+      },
+      {
+        "index": 3909,
+        "id": "set_6078_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 19 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 19"
+          }
+        }
+      },
+      {
+        "index": 3910,
+        "id": "set_6079_0",
+        "fields": {
+          "name": {
+            "source": "S19 Costume",
+            "pt": "S19 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 19",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 19"
+          }
+        }
+      },
+      {
+        "index": 3911,
+        "id": "set_6079_1",
+        "fields": {
+          "name": {
+            "source": "S19 Costume",
+            "pt": "S19 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 19",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 19"
+          }
+        }
+      },
+      {
+        "index": 3912,
+        "id": "set_6080_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 20 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 20"
+          }
+        }
+      },
+      {
+        "index": 3913,
+        "id": "set_6080_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 20 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 20"
+          }
+        }
+      },
+      {
+        "index": 3914,
+        "id": "set_6081_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 20 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 20"
+          }
+        }
+      },
+      {
+        "index": 3915,
+        "id": "set_6081_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 20 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 20"
+          }
+        }
+      },
+      {
+        "index": 3916,
+        "id": "set_6082_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 20 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 20"
+          }
+        }
+      },
+      {
+        "index": 3917,
+        "id": "set_6082_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 20 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 20"
+          }
+        }
+      },
+      {
+        "index": 3918,
+        "id": "set_6083_0",
+        "fields": {
+          "name": {
+            "source": "S20 Costume",
+            "pt": "S20 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 20",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 20"
+          }
+        }
+      },
+      {
+        "index": 3919,
+        "id": "set_6083_1",
+        "fields": {
+          "name": {
+            "source": "S20 Costume",
+            "pt": "S20 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 20",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 20"
+          }
+        }
+      },
+      {
+        "index": 3920,
+        "id": "set_6084_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 21 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 21"
+          }
+        }
+      },
+      {
+        "index": 3921,
+        "id": "set_6084_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 21 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 21"
+          }
+        }
+      },
+      {
+        "index": 3922,
+        "id": "set_6085_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 21 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 21"
+          }
+        }
+      },
+      {
+        "index": 3923,
+        "id": "set_6085_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 21 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 21"
+          }
+        }
+      },
+      {
+        "index": 3924,
+        "id": "set_6086_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 21 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 21"
+          }
+        }
+      },
+      {
+        "index": 3925,
+        "id": "set_6086_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 21 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 21"
+          }
+        }
+      },
+      {
+        "index": 3926,
+        "id": "set_6087_0",
+        "fields": {
+          "name": {
+            "source": "S21 Costume",
+            "pt": "S21 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 21",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 21"
+          }
+        }
+      },
+      {
+        "index": 3927,
+        "id": "set_6087_1",
+        "fields": {
+          "name": {
+            "source": "S21 Costume",
+            "pt": "S21 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 21",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 21"
+          }
+        }
+      },
+      {
+        "index": 3928,
+        "id": "set_6088_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 22 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 22"
+          }
+        }
+      },
+      {
+        "index": 3929,
+        "id": "set_6088_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 22 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 22"
+          }
+        }
+      },
+      {
+        "index": 3930,
+        "id": "set_6089_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 22 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 22"
+          }
+        }
+      },
+      {
+        "index": 3931,
+        "id": "set_6089_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 22 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 22"
+          }
+        }
+      },
+      {
+        "index": 3932,
+        "id": "set_6090_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 22 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 22"
+          }
+        }
+      },
+      {
+        "index": 3933,
+        "id": "set_6090_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 22 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 22"
+          }
+        }
+      },
+      {
+        "index": 3934,
+        "id": "set_6091_0",
+        "fields": {
+          "name": {
+            "source": "S22 Costume",
+            "pt": "S22 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 22",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 22"
+          }
+        }
+      },
+      {
+        "index": 3935,
+        "id": "set_6091_1",
+        "fields": {
+          "name": {
+            "source": "S22 Costume",
+            "pt": "S22 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 22",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 22"
+          }
+        }
+      },
+      {
+        "index": 3936,
+        "id": "set_6092_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 23 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 23"
+          }
+        }
+      },
+      {
+        "index": 3937,
+        "id": "set_6092_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 23 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 23"
+          }
+        }
+      },
+      {
+        "index": 3938,
+        "id": "set_6093_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 23 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 23"
+          }
+        }
+      },
+      {
+        "index": 3939,
+        "id": "set_6093_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 23 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 23"
+          }
+        }
+      },
+      {
+        "index": 3940,
+        "id": "set_6094_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 23 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 23"
+          }
+        }
+      },
+      {
+        "index": 3941,
+        "id": "set_6094_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 23 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 23"
+          }
+        }
+      },
+      {
+        "index": 3942,
+        "id": "set_6095_0",
+        "fields": {
+          "name": {
+            "source": "S23 Costume",
+            "pt": "S23 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 23",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 23"
+          }
+        }
+      },
+      {
+        "index": 3943,
+        "id": "set_6095_1",
+        "fields": {
+          "name": {
+            "source": "S23 Costume",
+            "pt": "S23 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 23",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 23"
+          }
+        }
+      },
+      {
+        "index": 3944,
+        "id": "set_6096_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 24 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 24"
+          }
+        }
+      },
+      {
+        "index": 3945,
+        "id": "set_6096_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 24 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 24"
+          }
+        }
+      },
+      {
+        "index": 3946,
+        "id": "set_6097_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 24 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 24"
+          }
+        }
+      },
+      {
+        "index": 3947,
+        "id": "set_6097_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 24 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 24"
+          }
+        }
+      },
+      {
+        "index": 3948,
+        "id": "set_6098_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 24 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 24"
+          }
+        }
+      },
+      {
+        "index": 3949,
+        "id": "set_6098_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 24 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 24"
+          }
+        }
+      },
+      {
+        "index": 3950,
+        "id": "set_6099_0",
+        "fields": {
+          "name": {
+            "source": "S24 Costume",
+            "pt": "S24 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 24",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 24"
+          }
+        }
+      },
+      {
+        "index": 3951,
+        "id": "set_6099_1",
+        "fields": {
+          "name": {
+            "source": "S24 Costume",
+            "pt": "S24 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 24",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 24"
+          }
+        }
+      },
+      {
+        "index": 3952,
+        "id": "set_6100_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 25 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 25"
+          }
+        }
+      },
+      {
+        "index": 3953,
+        "id": "set_6100_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 25 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 25"
+          }
+        }
+      },
+      {
+        "index": 3954,
+        "id": "set_6101_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 25 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 25"
+          }
+        }
+      },
+      {
+        "index": 3955,
+        "id": "set_6101_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 25 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 25"
+          }
+        }
+      },
+      {
+        "index": 3956,
+        "id": "set_6102_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 25 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 25"
+          }
+        }
+      },
+      {
+        "index": 3957,
+        "id": "set_6102_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 25 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 25"
+          }
+        }
+      },
+      {
+        "index": 3958,
+        "id": "set_6103_0",
+        "fields": {
+          "name": {
+            "source": "S25 Costume",
+            "pt": "S25 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 25",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 25"
+          }
+        }
+      },
+      {
+        "index": 3959,
+        "id": "set_6103_1",
+        "fields": {
+          "name": {
+            "source": "S25 Costume",
+            "pt": "S25 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 25",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 25"
+          }
+        }
+      },
+      {
+        "index": 3960,
+        "id": "set_6104_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 26 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 26"
+          }
+        }
+      },
+      {
+        "index": 3961,
+        "id": "set_6104_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 26 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 26"
+          }
+        }
+      },
+      {
+        "index": 3962,
+        "id": "set_6105_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 26 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 26"
+          }
+        }
+      },
+      {
+        "index": 3963,
+        "id": "set_6105_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 26 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 26"
+          }
+        }
+      },
+      {
+        "index": 3964,
+        "id": "set_6106_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 26 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 26"
+          }
+        }
+      },
+      {
+        "index": 3965,
+        "id": "set_6106_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 26 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 26"
+          }
+        }
+      },
+      {
+        "index": 3966,
+        "id": "set_6107_0",
+        "fields": {
+          "name": {
+            "source": "S26 Costume",
+            "pt": "S26 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 26",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 26"
+          }
+        }
+      },
+      {
+        "index": 3967,
+        "id": "set_6107_1",
+        "fields": {
+          "name": {
+            "source": "S26 Costume",
+            "pt": "S26 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 26",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 26"
+          }
+        }
+      },
+      {
+        "index": 3968,
+        "id": "set_6108_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 27 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 27"
+          }
+        }
+      },
+      {
+        "index": 3969,
+        "id": "set_6108_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 27 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 27"
+          }
+        }
+      },
+      {
+        "index": 3970,
+        "id": "set_6109_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 27 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 27"
+          }
+        }
+      },
+      {
+        "index": 3971,
+        "id": "set_6109_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 27 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 27"
+          }
+        }
+      },
+      {
+        "index": 3972,
+        "id": "set_6110_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 27 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 27"
+          }
+        }
+      },
+      {
+        "index": 3973,
+        "id": "set_6110_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 27 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 27"
+          }
+        }
+      },
+      {
+        "index": 3974,
+        "id": "set_6111_0",
+        "fields": {
+          "name": {
+            "source": "S27 Costume",
+            "pt": "S27 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 27",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 27"
+          }
+        }
+      },
+      {
+        "index": 3975,
+        "id": "set_6111_1",
+        "fields": {
+          "name": {
+            "source": "S27 Costume",
+            "pt": "S27 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 27",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 27"
+          }
+        }
+      },
+      {
+        "index": 3976,
+        "id": "set_6112_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 28 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 28"
+          }
+        }
+      },
+      {
+        "index": 3977,
+        "id": "set_6112_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 28 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 28"
+          }
+        }
+      },
+      {
+        "index": 3978,
+        "id": "set_6113_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 28 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 28"
+          }
+        }
+      },
+      {
+        "index": 3979,
+        "id": "set_6113_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 28 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 28"
+          }
+        }
+      },
+      {
+        "index": 3980,
+        "id": "set_6114_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 28 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 28"
+          }
+        }
+      },
+      {
+        "index": 3981,
+        "id": "set_6114_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 28 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 28"
+          }
+        }
+      },
+      {
+        "index": 3982,
+        "id": "set_6115_0",
+        "fields": {
+          "name": {
+            "source": "S28 Costume",
+            "pt": "S28 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 28",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 28"
+          }
+        }
+      },
+      {
+        "index": 3983,
+        "id": "set_6115_1",
+        "fields": {
+          "name": {
+            "source": "S28 Costume",
+            "pt": "S28 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 28",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 28"
+          }
+        }
+      },
+      {
+        "index": 3984,
+        "id": "set_6116_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 29 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 29"
+          }
+        }
+      },
+      {
+        "index": 3985,
+        "id": "set_6116_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 29 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 29"
+          }
+        }
+      },
+      {
+        "index": 3986,
+        "id": "set_6117_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 29 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 29"
+          }
+        }
+      },
+      {
+        "index": 3987,
+        "id": "set_6117_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 29 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 29"
+          }
+        }
+      },
+      {
+        "index": 3988,
+        "id": "set_6118_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 29 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 29"
+          }
+        }
+      },
+      {
+        "index": 3989,
+        "id": "set_6118_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 29 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 29"
+          }
+        }
+      },
+      {
+        "index": 3990,
+        "id": "set_6119_0",
+        "fields": {
+          "name": {
+            "source": "S29 Costume",
+            "pt": "S29 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 29",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 29"
+          }
+        }
+      },
+      {
+        "index": 3991,
+        "id": "set_6119_1",
+        "fields": {
+          "name": {
+            "source": "S29 Costume",
+            "pt": "S29 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 29",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 29"
+          }
+        }
+      },
+      {
+        "index": 3992,
+        "id": "set_6120_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 30 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 30"
+          }
+        }
+      },
+      {
+        "index": 3993,
+        "id": "set_6120_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 30 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 30"
+          }
+        }
+      },
+      {
+        "index": 3994,
+        "id": "set_6121_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 30 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 30"
+          }
+        }
+      },
+      {
+        "index": 3995,
+        "id": "set_6121_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 30 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 30"
+          }
+        }
+      },
+      {
+        "index": 3996,
+        "id": "set_6122_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 30 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 30"
+          }
+        }
+      },
+      {
+        "index": 3997,
+        "id": "set_6122_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 30 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 30"
+          }
+        }
+      },
+      {
+        "index": 3998,
+        "id": "set_6123_0",
+        "fields": {
+          "name": {
+            "source": "S30 Costume",
+            "pt": "S30 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 30",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 30"
+          }
+        }
+      },
+      {
+        "index": 3999,
+        "id": "set_6123_1",
+        "fields": {
+          "name": {
+            "source": "S30 Costume",
+            "pt": "S30 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 30",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 30"
+          }
+        }
+      },
+      {
+        "index": 4000,
+        "id": "set_6124_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 31 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 31"
+          }
+        }
+      },
+      {
+        "index": 4001,
+        "id": "set_6124_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 31 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 31"
+          }
+        }
+      },
+      {
+        "index": 4002,
+        "id": "set_6125_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 31 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 31"
+          }
+        }
+      },
+      {
+        "index": 4003,
+        "id": "set_6125_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 31 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 31"
+          }
+        }
+      },
+      {
+        "index": 4004,
+        "id": "set_6126_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 31 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 31"
+          }
+        }
+      },
+      {
+        "index": 4005,
+        "id": "set_6126_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 31 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 31"
+          }
+        }
+      },
+      {
+        "index": 4006,
+        "id": "set_6127_0",
+        "fields": {
+          "name": {
+            "source": "S31 Costume",
+            "pt": "S31 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 31",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 31"
+          }
+        }
+      },
+      {
+        "index": 4007,
+        "id": "set_6127_1",
+        "fields": {
+          "name": {
+            "source": "S31 Costume",
+            "pt": "S31 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 31",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 31"
+          }
+        }
+      },
+      {
+        "index": 4008,
+        "id": "set_6128_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 32 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 32"
+          }
+        }
+      },
+      {
+        "index": 4009,
+        "id": "set_6128_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 32 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 32"
+          }
+        }
+      },
+      {
+        "index": 4010,
+        "id": "set_6129_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 32 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 32"
+          }
+        }
+      },
+      {
+        "index": 4011,
+        "id": "set_6129_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 32 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 32"
+          }
+        }
+      },
+      {
+        "index": 4012,
+        "id": "set_6130_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 32 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 32"
+          }
+        }
+      },
+      {
+        "index": 4013,
+        "id": "set_6130_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 32 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 32"
+          }
+        }
+      },
+      {
+        "index": 4014,
+        "id": "set_6131_0",
+        "fields": {
+          "name": {
+            "source": "S32 Costume",
+            "pt": "S32 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 32",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 32"
+          }
+        }
+      },
+      {
+        "index": 4015,
+        "id": "set_6131_1",
+        "fields": {
+          "name": {
+            "source": "S32 Costume",
+            "pt": "S32 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 32",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 32"
+          }
+        }
+      },
+      {
+        "index": 4016,
+        "id": "set_6132_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 33 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 33"
+          }
+        }
+      },
+      {
+        "index": 4017,
+        "id": "set_6132_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 33 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 33"
+          }
+        }
+      },
+      {
+        "index": 4018,
+        "id": "set_6133_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 33 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 33"
+          }
+        }
+      },
+      {
+        "index": 4019,
+        "id": "set_6133_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 33 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 33"
+          }
+        }
+      },
+      {
+        "index": 4020,
+        "id": "set_6134_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 33 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 33"
+          }
+        }
+      },
+      {
+        "index": 4021,
+        "id": "set_6134_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 33 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 33"
+          }
+        }
+      },
+      {
+        "index": 4022,
+        "id": "set_6135_0",
+        "fields": {
+          "name": {
+            "source": "S33 Costume",
+            "pt": "S33 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 33",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 33"
+          }
+        }
+      },
+      {
+        "index": 4023,
+        "id": "set_6135_1",
+        "fields": {
+          "name": {
+            "source": "S33 Costume",
+            "pt": "S33 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 33",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 33"
+          }
+        }
+      },
+      {
+        "index": 4024,
+        "id": "set_6136_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 34 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 34"
+          }
+        }
+      },
+      {
+        "index": 4025,
+        "id": "set_6136_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 34 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 34"
+          }
+        }
+      },
+      {
+        "index": 4026,
+        "id": "set_6137_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 34 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 34"
+          }
+        }
+      },
+      {
+        "index": 4027,
+        "id": "set_6137_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 34 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 34"
+          }
+        }
+      },
+      {
+        "index": 4028,
+        "id": "set_6138_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 34 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 34"
+          }
+        }
+      },
+      {
+        "index": 4029,
+        "id": "set_6138_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 34 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 34"
+          }
+        }
+      },
+      {
+        "index": 4030,
+        "id": "set_6139_0",
+        "fields": {
+          "name": {
+            "source": "S34 Costume",
+            "pt": "S34 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 34",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 34"
+          }
+        }
+      },
+      {
+        "index": 4031,
+        "id": "set_6139_1",
+        "fields": {
+          "name": {
+            "source": "S34 Costume",
+            "pt": "S34 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 34",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 34"
+          }
+        }
+      },
+      {
+        "index": 4032,
+        "id": "set_6140_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 35 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 35"
+          }
+        }
+      },
+      {
+        "index": 4033,
+        "id": "set_6140_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 35 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 35"
+          }
+        }
+      },
+      {
+        "index": 4034,
+        "id": "set_6141_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 35 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 35"
+          }
+        }
+      },
+      {
+        "index": 4035,
+        "id": "set_6141_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 35 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 35"
+          }
+        }
+      },
+      {
+        "index": 4036,
+        "id": "set_6142_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 35 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 35"
+          }
+        }
+      },
+      {
+        "index": 4037,
+        "id": "set_6142_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 35 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 35"
+          }
+        }
+      },
+      {
+        "index": 4038,
+        "id": "set_6143_0",
+        "fields": {
+          "name": {
+            "source": "S35 Costume",
+            "pt": "S35 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 35",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 35"
+          }
+        }
+      },
+      {
+        "index": 4039,
+        "id": "set_6143_1",
+        "fields": {
+          "name": {
+            "source": "S35 Costume",
+            "pt": "S35 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 35",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 35"
+          }
+        }
+      },
+      {
+        "index": 4040,
+        "id": "set_6144_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 36 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 36"
+          }
+        }
+      },
+      {
+        "index": 4041,
+        "id": "set_6144_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 36 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 36"
+          }
+        }
+      },
+      {
+        "index": 4042,
+        "id": "set_6145_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 36 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 36"
+          }
+        }
+      },
+      {
+        "index": 4043,
+        "id": "set_6145_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 36 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 36"
+          }
+        }
+      },
+      {
+        "index": 4044,
+        "id": "set_6146_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 36 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 36"
+          }
+        }
+      },
+      {
+        "index": 4045,
+        "id": "set_6146_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 36 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 36"
+          }
+        }
+      },
+      {
+        "index": 4046,
+        "id": "set_6147_0",
+        "fields": {
+          "name": {
+            "source": "S36 Costume",
+            "pt": "S36 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 36",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 36"
+          }
+        }
+      },
+      {
+        "index": 4047,
+        "id": "set_6147_1",
+        "fields": {
+          "name": {
+            "source": "S36 Costume",
+            "pt": "S36 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 36",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 36"
+          }
+        }
+      },
+      {
+        "index": 4048,
+        "id": "set_6148_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 37 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 37"
+          }
+        }
+      },
+      {
+        "index": 4049,
+        "id": "set_6148_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 37 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 37"
+          }
+        }
+      },
+      {
+        "index": 4050,
+        "id": "set_6149_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 37 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 37"
+          }
+        }
+      },
+      {
+        "index": 4051,
+        "id": "set_6149_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 37 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 37"
+          }
+        }
+      },
+      {
+        "index": 4052,
+        "id": "set_6150_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 37 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 37"
+          }
+        }
+      },
+      {
+        "index": 4053,
+        "id": "set_6150_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 37 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 37"
+          }
+        }
+      },
+      {
+        "index": 4054,
+        "id": "set_6151_0",
+        "fields": {
+          "name": {
+            "source": "S37 Costume",
+            "pt": "S37 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 37",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 37"
+          }
+        }
+      },
+      {
+        "index": 4055,
+        "id": "set_6151_1",
+        "fields": {
+          "name": {
+            "source": "S37 Costume",
+            "pt": "S37 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 37",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 37"
+          }
+        }
+      },
+      {
+        "index": 4056,
+        "id": "set_6152_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 38 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 38"
+          }
+        }
+      },
+      {
+        "index": 4057,
+        "id": "set_6152_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 38 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 38"
+          }
+        }
+      },
+      {
+        "index": 4058,
+        "id": "set_6153_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 38 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 38"
+          }
+        }
+      },
+      {
+        "index": 4059,
+        "id": "set_6153_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 38 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 38"
+          }
+        }
+      },
+      {
+        "index": 4060,
+        "id": "set_6154_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 38 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 38"
+          }
+        }
+      },
+      {
+        "index": 4061,
+        "id": "set_6154_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 38 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 38"
+          }
+        }
+      },
+      {
+        "index": 4062,
+        "id": "set_6155_0",
+        "fields": {
+          "name": {
+            "source": "S38 Costume",
+            "pt": "S38 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 38",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 38"
+          }
+        }
+      },
+      {
+        "index": 4063,
+        "id": "set_6155_1",
+        "fields": {
+          "name": {
+            "source": "S38 Costume",
+            "pt": "S38 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 38",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 38"
+          }
+        }
+      },
+      {
+        "index": 4064,
+        "id": "set_6156_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 39 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 39"
+          }
+        }
+      },
+      {
+        "index": 4065,
+        "id": "set_6156_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 39 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 39"
+          }
+        }
+      },
+      {
+        "index": 4066,
+        "id": "set_6157_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 39 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 39"
+          }
+        }
+      },
+      {
+        "index": 4067,
+        "id": "set_6157_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 39 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 39"
+          }
+        }
+      },
+      {
+        "index": 4068,
+        "id": "set_6158_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 39 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 39"
+          }
+        }
+      },
+      {
+        "index": 4069,
+        "id": "set_6158_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 39 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 39"
+          }
+        }
+      },
+      {
+        "index": 4070,
+        "id": "set_6159_0",
+        "fields": {
+          "name": {
+            "source": "S39 Costume",
+            "pt": "S39 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 39",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 39"
+          }
+        }
+      },
+      {
+        "index": 4071,
+        "id": "set_6159_1",
+        "fields": {
+          "name": {
+            "source": "S39 Costume",
+            "pt": "S39 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 39",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 39"
+          }
+        }
+      },
+      {
+        "index": 4072,
+        "id": "set_6160_0",
+        "fields": {
+          "name": {
+            "source": "S40 Champion",
+            "pt": "S40 Campeão"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 40 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 40"
+          }
+        }
+      },
+      {
+        "index": 4073,
+        "id": "set_6160_1",
+        "fields": {
+          "name": {
+            "source": "S40 Champion",
+            "pt": "S40 Campeão"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 40 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 40"
+          }
+        }
+      },
+      {
+        "index": 4074,
+        "id": "set_6161_0",
+        "fields": {
+          "name": {
+            "source": "S40 Runner Up",
+            "pt": "S40 Vice-campeão"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 40 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 40"
+          }
+        }
+      },
+      {
+        "index": 4075,
+        "id": "set_6161_1",
+        "fields": {
+          "name": {
+            "source": "S40 Runner Up",
+            "pt": "S40 Vice-campeão"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 40 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 40"
+          }
+        }
+      },
+      {
+        "index": 4076,
+        "id": "set_6162_0",
+        "fields": {
+          "name": {
+            "source": "S40 Runner Up",
+            "pt": "S40 Vice-campeão"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 40 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 40"
+          }
+        }
+      },
+      {
+        "index": 4077,
+        "id": "set_6162_1",
+        "fields": {
+          "name": {
+            "source": "S40 Runner Up",
+            "pt": "S40 Vice-campeão"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 40 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 40"
+          }
+        }
+      },
+      {
+        "index": 4078,
+        "id": "set_6163_0",
+        "fields": {
+          "name": {
+            "source": "S40 Costume",
+            "pt": "S40 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 40",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 40"
+          }
+        }
+      },
+      {
+        "index": 4079,
+        "id": "set_6163_1",
+        "fields": {
+          "name": {
+            "source": "S40 Costume",
+            "pt": "S40 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 40",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 40"
+          }
+        }
+      },
+      {
+        "index": 4080,
+        "id": "set_6164_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 41 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 41"
+          }
+        }
+      },
+      {
+        "index": 4081,
+        "id": "set_6164_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 41 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 41"
+          }
+        }
+      },
+      {
+        "index": 4082,
+        "id": "set_6165_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 41 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 41"
+          }
+        }
+      },
+      {
+        "index": 4083,
+        "id": "set_6165_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 41 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 41"
+          }
+        }
+      },
+      {
+        "index": 4084,
+        "id": "set_6166_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 41 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 41"
+          }
+        }
+      },
+      {
+        "index": 4085,
+        "id": "set_6166_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 41 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 41"
+          }
+        }
+      },
+      {
+        "index": 4086,
+        "id": "set_6167_0",
+        "fields": {
+          "name": {
+            "source": "S41 Costume",
+            "pt": "S41 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 41",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 41"
+          }
+        }
+      },
+      {
+        "index": 4087,
+        "id": "set_6167_1",
+        "fields": {
+          "name": {
+            "source": "S41 Costume",
+            "pt": "S41 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 41",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 41"
+          }
+        }
+      },
+      {
+        "index": 4088,
+        "id": "set_6168_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 42 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 42"
+          }
+        }
+      },
+      {
+        "index": 4089,
+        "id": "set_6168_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 42 Champion",
+            "pt": "Recompensa de vestimenta para o campeão do Torneio de Clãs da temporada 42"
+          }
+        }
+      },
+      {
+        "index": 4090,
+        "id": "set_6169_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 42 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 42"
+          }
+        }
+      },
+      {
+        "index": 4091,
+        "id": "set_6169_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 42 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 42"
+          }
+        }
+      },
+      {
+        "index": 4092,
+        "id": "set_6170_0",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 42 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 42"
+          }
+        }
+      },
+      {
+        "index": 4093,
+        "id": "set_6170_1",
+        "fields": {
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 42 Runner Up",
+            "pt": "Recompensa de vestimenta para o vice-campeão do Torneio de Clãs da temporada 42"
+          }
+        }
+      },
+      {
+        "index": 4094,
+        "id": "set_6171_0",
+        "fields": {
+          "name": {
+            "source": "S42 Costume",
+            "pt": "S42 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 42",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 42"
+          }
+        }
+      },
+      {
+        "index": 4095,
+        "id": "set_6171_1",
+        "fields": {
+          "name": {
+            "source": "S42 Costume",
+            "pt": "S42 Fantasia"
+          },
+          "description": {
+            "source": "Clothing reward for Clan Tournament Season 42",
+            "pt": "Recompensa de vestimenta do Torneio de Clãs da temporada 42"
+          }
+        }
       }
     ],
     "pending": [
@@ -51039,7 +55631,8 @@
       "Batch 34: set_150_0 through set_479_1 in library order. 298 clothing records; empty descriptions of set_272 and set_83 variants retained; duplicate names and original event year or lack of year preserved; Chunin exam, spending reward, friendship, Fadli Serenity and Dekasaurus exclusivity preserved. Roman numerals I/II, Lv1 and Ninja Sage 2nd Anniversary retained. Aka-Tsuki, Karuta, Tensai, Bousou, Rapa Nui, Kari, Kyubi, Yamabushi, Zenk and Shinoryu retained. Opening Packages, Summer Popsicle, Wavy Kung Fu Jinbei, Supple Tunic of Nobility, Phantom Arbiter and other ambiguous asset names provisional until visual verification.",
       "Batch 35: set_839_0 through set_2085_1 in library order. Preserved constellation collection, event years, squadron ordinals, variant colors, Koko/Gamis, Kyonoki/Kyunoki mismatch, Pigun, Garuda, Dayak, Paskibra/Paskibraka, TBD and blank descriptions. Ambiguous Twister and pirate envoy names provisional pending visual review.",
       "Batch 36: set_2086_0 through set_2237_1 in library order. Repeated Independence Cloth and Special Easter Set names preserved; years, ordinals, clothing variants and proper terms Koko, Gamis, Abaya, Magatama, Sakura, Pigsy, Leatherface, Isotakeru, Taiyou, Eid, Gobi, Rokubi, Nanabi, Hachibi, Kyubi, Sagejek, Hanyaoni and Nen retained. Black Code, Participant Race, Valentine Custom Party, Summer Light and other ambiguous clothing or event names provisional pending visual review.",
-      "Batch 37: set_2238_0 through set_2387_1 in library order. Repeated source names retained, including missing Wonderland Valentine 2 label. Preserved all variant numbers, season 0, 2025 and gender distinctions. Proper names Chainer, Treant, Garuda, Mark 1 Zord, Kappa, Yokai, Darkhaze, Volga Frost, Chesire, Shichifukujin, Seiryuu, Genbu, Byakko, Suzaku, Shangri-La, Kaiju, Rodan, Leak, Sembrani, Lembuswana, Mekkorvath and Franken retained. Shadowstride, Pumpkin Grass, Heaven Rift and event labels provisional pending visual review."
+      "Batch 37: set_2238_0 through set_2387_1 in library order. Repeated source names retained, including missing Wonderland Valentine 2 label. Preserved all variant numbers, season 0, 2025 and gender distinctions. Proper names Chainer, Treant, Garuda, Mark 1 Zord, Kappa, Yokai, Darkhaze, Volga Frost, Chesire, Shichifukujin, Seiryuu, Genbu, Byakko, Suzaku, Shangri-La, Kaiju, Rodan, Leak, Sembrani, Lembuswana, Mekkorvath and Franken retained. Shadowstride, Pumpkin Grass, Heaven Rift and event labels provisional pending visual review.",
+      "Batch 38: set_2388_0 through set_6171_1 in library order. Preserved all clan proper names and capitalization, season numbers and explicit ranks; repeated Runner Up labels retained without assigning third place; S40 duplicate runner-up names retained. New Year 2026 clothing description says Hairstyle; translated as written. Mechbuser, Cerbe, Kitsune, Ars and Yuki retained; ambiguous feast names and event labels provisional pending visual review."
     ]
   },
   "notes": [
