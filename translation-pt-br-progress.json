@@ -1,0 +1,652 @@
+{
+  "language": "pt-BR",
+  "status": "in_progress",
+  "baseline": "e415cece64f0190db77ef17b13980362a8c236c6",
+  "library": {
+    "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
+    "total_records": 5376,
+    "reviewed_records": 45,
+    "changed_fields": 87,
+    "next_index": 45,
+    "entries": [
+      {
+        "index": 0,
+        "id": "wpn_01",
+        "fields": {
+          "description": {
+            "source": "A sturdy basic kunai given by Shin in first mission.",
+            "pt": "Uma kunai básica e resistente, entregue por Shin na primeira missão."
+          }
+        }
+      },
+      {
+        "index": 1,
+        "id": "wpn_02",
+        "fields": {
+          "description": {
+            "source": "A tool used by farmers.",
+            "pt": "Uma ferramenta usada por agricultores."
+          },
+          "name": {
+            "source": "Sickle",
+            "pt": "Foice"
+          }
+        }
+      },
+      {
+        "index": 2,
+        "id": "wpn_03",
+        "fields": {
+          "description": {
+            "source": "A weapon that is reflected in it's distinctive shape.",
+            "pt": "Uma arma caracterizada por seu formato distinto."
+          },
+          "name": {
+            "source": "Sai",
+            "pt": "Sai"
+          }
+        }
+      },
+      {
+        "index": 3,
+        "id": "wpn_09",
+        "fields": {
+          "description": {
+            "source": "A sword that is covered with sharks skin. Increase accuracy by 30% and Drain 20% enemy CP after successful weapon attack.",
+            "pt": "Uma espada revestida de pele de tubarão. Aumenta a precisão em 30% e drena 20% do CP do inimigo após um ataque bem-sucedido com a arma."
+          },
+          "name": {
+            "source": "Shark Skin Sword",
+            "pt": "Espada de Pele de Tubarão"
+          }
+        }
+      },
+      {
+        "index": 4,
+        "id": "wpn_12",
+        "fields": {
+          "description": {
+            "source": "A kunai that has a pointed tip edge.",
+            "pt": "Uma kunai com uma extremidade pontiaguda."
+          },
+          "name": {
+            "source": "Pointed Edge Kunai",
+            "pt": "Kunai de Ponta Afiada"
+          }
+        }
+      },
+      {
+        "index": 5,
+        "id": "wpn_14",
+        "fields": {
+          "description": {
+            "source": "A kunai that has an arrow head shaped edge.",
+            "pt": "Uma kunai com lâmina em formato de ponta de flecha."
+          },
+          "name": {
+            "source": "Arrow Head Kunai",
+            "pt": "Kunai de Ponta de Flecha"
+          }
+        }
+      },
+      {
+        "index": 6,
+        "id": "wpn_23",
+        "fields": {
+          "description": {
+            "source": "A sickle, used by farmers to kill snakes.",
+            "pt": "Uma foice usada por agricultores para matar cobras."
+          },
+          "name": {
+            "source": "Short Serpent Sickle",
+            "pt": "Foice Curta de Serpente"
+          }
+        }
+      },
+      {
+        "index": 7,
+        "id": "wpn_24",
+        "fields": {
+          "description": {
+            "source": "A kunai that has a spring handle.",
+            "pt": "Uma kunai com cabo de mola."
+          },
+          "name": {
+            "source": "Spring Kunai",
+            "pt": "Kunai de Mola"
+          }
+        }
+      },
+      {
+        "index": 8,
+        "id": "wpn_219",
+        "fields": {
+          "description": {
+            "source": "A claw with two blades.",
+            "pt": "Uma garra com duas lâminas."
+          },
+          "name": {
+            "source": "Double Blade Claw",
+            "pt": "Garra de Lâmina Dupla"
+          }
+        }
+      },
+      {
+        "index": 9,
+        "id": "wpn_237",
+        "fields": {
+          "description": {
+            "source": "Made from the strongest iron in the Ninja world.",
+            "pt": "Feita do ferro mais resistente do mundo ninja."
+          },
+          "name": {
+            "source": "Iron Chained Kama",
+            "pt": "Kama de Ferro com Corrente"
+          }
+        }
+      },
+      {
+        "index": 10,
+        "id": "wpn_202",
+        "fields": {
+          "description": {
+            "source": "Common combat knife used by Genin.",
+            "pt": "Faca de combate comum usada por genin."
+          },
+          "name": {
+            "source": "Light Combat Knife",
+            "pt": "Faca Leve de Combate"
+          }
+        }
+      },
+      {
+        "index": 11,
+        "id": "wpn_19",
+        "fields": {
+          "description": {
+            "source": "A kunai that has an edge similar to a tooth of a tiger.",
+            "pt": "Uma kunai com lâmina semelhante a um dente de tigre."
+          },
+          "name": {
+            "source": "Tiger Tooth Kunai",
+            "pt": "Kunai Dente de Tigre"
+          }
+        }
+      },
+      {
+        "index": 12,
+        "id": "wpn_36",
+        "fields": {
+          "description": {
+            "source": "A sai type weapon that has opposite side guards.",
+            "pt": "Uma arma do tipo sai com guardas laterais em sentidos opostos."
+          },
+          "name": {
+            "source": "Manji Sai",
+            "pt": "Sai Manji"
+          }
+        }
+      },
+      {
+        "index": 13,
+        "id": "wpn_39",
+        "fields": {
+          "description": {
+            "source": "A kunai made from a mixture of metal alloy.",
+            "pt": "Uma kunai feita de uma liga metálica."
+          },
+          "name": {
+            "source": "Small Tooth Kunai",
+            "pt": "Kunai Dente Pequeno"
+          }
+        }
+      },
+      {
+        "index": 14,
+        "id": "wpn_50",
+        "fields": {
+          "description": {
+            "source": "A sai type weapon that has opposite side guards.",
+            "pt": "Uma arma do tipo sai com guardas laterais em sentidos opostos."
+          },
+          "name": {
+            "source": "Iron Dagger",
+            "pt": "Adaga de Ferro"
+          }
+        }
+      },
+      {
+        "index": 15,
+        "id": "wpn_111",
+        "fields": {
+          "description": {
+            "source": "a very powerful katana.",
+            "pt": "Uma katana muito poderosa."
+          },
+          "name": {
+            "source": "Kotetsu",
+            "pt": "Kotetsu"
+          }
+        }
+      },
+      {
+        "index": 16,
+        "id": "wpn_31",
+        "fields": {
+          "description": {
+            "source": "A sai used by noble class ninjas.",
+            "pt": "Um sai usado por ninjas da nobreza."
+          },
+          "name": {
+            "source": "Elegant Sai",
+            "pt": "Sai Elegante"
+          }
+        }
+      },
+      {
+        "index": 17,
+        "id": "wpn_59",
+        "fields": {
+          "description": {
+            "source": "A sai type weapon that has opposite side guards.",
+            "pt": "Uma arma do tipo sai com guardas laterais em sentidos opostos."
+          },
+          "name": {
+            "source": "Scorpion Tail Blade",
+            "pt": "Lâmina Cauda de Escorpião"
+          }
+        }
+      },
+      {
+        "index": 18,
+        "id": "wpn_28",
+        "fields": {
+          "description": {
+            "source": "A sai made from chromium.",
+            "pt": "Um sai feito de cromo."
+          },
+          "name": {
+            "source": "Chrome Sai",
+            "pt": "Sai de Cromo"
+          }
+        }
+      },
+      {
+        "index": 19,
+        "id": "wpn_27",
+        "fields": {
+          "description": {
+            "source": "A kunai that has a knife edge shape.",
+            "pt": "Uma kunai com lâmina em formato de faca."
+          },
+          "name": {
+            "source": "Knife Edge Kunai",
+            "pt": "Kunai com Lâmina de Faca"
+          }
+        }
+      },
+      {
+        "index": 20,
+        "id": "wpn_16",
+        "fields": {
+          "description": {
+            "source": "The ultimate Arrow Head Kunai.",
+            "pt": "A versão suprema da kunai de ponta de flecha."
+          },
+          "name": {
+            "source": "Ultimate Arrow Head Kunai",
+            "pt": "Kunai Suprema de Ponta de Flecha"
+          }
+        }
+      },
+      {
+        "index": 21,
+        "id": "wpn_47",
+        "fields": {
+          "description": {
+            "source": "A butcher knife used to slaughter wild animals.",
+            "pt": "Um cutelo usado para abater animais selvagens."
+          },
+          "name": {
+            "source": "Crescent Butcher Knife",
+            "pt": "Cutelo Crescente"
+          }
+        }
+      },
+      {
+        "index": 22,
+        "id": "wpn_21",
+        "fields": {
+          "description": {
+            "source": "A butcher knife used to slaughter wild animals.",
+            "pt": "Um cutelo usado para abater animais selvagens."
+          },
+          "name": {
+            "source": "Midori Sai",
+            "pt": "Sai Midori"
+          }
+        }
+      },
+      {
+        "index": 23,
+        "id": "wpn_42",
+        "fields": {
+          "description": {
+            "source": "A sai that is commonly mistaken as a sword.",
+            "pt": "Um sai frequentemente confundido com uma espada."
+          },
+          "name": {
+            "source": "Sword Sai",
+            "pt": "Sai Espada"
+          }
+        }
+      },
+      {
+        "index": 24,
+        "id": "wpn_25",
+        "fields": {
+          "description": {
+            "source": "A kunai that was made for stronger ninjas.",
+            "pt": "Uma kunai feita para ninjas mais fortes."
+          },
+          "name": {
+            "source": "Giant Kunai",
+            "pt": "Kunai Gigante"
+          }
+        }
+      },
+      {
+        "index": 25,
+        "id": "wpn_18",
+        "fields": {
+          "description": {
+            "source": "A sai type weapon that has opposite side guards.",
+            "pt": "Uma arma do tipo sai com guardas laterais em sentidos opostos."
+          },
+          "name": {
+            "source": "Short Manji Sai",
+            "pt": "Sai Manji Curto"
+          }
+        }
+      },
+      {
+        "index": 26,
+        "id": "wpn_20",
+        "fields": {
+          "description": {
+            "source": "A kunai that has a red colored tail representing the Village of Fire.",
+            "pt": "Uma kunai com uma cauda vermelha que representa a Vila do Fogo."
+          },
+          "name": {
+            "source": "Twin Tail Kunai",
+            "pt": "Kunai de Cauda Dupla"
+          }
+        }
+      },
+      {
+        "index": 27,
+        "id": "wpn_40",
+        "fields": {
+          "description": {
+            "source": "A sai coated with pure silver.",
+            "pt": "Um sai revestido de prata pura."
+          },
+          "name": {
+            "source": "Silver Sai",
+            "pt": "Sai de Prata"
+          }
+        }
+      },
+      {
+        "index": 28,
+        "id": "wpn_100",
+        "fields": {
+          "description": {
+            "source": "A dagger made by carbon.",
+            "pt": "Uma adaga feita de carbono."
+          },
+          "name": {
+            "source": "Carbon Dagger",
+            "pt": "Adaga de Carbono"
+          }
+        }
+      },
+      {
+        "index": 29,
+        "id": "wpn_85",
+        "fields": {
+          "description": {
+            "source": "A light handy sai best for agile ninjas.",
+            "pt": "Um sai leve e prático, ideal para ninjas ágeis."
+          },
+          "name": {
+            "source": "Handy Sai",
+            "pt": "Sai Prático"
+          }
+        }
+      },
+      {
+        "index": 30,
+        "id": "wpn_52",
+        "fields": {
+          "description": {
+            "source": "A kunai that is made of silver.",
+            "pt": "Uma kunai feita de prata."
+          },
+          "name": {
+            "source": "Silver-edged Kunai",
+            "pt": "Kunai com Lâmina de Prata"
+          }
+        }
+      },
+      {
+        "index": 31,
+        "id": "wpn_485",
+        "fields": {
+          "description": {
+            "source": "A ninjato for skillfull ninjas.",
+            "pt": "Um ninjato para ninjas habilidosos."
+          },
+          "name": {
+            "source": "Skillful Ninjato",
+            "pt": "Ninjato do Ninja Habilidoso"
+          }
+        }
+      },
+      {
+        "index": 32,
+        "id": "wpn_56",
+        "fields": {
+          "description": {
+            "source": "A sword used in some religious ritual by Sun worshipers.",
+            "pt": "Uma espada usada em certos rituais religiosos por adoradores do Sol."
+          },
+          "name": {
+            "source": "Hole Sword",
+            "pt": "Espada Perfurada"
+          }
+        }
+      },
+      {
+        "index": 33,
+        "id": "wpn_430",
+        "fields": {
+          "description": {
+            "source": "A bright ninjato.",
+            "pt": "Um ninjato brilhante."
+          },
+          "name": {
+            "source": "Light Ninjato",
+            "pt": "Ninjato Brilhante"
+          }
+        }
+      },
+      {
+        "index": 34,
+        "id": "wpn_84",
+        "fields": {
+          "description": {
+            "source": "A sai used by some Black Ops.",
+            "pt": "Um sai usado por alguns membros das operações especiais."
+          },
+          "name": {
+            "source": "Black Wing Sai",
+            "pt": "Sai Asa Negra"
+          }
+        }
+      },
+      {
+        "index": 35,
+        "id": "wpn_103",
+        "fields": {
+          "description": {
+            "source": "A kunai made with bronze.",
+            "pt": "Uma kunai feita de bronze."
+          },
+          "name": {
+            "source": "Bronze Kunai",
+            "pt": "Kunai de Bronze"
+          }
+        }
+      },
+      {
+        "index": 36,
+        "id": "wpn_236",
+        "fields": {
+          "description": {
+            "source": "A shuriken made of iron.",
+            "pt": "Uma shuriken feita de ferro."
+          },
+          "name": {
+            "source": "Iron Shuriken",
+            "pt": "Shuriken de Ferro"
+          }
+        }
+      },
+      {
+        "index": 37,
+        "id": "wpn_436",
+        "fields": {
+          "description": {
+            "source": "A bone claw mixed with copper.",
+            "pt": "Uma garra de osso misturado com cobre."
+          },
+          "name": {
+            "source": "Copper Bone Claw",
+            "pt": "Garra de Osso e Cobre"
+          }
+        }
+      },
+      {
+        "index": 38,
+        "id": "wpn_86",
+        "fields": {
+          "description": {
+            "source": "A blade which is used to kill goats as a sacrifice to the Gods.",
+            "pt": "Uma lâmina usada para matar cabras em sacrifício aos deuses."
+          },
+          "name": {
+            "source": "Sacrificial Blade",
+            "pt": "Lâmina Sacrificial"
+          }
+        }
+      },
+      {
+        "index": 39,
+        "id": "wpn_54",
+        "fields": {
+          "description": {
+            "source": "A simple but sharp blade.",
+            "pt": "Uma lâmina simples, porém afiada."
+          },
+          "name": {
+            "source": "Sharp Blade",
+            "pt": "Lâmina Afiada"
+          }
+        }
+      },
+      {
+        "index": 40,
+        "id": "wpn_272",
+        "fields": {
+          "description": {
+            "source": "An elegant purple sickle with two blades.",
+            "pt": "Uma elegante foice roxa com duas lâminas."
+          },
+          "name": {
+            "source": "Double Blade Purple Sickle",
+            "pt": "Foice Roxa de Lâmina Dupla"
+          }
+        }
+      },
+      {
+        "index": 41,
+        "id": "wpn_222",
+        "fields": {
+          "description": {
+            "source": "An updated blade claw with a tri-hook design.",
+            "pt": "Uma garra de lâmina aprimorada, com três ganchos."
+          },
+          "name": {
+            "source": "Tri-hook Blade Claw",
+            "pt": "Garra de Lâmina com Três Ganchos"
+          }
+        }
+      },
+      {
+        "index": 42,
+        "id": "wpn_227",
+        "fields": {
+          "description": {
+            "source": "A claw made in the shape of a golden horn.",
+            "pt": "Uma garra feita no formato de um chifre dourado."
+          },
+          "name": {
+            "source": "Golden Horn Claw",
+            "pt": "Garra Chifre Dourado"
+          }
+        }
+      },
+      {
+        "index": 43,
+        "id": "wpn_88",
+        "fields": {
+          "description": {
+            "source": "A weapon that resembles a sai but with two side guard.",
+            "pt": "Uma arma semelhante a um sai, mas com duas guardas laterais."
+          },
+          "name": {
+            "source": "Superior Jutte",
+            "pt": "Jutte Superior"
+          }
+        }
+      },
+      {
+        "index": 44,
+        "id": "wpn_89",
+        "fields": {
+          "description": {
+            "source": "A weapon that resembles a sai but with two side guard.",
+            "pt": "Uma arma semelhante a um sai, mas com duas guardas laterais."
+          },
+          "name": {
+            "source": "Platinum Jutte",
+            "pt": "Jutte de Platina"
+          }
+        }
+      }
+    ],
+    "pending": [
+      "wpn_01 name is Test in actual fork; retain pending review",
+      "public/game_data/56 distinct version not selected yet",
+      "compressed library.bin files not regenerated; client display not tested",
+      "verify all name comparisons in server/client before release"
+    ]
+  },
+  "notes": [
+    "GameDataSeeder reads storage/app/private/game_data and imports item name, not description; public root JSON identical at baseline, synchronized in this commit.",
+    "DumpGameData downloads external originals and can overwrite translations; do not run. ReseedLocalGameData restores public JSON from bin. Seeder deletes game data tables; do not run in production.",
+    "7464 SWF paths inventoried, contents not inspected. Interface and talent hardcoded strings pending.",
+    "Glossary: accuracy=precisão; drain=drenar; CP=CP; kunai/sai/kama/shuriken/katana/ninjato/jutte retained; preserve source inconsistencies rather than invent mechanics."
+  ]
+}
