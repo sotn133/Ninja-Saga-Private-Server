@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 515,
-    "changed_fields": 920,
-    "next_index": 515,
+    "reviewed_records": 545,
+    "changed_fields": 979,
+    "next_index": 545,
     "entries": [
       {
         "index": 0,
@@ -6786,6 +6786,422 @@
             "pt": "Evento limitado de Piratas de 2022. Aumenta a precisão em 15%. Recupera 1% do HP a cada turno."
           }
         }
+      },
+      {
+        "index": 515,
+        "id": "wpn_2014",
+        "fields": {
+          "name": {
+            "source": "One Hook Hand",
+            "pt": "Mão de Gancho"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase dodge rate by 10%.",
+            "pt": "Evento limitado de Piratas de 2022. Aumenta a taxa de esquiva em 10%."
+          }
+        }
+      },
+      {
+        "index": 516,
+        "id": "wpn_2015",
+        "fields": {
+          "name": {
+            "source": "Silver Beard",
+            "pt": "Barba Prateada"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Reduce target HP by 1% when attacked with the weapon.",
+            "pt": "Evento limitado de Piratas de 2022. Reduz o HP do alvo em 1% ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 517,
+        "id": "wpn_2016",
+        "fields": {
+          "name": {
+            "source": "Pirate Dagger",
+            "pt": "Adaga Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase accuracy by 10% and increase agility by 1.",
+            "pt": "Evento limitado de Piratas de 2022. Aumenta a precisão em 10% e a agilidade em 1."
+          }
+        }
+      },
+      {
+        "index": 518,
+        "id": "wpn_2017",
+        "fields": {
+          "name": {
+            "source": "Glass Bottle",
+            "pt": "Garrafa de Vidro"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Recover 2% HP and 2% CP every turn.",
+            "pt": "Evento limitado de Piratas de 2022. Recupera 2% do HP e 2% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 519,
+        "id": "wpn_2018",
+        "fields": {
+          "name": {
+            "source": "Sunny Morning Star",
+            "pt": "Estrela da Manhã Ensolarada"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase maximum HP and CP by 500.",
+            "pt": "Evento limitado de Piratas de 2022. Aumenta o HP e o CP máximos em 500."
+          }
+        }
+      },
+      {
+        "index": 520,
+        "id": "wpn_2019",
+        "fields": {
+          "name": {
+            "source": "Chipped Sword",
+            "pt": "Espada Lascada"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Regen CP by 3% every turn.",
+            "pt": "Evento limitado de Piratas de 2022. Regenera 3% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 521,
+        "id": "wpn_2020",
+        "fields": {
+          "name": {
+            "source": "Deflate Sword Origin",
+            "pt": "Espada Original Desinflada"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Regen HP by 3% every turn.",
+            "pt": "Evento limitado de Piratas de 2022. Regenera 3% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 522,
+        "id": "wpn_2021",
+        "fields": {
+          "name": {
+            "source": "Brave Sword",
+            "pt": "Espada da Coragem"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase purify chance by 7%.",
+            "pt": "Evento limitado de Piratas de 2022. Aumenta a chance de purificação em 7%."
+          }
+        }
+      },
+      {
+        "index": 523,
+        "id": "wpn_2022",
+        "fields": {
+          "name": {
+            "source": "Two Headed Axe",
+            "pt": "Machado de Duas Cabeças"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase Damage by by 4%.",
+            "pt": "Evento limitado de Piratas de 2022. Aumenta o dano em 4%."
+          }
+        }
+      },
+      {
+        "index": 524,
+        "id": "wpn_2023",
+        "fields": {
+          "name": {
+            "source": "Pirate Hidden Knife",
+            "pt": "Faca Oculta de Pirata"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Regen 50 CP every turn.",
+            "pt": "Evento limitado de Piratas de 2022. Regenera 50 CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 525,
+        "id": "wpn_2024",
+        "fields": {
+          "name": {
+            "source": "Wild Machete",
+            "pt": "Facão Selvagem"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Inflict bleeding by 10% for 1 turn.",
+            "pt": "Evento limitado de Piratas de 2022. Inflige Sangramento de 10% por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 526,
+        "id": "wpn_2025",
+        "fields": {
+          "name": {
+            "source": "Lifeguard Bag",
+            "pt": "Bolsa de Salva-Vidas"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event. Increase damage by 3% and max CP by 20 points.",
+            "pt": "Evento limitado de Verão de 2022. Aumenta o dano em 3% e o CP máximo em 20 pontos."
+          }
+        }
+      },
+      {
+        "index": 527,
+        "id": "wpn_2026",
+        "fields": {
+          "name": {
+            "source": "Pinkish Float Bear",
+            "pt": "Boia de Urso Rosada"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event. 10% chance to Siphon (Drain Enemy CP) by 5% after successful attack.",
+            "pt": "Evento limitado de Verão de 2022. Tem 10% de chance de drenar 5% do CP do inimigo após um ataque bem-sucedido."
+          }
+        }
+      },
+      {
+        "index": 528,
+        "id": "wpn_2027",
+        "fields": {
+          "name": {
+            "source": "Yellow Duck Float",
+            "pt": "Boia de Pato Amarelo"
+          },
+          "description": {
+            "source": "Limited 2022 Summer Event. Increase accuracy by 5% and recover 2% CP every turn.",
+            "pt": "Evento limitado de Verão de 2022. Aumenta a precisão em 5% e recupera 2% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 529,
+        "id": "wpn_2028",
+        "fields": {
+          "name": {
+            "source": "Beach Summer Parasol",
+            "pt": "Guarda-sol de Praia"
+          },
+          "description": {
+            "source": "Limited 2022 Youth Summer. Increase accuracy 12% and 12% Chance to inflict resriction for 1 turn.",
+            "pt": "Evento limitado de Verão da Juventude de 2022. Aumenta a precisão em 12% e tem 12% de chance de infligir Restrição por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 530,
+        "id": "wpn_2029",
+        "fields": {
+          "name": {
+            "source": "Golden Polearm",
+            "pt": "Arma de Haste Dourada"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Spending Event. Increase damage 25%.",
+            "pt": "Evento limitado de Gastos da Independência de 2022. Aumenta o dano em 25%."
+          }
+        }
+      },
+      {
+        "index": 531,
+        "id": "wpn_2030",
+        "fields": {
+          "name": {
+            "source": "Independence Machete",
+            "pt": "Facão da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Garuda Package. Increase accuracy by 15% and inflict bloodfeed on every successful weapon attack. (25% chance bloodfeed)",
+            "pt": "Pacote limitado de Garuda de 2022. Aumenta a precisão em 15% e inflige absorção de sangue a cada ataque bem-sucedido com a arma. (25% de chance de absorção de sangue)"
+          }
+        }
+      },
+      {
+        "index": 532,
+        "id": "wpn_2031",
+        "fields": {
+          "name": {
+            "source": "Axe of Rebellion",
+            "pt": "Machado da Rebelião"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase accuracy by 10% and 35% chance to reduce enemy HP by 4% upon successful weapon attack.",
+            "pt": "Evento limitado de Independência de 2022. Aumenta a precisão em 10% e tem 35% de chance de reduzir o HP do inimigo em 4% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 533,
+        "id": "wpn_2032",
+        "fields": {
+          "name": {
+            "source": "Traditional Hoe",
+            "pt": "Enxada Tradicional"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase damage by 6%",
+            "pt": "Evento limitado de Independência de 2022. Aumenta o dano em 6%."
+          }
+        }
+      },
+      {
+        "index": 534,
+        "id": "wpn_2033",
+        "fields": {
+          "name": {
+            "source": "Red White Scissors",
+            "pt": "Tesoura Vermelha e Branca"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase accuracy by 10% and 10% chance to inflict 'Restriction' to enemy for 2 turns",
+            "pt": "Evento limitado de Independência de 2022. Aumenta a precisão em 10% e tem 10% de chance de infligir Restrição ao inimigo por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 535,
+        "id": "wpn_2034",
+        "fields": {
+          "name": {
+            "source": "Spear of Jambi",
+            "pt": "Lança de Jambi"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Inflict 'Weaken' to by 20% for 2 turns upon successful weapon attack.",
+            "pt": "Evento limitado de Independência de 2022. Inflige Enfraquecimento de 20% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 536,
+        "id": "wpn_2035",
+        "fields": {
+          "name": {
+            "source": "Bamboo Spear",
+            "pt": "Lança de Bambu"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase 60 damage on all attack and increase critical chance by 5%",
+            "pt": "Evento limitado de Independência de 2022. Aumenta o dano de todos os ataques em 60 e a chance de crítico em 5%."
+          }
+        }
+      },
+      {
+        "index": 537,
+        "id": "wpn_2036",
+        "fields": {
+          "name": {
+            "source": "Colored Bamboo Spear",
+            "pt": "Lança de Bambu Colorida"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase 60 damage on all attack and increase combustion by 5%",
+            "pt": "Evento limitado de Independência de 2022. Aumenta o dano de todos os ataques em 60 e a combustão em 5%."
+          }
+        }
+      },
+      {
+        "index": 538,
+        "id": "wpn_2037",
+        "fields": {
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase accuracy 10%. Recover CP 5% every turn.",
+            "pt": "Evento limitado de Independência de 2022. Aumenta a precisão em 10%. Recupera 5% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 539,
+        "id": "wpn_2038",
+        "fields": {
+          "name": {
+            "source": "Villager Sword",
+            "pt": "Espada de Aldeão"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase accuracy by 10% and inflict 'Numb' by 10% for 2 turns upon successful weapon attack.",
+            "pt": "Evento limitado de Independência de 2022. Aumenta a precisão em 10% e inflige Dormência de 10% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 540,
+        "id": "wpn_2039",
+        "fields": {
+          "name": {
+            "source": "Wooden Staff",
+            "pt": "Cajado de Madeira"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Convert damage taken into CP (10% amount).",
+            "pt": "Evento limitado de Independência de 2022. Converte o dano recebido em CP (10% do valor)."
+          }
+        }
+      },
+      {
+        "index": 541,
+        "id": "wpn_2040",
+        "fields": {
+          "name": {
+            "source": "Colorful Staff",
+            "pt": "Cajado Colorido"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Inflict 'Slow' by 10% 2 turns upon successful weapon attack.",
+            "pt": "Evento limitado de Independência de 2022. Inflige Lentidão de 10% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 542,
+        "id": "wpn_2041",
+        "fields": {
+          "name": {
+            "source": "Independent Glove",
+            "pt": "Luva da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase damage on all attack by 77.",
+            "pt": "Evento limitado de Independência de 2022. Aumenta o dano de todos os ataques em 77."
+          }
+        }
+      },
+      {
+        "index": 543,
+        "id": "wpn_2042",
+        "fields": {
+          "name": {
+            "source": "Battle Axe",
+            "pt": "Machado de Batalha"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase Accuracy by 6%. Inflict Weaken 18% 2 turn",
+            "pt": "Evento limitado de Independência de 2022. Aumenta a precisão em 6%. Inflige Enfraquecimento de 18% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 544,
+        "id": "wpn_2043",
+        "fields": {
+          "name": {
+            "source": "Baton of Freedom",
+            "pt": "Bastão da Liberdade"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Regen 19 HP and 45 CP.",
+            "pt": "Evento limitado de Independência de 2022. Regenera 19 HP e 45 CP."
+          }
+        }
       }
     ],
     "pending": [
@@ -6794,7 +7210,8 @@
       "compressed library.bin files not regenerated; client display not tested",
       "verify all name comparisons in server/client before release",
       "wpn_562 Test and wpn_1765 Dev's Weapon names retained pending internal-item review.",
-      "wpn_1119: original ambiguo atribui recuperacao de HP ao alvo; mantido para revisao no jogo."
+      "wpn_1119: original ambiguo atribui recuperacao de HP ao alvo; mantido para revisao no jogo.",
+      "Index 521: Deflate Sword Origin has unclear original name; provisional literal translation. Index 544: Baton of Freedom regeneration frequency unspecified in original; not added."
     ]
   },
   "notes": [
