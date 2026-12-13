@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 915,
-    "changed_fields": 1697,
-    "next_index": 915,
+    "reviewed_records": 965,
+    "changed_fields": 1797,
+    "next_index": 965,
     "entries": [
       {
         "index": 0,
@@ -12293,6 +12293,706 @@
             "pt": "Espírito da recompensa de clã S5: recebe parte do dano no CP em vez do HP. (17% do dano. Proporção: 1 CP = 2 HP)"
           }
         }
+      },
+      {
+        "index": 915,
+        "id": "wpn_4007",
+        "fields": {
+          "name": {
+            "source": "S6 Clan: Stinger Fire Spear (Spirit)",
+            "pt": "Clã S6: Lança de Fogo Ferrão (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S6 Clan Reward: Increase 15% accuracy and inflict 'Burning' after successful weapon attack (3% Burning for 1 turn)",
+            "pt": "Espírito da recompensa de clã S6: Aumenta a precisão em 15% e inflige Queimadura após um ataque bem-sucedido com a arma (Queimadura de 3% por 1 turno)."
+          }
+        }
+      },
+      {
+        "index": 916,
+        "id": "wpn_4008",
+        "fields": {
+          "name": {
+            "source": "S7 Clan: Soul Tessen Sakasama (Spirit)",
+            "pt": "Clã S7: Tessen Espiritual Sakasama (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S7 Clan Reward: Increase accuracy 10%. Increase all attack damage by HP percentage (5% amount)",
+            "pt": "Espírito da recompensa de clã S7: Aumenta a precisão em 10%. Aumenta o dano de todos os ataques com base em uma porcentagem do HP (valor de 5%)."
+          }
+        }
+      },
+      {
+        "index": 917,
+        "id": "wpn_4009",
+        "fields": {
+          "name": {
+            "source": "S8 Clan: Inabikari Blade (Spirit)",
+            "pt": "Clã S8: Lâmina Inabikari (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S8 Clan Reward: Increase accuracy 15%. Reduce CP by 10% and inflict 'Numb' by 20% for 2 turns after successful weapon attack.",
+            "pt": "Espírito da recompensa de clã S8: Aumenta a precisão em 15%. Reduz o CP em 10% e inflige Dormência de 20% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 918,
+        "id": "wpn_4010",
+        "fields": {
+          "name": {
+            "source": "S9 Clan: Soul Spear Nanakiri (Spirit)",
+            "pt": "Clã S9: Lança Espiritual Nanakiri (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S9 Clan Reward: Increase accuracy 16%. Inflict 'Weaken' by 20% for 3 turns and 'Internal Injury' for 1 turns after successful weapon attack.",
+            "pt": "Espírito da recompensa de clã S9: Aumenta a precisão em 16%. Inflige Enfraquecimento de 20% por 3 turnos e Lesão Interna por 1 turno após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 919,
+        "id": "wpn_4011",
+        "fields": {
+          "name": {
+            "source": "S10 Clan: Hidden Gunbai Yokozuna (Spirit)",
+            "pt": "Clã S10: Gunbai Oculto Yokozuna (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S10 Clan Reward: Increase accuracy by 18% and recover HP & CP by 5% every turn.",
+            "pt": "Espírito da recompensa de clã S10: Aumenta a precisão em 18% e recupera 5% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 920,
+        "id": "wpn_4012",
+        "fields": {
+          "name": {
+            "source": "S11 Clan: Hidden Katana Keio (Spirit)",
+            "pt": "Clã S11: Katana Oculta Keio (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S11 Clan Reward: Increase accuracy by 18%. Recover HP by 5% every turn. Inflict 'Burn' by 100 for 3 turns upon succesfull weapon attack.",
+            "pt": "Espírito da recompensa de clã S11: Aumenta a precisão em 18%. Recupera 5% do HP a cada turno. Inflige Queimadura de 100 por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 921,
+        "id": "wpn_4013",
+        "fields": {
+          "name": {
+            "source": "S12 Clan: Hidden Shuriken Kyuhoshi (Spirit)",
+            "pt": "Clã S12: Shuriken Oculta Kyuhoshi (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S12 Clan Reward: Increase accuracy by 18% and increase critical chance by 15%.",
+            "pt": "Espírito da recompensa de clã S12: Aumenta a precisão em 18% e a chance de crítico em 15%."
+          }
+        }
+      },
+      {
+        "index": 922,
+        "id": "wpn_4014",
+        "fields": {
+          "name": {
+            "source": "S13 Clan: Hidden Katana Yoake (Spirit)",
+            "pt": "Clã S13: Katana Oculta Yoake (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S13 Clan Reward: Increase 40% accuracy. Increase all attack damage by 3%.",
+            "pt": "Espírito da recompensa de clã S13: Aumenta a precisão em 40%. Aumenta o dano de todos os ataques em 3%."
+          }
+        }
+      },
+      {
+        "index": 923,
+        "id": "wpn_4015",
+        "fields": {
+          "name": {
+            "source": "S14 Clan: Hidden Katana Akashi (Spirit)",
+            "pt": "Clã S14: Katana Oculta Akashi (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S14 Clan Reward: Increase accuracy by 18%. Recovers 20% of the CP cost after using a 'Jutsu' as HP.",
+            "pt": "Espírito da recompensa de clã S14: Aumenta a precisão em 18%. Recupera como HP 20% do custo de CP após usar um jutsu."
+          }
+        }
+      },
+      {
+        "index": 924,
+        "id": "wpn_4016",
+        "fields": {
+          "name": {
+            "source": "S15 Clan: Hidden Sickle Bloody Mist (Spirit)",
+            "pt": "Clã S15: Foice Oculta da Névoa Sangrenta (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S15 Clan Reward: Increase accuracy by 20%. Increase agility by 1.",
+            "pt": "Espírito da recompensa de clã S15: Aumenta a precisão em 20%. Aumenta a agilidade em 1."
+          }
+        }
+      },
+      {
+        "index": 925,
+        "id": "wpn_4017",
+        "fields": {
+          "name": {
+            "source": "S16 Clan: Hidden Sai Minori (Spirit)",
+            "pt": "Clã S16: Sai Oculto Minori (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S16 Clan Reward: Increase accuracy by 20%. Increase damage by 150 and reduce damage taken by 15%.",
+            "pt": "Espírito da recompensa de clã S16: Aumenta a precisão em 20%. Aumenta o dano em 150 e reduz o dano recebido em 15%."
+          }
+        }
+      },
+      {
+        "index": 926,
+        "id": "wpn_4018",
+        "fields": {
+          "name": {
+            "source": "S17 Clan: Ultimate Katana Anko (Spirit)",
+            "pt": "Clã S17: Katana Suprema Anko (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S17 Clan Reward: Increase Accuracy 20%, Reduce enemy CP upon succesfull weapon attack by 20%.",
+            "pt": "Espírito da recompensa de clã S17: Aumenta a precisão em 20%. Reduz o CP do inimigo em 20% após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 927,
+        "id": "wpn_4019",
+        "fields": {
+          "name": {
+            "source": "S18 Clan: Ultimate Katana Yiwashimizu (Spirit)",
+            "pt": "Clã S18: Katana Suprema Yiwashimizu (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S18 Clan Reward: Increase 20% accuracy. Inflict poison when attack with weapon - Reduce 5% HP for 2 turns.",
+            "pt": "Espírito da recompensa de clã S18: Aumenta a precisão em 20%. Inflige Veneno ao atacar com a arma: reduz o HP em 5% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 928,
+        "id": "wpn_4020",
+        "fields": {
+          "name": {
+            "source": "S19 Clan: Ultimate Blade Gawari (Spirit)",
+            "pt": "Clã S19: Lâmina Suprema Gawari (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S19 Clan Reward: Increase 20% accuracy and recover CP by 10% every turn.",
+            "pt": "Espírito da recompensa de clã S19: Aumenta a precisão em 20% e recupera 10% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 929,
+        "id": "wpn_4021",
+        "fields": {
+          "name": {
+            "source": "S20 Clan: Ultimate Claw Kurokiba (Spirit)",
+            "pt": "Clã S20: Garra Suprema Kurokiba (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S20 Clan Reward: Increase 20% accuracy. Upon weapon attack Reduce enemy 200 HP for 3 turns, Bleed enemy who attack the weapon holder – receive 20% extra damage for 3 turns.",
+            "pt": "Espírito da recompensa de clã S20: Aumenta a precisão em 20%. Ao atacar com a arma, reduz o HP do inimigo em 200 por 3 turnos. Inflige Sangramento ao inimigo que atacar o portador da arma: recebe 20% de dano adicional por 3 turnos."
+          }
+        }
+      },
+      {
+        "index": 930,
+        "id": "wpn_4022",
+        "fields": {
+          "name": {
+            "source": "S21 Clan: Ultimate Spear Kiwa (Spirit)",
+            "pt": "Clã S21: Lança Suprema Kiwa (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S21 Clan Reward: Increase 20% accuracy, 30% chance to clear enemy positive status upon weapon attack. increase dodge chance by 5%.",
+            "pt": "Espírito da recompensa de clã S21: Aumenta a precisão em 20%. Tem 30% de chance de remover efeitos de estado positivos do inimigo ao atacar com a arma. Aumenta a chance de esquiva em 5%."
+          }
+        }
+      },
+      {
+        "index": 931,
+        "id": "wpn_4023",
+        "fields": {
+          "name": {
+            "source": "S22 Clan: Ultimate Spear Gin Rider (Spirit)",
+            "pt": "Clã S22: Lança Suprema Gin Rider (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S22 Clan Reward: Increase 20% accuracy. Reduce damage taken by 20% and convert reduced damage into CP (Recover CP) also increase max CP by 10%.",
+            "pt": "Espírito da recompensa de clã S22: Aumenta a precisão em 20%. Reduz o dano recebido em 20% e converte o dano reduzido em CP (recupera CP). Também aumenta o CP máximo em 10%."
+          }
+        }
+      },
+      {
+        "index": 932,
+        "id": "wpn_4024",
+        "fields": {
+          "name": {
+            "source": "S23 Clan: Ultimate Spear Aoju (Spirit)",
+            "pt": "Clã S23: Lança Suprema Aoju (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S23 Clan Reward: Increase accuracy by 20%. Reduce target CP by 20% on every successful weapon attack. Recover HP by 200 every turn.",
+            "pt": "Espírito da recompensa de clã S23: Aumenta a precisão em 20%. Reduz o CP do alvo em 20% a cada ataque bem-sucedido com a arma. Recupera 200 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 933,
+        "id": "wpn_4025",
+        "fields": {
+          "name": {
+            "source": "S24 Clan: Ultimate Blade Donda (Spirit)",
+            "pt": "Clã S24: Lâmina Suprema Donda (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S24 Clan Reward: Increase accuracy by 20%. Recover HP and CP by 250 every turn. Increase purify chance by 5%.",
+            "pt": "Espírito da recompensa de clã S24: Aumenta a precisão em 20%. Recupera 250 HP e CP a cada turno. Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 934,
+        "id": "wpn_4026",
+        "fields": {
+          "name": {
+            "source": "S25 Clan: Ultimate Shuriken Kagemu (Spirit)",
+            "pt": "Clã S25: Shuriken Suprema Kagemu (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S25 Clan Reward: Increase accuracy by 20%, Recover 6% HP every turn, Increase max HP by 250.",
+            "pt": "Espírito da recompensa de clã S25: Aumenta a precisão em 20%. Recupera 6% do HP a cada turno. Aumenta o HP máximo em 250."
+          }
+        }
+      },
+      {
+        "index": 935,
+        "id": "wpn_4027",
+        "fields": {
+          "name": {
+            "source": "S26 Clan: Ultimate Blade Kuraogi (Spirit)",
+            "pt": "Clã S26: Lâmina Suprema Kuraogi (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S26 Clan Reward: Increase accuracy by 35%. Increase all attack damage by 300 and 15% chance to use skill without CP.",
+            "pt": "Espírito da recompensa de clã S26: Aumenta a precisão em 35%. Aumenta o dano de todos os ataques em 300 e concede 15% de chance de usar uma habilidade sem gastar CP."
+          }
+        }
+      },
+      {
+        "index": 936,
+        "id": "wpn_4028",
+        "fields": {
+          "name": {
+            "source": "S27 Clan: Ultimate Blade Yukihaku (Spirit)",
+            "pt": "Clã S27: Lâmina Suprema Yukihaku (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S27 Clan Reward: Increase 30% accuracy. 25% chance to freeze target with weapon attack. (Frozen target can’t move but -50% damage taken in 2 turns)",
+            "pt": "Espírito da recompensa de clã S27: Aumenta a precisão em 30%. Tem 25% de chance de congelar o alvo ao atacar com a arma. (O alvo congelado não pode se mover, mas recebe 50% menos dano por 2 turnos)"
+          }
+        }
+      },
+      {
+        "index": 937,
+        "id": "wpn_4029",
+        "fields": {
+          "name": {
+            "source": "S28 Clan: Ultimate Blade Yamiga (Spirit)",
+            "pt": "Clã S28: Lâmina Suprema Yamiga (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S28 Clan Reward: Increase accuracy by 35%. Inflict poison when attack with weapon - reduce 7% HP for 2 turn",
+            "pt": "Espírito da recompensa de clã S28: Aumenta a precisão em 35%. Inflige Veneno ao atacar com a arma: reduz o HP em 7% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 938,
+        "id": "wpn_4030",
+        "fields": {
+          "name": {
+            "source": "S29 Clan: Ultimate Blade Murasame (Spirit)",
+            "pt": "Clã S29: Lâmina Suprema Murasame (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S29 Clan Reward: Increase accuracy by 35%, Reduce 5% enemy max hp instantly and drain 1% max enemy HP upon weapon attack.",
+            "pt": "Espírito da recompensa de clã S29: Aumenta a precisão em 35%. Reduz instantaneamente o HP máximo do inimigo em 5% e drena 1% do HP máximo do inimigo ao atacar com a arma."
+          }
+        }
+      },
+      {
+        "index": 939,
+        "id": "wpn_4031",
+        "fields": {
+          "name": {
+            "source": "S30 Clan: Ultimate Minonoken Wrath (Spirit)",
+            "pt": "Clã S30: Fúria Suprema de Minonoken (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S30 Clan Reward: Increase accuracy by 35%. Increase max HP by 800 and increase purify chance by 10%.",
+            "pt": "Espírito da recompensa de clã S30: Aumenta a precisão em 35%. Aumenta o HP máximo em 800 e a chance de purificação em 10%."
+          }
+        }
+      },
+      {
+        "index": 940,
+        "id": "wpn_4032",
+        "fields": {
+          "name": {
+            "source": "S31 Clan: Ultimate Blade Ichisin (Spirit)",
+            "pt": "Clã S31: Lâmina Suprema Ichisin (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S31 Clan Reward: Increase accuracy by 25%. Reduce damage taken by 20% and recover 6% HP every turn.",
+            "pt": "Espírito da recompensa de clã S31: Aumenta a precisão em 25%. Reduz o dano recebido em 20% e recupera 6% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 941,
+        "id": "wpn_4033",
+        "fields": {
+          "name": {
+            "source": "S32 Clan: Great Katana Tobikage (Spirit)",
+            "pt": "Clã S32: Grande Katana Tobikage (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S32 Clan Reward: Increase 25% Accuracy. Reduce damage taken by 200. 20% chance to use skill without CP.",
+            "pt": "Espírito da recompensa de clã S32: Aumenta a precisão em 25%. Reduz o dano recebido em 200. Tem 20% de chance de usar uma habilidade sem gastar CP."
+          }
+        }
+      },
+      {
+        "index": 942,
+        "id": "wpn_4034",
+        "fields": {
+          "name": {
+            "source": "S33 Clan: Ultimate Blade Rinmaru (Spirit)",
+            "pt": "Clã S33: Lâmina Suprema Rinmaru (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S33 Clan Reward: Increase 25% Accuracy. Inflict numb on target for 1 turn. (Reduce 30% Dodge Chance)",
+            "pt": "Espírito da recompensa de clã S33: Aumenta a precisão em 25%. Inflige Dormência ao alvo por 1 turno. (Reduz a chance de esquiva em 30%)"
+          }
+        }
+      },
+      {
+        "index": 943,
+        "id": "wpn_4035",
+        "fields": {
+          "name": {
+            "source": "S34 Clan: Ultimate Shuriken Amethyst (Spirit)",
+            "pt": "Clã S34: Shuriken Suprema de Ametista (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S34 Clan Reward: Increase 20% accuracy. Increase all attack damage by 10%.",
+            "pt": "Espírito da recompensa de clã S34: Aumenta a precisão em 20%. Aumenta o dano de todos os ataques em 10%."
+          }
+        }
+      },
+      {
+        "index": 944,
+        "id": "wpn_4036",
+        "fields": {
+          "name": {
+            "source": "S35 Clan: Demon Shark Blade (Spirit)",
+            "pt": "Clã S35: Lâmina do Tubarão Demoníaco (Espírito)"
+          },
+          "description": {
+            "source": "Spirit of S35 Clan Reward: Increase Accuracy by 20%. Take 25% of total damage by CP instead of HP. (1CP = 2HP)",
+            "pt": "Espírito da recompensa de clã S35: Aumenta a precisão em 20%. Recebe 25% do dano total no CP em vez do HP. (1 CP = 2 HP)"
+          }
+        }
+      },
+      {
+        "index": 945,
+        "id": "wpn_6001",
+        "fields": {
+          "name": {
+            "source": "S0 Burning Maple Greatsword",
+            "pt": "S0 Espadão de Bordo Flamejante"
+          },
+          "description": {
+            "source": "S0 Clan Reward. Increases accuracy by 30%. Inflict burn when attack with weapon - Reduce 5% HP for 1 turn.",
+            "pt": "Recompensa de clã S0: Aumenta a precisão em 30%. Inflige Queimadura ao atacar com a arma: reduz o HP em 5% por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 946,
+        "id": "wpn_6002",
+        "fields": {
+          "name": {
+            "source": "S1 Clan: Deadly Blue Sword",
+            "pt": "Clã S1: Espada Azul Mortal"
+          },
+          "description": {
+            "source": "S1 Clan Reward: Increase Accuracy by 25% and increase damage by 15%.",
+            "pt": "Recompensa de clã S1: Aumenta a precisão em 25% e o dano em 15%."
+          }
+        }
+      },
+      {
+        "index": 947,
+        "id": "wpn_6003",
+        "fields": {
+          "name": {
+            "source": "S2 Clan: Soul Katana Kusanagi",
+            "pt": "Clã S2: Katana Espiritual Kusanagi"
+          },
+          "description": {
+            "source": "S2 Clan Reward: Increase Accuracy by 20% and Inflict bleeding when attack with weapon - 10% extra damage for 2 turns.",
+            "pt": "Recompensa de clã S2: Aumenta a precisão em 20% e inflige Sangramento ao atacar com a arma: 10% de dano adicional por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 948,
+        "id": "wpn_6004",
+        "fields": {
+          "name": {
+            "source": "S0 Clan: Advance Burning Maple Greatsword",
+            "pt": "Clã S0: Espadão de Bordo Flamejante Avançado"
+          },
+          "description": {
+            "source": "Advance of S0 Clan Reward: Increases accuracy by 40%. Inflict burn when attack with weapon - Reduce 6% HP for 2 turn.",
+            "pt": "Versão avançada da recompensa de clã S0: Aumenta a precisão em 40%. Inflige Queimadura ao atacar com a arma: reduz o HP em 6% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 949,
+        "id": "wpn_6005",
+        "fields": {
+          "name": {
+            "source": "S3 Clan: Shuriken Kurosemi",
+            "pt": "Clã S3: Shuriken Kurosemi"
+          },
+          "description": {
+            "source": "S3 Clan Reward: Increase Damage by 20% and Inflict Numb on target for 2 turns. (Reduce 10% Dodge chance)",
+            "pt": "Recompensa de clã S3: Aumenta o dano em 20% e inflige Dormência ao alvo por 2 turnos. (Reduz a chance de esquiva em 10%)"
+          }
+        }
+      },
+      {
+        "index": 950,
+        "id": "wpn_6006",
+        "fields": {
+          "name": {
+            "source": "S1 Clan: Advance Deadly Blue Sword",
+            "pt": "Clã S1: Espada Azul Mortal Avançada"
+          },
+          "description": {
+            "source": "Advance of S1 Clan Reward: Increase Accuracy by 35% and increase damage by 20%.",
+            "pt": "Versão avançada da recompensa de clã S1: Aumenta a precisão em 35% e o dano em 20%."
+          }
+        }
+      },
+      {
+        "index": 951,
+        "id": "wpn_6007",
+        "fields": {
+          "name": {
+            "source": "S4 Clan: Soul Katana Anakasumi",
+            "pt": "Clã S4: Katana Espiritual Anakasumi"
+          },
+          "description": {
+            "source": "S4 Clan Reward: Increase Critical Damage by 20% and increase accuracy for 20%.",
+            "pt": "Recompensa de clã S4: Aumenta o dano crítico em 20% e a precisão em 20%."
+          }
+        }
+      },
+      {
+        "index": 952,
+        "id": "wpn_6008",
+        "fields": {
+          "name": {
+            "source": "S2 Clan: Advance Soul Katana Kusanagi",
+            "pt": "Clã S2: Katana Espiritual Kusanagi Avançada"
+          },
+          "description": {
+            "source": "Advance of S2 Clan Reward: Increase Accuracy by 40% and Inflict bleeding when attack with weapon - 40% extra damage for 2 turns.",
+            "pt": "Versão avançada da recompensa de clã S2: Aumenta a precisão em 40% e inflige Sangramento ao atacar com a arma: 40% de dano adicional por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 953,
+        "id": "wpn_6009",
+        "fields": {
+          "name": {
+            "source": "S5 Clan: Soul Katana Namigaeshi",
+            "pt": "Clã S5: Katana Espiritual Namigaeshi"
+          },
+          "description": {
+            "source": "S5 Clan Reward: Take amount damage by CP instead of HP. (25% damage. Ratio 1CP = 2HP)",
+            "pt": "Recompensa de clã S5: Recebe parte do dano no CP em vez do HP. (25% do dano. Proporção: 1 CP = 2 HP)"
+          }
+        }
+      },
+      {
+        "index": 954,
+        "id": "wpn_6010",
+        "fields": {
+          "name": {
+            "source": "S3 Clan: Advance Shuriken Kurosemi",
+            "pt": "Clã S3: Shuriken Kurosemi Avançada"
+          },
+          "description": {
+            "source": "Advance of S3 Clan Reward: Increase Accuracy by 35%. Increase Damage by 25% and Inflict Numb on target for 2 turns. (Reduce 20% Dodge chance)",
+            "pt": "Versão avançada da recompensa de clã S3: Aumenta a precisão em 35%. Aumenta o dano em 25% e inflige Dormência ao alvo por 2 turnos. (Reduz a chance de esquiva em 20%)"
+          }
+        }
+      },
+      {
+        "index": 955,
+        "id": "wpn_6011",
+        "fields": {
+          "name": {
+            "source": "S6 Clan: Stinger Fire Spear",
+            "pt": "Clã S6: Lança de Fogo Ferrão"
+          },
+          "description": {
+            "source": "S6 Clan Reward: Increase 30% accuracy and inflict 'Burning' after successful weapon attack. (6% Burning for 1 turn)",
+            "pt": "Recompensa de clã S6: Aumenta a precisão em 30% e inflige Queimadura após um ataque bem-sucedido com a arma. (Queimadura de 6% por 1 turno)"
+          }
+        }
+      },
+      {
+        "index": 956,
+        "id": "wpn_6012",
+        "fields": {
+          "name": {
+            "source": "S4 Clan: Advance Soul Katana Anakasumi",
+            "pt": "Clã S4: Katana Espiritual Anakasumi Avançada"
+          },
+          "description": {
+            "source": "Advance of S4 Clan Reward: Increase Critical Damage by 30% and increase accuracy for 40%.",
+            "pt": "Versão avançada da recompensa de clã S4: Aumenta o dano crítico em 30% e a precisão em 40%."
+          }
+        }
+      },
+      {
+        "index": 957,
+        "id": "wpn_6013",
+        "fields": {
+          "name": {
+            "source": "S7 Clan: Soul Tessen Sakasama",
+            "pt": "Clã S7: Tessen Espiritual Sakasama"
+          },
+          "description": {
+            "source": "S7 Clan Reward: Increase accuracy 20%. Increase all attack damage by HP percentage. (10% amount)",
+            "pt": "Recompensa de clã S7: Aumenta a precisão em 20%. Aumenta o dano de todos os ataques com base em uma porcentagem do HP. (Valor de 10%)"
+          }
+        }
+      },
+      {
+        "index": 958,
+        "id": "wpn_6014",
+        "fields": {
+          "name": {
+            "source": "S5 Clan: Advance Soul Katana Namigaeshi",
+            "pt": "Clã S5: Katana Espiritual Namigaeshi Avançada"
+          },
+          "description": {
+            "source": "Advance of S5 Clan Reward: Increase accuracy 35%. Take amount damage by CP instead of HP. (50% damage. Ratio 1CP = 2HP)",
+            "pt": "Versão avançada da recompensa de clã S5: Aumenta a precisão em 35%. Recebe parte do dano no CP em vez do HP. (50% do dano. Proporção: 1 CP = 2 HP)"
+          }
+        }
+      },
+      {
+        "index": 959,
+        "id": "wpn_6015",
+        "fields": {
+          "name": {
+            "source": "S8 Clan: Inabikari Blade",
+            "pt": "Clã S8: Lâmina Inabikari"
+          },
+          "description": {
+            "source": "S8 Clan Reward: Increase accuracy 20%. Reduce CP by 20% and inflict 'Numb' by 40% for 2 turns after successful weapon attack.",
+            "pt": "Recompensa de clã S8: Aumenta a precisão em 20%. Reduz o CP em 20% e inflige Dormência de 40% por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 960,
+        "id": "wpn_6016",
+        "fields": {
+          "name": {
+            "source": "S6 Clan: Advance Stinger Fire Spear",
+            "pt": "Clã S6: Lança de Fogo Ferrão Avançada"
+          },
+          "description": {
+            "source": "Advance of S6 Clan Reward: Increase 40% accuracy and inflict 'Burning' after successful weapon attack. (7% Burning for 2 turns)",
+            "pt": "Versão avançada da recompensa de clã S6: Aumenta a precisão em 40% e inflige Queimadura após um ataque bem-sucedido com a arma. (Queimadura de 7% por 2 turnos)"
+          }
+        }
+      },
+      {
+        "index": 961,
+        "id": "wpn_6017",
+        "fields": {
+          "name": {
+            "source": "S9 Clan: Soul Spear Nanakiri",
+            "pt": "Clã S9: Lança Espiritual Nanakiri"
+          },
+          "description": {
+            "source": "S9 Clan Reward: Increase accuracy 22%. Inflict 'Weaken' by 40% for 3 turns and 'Internal Injury' for 2 turns after successful weapon attack.",
+            "pt": "Recompensa de clã S9: Aumenta a precisão em 22%. Inflige Enfraquecimento de 40% por 3 turnos e Lesão Interna por 2 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
+      },
+      {
+        "index": 962,
+        "id": "wpn_6018",
+        "fields": {
+          "name": {
+            "source": "S7 Clan: Advance Soul Tessen Sakasama",
+            "pt": "Clã S7: Tessen Espiritual Sakasama Avançado"
+          },
+          "description": {
+            "source": "Advance of S7 Clan Reward: Increase accuracy 40%. Increase all attack damage by HP percentage. (15% amount)",
+            "pt": "Versão avançada da recompensa de clã S7: Aumenta a precisão em 40%. Aumenta o dano de todos os ataques com base em uma porcentagem do HP. (Valor de 15%)"
+          }
+        }
+      },
+      {
+        "index": 963,
+        "id": "wpn_6019",
+        "fields": {
+          "name": {
+            "source": "S10 Clan: Hidden Gunbai Yokozuna",
+            "pt": "Clã S10: Gunbai Oculto Yokozuna"
+          },
+          "description": {
+            "source": "S10 Clan Reward: Increase accuracy by 25% and recover HP & CP by 8% every turn.",
+            "pt": "Recompensa de clã S10: Aumenta a precisão em 25% e recupera 8% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 964,
+        "id": "wpn_6020",
+        "fields": {
+          "name": {
+            "source": "S11 Clan: Hidden Katana Keio",
+            "pt": "Clã S11: Katana Oculta Keio"
+          },
+          "description": {
+            "source": "S11 Clan Reward: Increase accuracy by 25%. Recover HP by 8% every turn. Inflict 'Burn' by 200 for 3 turns upon succesfull weapon attack.",
+            "pt": "Recompensa de clã S11: Aumenta a precisão em 25%. Recupera 8% do HP a cada turno. Inflige Queimadura de 200 por 3 turnos após um ataque bem-sucedido com a arma."
+          }
+        }
       }
     ],
     "pending": [
@@ -12312,7 +13012,8 @@
       "Index 748: Weaken=Enfraquecimento, verify client terminology. Index 754: source HP damage units retained; verify weakening mechanic. Index 755: additional damage duration retained. No unspecified attack triggers added.",
       "Indices 765–766: fixed HP burn values preserved. Index 783: recovery frequency unspecified. Index 786: Frostbite=Queimadura de Frio, verify client. Index 800: Slow=Lentidão. Index 801: HP owner unspecified. Index 805: Chesire spelling retained.",
       "Index 818: Numb=Dormência, verify client. Index 827: removal target unspecified. Index 843: Severing Basket Blade literal provisional name. Index 848: Biden interpreted as Bident. Index 851: Burning fixed 250 preserved. Index 855: Darkness=Escuridão, verify client. Index 856: shared 25% scope ambiguous, retained. Index 858: removal quantity unspecified.",
-      "Index 870: reactive force=força reativa, verify client. Index 877: burn trigger not specified separately in source. Index 884: Mechbuser retained. Index 888: Staff of Oblivious provisional name. Index 901: recovery interpreted as percentage of maximum HP/CP. Indices 909–914: clan season labels and Spirit designation preserved in translation."
+      "Index 870: reactive force=força reativa, verify client. Index 877: burn trigger not specified separately in source. Index 884: Mechbuser retained. Index 888: Staff of Oblivious provisional name. Index 901: recovery interpreted as percentage of maximum HP/CP. Indices 909–914: clan season labels and Spirit designation preserved in translation.",
+      "Batch 20: HP basis unspecified in S7; CP owner unspecified in S8; Lesão Interna provisional; fixed Burn values preserved; S33 and S3 Numb triggers not added; season and variant labels retained."
     ]
   },
   "notes": [
