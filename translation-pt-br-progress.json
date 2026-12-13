@@ -5,9 +5,9 @@
   "library": {
     "source_blob": "4b6650f0cfa5aa341c17d8cf55c74a4f1aae0400",
     "total_records": 5376,
-    "reviewed_records": 1815,
-    "changed_fields": 3471,
-    "next_index": 1815,
+    "reviewed_records": 2005,
+    "changed_fields": 3846,
+    "next_index": 2005,
     "entries": [
       {
         "index": 0,
@@ -24789,6 +24789,2646 @@
             "pt": "Recompensa de equipe S16: Reduz o dano recebido em 270."
           }
         }
+      },
+      {
+        "index": 1815,
+        "id": "accessory_01",
+        "fields": {
+          "name": {
+            "source": "Sapphire Warrior Ring",
+            "pt": "Anel de Safira do Guerreiro"
+          },
+          "description": {
+            "source": "Increase damage by 2%.",
+            "pt": "Aumenta o dano em 2%."
+          }
+        }
+      },
+      {
+        "index": 1816,
+        "id": "accessory_02",
+        "fields": {
+          "name": {
+            "source": "Crystal Rose Earrings",
+            "pt": "Brincos de Rosa de Cristal"
+          },
+          "description": {
+            "source": "Recover 1% HP each turn.",
+            "pt": "Recupera 1% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1817,
+        "id": "accessory_03",
+        "fields": {
+          "name": {
+            "source": "Ruby Ring of Rage",
+            "pt": "Anel de Rubi da Fúria"
+          },
+          "description": {
+            "source": "Increase damage by 4%.",
+            "pt": "Aumenta o dano em 4%."
+          }
+        }
+      },
+      {
+        "index": 1818,
+        "id": "accessory_04",
+        "fields": {
+          "name": {
+            "source": "Jade Earrings of Recovery",
+            "pt": "Brincos de Jade da Recuperação"
+          },
+          "description": {
+            "source": "Recover 2% HP each turn.",
+            "pt": "Recupera 2% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1819,
+        "id": "accessory_08",
+        "fields": {
+          "name": {
+            "source": "Cross Ring",
+            "pt": "Anel de Cruz"
+          },
+          "description": {
+            "source": "Increase's user maximum CP by 100.",
+            "pt": "Aumenta o CP máximo do usuário em 100."
+          }
+        }
+      },
+      {
+        "index": 1820,
+        "id": "accessory_09",
+        "fields": {
+          "name": {
+            "source": "Jade Ring of Adept",
+            "pt": "Anel de Jade do Adepto"
+          },
+          "description": {
+            "source": "Increase's user maximum HP by 150.",
+            "pt": "Aumenta o HP máximo do usuário em 150."
+          }
+        }
+      },
+      {
+        "index": 1821,
+        "id": "accessory_12",
+        "fields": {
+          "name": {
+            "source": "Golden Necklace",
+            "pt": "Colar Dourado"
+          },
+          "description": {
+            "source": "Increase's user maximum CP by 150.",
+            "pt": "Aumenta o CP máximo do usuário em 150."
+          }
+        }
+      },
+      {
+        "index": 1822,
+        "id": "accessory_10",
+        "fields": {
+          "name": {
+            "source": "Holy Ring of Fervor",
+            "pt": "Anel Sagrado do Fervor"
+          },
+          "description": {
+            "source": "Increase damage all by 6%.",
+            "pt": "Aumenta todo o dano em 6%."
+          }
+        }
+      },
+      {
+        "index": 1823,
+        "id": "accessory_13",
+        "fields": {
+          "name": {
+            "source": "Elemental Magatama Necklace",
+            "pt": "Colar de Magatama Elemental"
+          },
+          "description": {
+            "source": "Increase Combustion by 5%",
+            "pt": "Aumenta a combustão em 5%."
+          }
+        }
+      },
+      {
+        "index": 1824,
+        "id": "accessory_15",
+        "fields": {
+          "name": {
+            "source": "Heartstone Necklace",
+            "pt": "Colar de Pedra do Coração"
+          },
+          "description": {
+            "source": "Reduce 130 HP damage taken",
+            "pt": "Reduz o dano recebido ao HP em 130."
+          }
+        }
+      },
+      {
+        "index": 1825,
+        "id": "accessory_16",
+        "fields": {
+          "name": {
+            "source": "Darkness Magatama Necklace",
+            "pt": "Colar de Magatama das Trevas"
+          },
+          "description": {
+            "source": "Increase max HP by 1% and increase purify chance by 5%",
+            "pt": "Aumenta o HP máximo em 1% e a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1826,
+        "id": "accessory_21",
+        "fields": {
+          "name": {
+            "source": "Enchanted Flower Bracelet",
+            "pt": "Pulseira de Flor Encantada"
+          },
+          "description": {
+            "source": "Has 5% chance to freeze enemy who attacks user (1 turn). 'Frozen' target cannot move but damage taken is reduced by 80%.",
+            "pt": "Tem 5% de chance de infligir Congelamento ao inimigo que atacar o usuário (1 turno). O alvo Congelado não pode se mover, mas o dano recebido é reduzido em 80%."
+          }
+        }
+      },
+      {
+        "index": 1827,
+        "id": "accessory_28",
+        "fields": {
+          "name": {
+            "source": "Wyrm's Tears",
+            "pt": "Lágrimas do Wyrm"
+          },
+          "description": {
+            "source": "Increase accuracy by 2%. Reduce damage taken by 3%.",
+            "pt": "Aumenta a precisão em 2%. Reduz o dano recebido em 3%."
+          }
+        }
+      },
+      {
+        "index": 1828,
+        "id": "accessory_29",
+        "fields": {
+          "name": {
+            "source": "Night Ring",
+            "pt": "Anel da Noite"
+          },
+          "description": {
+            "source": "Recover CP by damage taken. (Amount: 5% of damage taken). Has 5% chance to restrict enemy who attack user for 1 turn. Targets with 'Restriction' will not be able to use ninjutsu skills.",
+            "pt": "Recupera CP com base no dano recebido. (Valor: 5% do dano recebido.) Tem 5% de chance de infligir Restrição ao inimigo que atacar o usuário, por 1 turno. Alvos sob Restrição não poderão usar habilidades de ninjutsu."
+          }
+        }
+      },
+      {
+        "index": 1829,
+        "id": "accessory_30",
+        "fields": {
+          "name": {
+            "source": "Silver Wold",
+            "pt": "Wold Prateado"
+          },
+          "description": {
+            "source": "Increase critical chance by 6% and critical damage by 8%.",
+            "pt": "Aumenta a chance de crítico em 6% e o dano crítico em 8%."
+          }
+        }
+      },
+      {
+        "index": 1830,
+        "id": "accessory_34",
+        "fields": {
+          "name": {
+            "source": "Vermilion Bird Earrings",
+            "pt": "Brincos do Pássaro Vermelho"
+          },
+          "description": {
+            "source": "Increase all damage by 4%.",
+            "pt": "Aumenta todo o dano em 4%."
+          }
+        }
+      },
+      {
+        "index": 1831,
+        "id": "accessory_43",
+        "fields": {
+          "name": {
+            "source": "Poinsettia Ring",
+            "pt": "Anel de Poinsétia"
+          },
+          "description": {
+            "source": "Recover 75 HP at the start of every turn. Recover 4% HP at the start of every turn.",
+            "pt": "Recupera 75 HP no início de cada turno. Recupera 4% do HP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 1832,
+        "id": "accessory_50",
+        "fields": {
+          "name": {
+            "source": "Holly Earrings",
+            "pt": "Brincos de Azevinho"
+          },
+          "description": {
+            "source": "Recover 1% HP/CP each turn.",
+            "pt": "Recupera 1% do HP/CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1833,
+        "id": "accessory_53",
+        "fields": {
+          "name": {
+            "source": "Maple Earrings",
+            "pt": "Brincos de Bordo"
+          },
+          "description": {
+            "source": "Recover 4% HP each turn. Has 20% chance to block attack damage when HP is less than 10%.",
+            "pt": "Recupera 4% do HP a cada turno. Tem 20% de chance de bloquear o dano de ataques quando o HP estiver abaixo de 10%."
+          }
+        }
+      },
+      {
+        "index": 1834,
+        "id": "accessory_2000",
+        "fields": {
+          "name": {
+            "source": "Cursed Medallion",
+            "pt": "Medalhão Amaldiçoado"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Recover 3% HP every turn",
+            "pt": "Edição limitada do Evento Pirata de 2022. Recupera 3% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1835,
+        "id": "accessory_2001",
+        "fields": {
+          "name": {
+            "source": "Broken Compass",
+            "pt": "Bússola Quebrada"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase max HP and CP by 250",
+            "pt": "Edição limitada do Evento Pirata de 2022. Aumenta o HP e o CP máximos em 250."
+          }
+        }
+      },
+      {
+        "index": 1836,
+        "id": "accessory_2002",
+        "fields": {
+          "name": {
+            "source": "One Eyed Telescope",
+            "pt": "Luneta de Um Olho"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase accuracy by 5%",
+            "pt": "Edição limitada do Evento Pirata de 2022. Aumenta a precisão em 5%."
+          }
+        }
+      },
+      {
+        "index": 1837,
+        "id": "accessory_2003",
+        "fields": {
+          "name": {
+            "source": "Eye Patch",
+            "pt": "Tapa-Olho"
+          },
+          "description": {
+            "source": "Limited 2022 Pirate Event. Increase dodge rate by 5%",
+            "pt": "Edição limitada do Evento Pirata de 2022. Aumenta a chance de esquiva em 5%."
+          }
+        }
+      },
+      {
+        "index": 1838,
+        "id": "accessory_2004",
+        "fields": {
+          "name": {
+            "source": "Garuda Bracelet",
+            "pt": "Pulseira Garuda"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Spending Event. Recover HP & CP by 4% turns and 15% chance to block damage",
+            "pt": "Edição limitada do Evento de Gastos da Independência de 2022. Recupera 4% do HP e do CP por turno e tem 15% de chance de bloquear dano."
+          }
+        }
+      },
+      {
+        "index": 1839,
+        "id": "accessory_2005",
+        "fields": {
+          "name": {
+            "source": "WT... THERE'S A FLAG!!!!",
+            "pt": "QUE... TEM UMA BANDEIRA!!!!"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. 5% chance to restrict 1 turn to enemy",
+            "pt": "Edição limitada do Evento da Independência de 2022. Tem 5% de chance de infligir Restrição ao inimigo por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 1840,
+        "id": "accessory_2006",
+        "fields": {
+          "name": {
+            "source": "Independence Pin",
+            "pt": "Broche da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase max HP by 6%",
+            "pt": "Edição limitada do Evento da Independência de 2022. Aumenta o HP máximo em 6%."
+          }
+        }
+      },
+      {
+        "index": 1841,
+        "id": "accessory_2007",
+        "fields": {
+          "name": {
+            "source": "Twin Rings Independent ",
+            "pt": "Anéis Gêmeos da Independência"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase Damage by 5%",
+            "pt": "Edição limitada do Evento da Independência de 2022. Aumenta o dano em 5%."
+          }
+        }
+      },
+      {
+        "index": 1842,
+        "id": "accessory_2008",
+        "fields": {
+          "name": {
+            "source": "Sun Fire Flower",
+            "pt": "Flor de Fogo Solar"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase purify chance 4%",
+            "pt": "Edição limitada do Evento da Independência de 2022. Aumenta a chance de purificação em 4%."
+          }
+        }
+      },
+      {
+        "index": 1843,
+        "id": "accessory_2009",
+        "fields": {
+          "name": {
+            "source": "Garuda Pin",
+            "pt": "Broche Garuda"
+          },
+          "description": {
+            "source": "Limited 2022 Independence Event. Increase max CP by 6%",
+            "pt": "Edição limitada do Evento da Independência de 2022. Aumenta o CP máximo em 6%."
+          }
+        }
+      },
+      {
+        "index": 1844,
+        "id": "accessory_2010",
+        "fields": {
+          "name": {
+            "source": "White Reaper Medallion",
+            "pt": "Medalhão do Ceifador Branco"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Event. Regen 3% HP and CP every turn",
+            "pt": "Edição limitada do Evento dos Mil Anos de 2022. Regenera 3% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1845,
+        "id": "accessory_2011",
+        "fields": {
+          "name": {
+            "source": "Spirit Flask",
+            "pt": "Frasco Espiritual"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Event. Increase all attack damage by 80",
+            "pt": "Edição limitada do Evento dos Mil Anos de 2022. Aumenta o dano de todos os ataques em 80."
+          }
+        }
+      },
+      {
+        "index": 1846,
+        "id": "accessory_2012",
+        "fields": {
+          "name": {
+            "source": "White Reaper Ring",
+            "pt": "Anel do Ceifador Branco"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Event. Reduce damage taken by 4%",
+            "pt": "Edição limitada do Evento dos Mil Anos de 2022. Reduz o dano recebido em 4%."
+          }
+        }
+      },
+      {
+        "index": 1847,
+        "id": "accessory_2013",
+        "fields": {
+          "name": {
+            "source": "White Reaper Shoulder Holder",
+            "pt": "Suporte de Ombro do Ceifador Branco"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Event. 20% chance to weaken attacker by 15% for 2 turns",
+            "pt": "Edição limitada do Evento dos Mil Anos de 2022. Tem 20% de chance de enfraquecer o atacante em 15% por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1848,
+        "id": "accessory_2014",
+        "fields": {
+          "name": {
+            "source": "White Reaper Legacy",
+            "pt": "Legado do Ceifador Branco"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Event. Has 10% chance to absorb 3% HP of enemy who attack you",
+            "pt": "Edição limitada do Evento dos Mil Anos de 2022. Tem 10% de chance de absorver 3% do HP do inimigo que atacar você."
+          }
+        }
+      },
+      {
+        "index": 1849,
+        "id": "accessory_2015",
+        "fields": {
+          "name": {
+            "source": "White Reaper Stake",
+            "pt": "Estaca do Ceifador Branco"
+          },
+          "description": {
+            "source": "Limited 2022 Thousand Years Event. Increase Max HP by 500",
+            "pt": "Edição limitada do Evento dos Mil Anos de 2022. Aumenta o HP máximo em 500."
+          }
+        }
+      },
+      {
+        "index": 1850,
+        "id": "accessory_2016",
+        "fields": {
+          "name": {
+            "source": "Bloodrose Ring",
+            "pt": "Anel de Rosa Sangrenta"
+          },
+          "description": {
+            "source": "Recover HP & CP by 4% every turn and increase agility by 2.",
+            "pt": "Recupera 4% do HP e do CP a cada turno e aumenta a agilidade em 2."
+          }
+        }
+      },
+      {
+        "index": 1851,
+        "id": "accessory_2017",
+        "fields": {
+          "name": {
+            "source": "Rabbit Earrings",
+            "pt": "Brincos de Coelho"
+          },
+          "description": {
+            "source": "Recover CP by 7% every turn and increase accuracy by 4%.",
+            "pt": "Recupera 7% do CP a cada turno e aumenta a precisão em 4%."
+          }
+        }
+      },
+      {
+        "index": 1852,
+        "id": "accessory_2018",
+        "fields": {
+          "name": {
+            "source": "Pink Star Ring",
+            "pt": "Anel de Estrela Rosa"
+          },
+          "description": {
+            "source": "14% chance to retsrict enemy who attack user for 2 turns.",
+            "pt": "Tem 14% de chance de infligir Restrição ao inimigo que atacar o usuário, por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1853,
+        "id": "accessory_2019",
+        "fields": {
+          "name": {
+            "source": "Rose Pearl",
+            "pt": "Pérola Rosa"
+          },
+          "description": {
+            "source": "14% chance to burn enemy who attack user by 5% for 1 turn.",
+            "pt": "Tem 14% de chance de infligir Queimadura de 5% ao inimigo que atacar o usuário, por 1 turno."
+          }
+        }
+      },
+      {
+        "index": 1854,
+        "id": "accessory_2020",
+        "fields": {
+          "name": {
+            "source": "Ruby Necklace",
+            "pt": "Colar de Rubi"
+          },
+          "description": {
+            "source": "Increase all attack damage by 7%",
+            "pt": "Aumenta o dano de todos os ataques em 7%."
+          }
+        }
+      },
+      {
+        "index": 1855,
+        "id": "accessory_2021",
+        "fields": {
+          "name": {
+            "source": "Bear of Affection",
+            "pt": "Urso do Afeto"
+          },
+          "description": {
+            "source": "Increase max HP by 600.",
+            "pt": "Aumenta o HP máximo em 600."
+          }
+        }
+      },
+      {
+        "index": 1856,
+        "id": "accessory_2022",
+        "fields": {
+          "name": {
+            "source": "Love Tree",
+            "pt": "Árvore do Amor"
+          },
+          "description": {
+            "source": "Increase all attack damage 60",
+            "pt": "Aumenta o dano de todos os ataques em 60."
+          }
+        }
+      },
+      {
+        "index": 1857,
+        "id": "accessory_2023",
+        "fields": {
+          "name": {
+            "source": "Block Choco",
+            "pt": "Bloco de Chocolate"
+          },
+          "description": {
+            "source": "15% chance to absorb attacker hp 5%",
+            "pt": "Tem 15% de chance de absorver 5% do HP do atacante."
+          }
+        }
+      },
+      {
+        "index": 1858,
+        "id": "accessory_2024",
+        "fields": {
+          "name": {
+            "source": "Flower Bouquet",
+            "pt": "Buquê de Flores"
+          },
+          "description": {
+            "source": "Regen 3% HP every turn.",
+            "pt": "Regenera 3% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1859,
+        "id": "accessory_2025",
+        "fields": {
+          "name": {
+            "source": "Ring of Olympus",
+            "pt": "Anel do Olimpo"
+          },
+          "description": {
+            "source": "Increase accuracy by 5% and Critical Damage by 3%",
+            "pt": "Aumenta a precisão em 5% e o dano crítico em 3%."
+          }
+        }
+      },
+      {
+        "index": 1860,
+        "id": "accessory_2026",
+        "fields": {
+          "name": {
+            "source": "Ancient Coin",
+            "pt": "Moeda Ancestral"
+          },
+          "description": {
+            "source": "Increase all damage by 6%",
+            "pt": "Aumenta todo o dano em 6%."
+          }
+        }
+      },
+      {
+        "index": 1861,
+        "id": "accessory_2027",
+        "fields": {
+          "name": {
+            "source": "Festival Angpao",
+            "pt": "Angpao do Festival"
+          },
+          "description": {
+            "source": "Reduce damage taken by 30",
+            "pt": "Reduz o dano recebido em 30."
+          }
+        }
+      },
+      {
+        "index": 1862,
+        "id": "accessory_2028",
+        "fields": {
+          "name": {
+            "source": "Festival Lantern",
+            "pt": "Lanterna do Festival"
+          },
+          "description": {
+            "source": "Recover HP and CP by 2% Every turn",
+            "pt": "Recupera 2% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1863,
+        "id": "accessory_2029",
+        "fields": {
+          "name": {
+            "source": "White Banner Flag",
+            "pt": "Estandarte Branco"
+          },
+          "description": {
+            "source": "Increase max HP by 3%",
+            "pt": "Aumenta o HP máximo em 3%."
+          }
+        }
+      },
+      {
+        "index": 1864,
+        "id": "accessory_2030",
+        "fields": {
+          "name": {
+            "source": "Sakura Ribbon",
+            "pt": "Laço Sakura"
+          },
+          "description": {
+            "source": "Increase dodge rate by 8%",
+            "pt": "Aumenta a chance de esquiva em 8%."
+          }
+        }
+      },
+      {
+        "index": 1865,
+        "id": "accessory_2031",
+        "fields": {
+          "description": {
+            "source": "Increase critical chance by 6%",
+            "pt": "Aumenta a chance de crítico em 6%."
+          }
+        }
+      },
+      {
+        "index": 1866,
+        "id": "accessory_2032",
+        "fields": {
+          "name": {
+            "source": "Yellow Flame Ribbon",
+            "pt": "Laço de Chama Amarela"
+          },
+          "description": {
+            "source": "Recover 100 HP every turn and increase dodge rate by 4%",
+            "pt": "Recupera 100 HP a cada turno e aumenta a chance de esquiva em 4%."
+          }
+        }
+      },
+      {
+        "index": 1867,
+        "id": "accessory_2033",
+        "fields": {
+          "name": {
+            "source": "Sakura Bandana",
+            "pt": "Bandana Sakura"
+          },
+          "description": {
+            "source": "Increase purify chance by 5% and Recover extra CP 3% when using Charge",
+            "pt": "Aumenta a chance de purificação em 5% e recupera 3% adicionais de CP ao carregar."
+          }
+        }
+      },
+      {
+        "index": 1868,
+        "id": "accessory_2034",
+        "fields": {
+          "name": {
+            "source": "Yellow Headband",
+            "pt": "Faixa Amarela"
+          },
+          "description": {
+            "source": "Reduce damage taken by 10%",
+            "pt": "Reduz o dano recebido em 10%."
+          }
+        }
+      },
+      {
+        "index": 1869,
+        "id": "accessory_2035",
+        "fields": {
+          "name": {
+            "source": "Blue Headband",
+            "pt": "Faixa Azul"
+          },
+          "description": {
+            "source": "Increase max CP by 5%",
+            "pt": "Aumenta o CP máximo em 5%."
+          }
+        }
+      },
+      {
+        "index": 1870,
+        "id": "accessory_2036",
+        "fields": {
+          "name": {
+            "source": "Angel Blessing",
+            "pt": "Bênção Angelical"
+          },
+          "description": {
+            "source": "Increase all attack damage 10%",
+            "pt": "Aumenta o dano de todos os ataques em 10%."
+          }
+        }
+      },
+      {
+        "index": 1871,
+        "id": "accessory_2037",
+        "fields": {
+          "name": {
+            "source": "Festival Pouch",
+            "pt": "Bolsa do Festival"
+          },
+          "description": {
+            "source": "Reduce damage taken by 150 and recover HP by 3% every turn",
+            "pt": "Reduz o dano recebido em 150 e recupera 3% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1872,
+        "id": "accessory_2038",
+        "fields": {
+          "description": {
+            "source": "Increase max HP by 200",
+            "pt": "Aumenta o HP máximo em 200."
+          }
+        }
+      },
+      {
+        "index": 1873,
+        "id": "accessory_2039",
+        "fields": {
+          "description": {
+            "source": "Recover 5% HP when being put on a debuff.",
+            "pt": "Recupera 5% do HP ao receber um efeito negativo."
+          }
+        }
+      },
+      {
+        "index": 1874,
+        "id": "accessory_2040",
+        "fields": {
+          "name": {
+            "source": "Holy Beads",
+            "pt": "Contas Sagradas"
+          },
+          "description": {
+            "source": "Increase dodge chance by 8%",
+            "pt": "Aumenta a chance de esquiva em 8%."
+          }
+        }
+      },
+      {
+        "index": 1875,
+        "id": "accessory_2041",
+        "fields": {
+          "name": {
+            "source": "Giok Necklace",
+            "pt": "Colar Giok"
+          },
+          "description": {
+            "source": "Increase attack damage by 150",
+            "pt": "Aumenta o dano de ataque em 150."
+          }
+        }
+      },
+      {
+        "index": 1876,
+        "id": "accessory_2042",
+        "fields": {
+          "name": {
+            "source": "Seaside Dusk",
+            "pt": "Crepúsculo à Beira-Mar"
+          },
+          "description": {
+            "source": "Increase purify chance by 8%",
+            "pt": "Aumenta a chance de purificação em 8%."
+          }
+        }
+      },
+      {
+        "index": 1877,
+        "id": "accessory_2043",
+        "fields": {
+          "name": {
+            "source": "Greenish Skeleteon",
+            "pt": "Esqueleto Esverdeado"
+          },
+          "description": {
+            "source": "Increase all attack damage 6%",
+            "pt": "Aumenta o dano de todos os ataques em 6%."
+          }
+        }
+      },
+      {
+        "index": 1878,
+        "id": "accessory_2044",
+        "fields": {
+          "name": {
+            "source": "Easter Carrot",
+            "pt": "Cenoura de Páscoa"
+          },
+          "description": {
+            "source": "Reduce damage taken by 60",
+            "pt": "Reduz o dano recebido em 60."
+          }
+        }
+      },
+      {
+        "index": 1879,
+        "id": "accessory_2045",
+        "fields": {
+          "name": {
+            "source": "The Blue Egg",
+            "pt": "O Ovo Azul"
+          },
+          "description": {
+            "source": "Increase max HP by 3%",
+            "pt": "Aumenta o HP máximo em 3%."
+          }
+        }
+      },
+      {
+        "index": 1880,
+        "id": "accessory_2046",
+        "fields": {
+          "name": {
+            "source": "Black Ear Hat",
+            "pt": "Chapéu de Orelhas Pretas"
+          },
+          "description": {
+            "source": "Increase combustion chance by 10%",
+            "pt": "Aumenta a chance de combustão em 10%."
+          }
+        }
+      },
+      {
+        "index": 1881,
+        "id": "accessory_2047",
+        "fields": {
+          "name": {
+            "source": "Easter Egg Necklace",
+            "pt": "Colar de Ovo de Páscoa"
+          },
+          "description": {
+            "source": "Regen 3% HP & CP every turn.",
+            "pt": "Regenera 3% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1882,
+        "id": "accessory_2048",
+        "fields": {
+          "name": {
+            "source": "Marble Rabbit",
+            "pt": "Coelho de Mármore"
+          },
+          "description": {
+            "source": "Increase all attack damage by 7%",
+            "pt": "Aumenta o dano de todos os ataques em 7%."
+          }
+        }
+      },
+      {
+        "index": 1883,
+        "id": "accessory_2049",
+        "fields": {
+          "name": {
+            "source": "Rabbit Pocket Doll",
+            "pt": "Boneco de Coelho de Bolso"
+          },
+          "description": {
+            "source": "Has 15% chance to restrict enemy who attack user for 2 turns.",
+            "pt": "Tem 15% de chance de infligir Restrição ao inimigo que atacar o usuário, por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1884,
+        "id": "accessory_2050",
+        "fields": {
+          "name": {
+            "source": "Exclusive Rabbit",
+            "pt": "Coelho Exclusivo"
+          },
+          "description": {
+            "source": "Increase max HP by 150",
+            "pt": "Aumenta o HP máximo em 150."
+          }
+        }
+      },
+      {
+        "index": 1885,
+        "id": "accessory_2051",
+        "fields": {
+          "name": {
+            "source": "Egg Keychain",
+            "pt": "Chaveiro de Ovo"
+          },
+          "description": {
+            "source": "Recover CP by 2% every turn",
+            "pt": "Recupera 2% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1886,
+        "id": "accessory_2052",
+        "fields": {
+          "name": {
+            "source": "Rabbit Keychain",
+            "pt": "Chaveiro de Coelho"
+          },
+          "description": {
+            "source": "Increase dodge chance by 6%",
+            "pt": "Aumenta a chance de esquiva em 6%."
+          }
+        }
+      },
+      {
+        "index": 1887,
+        "id": "accessory_2053",
+        "fields": {
+          "name": {
+            "source": "Carrot Keychain",
+            "pt": "Chaveiro de Cenoura"
+          },
+          "description": {
+            "source": "Increase max HP by 600",
+            "pt": "Aumenta o HP máximo em 600."
+          }
+        }
+      },
+      {
+        "index": 1888,
+        "id": "accessory_2054",
+        "fields": {
+          "name": {
+            "source": "Azwar Medallion",
+            "pt": "Medalhão Azwar"
+          },
+          "description": {
+            "source": "Recover HP & CP by 2% every turn",
+            "pt": "Recupera 2% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1889,
+        "id": "accessory_2055",
+        "fields": {
+          "name": {
+            "source": "Wulmar Bracelet",
+            "pt": "Pulseira Wulmar"
+          },
+          "description": {
+            "source": "Increase purify chance by 5%",
+            "pt": "Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1890,
+        "id": "accessory_2056",
+        "fields": {
+          "name": {
+            "source": "War Horn King",
+            "pt": "Rei da Trompa de Guerra"
+          },
+          "description": {
+            "source": "Reduce damage taken by 8%",
+            "pt": "Reduz o dano recebido em 8%."
+          }
+        }
+      },
+      {
+        "index": 1891,
+        "id": "accessory_2057",
+        "fields": {
+          "name": {
+            "source": "Skull Mark Ring",
+            "pt": "Anel da Marca da Caveira"
+          },
+          "description": {
+            "source": "Increase all attack damage by 10%. Recover HP and CP by 5% every turn.",
+            "pt": "Aumenta o dano de todos os ataques em 10%. Recupera 5% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1892,
+        "id": "accessory_2058",
+        "fields": {
+          "name": {
+            "source": "Dark Three Ring",
+            "pt": "Anel Triplo Sombrio"
+          },
+          "description": {
+            "source": "Recover 100 HP and 100 CP at the start of every turn.",
+            "pt": "Recupera 100 HP e 100 CP no início de cada turno."
+          }
+        }
+      },
+      {
+        "index": 1893,
+        "id": "accessory_2059",
+        "fields": {
+          "name": {
+            "source": "Sakura Colorful Fan",
+            "pt": "Leque Sakura Colorido"
+          },
+          "description": {
+            "source": "Reduce damage taken by 90.",
+            "pt": "Reduz o dano recebido em 90."
+          }
+        }
+      },
+      {
+        "index": 1894,
+        "id": "accessory_2060",
+        "fields": {
+          "name": {
+            "source": "Sakura Pink Fan",
+            "pt": "Leque Sakura Rosa"
+          },
+          "description": {
+            "source": "Increase dodge chance by 5%.",
+            "pt": "Aumenta a chance de esquiva em 5%."
+          }
+        }
+      },
+      {
+        "index": 1895,
+        "id": "accessory_2061",
+        "fields": {
+          "name": {
+            "source": "Sakura Pink Vase",
+            "pt": "Vaso Sakura Rosa"
+          },
+          "description": {
+            "source": "Increase combustion chance by 10%.",
+            "pt": "Aumenta a chance de combustão em 10%."
+          }
+        }
+      },
+      {
+        "index": 1896,
+        "id": "accessory_2062",
+        "fields": {
+          "name": {
+            "source": "Sakura Gourd",
+            "pt": "Cabaça Sakura"
+          },
+          "description": {
+            "source": "Recover HP by 3% every turn.",
+            "pt": "Recupera 3% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1897,
+        "id": "accessory_2063",
+        "fields": {
+          "description": {
+            "source": "Recover CP by 3% every turn.",
+            "pt": "Recupera 3% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1898,
+        "id": "accessory_2064",
+        "fields": {
+          "name": {
+            "source": "Sakura Pink Lantern",
+            "pt": "Lanterna Sakura Rosa"
+          },
+          "description": {
+            "source": "Has 5% chance to block attack damage.",
+            "pt": "Tem 5% de chance de bloquear o dano de ataques."
+          }
+        }
+      },
+      {
+        "index": 1899,
+        "id": "accessory_2065",
+        "fields": {
+          "name": {
+            "source": "Sakura Envelope",
+            "pt": "Envelope Sakura"
+          },
+          "description": {
+            "source": "Recover HP by 4% every turn.",
+            "pt": "Recupera 4% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1900,
+        "id": "accessory_2066",
+        "fields": {
+          "name": {
+            "source": "Sakura Crown",
+            "pt": "Coroa Sakura"
+          },
+          "description": {
+            "source": "Increase agility by 2.",
+            "pt": "Aumenta a agilidade em 2."
+          }
+        }
+      },
+      {
+        "index": 1901,
+        "id": "accessory_2067",
+        "fields": {
+          "name": {
+            "source": "Angel Halo",
+            "pt": "Auréola Angelical"
+          },
+          "description": {
+            "source": "Increase purify chance by 8% and increase all attack damage by 100.",
+            "pt": "Aumenta a chance de purificação em 8% e o dano de todos os ataques em 100."
+          }
+        }
+      },
+      {
+        "index": 1902,
+        "id": "accessory_2068",
+        "fields": {
+          "name": {
+            "source": "Ring of the Forest Queen Bee",
+            "pt": "Anel da Abelha Rainha da Floresta"
+          },
+          "description": {
+            "source": "30% chance to ignore block damage. Regen HP and CP by 4% every turn.",
+            "pt": "Tem 30% de chance de ignorar o bloqueio de dano. Regenera 4% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1903,
+        "id": "accessory_2069",
+        "fields": {
+          "description": {
+            "source": "Reduce damage taken by 100.",
+            "pt": "Reduz o dano recebido em 100."
+          }
+        }
+      },
+      {
+        "index": 1904,
+        "id": "accessory_2070",
+        "fields": {
+          "name": {
+            "source": "Hat of Magician Boy",
+            "pt": "Chapéu do Menino Mágico"
+          },
+          "description": {
+            "source": "Increase max CP by 8%.",
+            "pt": "Aumenta o CP máximo em 8%."
+          }
+        }
+      },
+      {
+        "index": 1905,
+        "id": "accessory_2071",
+        "fields": {
+          "name": {
+            "source": "Octo Ring",
+            "pt": "Anel de Polvo"
+          },
+          "description": {
+            "source": "Increase agility by 1.",
+            "pt": "Aumenta a agilidade em 1."
+          }
+        }
+      },
+      {
+        "index": 1906,
+        "id": "accessory_2072",
+        "fields": {
+          "name": {
+            "source": "Glow Octo Vase",
+            "pt": "Vaso Luminoso de Polvo"
+          },
+          "description": {
+            "source": "Recover 4% HP each turn.",
+            "pt": "Recupera 4% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1907,
+        "id": "accessory_2073",
+        "fields": {
+          "name": {
+            "source": "Octopus Radar",
+            "pt": "Radar de Polvo"
+          },
+          "description": {
+            "source": "Increase dodge chance by 7%.",
+            "pt": "Aumenta a chance de esquiva em 7%."
+          }
+        }
+      },
+      {
+        "index": 1908,
+        "id": "accessory_2074",
+        "fields": {
+          "name": {
+            "source": "Octo Coin",
+            "pt": "Moeda de Polvo"
+          },
+          "description": {
+            "source": "Recover CP by 150 every turn.",
+            "pt": "Recupera 150 CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1909,
+        "id": "accessory_2075",
+        "fields": {
+          "name": {
+            "source": "Octopus Satay",
+            "pt": "Satay de Polvo"
+          },
+          "description": {
+            "source": "Recover HP by 125 every turn.",
+            "pt": "Recupera 125 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1910,
+        "id": "accessory_2076",
+        "fields": {
+          "name": {
+            "source": "Octo Black Flag",
+            "pt": "Bandeira Preta de Polvo"
+          },
+          "description": {
+            "source": "Ignore 8% target's dodge.",
+            "pt": "Ignora 8% da chance de esquiva do alvo."
+          }
+        }
+      },
+      {
+        "index": 1911,
+        "id": "accessory_2077",
+        "fields": {
+          "name": {
+            "source": "Lifeguard Ring",
+            "pt": "Anel de Salva-Vidas"
+          },
+          "description": {
+            "source": "Increase critical chance by 8%.",
+            "pt": "Aumenta a chance de crítico em 8%."
+          }
+        }
+      },
+      {
+        "index": 1912,
+        "id": "accessory_2078",
+        "fields": {
+          "name": {
+            "source": "Necklace of Octopus",
+            "pt": "Colar de Polvo"
+          },
+          "description": {
+            "source": "Increase agility by 2.",
+            "pt": "Aumenta a agilidade em 2."
+          }
+        }
+      },
+      {
+        "index": 1913,
+        "id": "accessory_2079",
+        "fields": {
+          "name": {
+            "source": "Anchor Necklace",
+            "pt": "Colar de Âncora"
+          },
+          "description": {
+            "source": "Increase accuracy by 6%.",
+            "pt": "Aumenta a precisão em 6%."
+          }
+        }
+      },
+      {
+        "index": 1914,
+        "id": "accessory_2080",
+        "fields": {
+          "name": {
+            "source": "Fire Spirit Helmet",
+            "pt": "Elmo do Espírito de Fogo"
+          },
+          "description": {
+            "source": "Increase critical damage and critical chance by 9%.",
+            "pt": "Aumenta o dano crítico e a chance de crítico em 9%."
+          }
+        }
+      },
+      {
+        "index": 1915,
+        "id": "accessory_2081",
+        "fields": {
+          "name": {
+            "source": "Ogre Necklace",
+            "pt": "Colar de Ogro"
+          },
+          "description": {
+            "source": "Increase max HP by 500.",
+            "pt": "Aumenta o HP máximo em 500."
+          }
+        }
+      },
+      {
+        "index": 1916,
+        "id": "accessory_2082",
+        "fields": {
+          "name": {
+            "source": "Mask of Remnant",
+            "pt": "Máscara do Remanescente"
+          },
+          "description": {
+            "source": "Increase reactive force chance by 8%.",
+            "pt": "Aumenta a chance de força reativa em 8%."
+          }
+        }
+      },
+      {
+        "index": 1917,
+        "id": "accessory_2083",
+        "fields": {
+          "name": {
+            "source": "Ogre Horn",
+            "pt": "Chifre de Ogro"
+          },
+          "description": {
+            "source": "Recover HP by 4% every turn.",
+            "pt": "Recupera 4% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1918,
+        "id": "accessory_2084",
+        "fields": {
+          "name": {
+            "source": "Orc Sigil",
+            "pt": "Sigilo de Orc"
+          },
+          "description": {
+            "source": "Recover HP and CP by 4% every turn",
+            "pt": "Recupera 4% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1919,
+        "id": "accessory_2085",
+        "fields": {
+          "name": {
+            "source": "Mask Sigil",
+            "pt": "Sigilo da Máscara"
+          },
+          "description": {
+            "source": "Increase reactive force chance by 7%.",
+            "pt": "Aumenta a chance de força reativa em 7%."
+          }
+        }
+      },
+      {
+        "index": 1920,
+        "id": "accessory_2086",
+        "fields": {
+          "name": {
+            "source": "Dragon Sigil",
+            "pt": "Sigilo do Dragão"
+          },
+          "description": {
+            "source": "Increase max HP and CP by 6%",
+            "pt": "Aumenta o HP e o CP máximos em 6%."
+          }
+        }
+      },
+      {
+        "index": 1921,
+        "id": "accessory_2087",
+        "fields": {
+          "name": {
+            "source": "Mark of Iron Warrior",
+            "pt": "Marca do Guerreiro de Ferro"
+          },
+          "description": {
+            "source": "Increase purify chance by 10%.",
+            "pt": "Aumenta a chance de purificação em 10%."
+          }
+        }
+      },
+      {
+        "index": 1922,
+        "id": "accessory_2088",
+        "fields": {
+          "name": {
+            "source": "Independence Bando",
+            "pt": "Bando da Independência"
+          },
+          "description": {
+            "source": "Recover HP 150 every turn",
+            "pt": "Recupera 150 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1923,
+        "id": "accessory_2089",
+        "fields": {
+          "name": {
+            "source": "Garuda Talon",
+            "pt": "Garra Garuda"
+          },
+          "description": {
+            "source": "Recover 100 CP every turn.",
+            "pt": "Recupera 100 CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1924,
+        "id": "accessory_2090",
+        "fields": {
+          "name": {
+            "source": "Garuda Scalp",
+            "pt": "Escalpo Garuda"
+          },
+          "description": {
+            "source": "Recover 100 HP every turn.",
+            "pt": "Recupera 100 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1925,
+        "id": "accessory_2091",
+        "fields": {
+          "name": {
+            "source": "Garuda Armor Piece",
+            "pt": "Peça de Armadura Garuda"
+          },
+          "description": {
+            "source": "Recover 100 HP & CP every turn.",
+            "pt": "Recupera 100 HP e CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1926,
+        "id": "accessory_2092",
+        "fields": {
+          "name": {
+            "source": "Independence Flag",
+            "pt": "Bandeira da Independência"
+          },
+          "description": {
+            "source": "Increase all attack damage by 100.",
+            "pt": "Aumenta o dano de todos os ataques em 100."
+          }
+        }
+      },
+      {
+        "index": 1927,
+        "id": "accessory_2093",
+        "fields": {
+          "name": {
+            "source": "Garuda Necklace",
+            "pt": "Colar Garuda"
+          },
+          "description": {
+            "source": "Recover HP & CP 200 every turn.",
+            "pt": "Recupera 200 HP e CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1928,
+        "id": "accessory_2094",
+        "fields": {
+          "name": {
+            "source": "Garuda Lantern",
+            "pt": "Lanterna Garuda"
+          },
+          "description": {
+            "source": "Increase dodge chance by 3%.",
+            "pt": "Aumenta a chance de esquiva em 3%."
+          }
+        }
+      },
+      {
+        "index": 1929,
+        "id": "accessory_2095",
+        "fields": {
+          "name": {
+            "source": "Cursed Bead",
+            "pt": "Conta Amaldiçoada"
+          },
+          "description": {
+            "source": "35% chance to bleed attacker by 30% for 2 turns.",
+            "pt": "Tem 35% de chance de infligir Sangramento de 30% ao atacante por 2 turnos."
+          }
+        }
+      },
+      {
+        "index": 1930,
+        "id": "accessory_2096",
+        "fields": {
+          "name": {
+            "source": "Burial of Ancient Egypt (Fake)",
+            "pt": "Sepultamento do Antigo Egito (Falso)"
+          },
+          "description": {
+            "source": "Increase agility by 1",
+            "pt": "Aumenta a agilidade em 1."
+          }
+        }
+      },
+      {
+        "index": 1931,
+        "id": "accessory_2097",
+        "fields": {
+          "name": {
+            "source": "Mask of Terror",
+            "pt": "Máscara do Terror"
+          },
+          "description": {
+            "source": "5% Chance of using Jutsu without CP.",
+            "pt": "Tem 5% de chance de usar jutsu sem gastar CP."
+          }
+        }
+      },
+      {
+        "index": 1932,
+        "id": "accessory_2098",
+        "fields": {
+          "name": {
+            "source": "Zombie Pendant",
+            "pt": "Pingente Zumbi"
+          },
+          "description": {
+            "source": "Increase all attack damage and purify chance by 4%.",
+            "pt": "Aumenta o dano de todos os ataques e a chance de purificação em 4%."
+          }
+        }
+      },
+      {
+        "index": 1933,
+        "id": "accessory_2099",
+        "fields": {
+          "name": {
+            "source": "Christmas Star",
+            "pt": "Estrela de Natal"
+          },
+          "description": {
+            "source": "Increase all attack damage by 100",
+            "pt": "Aumenta o dano de todos os ataques em 100."
+          }
+        }
+      },
+      {
+        "index": 1934,
+        "id": "accessory_2100",
+        "fields": {
+          "name": {
+            "source": "Christmas Door Accesories",
+            "pt": "Enfeites de Porta Natalinos"
+          },
+          "description": {
+            "source": "Increase purify chance by 5%.",
+            "pt": "Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1935,
+        "id": "accessory_2101",
+        "fields": {
+          "name": {
+            "source": "Ginger Gift",
+            "pt": "Presente de Gengibre"
+          },
+          "description": {
+            "source": "Increase all attack damage by 10%.",
+            "pt": "Aumenta o dano de todos os ataques em 10%."
+          }
+        }
+      },
+      {
+        "index": 1936,
+        "id": "accessory_2102",
+        "fields": {
+          "name": {
+            "source": "Skull Totem",
+            "pt": "Totem de Caveira"
+          },
+          "description": {
+            "source": "25% chance to ignore block damage. Also increase purify chance by 5%.",
+            "pt": "Tem 25% de chance de ignorar o bloqueio de dano. Também aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1937,
+        "id": "accessory_2103",
+        "fields": {
+          "name": {
+            "source": "Water Talisman",
+            "pt": "Talismã da Água"
+          },
+          "description": {
+            "source": "Increase max CP by 250.",
+            "pt": "Aumenta o CP máximo em 250."
+          }
+        }
+      },
+      {
+        "index": 1938,
+        "id": "accessory_2104",
+        "fields": {
+          "name": {
+            "source": "Blue Eye Wings",
+            "pt": "Asas de Olho Azul"
+          },
+          "description": {
+            "source": "Increase purify chance by 2%.",
+            "pt": "Aumenta a chance de purificação em 2%."
+          }
+        }
+      },
+      {
+        "index": 1939,
+        "id": "accessory_2105",
+        "fields": {
+          "name": {
+            "source": "Isotakeru Cloth",
+            "pt": "Tecido Isotakeru"
+          },
+          "description": {
+            "source": "Increase combustion chance by 5%.",
+            "pt": "Aumenta a chance de combustão em 5%."
+          }
+        }
+      },
+      {
+        "index": 1940,
+        "id": "accessory_2106",
+        "fields": {
+          "name": {
+            "source": "Blaze Key Chain",
+            "pt": "Chaveiro de Chamas"
+          },
+          "description": {
+            "source": "Increase combustion chance by 2%.",
+            "pt": "Aumenta a chance de combustão em 2%."
+          }
+        }
+      },
+      {
+        "index": 1941,
+        "id": "accessory_2107",
+        "fields": {
+          "name": {
+            "source": "Water Wing Pin",
+            "pt": "Broche de Asa Aquática"
+          },
+          "description": {
+            "source": "Increase purify chance by 4%.",
+            "pt": "Aumenta a chance de purificação em 4%."
+          }
+        }
+      },
+      {
+        "index": 1942,
+        "id": "accessory_2108",
+        "fields": {
+          "name": {
+            "source": "Earth Chain Gem",
+            "pt": "Gema da Corrente de Terra"
+          },
+          "description": {
+            "source": "Reduce damage taken by 100.",
+            "pt": "Reduz o dano recebido em 100."
+          }
+        }
+      },
+      {
+        "index": 1943,
+        "id": "accessory_2109",
+        "fields": {
+          "name": {
+            "source": "Grimoire",
+            "pt": "Grimório"
+          },
+          "description": {
+            "source": "Recover HP & CP by 4%. 15% chance to use skill without CP",
+            "pt": "Recupera 4% do HP e do CP. Tem 15% de chance de usar uma habilidade sem gastar CP."
+          }
+        }
+      },
+      {
+        "index": 1944,
+        "id": "accessory_2110",
+        "fields": {
+          "name": {
+            "source": "Command Spell Orb",
+            "pt": "Orbe do Feitiço de Comando"
+          },
+          "description": {
+            "source": "Increase maximum HP by 400.",
+            "pt": "Aumenta o HP máximo em 400."
+          }
+        }
+      },
+      {
+        "index": 1945,
+        "id": "accessory_2111",
+        "fields": {
+          "name": {
+            "source": "Monolith Heart",
+            "pt": "Coração do Monólito"
+          },
+          "description": {
+            "source": "Recover HP and CP by 4% every turn.",
+            "pt": "Recupera 4% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1946,
+        "id": "accessory_2112",
+        "fields": {
+          "name": {
+            "source": "Firebeast Magatama",
+            "pt": "Magatama da Besta de Fogo"
+          },
+          "description": {
+            "source": "Recover HP and CP by 100 every turn.",
+            "pt": "Recupera 100 HP e CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1947,
+        "id": "accessory_2113",
+        "fields": {
+          "name": {
+            "source": "Oni Mask",
+            "pt": "Máscara Oni"
+          },
+          "description": {
+            "source": "Increase purify chance by 4%.",
+            "pt": "Aumenta a chance de purificação em 4%."
+          }
+        }
+      },
+      {
+        "index": 1948,
+        "id": "accessory_2114",
+        "fields": {
+          "name": {
+            "source": "Chain of Charms",
+            "pt": "Corrente de Amuletos"
+          },
+          "description": {
+            "source": "13% chance to block damage.",
+            "pt": "Tem 13% de chance de bloquear dano."
+          }
+        }
+      },
+      {
+        "index": 1949,
+        "id": "accessory_2115",
+        "fields": {
+          "name": {
+            "source": "Sacred Charm",
+            "pt": "Amuleto Sagrado"
+          },
+          "description": {
+            "source": "Reduce damage taken by 100. Also chance to block incoming damage by 6%.",
+            "pt": "Reduz o dano recebido em 100. Também tem 6% de chance de bloquear dano recebido."
+          }
+        }
+      },
+      {
+        "index": 1950,
+        "id": "accessory_2116",
+        "fields": {
+          "name": {
+            "source": "Desert Dweller Perfume",
+            "pt": "Perfume do Habitante do Deserto"
+          },
+          "description": {
+            "source": "Increase maximum HP & CP by 500.",
+            "pt": "Aumenta o HP e o CP máximos em 500."
+          }
+        }
+      },
+      {
+        "index": 1951,
+        "id": "accessory_2117",
+        "fields": {
+          "name": {
+            "source": "Corrupted Artifact",
+            "pt": "Artefato Corrompido"
+          },
+          "description": {
+            "source": "6% chance to absorb attacker HP by 1%.",
+            "pt": "Tem 6% de chance de absorver 1% do HP do atacante."
+          }
+        }
+      },
+      {
+        "index": 1952,
+        "id": "accessory_2118",
+        "fields": {
+          "name": {
+            "source": "Nature Necklace",
+            "pt": "Colar da Natureza"
+          },
+          "description": {
+            "source": "Recover HP by 3%. Reduce damage taken by 7%.",
+            "pt": "Recupera 3% do HP. Reduz o dano recebido em 7%."
+          }
+        }
+      },
+      {
+        "index": 1953,
+        "id": "accessory_2119",
+        "fields": {
+          "name": {
+            "source": "Vorpal Soul Collar",
+            "pt": "Colar da Alma Vorpal"
+          },
+          "description": {
+            "source": "Ignore enemy block damage by 13%. Increase purify chance by 5%.",
+            "pt": "Ignora o bloqueio de dano do inimigo em 13%. Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1954,
+        "id": "accessory_2120",
+        "fields": {
+          "name": {
+            "source": "Garuda Flock Symbol",
+            "pt": "Símbolo do Bando Garuda"
+          },
+          "description": {
+            "source": "Recover HP & CP by 220 every turn.",
+            "pt": "Recupera 220 HP e CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1955,
+        "id": "accessory_2121",
+        "fields": {
+          "name": {
+            "source": "Neon Blade",
+            "pt": "Lâmina Neon"
+          },
+          "description": {
+            "source": "Reduce damage taken by 300. Increase purify chance by 5%.",
+            "pt": "Reduz o dano recebido em 300. Aumenta a chance de purificação em 5%."
+          }
+        }
+      },
+      {
+        "index": 1956,
+        "id": "accessory_2122",
+        "fields": {
+          "name": {
+            "source": "Snatcher Sigil",
+            "pt": "Sigilo do Sequestrador"
+          },
+          "description": {
+            "source": "Increase maximum HP by 5%.",
+            "pt": "Aumenta o HP máximo em 5%."
+          }
+        }
+      },
+      {
+        "index": 1957,
+        "id": "accessory_2123",
+        "fields": {
+          "name": {
+            "source": "Tears Kingdom Amulet",
+            "pt": "Amuleto do Reino das Lágrimas"
+          },
+          "description": {
+            "source": "Increase dodge chance by 7%.",
+            "pt": "Aumenta a chance de esquiva em 7%."
+          }
+        }
+      },
+      {
+        "index": 1958,
+        "id": "accessory_2124",
+        "fields": {
+          "name": {
+            "source": "Skull Necklace",
+            "pt": "Colar de Caveira"
+          },
+          "description": {
+            "source": "Increase reactive force and ignore dodge chance by 5%",
+            "pt": "Aumenta a força reativa e ignora a chance de esquiva em 5%."
+          }
+        }
+      },
+      {
+        "index": 1959,
+        "id": "accessory_2125",
+        "fields": {
+          "name": {
+            "source": "Mechbuser Drone Supply",
+            "pt": "Suprimento de Drone Mechbuser"
+          },
+          "description": {
+            "source": "Increase maximum HP by 1000.",
+            "pt": "Aumenta o HP máximo em 1000."
+          }
+        }
+      },
+      {
+        "index": 1960,
+        "id": "accessory_2126",
+        "fields": {
+          "name": {
+            "source": "Orient Pendant",
+            "pt": "Pingente Oriental"
+          },
+          "description": {
+            "source": "Increase purify chance 8%.",
+            "pt": "Aumenta a chance de purificação em 8%."
+          }
+        }
+      },
+      {
+        "index": 1961,
+        "id": "accessory_2127",
+        "fields": {
+          "name": {
+            "source": "Soul Snatcher (Limited)",
+            "pt": "Ladrão de Almas (Limitado)"
+          },
+          "description": {
+            "source": "Reduce damage taken by 300 and increase accuracy by 15%.",
+            "pt": "Reduz o dano recebido em 300 e aumenta a precisão em 15%."
+          }
+        }
+      },
+      {
+        "index": 1962,
+        "id": "accessory_7000",
+        "fields": {
+          "name": {
+            "source": "S0 Shadow War: Elite Fire Village Tattoo",
+            "pt": "Guerra das Sombras S0: Tatuagem de Elite da Vila do Fogo"
+          },
+          "description": {
+            "source": "S0 Shadow War Reward: Recover HP and CP by 5% every turn and increase purify chance by 10%.",
+            "pt": "Recompensa de guerra das sombras S0: Recupera 5% do HP e do CP a cada turno e aumenta a chance de purificação em 10%."
+          }
+        }
+      },
+      {
+        "index": 1963,
+        "id": "accessory_7001",
+        "fields": {
+          "name": {
+            "source": "S1 Shadow War: Refined Ice Petals",
+            "pt": "Guerra das Sombras S1: Pétalas de Gelo Refinadas"
+          },
+          "description": {
+            "source": "S1 Shadow War Reward: Increase max CP by 750. Recover CP by 6% every turn.",
+            "pt": "Recompensa de guerra das sombras S1: Aumenta o CP máximo em 750. Recupera 6% do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1964,
+        "id": "accessory_7002",
+        "fields": {
+          "name": {
+            "source": "S3 Shadow War: Wooden Bracelet",
+            "pt": "Guerra das Sombras S3: Pulseira de Madeira"
+          },
+          "description": {
+            "source": "S3 Shadow War Reward: Ignore block damage by 15%. Recover HP and CP by 4% every turn.",
+            "pt": "Recompensa de guerra das sombras S3: Ignora o bloqueio de dano em 15%. Recupera 4% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1965,
+        "id": "accessory_7003",
+        "fields": {
+          "name": {
+            "source": "S5 Shadow War: Sand Beads",
+            "pt": "Guerra das Sombras S5: Contas de Areia"
+          },
+          "description": {
+            "source": "S5 Shadow War Reward: Increase all attack damage and reduced incoming damage by 300. Regen 5% max HP every turn.",
+            "pt": "Recompensa de guerra das sombras S5: Aumenta o dano de todos os ataques e reduz o dano recebido em 300. Regenera 5% do HP máximo a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1966,
+        "id": "accessory_7004",
+        "fields": {
+          "name": {
+            "source": "S8 Shadow War: Fiery Kong Crest",
+            "pt": "Guerra das Sombras S8: Brasão Flamejante de Kong"
+          },
+          "description": {
+            "source": "S8 Shadow War Reward: Recover HP by 7% every turn. Increase critical chance by 10%.",
+            "pt": "Recompensa de guerra das sombras S8: Recupera 7% do HP a cada turno. Aumenta a chance de crítico em 10%."
+          }
+        }
+      },
+      {
+        "index": 1967,
+        "id": "accessory_7005",
+        "fields": {
+          "name": {
+            "source": "S10 Shadow War: Saiken Keychain",
+            "pt": "Guerra das Sombras S10: Chaveiro Saiken"
+          },
+          "description": {
+            "source": "S10 Shadow War Reward: Increase dodge chance by 7%. Recover HP by 100 every turn.",
+            "pt": "Recompensa de guerra das sombras S10: Aumenta a chance de esquiva em 7%. Recupera 100 HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1968,
+        "id": "accessory_7006",
+        "fields": {
+          "name": {
+            "source": "S12 Shadow War: Hachibi Keychain",
+            "pt": "Guerra das Sombras S12: Chaveiro Hachibi"
+          },
+          "description": {
+            "source": "S12 Shadow War Reward: 40% chance to ignore block damage. Recover 4% HP & CP every turn.",
+            "pt": "Recompensa de guerra das sombras S12: Tem 40% de chance de ignorar o bloqueio de dano. Recupera 4% do HP e do CP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1969,
+        "id": "accessory_7007",
+        "fields": {
+          "name": {
+            "source": "S15 Shadow War: Kabutomushi Helmet",
+            "pt": "Guerra das Sombras S15: Elmo Kabutomushi"
+          },
+          "description": {
+            "source": "S15 Shadow War Reward: Increase damage dealt and reduce damage taken by 310. Increase purify chance by 5%. Recover HP by 5% every turn",
+            "pt": "Recompensa de guerra das sombras S15: Aumenta o dano causado e reduz o dano recebido em 310. Aumenta a chance de purificação em 5%. Recupera 5% do HP a cada turno."
+          }
+        }
+      },
+      {
+        "index": 1970,
+        "id": "accessory_8001",
+        "fields": {
+          "name": {
+            "source": "S0 Crew: Artefact of Umi",
+            "pt": "Equipe S0: Artefato de Umi"
+          },
+          "description": {
+            "source": "S0 Crew Reward: Increase purify chance by 8%. Recover 10% of the user's max HP when 'Purify' activates.",
+            "pt": "Recompensa de equipe S0: Aumenta a chance de purificação em 8%. Recupera 10% do HP máximo do usuário quando a Purificação é ativada."
+          }
+        }
+      },
+      {
+        "index": 1971,
+        "id": "item_01",
+        "fields": {
+          "name": {
+            "source": "Smoke Bomb",
+            "pt": "Bomba de Fumaça"
+          },
+          "description": {
+            "source": "Used by ninjas to retreat in battle!",
+            "pt": "Usada por ninjas para recuar em batalha!"
+          }
+        }
+      },
+      {
+        "index": 1972,
+        "id": "item_02",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 1)",
+            "pt": "Pergaminho de Cura (Nível 1)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 45 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 45 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1973,
+        "id": "item_03",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 1)",
+            "pt": "Pergaminho de Chakra (Nível 1)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 45 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 45 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1974,
+        "id": "item_04",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 3)",
+            "pt": "Pergaminho de Cura (Nível 3)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 80 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 80 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1975,
+        "id": "item_05",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 3)",
+            "pt": "Pergaminho de Chakra (Nível 3)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 80 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 80 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1976,
+        "id": "item_06",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 6)",
+            "pt": "Pergaminho de Cura (Nível 6)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 140 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 140 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1977,
+        "id": "item_07",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 6)",
+            "pt": "Pergaminho de Chakra (Nível 6)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 140 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 140 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1978,
+        "id": "item_08",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 9)",
+            "pt": "Pergaminho de Cura (Nível 9)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 190 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 190 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1979,
+        "id": "item_09",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 9)",
+            "pt": "Pergaminho de Chakra (Nível 9)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 190 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 190 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1980,
+        "id": "item_10",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 12)",
+            "pt": "Pergaminho de Cura (Nível 12)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 240 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 240 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1981,
+        "id": "item_11",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 12)",
+            "pt": "Pergaminho de Chakra (Nível 12)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 240 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 240 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1982,
+        "id": "item_12",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 15)",
+            "pt": "Pergaminho de Cura (Nível 15)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 300 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 300 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1983,
+        "id": "item_13",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 15)",
+            "pt": "Pergaminho de Chakra (Nível 15)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 300 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 300 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1984,
+        "id": "item_14",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 20)",
+            "pt": "Pergaminho de Cura (Nível 20)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 390 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 390 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1985,
+        "id": "item_15",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 20)",
+            "pt": "Pergaminho de Chakra (Nível 20)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 390 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 390 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1986,
+        "id": "item_16",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 25)",
+            "pt": "Pergaminho de Cura (Nível 25)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 480 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 480 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1987,
+        "id": "item_17",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 25)",
+            "pt": "Pergaminho de Chakra (Nível 25)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 480 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 480 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1988,
+        "id": "item_18",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 30)",
+            "pt": "Pergaminho de Cura (Nível 30)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 570 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 570 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1989,
+        "id": "item_19",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 30)",
+            "pt": "Pergaminho de Chakra (Nível 30)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 570 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 570 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1990,
+        "id": "item_20",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 35)",
+            "pt": "Pergaminho de Cura (Nível 35)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 660 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 660 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1991,
+        "id": "item_21",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 35)",
+            "pt": "Pergaminho de Chakra (Nível 35)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 660 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 660 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1992,
+        "id": "item_22",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 40)",
+            "pt": "Pergaminho de Cura (Nível 40)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 750 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 750 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1993,
+        "id": "item_23",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 40)",
+            "pt": "Pergaminho de Chakra (Nível 40)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 750 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 750 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1994,
+        "id": "item_24",
+        "fields": {
+          "name": {
+            "source": "Special Rune Scroll",
+            "pt": "Pergaminho Rúnico Especial"
+          },
+          "description": {
+            "source": "A scroll sealed with both healing and chakra power, Recover 800 when used.",
+            "pt": "Um pergaminho selado com poder de cura e de chakra. Recupera 800 ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1995,
+        "id": "item_25",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 45)",
+            "pt": "Pergaminho de Cura (Nível 45)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 840 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 840 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1996,
+        "id": "item_26",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 45)",
+            "pt": "Pergaminho de Chakra (Nível 45)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 840 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 840 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1997,
+        "id": "item_27",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 50)",
+            "pt": "Pergaminho de Cura (Nível 50)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 930 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 930 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1998,
+        "id": "item_28",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 50)",
+            "pt": "Pergaminho de Chakra (Nível 50)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 930 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 930 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 1999,
+        "id": "item_29",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 55)",
+            "pt": "Pergaminho de Cura (Nível 55)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 1130 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 1130 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2000,
+        "id": "item_30",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 55)",
+            "pt": "Pergaminho de Chakra (Nível 55)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 1130 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 1130 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2001,
+        "id": "item_31",
+        "fields": {
+          "name": {
+            "source": "Healing Scroll (Level 60)",
+            "pt": "Pergaminho de Cura (Nível 60)"
+          },
+          "description": {
+            "source": "A scroll sealed with healing power. Recover 1230 HP when used.",
+            "pt": "Um pergaminho selado com poder de cura. Recupera 1230 HP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2002,
+        "id": "item_32",
+        "fields": {
+          "name": {
+            "source": "Chakra Scroll (level 60)",
+            "pt": "Pergaminho de Chakra (Nível 60)"
+          },
+          "description": {
+            "source": "A scroll sealed with chakra. Recover 1230 CP when used.",
+            "pt": "Um pergaminho selado com chakra. Recupera 1230 CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2003,
+        "id": "item_33",
+        "fields": {
+          "name": {
+            "source": "Secret Forbidden Rune Medicine",
+            "pt": "Medicamento Rúnico Proibido Secreto"
+          },
+          "description": {
+            "source": "Recover 100% HP & CP when used.",
+            "pt": "Recupera 100% do HP e do CP ao ser usado."
+          }
+        }
+      },
+      {
+        "index": 2004,
+        "id": "item_34",
+        "fields": {
+          "name": {
+            "source": "Elite Forbidden Rune Medicine",
+            "pt": "Medicamento Rúnico Proibido de Elite"
+          },
+          "description": {
+            "source": "Recover 75% HP & CP when used.",
+            "pt": "Recupera 75% do HP e do CP ao ser usado."
+          }
+        }
       }
     ],
     "pending": [
@@ -24818,7 +27458,8 @@
       "Batch 26: back_84 empty description preserved; back_430 SP retained exactly; back_427 recovery trigger unspecified; back_2030 rare chance unquantified; back_2035 enemy damage wording retained, back_2037 shared 3% scope retained, back_2039 recovery frequency unspecified; back_2048 combustion not explicitly chance in source; Fadli Serenity, Dekasaurus, Tetangal, Pigun, RI, Bedug and Japanese names preserved; back_154/315/675/2045 names provisional pending asset review.",
       "Batch 27: Disarter, Scarlet Gealm, Sternflame, Lumping, Kabocha Monsuta, Horibyeong, Warjan, Kupat, Moonaqua, Meisou, Draco and Terrance retained or provisionally localized; back_2070/2073 recovery frequency unspecified; back_2075 combustion not explicitly chance; back_2081 distinct 21% chance and effect retained; back_2088 damage direction unspecified; back_2120 fixed 250 HP weakening preserved; back_2132 HP owner unspecified; back_2143 burn basis unspecified; back_2148 HP owner unspecified; back_2150 attacker HP retained. Names back_2057/2061/2062/2085/2146 provisional where visual context unavailable.",
       "Batch 28: back_2174/2192 empty descriptions retained; shared percentages kept without expanding effects for back_2173/2175/2206/2208/2230/2263/2268; back_2167/2191/2292/2310 recovery frequency not specified; back_2186/2235 original wording interpreted as chance and duration, verify in game; back_2257/2271 HP owner not added; back_2258 SP retained; back_2261 fixed 200 burn retained; back_2280 Rewind glossary retained; back_2169 Fear=Medo provisional; back_2154/2167/2169/2179/2190/2241/2273/2292 and other ambiguous names provisional pending asset review; proper names and source spellings retained where applicable.",
-      "Batch 29: completed back category. Shared value/scope wording preserved for back_2350/2351/2364/2375/6003/6018/6029/6032/6036/6038/6043/7000/7011; back_6004 agility percentage preserved; back_6005/8004/8010/8012/8026 recovery frequency unspecified; back_6005 purify not explicitly chance; back_2376 dodge owner unspecified; back_2385/6033/7006 HP owner unspecified; back_6030 fixed burn 300; back_6028 SP preserved; back_8015/8016 SS8 description labels preserved distinct from S8 names; back_8027 restriction applies to any skills, back_6007/8028 frozen damage reduction 80% retained; back_6047 Not Available translated. Mechbuser, Leak, Sembrani, Lembuswana, Syal, proper names retained; back_2337/2367/2378/6017/6043/7012 names provisional pending visual review."
+      "Batch 29: completed back category. Shared value/scope wording preserved for back_2350/2351/2364/2375/6003/6018/6029/6032/6036/6038/6043/7000/7011; back_6004 agility percentage preserved; back_6005/8004/8010/8012/8026 recovery frequency unspecified; back_6005 purify not explicitly chance; back_2376 dodge owner unspecified; back_2385/6033/7006 HP owner unspecified; back_6030 fixed burn 300; back_6028 SP preserved; back_8015/8016 SS8 description labels preserved distinct from S8 names; back_8027 restriction applies to any skills, back_6007/8028 frozen damage reduction 80% retained; back_6047 Not Available translated. Mechbuser, Leak, Sembrani, Lembuswana, Syal, proper names retained; back_2337/2367/2378/6017/6043/7012 names provisional pending visual review.",
+      "Batch 30: completed accessory category and item_01–34. Shared value scope preserved for accessory_2080/2098/2124/7003/7007; accessory_13 combustion not explicitly chance; accessory_29 restriction specifically ninjutsu; accessory_43 two separate HP recoveries; accessory_2004 malformed '4% turns' interpreted as per turn, verify; accessory_2109/2118 recovery frequency unspecified; accessory_2119 block wording retained; item_24 resource not explicitly specified after 800, not added; Wold, LOBAK, Warjan, Kupat, Giok, Wulmar and other proper names retained. Accessory_30/2005/2013/2056/2088/2090/2096/2101/2122 name or spelling provisional pending visual review."
     ]
   },
   "notes": [
